@@ -1,0 +1,63 @@
+# ⚡ Pulso
+
+**Las noticias de IA que importan, explicadas a tu nivel, y una ruta para dominar la inteligencia artificial.**
+
+Fase actual: **1 · Prototipo** (diseño y experiencia completos, con noticias de ejemplo).
+
+## Cómo abrirla
+
+En una terminal de PowerShell, desde la carpeta `pulso`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File serve.ps1
+```
+
+Después abre http://localhost:5173 en el navegador. (En el móvil puedes probarla con las herramientas de desarrollador del navegador → modo dispositivo.)
+
+## Qué hay dentro
+
+| Archivo | Qué hace |
+|---|---|
+| `index.html` | El esqueleto de la página. Carga el estilo y los scripts. |
+| `css/styles.css` | Todo el diseño. Arriba están los **tokens** (colores, radios…): cambia uno y cambia toda la app. |
+| `js/data.js` | Todo el contenido: noticias, glosario, lecciones, retos y logros. |
+| `js/store.js` | El progreso del usuario (XP, racha, lecciones…). Se guarda en el navegador. |
+| `js/ui.js` | Piezas reutilizables: iconos, avisos, confeti, ventanas, voz. |
+| `js/views.js` | Las pantallas: Hoy, Noticias, Detalle, Aprender, Glosario, Laboratorio, Perfil. |
+| `js/app.js` | La navegación: decide qué pantalla mostrar según la URL. |
+| `serve.ps1` | Un mini servidor local para verla en el navegador. |
+
+## Funciones
+
+- **☀️ Briefing de la mañana** en formato stories, con **modo audio** (lee las noticias en voz alta).
+- **📰 Feed** con categorías, «Para ti» según tus intereses y buscador.
+- **🧠 Noticia con superpoderes:** lo esencial en 30 s, «Explícamelo» en 3 niveles, por qué importa, contexto, **medidor de hype** y mini quiz.
+- **🧩 Conceptos tocables:** las palabras subrayadas abren una ficha para aprender ese concepto al momento.
+- **🗺️ Rutas de aprendizaje** estilo Duolingo: 6 unidades y 18 lecciones, de «¿Qué es un LLM?» a «Lanzar y conseguir usuarios».
+- **📖 Glosario** de 26 conceptos que se van «coleccionando».
+- **🧪 Laboratorio de prompts:** retos con nota de 0 a 100, checklist y plantilla mejorada.
+- **🔥 Gamificación:** XP, 7 niveles, rachas, quiz diario y 9 logros.
+- Modo claro y oscuro, diseño adaptado a móvil y escritorio, bienvenida guiada.
+
+## Regla de oro: coste cero 💸
+
+Pulso se construye **sin gastar nada**. Ningún servicio usado debe pedir tarjeta de crédito; si alguno la pide, paramos y buscamos otra opción.
+
+| Necesidad | Opción gratuita | Por qué |
+|---|---|---|
+| IA para pruebas | **Ollama** en tu PC (16 GB RAM + RTX 3050) | Sin límites ni cuentas. Modelos pequeños (3–8B). |
+| IA en producción | **Plan gratuito** de una API (Groq o Gemini), sin tarjeta | Si se pasa del límite, da error, no cobra. |
+| Ahorro de IA | Resumir **una vez** y guardar `news.json` para todos | Unas pocas llamadas al día en vez de una por usuario. |
+| Automatización | **GitHub Actions** en repositorio público | Gratis en repos públicos con runners estándar. |
+| Web pública | **GitHub Pages** o **Vercel Hobby** (subdominio gratis) | La app es estática: no necesita servidor. |
+| Base de datos (más adelante) | **Supabase** (plan gratuito) o seguir con el navegador | Solo si añadimos cuentas de usuario. |
+| Voz | Web Speech API del navegador | Ya funciona y es gratis. |
+
+## Hoja de ruta
+
+1. ✅ **Prototipo visual.**
+2. **Noticias reales:** script en Node que lee fuentes RSS → IA gratuita (Ollama en local, plan gratuito en la nube) resume en español, clasifica y calcula el hype → `news.json` que la app carga. El frontend sigue siendo estático (sin Next.js por ahora: menos complejidad y hosting gratis).
+3. **Automatización:** GitHub Actions ejecuta el script cada pocas horas y publica la web gratis.
+4. **Agentes «ligeros»:** verificación entre fuentes agrupando noticias parecidas *sin* IA (gratis) y una sola llamada a la IA por tanda.
+5. **Tutor con IA y evaluador de prompts real** (plan gratuito con límites por usuario, o modelos que corren en el navegador del propio usuario).
+6. **Cuentas y monetización:** solo cuando haya usuarios; entonces se valora pasar a planes de pago con ingresos que los cubran.
