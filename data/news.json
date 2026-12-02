@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T22:53:53.485Z",
+  "generatedAt": "2026-12-02T23:21:10.338Z",
   "provider": "groq",
-  "model": "llama-3.3-70b-versatile",
+  "model": "openai/gpt-oss-120b",
   "items": [
     {
       "id": "ra7ba952ed8",
@@ -68,6 +68,126 @@
       "sensitive": false
     },
     {
+      "id": "r757639fcc2",
+      "title": "Instagram exige revelar contenido IA realista",
+      "cat": "regulacion",
+      "emoji": "📸",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Política interna sin gran novedad tecnológica",
+      "bullets": [
+        "Instagram obliga a etiquetar fotos generadas por IA que parezcan reales",
+        "La medida se aplica a todo el contenido que pueda confundirse con una foto auténtica",
+        "El requisito entra en vigor inmediatamente según el anuncio de la empresa"
+      ],
+      "why": "Si aprendes IA, debes saber que las plataformas están regulando cómo se muestra tu trabajo para evitar engaños.",
+      "context": "Las redes sociales están añadiendo normas de divulgación para contenidos generados por IA, siguiendo tendencias regulatorias globales.",
+      "explain": {
+        "principiante": "Es como si en una fiesta tuvieras que decir cuándo una foto está retocada; Instagram ahora quiere que lo indiques cuando la imagen es creada por IA.",
+        "intermedio": "La política obliga a añadir una etiqueta o metadato que indique que la imagen fue generada por un modelo de IA, evitando que se presente como foto real.",
+        "experto": "Esta medida implica cambios en los pipelines de publicación y en la detección automática de contenido sintético, lo que podría impulsar herramientas de verificación de IA a gran escala."
+      },
+      "concepts": [
+        "api",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Qué exige Instagram respecto a las imágenes generadas por IA?",
+        "options": [
+          "Que se publiquen solo en cuentas verificadas",
+          "Que lleven una etiqueta que indique su origen IA",
+          "Que se eliminen del feed"
+        ],
+        "answer": 1,
+        "explain": "La política de Instagram requiere una divulgación explícita (etiqueta) para cualquier contenido IA que pueda confundirse con una foto auténtica."
+      },
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-02T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r28c6317fa2",
+      "title": "Nvidia admite desvío de chips a China en testimonio de Jensen Huang",
+      "cat": "empresas",
+      "emoji": "⚖️",
+      "importance": 2,
+      "hype": 70,
+      "hypeNote": "El testimonio sugiere posibles violaciones regulatorias y presión política.",
+      "bullets": [
+        "Jensen Huang confesó en una audiencia cerrada que [[gpu|chips]] de Nvidia fueron desviados a China.",
+        "Según la misma audiencia, el senador JD Vance presionó al consejo para que reinstalara a Huang.",
+        "El testimonio duró 12 horas y ha generado debate sobre la relación de Nvidia con el gobierno de EE.UU."
+      ],
+      "why": "Entender este caso ayuda a ver cómo las decisiones empresariales y políticas pueden afectar el desarrollo y la distribución de hardware de IA.",
+      "context": "Los chips de Nvidia son clave para entrenar y ejecutar modelos de IA; su exportación está sujeta a controles estrictos en EE.UU.",
+      "explain": {
+        "principiante": "Imagina que una fábrica de piezas de coche vende sin permiso a un país rival; eso puede meterte en problemas con la ley.",
+        "intermedio": "Nvidia fabricó GPUs, componentes esenciales para IA, y según el testimonio, algunos se desviaron a China, violando normas de exportación.",
+        "experto": "El desvío sugiere fallos en la cadena de suministro y posibles sanciones regulatorias, lo que podría impactar la capacidad de Nvidia para suministrar hardware a clientes globales."
+      },
+      "concepts": [
+        "gpu"
+      ],
+      "quiz": {
+        "q": "¿Qué admitió Jensen Huang en su testimonio?",
+        "options": [
+          "Que Nvidia está desarrollando un nuevo modelo de IA",
+          "Que los chips de Nvidia se desviaron a China",
+          "Que la empresa cerró su división de GPUs"
+        ],
+        "answer": 1,
+        "explain": "El testimonio indica que Huang reconoció el desvío de chips a China, no menciona nuevos modelos ni cierres de división."
+      },
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-02T14:36:19.000Z",
+      "readMin": 2,
+      "originalTitle": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        },
+        {
+          "source": "Xataka",
+          "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
+          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
+        },
+        {
+          "source": "Xataka",
+          "title": "Jensen Huang reconoce por primera vez que los chips de Nvidia se han colado en China",
+          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-reconoce-primera-vez-que-chips-nvidia-se-han-colado-china"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r5568840391",
       "title": "DeepMind lanza CellGemma para investigar el cáncer",
       "cat": "investigacion",
@@ -125,6 +245,60 @@
         "model": "gemma3:4b"
       },
       "sensitive": false
+    },
+    {
+      "id": "r4f4cd8230e",
+      "title": "NVIDIA y DOE lanzan la misión Genesis con $1 000 M de recursos",
+      "cat": "empresas",
+      "emoji": "🚀",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Anuncio de inversión y colaboración a gran escala, pero sin promesas de resultados inmediatos",
+      "bullets": [
+        "El DOE inició la misión Genesis, con más de 5.000 propuestas y cientos de proyectos en su primer año.",
+        "Una alianza de 70 socios, entre ellos NVIDIA, aportó $2.5 mil millones en cómputo y acceso a modelos.",
+        "NVIDIA comprometió $1 mil millón en cómputo, personal y expertise para los próximos cinco años."
+      ],
+      "why": "Si estudias IA, verás cómo grandes inversiones en supercomputación y [[modelo-abierto|modelos abiertos]] pueden acelerar la investigación científica.",
+      "context": "Genesis busca acelerar la ciencia estadounidense usando IA de alto rendimiento y recursos de cómputo masivo.",
+      "explain": {
+        "principiante": "Imagina que el gobierno y NVIDIA juntan sus recursos como una gran biblioteca de ordenadores para que científicos puedan hacer experimentos más rápido.",
+        "intermedio": "La misión combina supercomputación y modelos de IA abiertos, permitiendo a miles de investigadores [[entrenamiento|entrenar]] y ejecutar modelos a gran escala con recursos compartidos.",
+        "experto": "Con $1 B de compromiso de NVIDIA y $2.5 B de un consorcio, Genesis crea una infraestructura de HPC y IA que podría redefinir flujos de trabajo de investigación, reduciendo tiempos de entrenamiento y facilitando el acceso a modelos de gran tamaño."
+      },
+      "concepts": [
+        "gpu",
+        "modelo-abierto",
+        "entrenamiento"
+      ],
+      "quiz": {
+        "q": "¿Cuánto ha comprometido NVIDIA en recursos para la misión Genesis durante los próximos cinco años?",
+        "options": [
+          "$1 mil millón",
+          "$2,5 mil millones",
+          "$5 mil millones"
+        ],
+        "answer": 0,
+        "explain": "La fuente indica que NVIDIA comprometió $1 mil millón en cómputo, personal y expertise para la misión."
+      },
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-02T21:58:18.000Z",
+      "readMin": 2,
+      "originalTitle": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
     },
     {
       "id": "rf2921a4160",
@@ -288,6 +462,60 @@
       "sensitive": false
     },
     {
+      "id": "rbf6d309d26",
+      "title": "Nvidia impulsa la fabricación física con IA",
+      "cat": "empresas",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "La IA física podría transformar la industria manufacturera en EE.UU.",
+      "bullets": [
+        "NVIDIA presenta nuevos modelos de robots humanoides y sistemas de navegación.",
+        "Se lanza un [[gpu|chip]] de IA certificado para seguridad y un robot humanoide de investigación.",
+        "Se invierten 600 mil millones de dólares en infraestructura de IA en EE.UU."
+      ],
+      "why": "Si te interesa la IA, entender cómo se aplica en la industria manufacturera es clave para ver su impacto futuro.",
+      "context": "La IA está pasando de la digitalización a la simulación física, abriendo nuevas posibilidades en la industria.",
+      "explain": {
+        "principiante": "Imagina que la IA es como un chef que necesita ingredientes para cocinar. Ahora, en lugar de solo pedir ingredientes digitales, la IA necesita construir y manipular cosas físicas en el mundo real para poder funcionar a gran escala.",
+        "intermedio": "La IA física utiliza modelos de robots y sistemas de simulación para controlar procesos industriales. Esto permite optimizar la producción, automatizar tareas y crear nuevas soluciones para problemas complejos.",
+        "experto": "La integración de la IA física con la infraestructura de semiconductores y la fabricación en EE.UU. representa un cambio de paradigma, impulsando la innovación y la competitividad en el sector industrial."
+      },
+      "concepts": [
+        "agente",
+        "gpu",
+        "entrenamiento"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el principal objetivo de la inversión en IA física?",
+        "options": [
+          "Desarrollar nuevos algoritmos de aprendizaje automático.",
+          "Construir fábricas digitales para procesar datos.",
+          "Crear infraestructura física para ejecutar IA"
+        ],
+        "answer": 0,
+        "explain": "La noticia indica que la inversión se centra en construir la infraestructura necesaria para que la IA física funcione a gran escala."
+      },
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-02T01:19:00.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
       "id": "r472e764eb8",
       "title": "ChatGPT Dots llega a todo el mundo",
       "cat": "empresas",
@@ -324,7 +552,7 @@
       },
       "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI",
-      "sources": 2,
+      "sources": 1,
       "published": "2026-12-02T00:00:00.000Z",
       "readMin": 2,
       "originalTitle": "Bringing dots to more people in ChatGPT",
@@ -333,11 +561,6 @@
           "source": "OpenAI",
           "title": "Bringing dots to more people in ChatGPT",
           "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-        },
-        {
-          "source": "Xataka",
-          "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
-          "link": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente"
         }
       ],
       "ai": {
@@ -345,6 +568,167 @@
         "model": "gemma3:4b"
       },
       "sensitive": false
+    },
+    {
+      "id": "rd477ee79a8",
+      "title": "Voice Code Bench se incorpora al Open ASR Leaderboard",
+      "cat": "modelos",
+      "emoji": "📊",
+      "importance": 2,
+      "hype": 20,
+      "hypeNote": "Anuncio breve sin detalles técnicos adicionales",
+      "bullets": [
+        "Voice Code Bench ha sido añadido al Open ASR Leaderboard.",
+        "Se trata de una herramienta de reconocimiento automático de voz.",
+        "Su inclusión permite comparar su rendimiento con otros [[modelo-abierto|modelos abiertos]]."
+      ],
+      "why": "Te ayuda a conocer qué sistemas de reconocimiento de voz están disponibles y cómo se posicionan en la comunidad.",
+      "context": "Los leaderboards de código abierto recopilan métricas de rendimiento de modelos para facilitar comparaciones públicas.",
+      "explain": {
+        "principiante": "Imagina una tabla donde se puntúan diferentes programas que convierten voz en texto; Voice Code Bench ahora está en esa tabla.",
+        "intermedio": "Voice Code Bench, un modelo de ASR, ha sido registrado en el Open ASR Leaderboard, que muestra métricas como precisión y velocidad para modelos abiertos.",
+        "experto": "Su presencia en el leaderboard brinda visibilidad y datos de [[benchmark|benchmark]] que pueden influir en adopción y mejoras futuras del modelo."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "benchmark",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué significa que Voice Code Bench se haya unido al Open ASR Leaderboard?",
+        "options": [
+          "Ha sido eliminado de la lista de modelos abiertos",
+          "Ha sido añadido a una tabla pública de métricas de reconocimiento de voz",
+          "Ha dejado de funcionar"
+        ],
+        "answer": 1,
+        "explain": "Unirse al leaderboard implica que el modelo ahora aparece en una tabla pública que muestra su rendimiento frente a otros sistemas de ASR."
+      },
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-02T00:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Voice Code Bench joins the Open ASR Leaderboard",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "link": "https://huggingface.co/blog/voice-code-bench"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r902bface95",
+      "title": "WireGuard menciona post‑cuántico, versión 2 y descubrimientos de IA",
+      "cat": "empresas",
+      "emoji": "🔐",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "El anuncio sugiere avances futuros, pero aún no hay detalles concretos.",
+      "bullets": [
+        "En la lista de correo de WireGuard se habla de un posible enfoque post‑cuántico.",
+        "Se menciona la existencia de una versión 2 del protocolo.",
+        "Se alude a descubrimientos en IA relacionados con el proyecto."
+      ],
+      "why": "Entender hacia dónde se dirige WireGuard ayuda a anticipar cambios en seguridad y criptografía para futuros desarrollos de IA.",
+      "context": "WireGuard es un VPN de [[modelo-abierto|código abierto]] muy usado; la comunidad discute mejoras y nuevas direcciones.",
+      "explain": {
+        "principiante": "Los desarrolladores de WireGuard están pensando en cómo proteger la red contra futuros ordenadores cuánticos y en mejorar la herramienta, incluso usando ideas de IA.",
+        "intermedio": "Se están explorando algoritmos post‑cuánticos para reemplazar las claves actuales y se contempla una segunda versión del protocolo, mientras se investigan aplicaciones de IA en la gestión del tráfico.",
+        "experto": "La discusión sugiere una posible migración a criptografía resistente a la computación cuántica y una arquitectura modular en WireGuard v2, con potenciales integraciones de técnicas de aprendizaje automático para optimizar la negociación de túneles."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "multimodal",
+        "benchmark"
+      ],
+      "quiz": {
+        "q": "¿Qué temas se mencionan en la lista de correo de WireGuard según la noticia?",
+        "options": [
+          "Post‑cuántico, versión 2 y descubrimientos de IA",
+          "Nuevo algoritmo de compresión y soporte para IPv6",
+          "Integración con blockchain y pagos en criptomonedas"
+        ],
+        "answer": 0,
+        "explain": "El título indica que se habla de un enfoque post‑cuántico, una versión 2 y descubrimientos de IA."
+      },
+      "sensitive": false,
+      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-02T21:26:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rde23576704",
+      "title": "Se pide que Anthropic y OpenAI publiquen sus modelos internos",
+      "cat": "regulacion",
+      "emoji": "🗣️",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "La petición es una opinión de la comunidad, sin compromiso oficial de las empresas",
+      "bullets": [
+        "La comunidad de Hacker News sugiere que Anthropic y OpenAI deberían abrir sus modelos internos.",
+        "Se menciona una brecha entre los modelos internos y los que se ofrecen al público.",
+        "No se citan declaraciones oficiales de las compañías ni detalles técnicos de los modelos."
+      ],
+      "why": "Entender la presión pública por mayor transparencia ayuda a quien estudia IA a anticipar posibles cambios regulatorios.",
+      "context": "En los últimos años, varios actores de IA han limitado el acceso a sus modelos más avanzados por motivos de seguridad y competitividad.",
+      "explain": {
+        "principiante": "Es como si una empresa guardara la receta secreta de su mejor pastel y la gente pidiera que la compartiera para que todos puedan probarla.",
+        "intermedio": "Los modelos internos son versiones más potentes que las que se ponen a disposición mediante APIs; la comunidad pide que se publiquen como [[modelo-abierto|código abierto]].",
+        "experto": "Divulgar los modelos internos implicaría riesgos de seguridad y competencia, pero también podría acelerar la investigación y la estandarización en IA."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué es lo que la comunidad de Hacker News solicita a Anthropic y OpenAI?",
+        "options": [
+          "Que publiquen sus modelos internos",
+          "Que reduzcan los precios de sus APIs",
+          "Que contraten más ingenieros de IA"
+        ],
+        "answer": 0,
+        "explain": "La publicación menciona que la comunidad pide que las dos empresas liberen sus modelos internos, no menciona precios ni contratación."
+      },
+      "sensitive": false,
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-02T20:28:54.000Z",
+      "readMin": 2,
+      "originalTitle": "Anthropic and OpenAI should release their secret internal models",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "link": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
     },
     {
       "id": "rdbaf8bfa53",
@@ -457,60 +841,6 @@
           "source": "TechCrunch",
           "title": "Instagram cracks down on undisclosed realistic AI-generated content",
           "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
-    {
-      "id": "rbf6d309d26",
-      "title": "Nvidia impulsa la fabricación física con IA",
-      "cat": "empresas",
-      "emoji": "🤖",
-      "importance": 2,
-      "hype": 60,
-      "hypeNote": "La IA física podría transformar la industria manufacturera en EE.UU.",
-      "bullets": [
-        "NVIDIA presenta nuevos modelos de robots humanoides y sistemas de navegación.",
-        "Se lanza un [[gpu|chip]] de IA certificado para seguridad y un robot humanoide de investigación.",
-        "Se invierten 600 mil millones de dólares en infraestructura de IA en EE.UU."
-      ],
-      "why": "Si te interesa la IA, entender cómo se aplica en la industria manufacturera es clave para ver su impacto futuro.",
-      "context": "La IA está pasando de la digitalización a la simulación física, abriendo nuevas posibilidades en la industria.",
-      "explain": {
-        "principiante": "Imagina que la IA es como un chef que necesita ingredientes para cocinar. Ahora, en lugar de solo pedir ingredientes digitales, la IA necesita construir y manipular cosas físicas en el mundo real para poder funcionar a gran escala.",
-        "intermedio": "La IA física utiliza modelos de robots y sistemas de simulación para controlar procesos industriales. Esto permite optimizar la producción, automatizar tareas y crear nuevas soluciones para problemas complejos.",
-        "experto": "La integración de la IA física con la infraestructura de semiconductores y la fabricación en EE.UU. representa un cambio de paradigma, impulsando la innovación y la competitividad en el sector industrial."
-      },
-      "concepts": [
-        "agente",
-        "gpu",
-        "entrenamiento"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el principal objetivo de la inversión en IA física?",
-        "options": [
-          "Desarrollar nuevos algoritmos de aprendizaje automático.",
-          "Construir fábricas digitales para procesar datos.",
-          "Crear infraestructura física para ejecutar IA"
-        ],
-        "answer": 0,
-        "explain": "La noticia indica que la inversión se centra en construir la infraestructura necesaria para que la IA física funcione a gran escala."
-      },
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-02T01:19:00.000Z",
-      "readMin": 2,
-      "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
         }
       ],
       "ai": {
