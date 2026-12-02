@@ -241,6 +241,8 @@ const chosen = [...raw.stories].sort((a, b) => score(b) - score(a)).slice(0, MAX
 console.log(`IA: ${PROVIDER} · modelo ${MODEL} · ${chosen.length} historias\n`);
 const fresh = [];
 let calls = 0;
+let created = 0;
+let failed = 0;
 let quotaExhausted = false;
 
 for (const [n, s] of chosen.entries()) {
@@ -282,7 +284,8 @@ for (const [n, s] of chosen.entries()) {
     }
   }
   if (quotaExhausted) continue;
-  if (!result) { console.log(`${label} ✗ descartada (no superó la verificación): ${s.title.slice(0, 70)}`); continue; }
+  if (!result) { failed++; console.log(`${label} ✗ descartada (no superó la verificación): ${s.title.slice(0, 70)}`); continue; }
+  created++;
   const text = [result.bullets.join(' '), result.why, result.context].join(' ');
   // Temas delicados: la app mostrará un aviso para leer la fuente antes de sacar conclusiones
   result.sensitive = SENSITIVE.test(normTxt(`${result.title} ${text} ${s.title}`));
@@ -308,5 +311,26 @@ const kept = previous.items.filter(i => !freshIds.has(i.id) && i.published && ne
 
 const items = [...fresh, ...kept];
 await writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), provider: PROVIDER, model: MODEL, items }, null, 2));
-console.log(`\n${fresh.length} tarjetas nuevas o actualizadas · ${kept.length} conservadas · ${calls} llamadas a la IA`);
+const reused = fresh.length - created;
+console.log(`\n${created} noticias nuevas · ${reused} ya resumidas (caché) · ${failed} descartadas · ${kept.length} conservadas · ${calls} llamadas a la IA`);
 console.log('Guardado en data/news.json');
+
+// Resumen visible en la página de la ejecución de GitHub Actions
+if (process.env.GITHUB_STEP_SUMMARY) {
+  const { appendFile } = await import('node:fs/promises');
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, [
+    `## 📰 Pulso · actualización de noticias`,
+    `| IA | Nuevas | Desde caché | Descartadas | Llamadas a la IA |`,
+    `|---|---|---|---|---|`,
+    `| ${PROVIDER} · ${MODEL} | ${created} | ${reused} | ${failed} | ${calls} |`,
+    quotaExhausted ? `\n> 🛑 Se agotó el límite gratuito: se conservan las noticias anteriores. No se cobra nada.` : '',
+    '',
+  ].join('\n'));
+}
+
+// Si la IA falló en TODAS las noticias nuevas (por ejemplo, clave incorrecta), marcamos error
+// para que GitHub lo muestre en rojo y te avise por correo.
+if (failed > 0 && created === 0 && !quotaExhausted) {
+  console.error('\n❌ La IA no pudo resumir ninguna noticia nueva. Revisa la clave o el modelo.');
+  process.exitCode = 1;
+}

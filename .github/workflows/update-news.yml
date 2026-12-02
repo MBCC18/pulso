@@ -10,7 +10,11 @@ name: Actualizar noticias
 on:
   schedule:
     - cron: '17 */6 * * *'   # cada 6 horas (hora UTC), en el minuto 17
-  workflow_dispatch: {}       # botón "Run workflow" para lanzarlo a mano
+  workflow_dispatch:          # botón "Run workflow" para lanzarlo a mano
+    inputs:
+      max:
+        description: 'Cuántas historias procesar (las ya resumidas no gastan IA)'
+        default: '8'
 
 permissions:
   contents: write             # necesario para guardar news.json
@@ -36,7 +40,7 @@ jobs:
         env:
           PULSO_AI: groq
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: npm run update -- --max=8
+        run: npm run update -- --max=${{ inputs.max || '8' }}
 
       - name: Guardar las noticias nuevas
         run: |
