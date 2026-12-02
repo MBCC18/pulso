@@ -12,6 +12,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { chatJSON, PROVIDER, MODEL, RateLimitError, ConfigError } from './llm.mjs';
+import { dedupe } from './dedupe.mjs';
 
 const MAX = Number((process.argv.find(a => a.startsWith('--max=')) || '').split('=')[1]) || 10;
 const KEEP_DAYS = 3; // las noticias resumidas se conservan 3 días
@@ -315,7 +316,8 @@ const cutoff = Date.now() - KEEP_DAYS * 86400000;
 const freshIds = new Set(fresh.map(i => i.id));
 const kept = previous.items.filter(i => !freshIds.has(i.id) && i.published && new Date(i.published) >= cutoff);
 
-const items = [...fresh, ...kept];
+const items = dedupe([...fresh, ...kept]);
+if (items.length < fresh.length + kept.length) console.log(`🧹 ${fresh.length + kept.length - items.length} noticias repetidas eliminadas`);
 await writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), provider: PROVIDER, model: MODEL, items }, null, 2));
 const reused = fresh.length - created;
 console.log(`\n${created} noticias nuevas · ${reused} ya resumidas (caché) · ${failed} descartadas · ${kept.length} conservadas · ${calls} llamadas a la IA`);

@@ -126,66 +126,64 @@
       }
     },
     {
-      "id": "r28c6317fa2",
-      "title": "Nvidia admite desvío de chips a China en testimonio de Jensen Huang",
-      "cat": "empresas",
-      "emoji": "⚖️",
-      "importance": 2,
-      "hype": 70,
-      "hypeNote": "El testimonio sugiere posibles violaciones regulatorias y presión política.",
+      "id": "rdbaf8bfa53",
+      "title": "Jensen Huang responde ante el Congreso por su relación con una ejecutiva investigada",
+      "cat": "regulacion",
+      "emoji": "🏛️",
+      "importance": 3,
+      "hype": 80,
+      "hypeNote": "La situación pone en riesgo el futuro de Nvidia y su relación con EEUU.",
       "bullets": [
-        "Jensen Huang confesó en una audiencia cerrada que [[gpu|chips]] de Nvidia fueron desviados a China.",
-        "Según la misma audiencia, el senador JD Vance presionó al consejo para que reinstalara a Huang.",
-        "El testimonio duró 12 horas y ha generado debate sobre la relación de Nvidia con el gobierno de EE.UU."
+        "Jensen Huang se enfrentó a preguntas durante casi doce horas ante comités de la Cámara de Representantes.",
+        "Las preguntas se centraron en su relación con Alice Huang, ejecutiva de Megaspeed, empresa sobre la que pesan sospechas de espionaje para China.",
+        "Según Xataka, la inteligencia estadounidense sospecha que Alice Huang mantuvo contacto con un oficial del espionaje chino durante más de un año."
       ],
-      "why": "Entender este caso ayuda a ver cómo las decisiones empresariales y políticas pueden afectar el desarrollo y la distribución de hardware de IA.",
-      "context": "Los chips de Nvidia son clave para entrenar y ejecutar modelos de IA; su exportación está sujeta a controles estrictos en EE.UU.",
+      "why": "Aprender sobre IA implica entender las implicaciones geopolíticas y regulatorias que afectan a las empresas tecnológicas.",
+      "context": "Nvidia es una empresa clave en el desarrollo de hardware para IA, y su relación con gobiernos y otros países es crucial.",
       "explain": {
-        "principiante": "Imagina que una fábrica de piezas de coche vende sin permiso a un país rival; eso puede meterte en problemas con la ley.",
-        "intermedio": "Nvidia fabricó GPUs, componentes esenciales para IA, y según el testimonio, algunos se desviaron a China, violando normas de exportación.",
-        "experto": "El desvío sugiere fallos en la cadena de suministro y posibles sanciones regulatorias, lo que podría impactar la capacidad de Nvidia para suministrar hardware a clientes globales."
+        "principiante": "Es como si un deportista famoso fuera sospechoso de un delito. Las autoridades quieren saber si hay pruebas que lo vinculen con la situación.",
+        "intermedio": "La comparecencia busca determinar si hubo una colusión entre Nvidia y una empresa con vínculos con China para facilitar la transferencia de tecnología sensible. Se investiga la posible utilización de la empresa de Singapur como canal de espionaje.",
+        "experto": "La situación plantea interrogantes sobre la supervisión de empresas de IA con presencia global y la posibilidad de que las relaciones comerciales se utilicen para obtener ventajas competitivas ilícitas. Se evalúa el impacto en las licencias y el acceso al mercado estadounidense."
       },
       "concepts": [
-        "gpu"
+        "api",
+        "rag",
+        "llm"
       ],
       "quiz": {
-        "q": "¿Qué admitió Jensen Huang en su testimonio?",
+        "q": "¿De qué se trata la investigación principal?",
         "options": [
-          "Que Nvidia está desarrollando un nuevo modelo de IA",
-          "Que los chips de Nvidia se desviaron a China",
-          "Que la empresa cerró su división de GPUs"
+          "De la innovación tecnológica de Nvidia.",
+          "De la relación entre Nvidia y una empresa de Singapur.",
+          "De la estrategia de Nvidia en el mercado europeo."
         ],
         "answer": 1,
-        "explain": "El testimonio indica que Huang reconoció el desvío de chips a China, no menciona nuevos modelos ni cierres de división."
+        "explain": "La noticia indica que la investigación se centra en la relación de Jensen Huang con Alice Huang y la sospecha de espionaje por parte de Megaspeed."
       },
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch",
+      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
+      "source": "Xataka",
       "sources": 2,
-      "published": "2026-12-02T14:36:19.000Z",
+      "published": "2026-12-02T16:55:23.000Z",
       "readMin": 2,
-      "originalTitle": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "originalTitle": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-        },
         {
           "source": "Xataka",
           "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
           "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
         },
         {
-          "source": "Xataka",
-          "title": "Jensen Huang reconoce por primera vez que los chips de Nvidia se han colado en China",
-          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-reconoce-primera-vez-que-chips-nvidia-se-han-colado-china"
+          "source": "TechCrunch",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
         }
       ],
       "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "editedByHuman": true,
+      "sensitive": true
     },
     {
       "id": "r5568840391",
@@ -729,125 +727,6 @@
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
       }
-    },
-    {
-      "id": "rdbaf8bfa53",
-      "title": "Jensen Huang responde ante el Congreso por su relación con una ejecutiva investigada",
-      "cat": "regulacion",
-      "emoji": "🏛️",
-      "importance": 3,
-      "hype": 80,
-      "hypeNote": "La situación pone en riesgo el futuro de Nvidia y su relación con EEUU.",
-      "bullets": [
-        "Jensen Huang se enfrentó a preguntas durante casi doce horas ante comités de la Cámara de Representantes.",
-        "Las preguntas se centraron en su relación con Alice Huang, ejecutiva de Megaspeed, empresa sobre la que pesan sospechas de espionaje para China.",
-        "Según Xataka, la inteligencia estadounidense sospecha que Alice Huang mantuvo contacto con un oficial del espionaje chino durante más de un año."
-      ],
-      "why": "Aprender sobre IA implica entender las implicaciones geopolíticas y regulatorias que afectan a las empresas tecnológicas.",
-      "context": "Nvidia es una empresa clave en el desarrollo de hardware para IA, y su relación con gobiernos y otros países es crucial.",
-      "explain": {
-        "principiante": "Es como si un deportista famoso fuera sospechoso de un delito. Las autoridades quieren saber si hay pruebas que lo vinculen con la situación.",
-        "intermedio": "La comparecencia busca determinar si hubo una colusión entre Nvidia y una empresa con vínculos con China para facilitar la transferencia de tecnología sensible. Se investiga la posible utilización de la empresa de Singapur como canal de espionaje.",
-        "experto": "La situación plantea interrogantes sobre la supervisión de empresas de IA con presencia global y la posibilidad de que las relaciones comerciales se utilicen para obtener ventajas competitivas ilícitas. Se evalúa el impacto en las licencias y el acceso al mercado estadounidense."
-      },
-      "concepts": [
-        "api",
-        "rag",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿De qué se trata la investigación principal?",
-        "options": [
-          "De la innovación tecnológica de Nvidia.",
-          "De la relación entre Nvidia y una empresa de Singapur.",
-          "De la estrategia de Nvidia en el mercado europeo."
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que la investigación se centra en la relación de Jensen Huang con Alice Huang y la sospecha de espionaje por parte de Megaspeed."
-      },
-      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
-      "source": "Xataka",
-      "sources": 2,
-      "published": "2026-12-02T16:55:23.000Z",
-      "readMin": 2,
-      "originalTitle": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "editedByHuman": true,
-      "sensitive": true
-    },
-    {
-      "id": "rd34106b09a",
-      "title": "Instagram limita contenido IA sin etiquetar",
-      "cat": "regulacion",
-      "emoji": "⚠️",
-      "importance": 2,
-      "hype": 60,
-      "hypeNote": "Meta busca controlar la proliferación de contenido generado por IA en su plataforma.",
-      "bullets": [
-        "Instagram prohibirá que contenido IA sin etiquetar aparezca en las recomendaciones.",
-        "Se ampliarán las reglas de etiquetado a imágenes fotorealistas.",
-        "Los creadores serán notificados si detectan contenido IA sin etiquetar."
-      ],
-      "why": "Si te interesa la IA, es importante entender cómo se está utilizando y cómo afecta a las plataformas de redes sociales.",
-      "context": "La creciente popularidad de la IA generativa ha generado preocupación sobre la difusión de información falsa y la manipulación de contenidos.",
-      "explain": {
-        "principiante": "Imagina que estás buscando recetas en internet. Si alguien te da una receta sin decirte que es de IA, podrías pensar que es una receta real y seguirla sin saber que podría ser un error. Instagram está haciendo lo mismo para evitar que la gente confunda contenido generado por IA con contenido real.",
-        "intermedio": "La IA generativa, como los [[llm|modelos de lenguaje]], puede crear imágenes muy realistas. Instagram está implementando reglas para asegurar que estas imágenes se etiqueten correctamente, evitando así que los usuarios confundan contenido generado por IA con contenido auténtico.",
-        "experto": "Meta está reforzando su estrategia para mitigar los riesgos asociados con la IA generativa, centrándose en la transparencia y la responsabilidad. Esto implica un control más estricto sobre la distribución de contenido generado por IA en sus plataformas."
-      },
-      "concepts": [
-        "prompt",
-        "llm",
-        "api"
-      ],
-      "quiz": {
-        "q": "¿Qué está prohibiendo Instagram?",
-        "options": [
-          "Publicar fotos en su feed.",
-          "Mostrar contenido IA sin etiquetar en las recomendaciones.",
-          "Utilizar filtros de edición en sus imágenes."
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que Instagram está prohibiendo que el contenido IA sin etiquetar aparezca en las recomendaciones."
-      },
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-02T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
     },
     {
       "id": "r5633b5e86b",
