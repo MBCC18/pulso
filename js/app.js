@@ -29,7 +29,7 @@ const App = (() => {
       <nav class="side-nav">${NAV.map(n => `<a class="nav-link" href="#/${n.id}" data-nav="${n.id}">${icon(n.icon)}<span>${n.side || n.label}</span></a>`).join('')}</nav>
       <div class="side-foot">
         <button class="nav-link" data-action="toggle-theme">${icon(light ? 'moon' : 'sun')}<span>${light ? 'Modo oscuro' : 'Modo claro'}</span></button>
-        <p class="side-note">Fase 1 · Prototipo</p>
+        <p class="side-note">Beta · gratis y en la nube</p>
       </div>`;
     document.getElementById('tabbar').innerHTML = NAV.filter(n => !n.sideOnly)
       .map(n => `<a class="tab" href="#/${n.id}" data-tab="${n.id}">${icon(n.icon)}<span>${n.label}</span></a>`).join('');
@@ -129,6 +129,29 @@ const App = (() => {
 
     render();
     if (!Store.state.onboarded) Views.openOnboarding();
+    setupPWA();
+  }
+
+  /* ---------- App instalable y modo sin conexión ---------- */
+  function setupPWA() {
+    // El service worker solo funciona en http(s) (no al abrir el archivo directamente)
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('sw.js').catch(() => { /* sin modo offline, la app sigue funcionando */ });
+    }
+    // Android / Chrome / Edge: el navegador nos da un aviso de instalación que guardamos para nuestro botón
+    window.addEventListener('beforeinstallprompt', e => {
+      e.preventDefault();
+      window.PULSO_INSTALL = e;
+      render();
+    });
+    window.addEventListener('appinstalled', () => {
+      window.PULSO_INSTALL = null;
+      toast('🎉 Pulso instalada. Ya la tienes en tu pantalla de inicio');
+      render();
+    });
+    window.addEventListener('offline', () => toast('📴 Sin conexión: verás las últimas noticias guardadas'));
+    window.addEventListener('online', () => toast('🌐 Conexión recuperada'));
+    if (!navigator.onLine) setTimeout(() => toast('📴 Sin conexión: verás las últimas noticias guardadas'), 800);
   }
 
   return { render, refreshChrome, applyTheme, renderNav, init };

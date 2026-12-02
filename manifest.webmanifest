@@ -1,0 +1,24 @@
+{
+  "name": "Pulso · Noticias y aprendizaje de IA",
+  "short_name": "Pulso",
+  "description": "Las noticias de IA que importan, explicadas a tu nivel, y una ruta para dominar la inteligencia artificial.",
+  "lang": "es",
+  "start_url": "./#/hoy",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07070c",
+  "theme_color": "#07070c",
+  "categories": ["news", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Briefing de hoy", "short_name": "Hoy", "url": "./#/hoy", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Noticias", "url": "./#/noticias", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Aprender", "url": "./#/aprender", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

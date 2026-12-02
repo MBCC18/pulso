@@ -63,6 +63,16 @@ Si Groq llega a su límite gratuito, el proceso se detiene y conserva las notici
 | `scripts/summarize.mjs` | Paso 2: el prompt del editor de Pulso y la validación de lo que devuelve la IA. |
 | `data/news.json` | Las noticias reales ya resumidas que muestra la app. |
 | `.github/workflows/update-news.yml` | La automatización en la nube: actualiza las noticias cada 6 horas. |
+| `manifest.webmanifest` | La «ficha» de la app instalable: nombre, iconos, colores y accesos directos. |
+| `sw.js` | El service worker: guarda la app y las noticias para usarla sin conexión. |
+| `icons/` | Iconos de la app (se regeneran con `scripts/make-icons.ps1`). |
+
+## Instalar en el móvil
+
+- **Android (Chrome):** abre la web y pulsa **Instalar** en la tarjeta de la pantalla Hoy (o menú ⋮ → *Instalar aplicación*).
+- **iPhone (Safari):** botón **Compartir** → **Añadir a pantalla de inicio**.
+
+Una vez instalada se abre a pantalla completa y funciona sin conexión con las últimas noticias guardadas.
 
 ## Funciones
 

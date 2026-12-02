@@ -53,6 +53,32 @@ const Views = (() => {
   }
   const updatedLabel = () => (META() ? `Actualizado ${agoText(META().generatedAt)}` : 'Noticias de ejemplo');
 
+  /* ---------- Instalar la app (PWA) ---------- */
+  const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function installDismissed() {
+    try { return localStorage.getItem('pulso.installDismissed') === '1'; } catch (e) { return false; }
+  }
+  function installCard(inSettings = false) {
+    if (isStandalone()) return inSettings ? `<p class="muted">✓ Estás usando Pulso como app instalada.</p>` : '';
+    if (!inSettings && installDismissed()) return '';
+    const close = inSettings ? '' : `<button class="install-x" data-action="install-dismiss" aria-label="Ocultar">${icon('x')}</button>`;
+    if (window.PULSO_INSTALL) {
+      return `<section class="install-card">
+        <img src="icons/icon-192.png" alt="" class="install-icon">
+        <div class="install-text"><b>Instala Pulso</b><span>Pantalla completa, acceso directo y funciona sin conexión.</span></div>
+        <button class="btn btn-primary" data-action="install">Instalar</button>${close}
+      </section>`;
+    }
+    if (isIOS()) {
+      return `<section class="install-card">
+        <img src="icons/icon-192.png" alt="" class="install-icon">
+        <div class="install-text"><b>Instala Pulso en tu iPhone</b><span>En Safari, toca ${icon('share-ios')} <b>Compartir</b> y luego <b>«Añadir a pantalla de inicio»</b>.</span></div>${close}
+      </section>`;
+    }
+    return inSettings ? `<p class="muted">Abre Pulso en Chrome (Android) o en Safari (iPhone) para instalarla en tu pantalla de inicio.</p>` : '';
+  }
+
   function statChips() {
     return `<div class="head-chips">
       <button class="chip-stat" data-go="#/perfil" title="Días seguidos aprendiendo">${icon('flame', 'c-flame')} ${Store.streak()}</button>
@@ -190,6 +216,8 @@ const Views = (() => {
           <span class="tile-foot">Concepto del día ${icon('chevron-right')}</span>
         </button>
       </section>
+
+      ${installCard()}
 
       ${next ? `<section class="section">
         <div class="section-head"><h3>Sigue aprendiendo</h3><a data-go="#/aprender">Ver ruta</a></div>
@@ -523,6 +551,7 @@ const Views = (() => {
           <div class="setting"><label for="name-input">Nombre</label><input class="input" id="name-input" value="${esc(s.name)}" placeholder="¿Cómo te llamas?" maxlength="24" autocomplete="off"></div>
           <div class="setting"><label>Nivel de las explicaciones</label><div class="seg">${Object.keys(LEVEL_LABEL).map(l => `<button class="${s.level === l ? 'active' : ''}" data-action="set-level" data-level="${l}">${LEVEL_LABEL[l]}</button>`).join('')}</div></div>
           <div class="setting"><label>Temas que te interesan</label><div class="chip-row">${CATEGORIES.map(c => `<button class="chip sm ${s.interests.includes(c.id) ? 'active' : ''}" data-action="toggle-interest" data-cat="${c.id}">${c.emoji} ${c.label}</button>`).join('')}</div></div>
+          <div class="setting"><label>App en tu móvil</label>${installCard(true)}</div>
           <div class="setting"><label>Tema</label><div class="seg">
             <button class="${s.theme === 'dark' ? 'active' : ''}" data-action="set-theme" data-theme="dark">🌙 Oscuro</button>
             <button class="${s.theme === 'light' ? 'active' : ''}" data-action="set-theme" data-theme="light">☀️ Claro</button>
@@ -940,6 +969,20 @@ const Views = (() => {
     'close-sheet': () => closeSheet(),
     'back': () => { if (history.length > 1) history.back(); else location.hash = '#/noticias'; },
     'source': () => toast('🔗 En la fase 2 enlazará al artículo original'),
+    'install': async () => {
+      const prompt = window.PULSO_INSTALL;
+      if (!prompt) return;
+      prompt.prompt();
+      const { outcome } = await prompt.userChoice;
+      window.PULSO_INSTALL = null;
+      if (outcome !== 'accepted') toast('Puedes instalarla cuando quieras desde Perfil');
+      App.render();
+    },
+    'install-dismiss': () => {
+      try { localStorage.setItem('pulso.installDismissed', '1'); } catch (e) { /* nada */ }
+      toast('Puedes instalarla más tarde desde Perfil');
+      App.render();
+    },
 
     'save': el => {
       const id = el.dataset.id;
