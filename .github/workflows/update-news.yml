@@ -29,10 +29,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Descargar el código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Preparar Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -40,6 +40,9 @@ jobs:
         env:
           PULSO_AI: groq
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          # Opcional: variable del repositorio para cambiar de modelo sin tocar código
+          # (Settings → Secrets and variables → Actions → Variables → GROQ_MODEL)
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
         run: npm run update -- --max=${{ inputs.max || '8' }}
 
       - name: Guardar las noticias nuevas

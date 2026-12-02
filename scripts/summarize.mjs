@@ -11,7 +11,7 @@
    ========================================================= */
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { chatJSON, PROVIDER, MODEL, RateLimitError } from './llm.mjs';
+import { chatJSON, PROVIDER, MODEL, RateLimitError, ConfigError } from './llm.mjs';
 
 const MAX = Number((process.argv.find(a => a.startsWith('--max=')) || '').split('=')[1]) || 10;
 const KEEP_DAYS = 3; // las noticias resumidas se conservan 3 días
@@ -244,9 +244,10 @@ let calls = 0;
 let created = 0;
 let failed = 0;
 let quotaExhausted = false;
+let fatalError = null;
 
 for (const [n, s] of chosen.entries()) {
-  if (quotaExhausted) {
+  if (quotaExhausted || fatalError) {
     // Sin cuota: conservamos la versión anterior si existía y seguimos
     const id = idOf(s.link);
     if (cache.has(id)) fresh.push({ ...cache.get(id), sources: s.sourcesCount, coverage: s.coverage });
@@ -280,10 +281,15 @@ for (const [n, s] of chosen.entries()) {
         quotaExhausted = true;
         break;
       }
+      if (e instanceof ConfigError) {
+        console.log(`${label} ❌ ${e.message}`);
+        fatalError = e.message;
+        break;
+      }
       console.log(`${label} ⚠️  intento ${attempt}: ${e.message}`);
     }
   }
-  if (quotaExhausted) continue;
+  if (quotaExhausted || fatalError) continue;
   if (!result) { failed++; console.log(`${label} ✗ descartada (no superó la verificación): ${s.title.slice(0, 70)}`); continue; }
   created++;
   const text = [result.bullets.join(' '), result.why, result.context].join(' ');
@@ -324,13 +330,14 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     `|---|---|---|---|---|`,
     `| ${PROVIDER} · ${MODEL} | ${created} | ${reused} | ${failed} | ${calls} |`,
     quotaExhausted ? `\n> 🛑 Se agotó el límite gratuito: se conservan las noticias anteriores. No se cobra nada.` : '',
+    fatalError ? `\n> ❌ **Error de configuración:** ${fatalError.replace(/\n/g, ' ')}` : '',
     '',
   ].join('\n'));
 }
 
 // Si la IA falló en TODAS las noticias nuevas (por ejemplo, clave incorrecta), marcamos error
 // para que GitHub lo muestre en rojo y te avise por correo.
-if (failed > 0 && created === 0 && !quotaExhausted) {
+if (fatalError || (failed > 0 && created === 0 && !quotaExhausted)) {
   console.error('\n❌ La IA no pudo resumir ninguna noticia nueva. Revisa la clave o el modelo.');
   process.exitCode = 1;
 }

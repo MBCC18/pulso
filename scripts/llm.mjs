@@ -24,7 +24,9 @@ if (existsSync(envFile)) {
 export const PROVIDER = process.env.PULSO_AI || 'ollama';
 const MODELS = {
   ollama: process.env.OLLAMA_MODEL || 'gemma3:4b',
-  groq: process.env.GROQ_MODEL || 'llama-3.3-70b-versatile',
+  // Los proveedores retiran modelos cada pocos meses: si falla, consulta
+  // https://console.groq.com/docs/deprecations y cambia GROQ_MODEL (sin tocar código).
+  groq: process.env.GROQ_MODEL || 'openai/gpt-oss-120b',
   gemini: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
 };
 export const MODEL = MODELS[PROVIDER];
@@ -33,7 +35,8 @@ export const MODEL = MODELS[PROVIDER];
    Esperamos un poco entre llamadas y, si aun así nos frenan (error 429),
    esperamos lo que diga el servidor y reintentamos. Nunca se paga más:
    como mucho, va más lento. */
-const MIN_GAP_MS = Number(process.env.PULSO_DELAY_MS) || (PROVIDER === 'ollama' ? 0 : 4000);
+// Groq gratis limita los tokens por minuto: ~20 s entre llamadas evita los frenazos.
+const MIN_GAP_MS = Number(process.env.PULSO_DELAY_MS) || ({ ollama: 0, groq: 20000, gemini: 6000 }[PROVIDER] ?? 5000);
 let lastCall = 0;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -68,9 +71,15 @@ export async function chatJSON(opts) {
   }
 }
 
+/* Errores de configuración (clave mala, modelo retirado…): no tiene sentido reintentar. */
+export class ConfigError extends Error {}
+
 async function checkResponse(res, provider) {
   if (res.status === 429) {
     throw new RateLimitError(provider, Number(res.headers.get('retry-after')) || 0, await res.text());
+  }
+  if ([401, 403, 404].includes(res.status) || (res.status === 400 && /model/i.test(await res.clone().text()))) {
+    throw new ConfigError(`${provider} respondió ${res.status} (¿clave o modelo incorrectos?): ${(await res.text()).slice(0, 300)}`);
   }
   if (!res.ok) throw new Error(`${provider} respondió ${res.status}: ${(await res.text()).slice(0, 300)}`);
 }
@@ -101,13 +110,15 @@ async function ollama({ system, user, schema, temperature }) {
 
 async function groq({ system, user, schema, temperature }) {
   const key = process.env.GROQ_API_KEY;
-  if (!key) throw new Error('Falta GROQ_API_KEY (ponla en el archivo .env)');
+  if (!key) throw new ConfigError('Falta GROQ_API_KEY (en GitHub: secreto del repositorio; en local: archivo .env)');
   const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
     body: JSON.stringify({
       model: MODELS.groq,
       temperature,
+      // gpt-oss "piensa" antes de responder; con esfuerzo bajo gasta menos tokens del plan gratuito
+      ...(/gpt-oss/.test(MODELS.groq) ? { reasoning_effort: 'low' } : {}),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: `${system}\n\nResponde SOLO con un objeto JSON que siga este esquema:\n${JSON.stringify(schema)}` },
@@ -122,7 +133,7 @@ async function groq({ system, user, schema, temperature }) {
 
 async function gemini({ system, user, schema, temperature }) {
   const key = process.env.GEMINI_API_KEY;
-  if (!key) throw new Error('Falta GEMINI_API_KEY (ponla en el archivo .env)');
+  if (!key) throw new ConfigError('Falta GEMINI_API_KEY (en GitHub: secreto del repositorio; en local: archivo .env)');
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELS.gemini}:generateContent`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
