@@ -41,6 +41,18 @@ const Views = (() => {
     return `<span class="imp ${m[1]}">${m[0]}</span>`;
   }
 
+  /* ---------- Noticias reales vs. de ejemplo ---------- */
+  const META = () => window.PULSO_NEWS_META || null;
+  const agoText = iso => timeAgo(Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000)));
+  const medios = n => (n === 1 ? '1 medio' : `${n} medios`);
+  function newsBanner() {
+    const m = META();
+    return m
+      ? `<div class="demo-banner live"><span class="live-dot"></span>Noticias reales · resumidas por IA · actualizado ${agoText(m.generatedAt)}</div>`
+      : `<div class="demo-banner">${icon('sparkles')} Prototipo · las noticias son de ejemplo (ficticias)</div>`;
+  }
+  const updatedLabel = () => (META() ? `Actualizado ${agoText(META().generatedAt)}` : 'Noticias de ejemplo');
+
   function statChips() {
     return `<div class="head-chips">
       <button class="chip-stat" data-go="#/perfil" title="Días seguidos aprendiendo">${icon('flame', 'c-flame')} ${Store.streak()}</button>
@@ -72,7 +84,7 @@ const Views = (() => {
     return `<article class="news-feature" data-go="#/noticia/${n.id}">
       <div class="cover cat-${n.cat}">${importanceBadge(n)}<span class="cover-emoji">${n.emoji}</span></div>
       <div class="nf-body">
-        <div class="meta"><span>${c.emoji} ${c.label}</span><span class="dot"></span><span>${timeAgo(n.minutesAgo)}</span><span class="dot"></span><span>${n.sources} medios</span></div>
+        <div class="meta"><span>${c.emoji} ${c.label}</span><span class="dot"></span><span>${timeAgo(n.minutesAgo)}</span><span class="dot"></span><span>${medios(n.sources)}</span></div>
         <h4>${esc(n.title)}</h4>
         <p>${esc(plain(n.bullets[0]))}</p>
       </div>
@@ -143,7 +155,7 @@ const Views = (() => {
         <div><p class="eyebrow">${fmtDate()}</p><h1 class="h1">${greeting()}${s.name ? ', ' + esc(s.name) : ''} 👋</h1></div>
         ${statChips()}
       </header>
-      <div class="demo-banner">${icon('sparkles')} Prototipo · las noticias son de ejemplo (ficticias)</div>
+      ${newsBanner()}
 
       <section class="briefing-hero">
         <div class="bh-glow"></div>
@@ -201,7 +213,7 @@ const Views = (() => {
   function feed() {
     return `
       <header class="page-head">
-        <div><p class="eyebrow">Actualizado hace 5 min</p><h1 class="h1">Noticias</h1></div>
+        <div><p class="eyebrow">${updatedLabel()}</p><h1 class="h1">Noticias</h1></div>
         ${statChips()}
       </header>
       <label class="search">${icon('search')}<input id="feed-search" type="search" placeholder="Busca: chips, agentes, regulación…" value="${esc(feedQuery)}" autocomplete="off"></label>
@@ -265,16 +277,18 @@ const Views = (() => {
       <div class="cover big cat-${n.cat}">${importanceBadge(n)}<span class="cover-emoji">${n.emoji}</span></div>
       <div class="meta detail-meta"><span>${c.emoji} ${c.label}</span><span class="dot"></span><span>${timeAgo(n.minutesAgo)}</span><span class="dot"></span><span>${n.readMin} min de lectura</span></div>
       <h1>${esc(n.title)}</h1>
-      <div class="source-row">${icon('newspaper')}<span><b>${esc(n.source)}</b> · cubierta por ${n.sources} medios</span></div>
+      <div class="source-row">${icon('newspaper')}<span><b>${esc(n.source)}</b> · cubierta por ${medios(n.sources)}</span></div>
       <div class="actions-row">
         <button class="act ${saved ? 'on' : ''}" data-action="save" data-id="${n.id}">${icon('bookmark')} ${saved ? 'Guardada' : 'Guardar'}</button>
         <button class="act" data-action="listen" data-id="${n.id}">${icon('headphones')} Escuchar</button>
         <button class="act" data-action="share" data-id="${n.id}">${icon('share')} Compartir</button>
       </div>
 
+      ${n.sensitive ? `<div class="sensitive-note">⚠️ <span><b>Tema delicado.</b> Afecta a personas reales y puede haber acusaciones sin probar. Lee la fuente original antes de sacar conclusiones.</span></div>` : ''}
       <section class="card block">
         <h3>⚡ Lo esencial en 30 segundos</h3>
         <ul class="bullets">${n.bullets.map(b => `<li><span>${rich(b)}</span></li>`).join('')}</ul>
+        ${n.ai ? `<p class="hint">${icon('sparkles')} Resumen escrito por IA (${esc(n.ai.model)}) a partir de ${medios(n.sources)}. Puede contener errores: contrástalo con la fuente.</p>` : ''}
       </section>
 
       <section class="card block explain">
@@ -302,7 +316,14 @@ const Views = (() => {
 
       <section class="card block" id="mini-quiz">${miniQuiz(n)}</section>
 
-      <button class="btn btn-outline btn-block" data-action="source" style="margin-top:14px">${icon('external')} Leer en la fuente original</button>
+      ${n.link
+        ? `<a class="btn btn-outline btn-block" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer" style="margin-top:14px">${icon('external')} Leer en ${esc(n.source)}</a>`
+        : `<button class="btn btn-outline btn-block" data-action="source" style="margin-top:14px">${icon('external')} Leer en la fuente original</button>`}
+      ${n.coverage && n.coverage.length > 1 ? `<section class="card block">
+        <h3>📡 Quién más lo cuenta</h3>
+        <ul class="coverage">${n.coverage.map(c => `<li><a href="${esc(c.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(c.source)}</b><span>${esc(c.title)}</span></a></li>`).join('')}</ul>
+      </section>` : ''}
+      ${n.originalTitle ? `<p class="hint">Titular original: «${esc(n.originalTitle)}»</p>` : ''}
 
       ${related.length ? `<section class="section"><div class="section-head"><h3>Relacionadas</h3></div><div class="news-list">${related.map(newsRow).join('')}</div></section>` : ''}
     </article>`;

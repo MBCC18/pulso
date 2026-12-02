@@ -1,0 +1,572 @@
+{
+  "generatedAt": "2026-12-02T22:14:30.621Z",
+  "provider": "ollama",
+  "model": "gemma3:4b",
+  "items": [
+    {
+      "id": "ra7ba952ed8",
+      "title": "OpenAI y Salesforce amplían su alianza",
+      "cat": "empresas",
+      "emoji": "🤝",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "La integración de flujos de trabajo de Salesforce en ChatGPT podría aumentar su utilidad para profesionales.",
+      "bullets": [
+        "OpenAI y Salesforce colaboran para integrar workflows.",
+        "La colaboración se extiende a ChatGPT y dots.",
+        "La actualización del plugin facilita el acceso a estos workflows."
+      ],
+      "why": "Entender cómo las herramientas de IA se integran con las plataformas empresariales es clave para su adopción.",
+      "context": "Las empresas buscan cada vez más formas de automatizar tareas y mejorar la eficiencia con la IA.",
+      "explain": {
+        "principiante": "Imagina que ChatGPT es un asistente personal muy inteligente. Esta alianza le permite acceder a herramientas de Salesforce, como si fuera un experto en ventas, para que pueda ayudarte a gestionar tus clientes y tareas de forma más eficiente.",
+        "intermedio": "La actualización del plugin permite a ChatGPT acceder a datos y funcionalidades de Salesforce, creando una conexión bidireccional. Esto significa que ChatGPT puede ejecutar acciones en Salesforce y viceversa, automatizando procesos complejos.",
+        "experto": "La integración se basa en la creación de un [[agente|agente]] (dots) que interactúa con la [[api|API]] de Salesforce, permitiendo la ejecución de workflows complejos y la generación de informes en tiempo real. Se busca optimizar la inferencia de datos para mejorar la eficiencia."
+      },
+      "concepts": [
+        "api",
+        "agente",
+        "prompt-sistema"
+      ],
+      "quiz": {
+        "q": "¿Qué permite la colaboración entre OpenAI y Salesforce?",
+        "options": [
+          "Crear un nuevo modelo de lenguaje.",
+          "Integrar workflows de Salesforce en ChatGPT y dots.",
+          "Desarrollar chips de IA más potentes."
+        ],
+        "answer": 1,
+        "explain": "La opción correcta es B. La noticia indica que la colaboración se centra en integrar workflows de Salesforce en las plataformas de OpenAI."
+      },
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-02T01:05:00.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "r472e764eb8",
+      "title": "ChatGPT Dots llega a todo el mundo",
+      "cat": "empresas",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "La expansión de Dots podría significar un cambio en la forma en que interactuamos con la IA.",
+      "bullets": [
+        "ChatGPT Dots ahora disponible para suscriptores Plus y Pro en todo el mundo.",
+        "El [[agente|agente]] Dots ayuda con tareas cotidianas y funciona en diferentes aplicaciones.",
+        "Dots ofrece asistencia tanto en el hogar como en el trabajo."
+      ],
+      "why": "Si te interesa la automatización de tareas y la integración de la IA en tu vida diaria.",
+      "context": "OpenAI ha estado desarrollando Dots, un asistente de IA, para mejorar la funcionalidad de ChatGPT.",
+      "explain": {
+        "principiante": "Imagina que Dots es como un asistente personal que te recuerda cosas, gestiona tus tareas y te ayuda a encontrar información, todo dentro de ChatGPT.",
+        "intermedio": "Dots utiliza modelos de lenguaje grandes ([[llm|LLM]]) para comprender tus solicitudes y realizar acciones. Se basa en la inferencia para responder a tus preguntas y ejecutar comandos.",
+        "experto": "Dots se integra con diversas aplicaciones a través de [[api|APIs]], permitiendo una automatización más profunda. Su rendimiento depende de la capacidad de procesamiento de la GPU y la optimización de los parámetros del modelo."
+      },
+      "concepts": [
+        "agente",
+        "api",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué hace Dots?",
+        "options": [
+          "Solo responde preguntas sobre historia.",
+          "Ayuda con tareas cotidianas y funciona en diferentes aplicaciones.",
+          "Solo genera imágenes a partir de texto."
+        ],
+        "answer": 1,
+        "explain": "La opción B describe la función principal de Dots, según la noticia."
+      },
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-02T00:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Bringing dots to more people in ChatGPT",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Bringing dots to more people in ChatGPT",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "source": "Xataka",
+          "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
+          "link": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "rdbaf8bfa53",
+      "title": "Jensen Huang responde ante el Congreso por su relación con una ejecutiva investigada",
+      "cat": "regulacion",
+      "emoji": "🏛️",
+      "importance": 3,
+      "hype": 80,
+      "hypeNote": "La situación pone en riesgo el futuro de Nvidia y su relación con EEUU.",
+      "bullets": [
+        "Jensen Huang se enfrentó a preguntas durante casi doce horas ante comités de la Cámara de Representantes.",
+        "Las preguntas se centraron en su relación con Alice Huang, ejecutiva de Megaspeed, empresa sobre la que pesan sospechas de espionaje para China.",
+        "Según Xataka, la inteligencia estadounidense sospecha que Alice Huang mantuvo contacto con un oficial del espionaje chino durante más de un año."
+      ],
+      "why": "Aprender sobre IA implica entender las implicaciones geopolíticas y regulatorias que afectan a las empresas tecnológicas.",
+      "context": "Nvidia es una empresa clave en el desarrollo de hardware para IA, y su relación con gobiernos y otros países es crucial.",
+      "explain": {
+        "principiante": "Es como si un deportista famoso fuera sospechoso de un delito. Las autoridades quieren saber si hay pruebas que lo vinculen con la situación.",
+        "intermedio": "La comparecencia busca determinar si hubo una colusión entre Nvidia y una empresa con vínculos con China para facilitar la transferencia de tecnología sensible. Se investiga la posible utilización de la empresa de Singapur como canal de espionaje.",
+        "experto": "La situación plantea interrogantes sobre la supervisión de empresas de IA con presencia global y la posibilidad de que las relaciones comerciales se utilicen para obtener ventajas competitivas ilícitas. Se evalúa el impacto en las licencias y el acceso al mercado estadounidense."
+      },
+      "concepts": [
+        "api",
+        "rag",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿De qué se trata la investigación principal?",
+        "options": [
+          "De la innovación tecnológica de Nvidia.",
+          "De la relación entre Nvidia y una empresa de Singapur.",
+          "De la estrategia de Nvidia en el mercado europeo."
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que la investigación se centra en la relación de Jensen Huang con Alice Huang y la sospecha de espionaje por parte de Megaspeed."
+      },
+      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
+      "source": "Xataka",
+      "sources": 2,
+      "published": "2026-12-02T16:55:23.000Z",
+      "readMin": 2,
+      "originalTitle": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
+          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "editedByHuman": true,
+      "sensitive": true
+    },
+    {
+      "id": "rd34106b09a",
+      "title": "Instagram limita contenido IA sin etiquetar",
+      "cat": "regulacion",
+      "emoji": "⚠️",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "Meta busca controlar la proliferación de contenido generado por IA en su plataforma.",
+      "bullets": [
+        "Instagram prohibirá que contenido IA sin etiquetar aparezca en las recomendaciones.",
+        "Se ampliarán las reglas de etiquetado a imágenes fotorealistas.",
+        "Los creadores serán notificados si detectan contenido IA sin etiquetar."
+      ],
+      "why": "Si te interesa la IA, es importante entender cómo se está utilizando y cómo afecta a las plataformas de redes sociales.",
+      "context": "La creciente popularidad de la IA generativa ha generado preocupación sobre la difusión de información falsa y la manipulación de contenidos.",
+      "explain": {
+        "principiante": "Imagina que estás buscando recetas en internet. Si alguien te da una receta sin decirte que es de IA, podrías pensar que es una receta real y seguirla sin saber que podría ser un error. Instagram está haciendo lo mismo para evitar que la gente confunda contenido generado por IA con contenido real.",
+        "intermedio": "La IA generativa, como los [[llm|modelos de lenguaje]], puede crear imágenes muy realistas. Instagram está implementando reglas para asegurar que estas imágenes se etiqueten correctamente, evitando así que los usuarios confundan contenido generado por IA con contenido auténtico.",
+        "experto": "Meta está reforzando su estrategia para mitigar los riesgos asociados con la IA generativa, centrándose en la transparencia y la responsabilidad. Esto implica un control más estricto sobre la distribución de contenido generado por IA en sus plataformas."
+      },
+      "concepts": [
+        "prompt",
+        "llm",
+        "api"
+      ],
+      "quiz": {
+        "q": "¿Qué está prohibiendo Instagram?",
+        "options": [
+          "Publicar fotos en su feed.",
+          "Mostrar contenido IA sin etiquetar en las recomendaciones.",
+          "Utilizar filtros de edición en sus imágenes."
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que Instagram está prohibiendo que el contenido IA sin etiquetar aparezca en las recomendaciones."
+      },
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "sources": 2,
+      "published": "2026-12-02T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "r5568840391",
+      "title": "DeepMind lanza CellGemma para investigar el cáncer",
+      "cat": "investigacion",
+      "emoji": "🧬",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Un nuevo modelo de IA para entender las células y acelerar la investigación contra el cáncer.",
+      "bullets": [
+        "DeepMind ha creado CellGemma, un modelo de IA.",
+        "El modelo predice las respuestas de las células.",
+        "Se busca acelerar la investigación sobre el cáncer."
+      ],
+      "why": "Si te interesa la IA aplicada a la salud, esta noticia puede ser relevante.",
+      "context": "La investigación en cáncer busca constantemente nuevas formas de entender las células y desarrollar tratamientos más eficaces.",
+      "explain": {
+        "principiante": "Imagina que CellGemma es como un detective que estudia cómo reaccionan las células cuando se les da un medicamento.  Ayuda a los científicos a entender mejor cómo funciona el cáncer y a encontrar mejores soluciones.",
+        "intermedio": "CellGemma utiliza modelos de lenguaje grandes ([[llm|LLM]]) entrenados con datos biológicos para predecir el comportamiento celular.  Analiza patrones complejos para simular respuestas a diferentes estímulos.",
+        "experto": "El modelo se basa en la inferencia de datos de alto rendimiento, permitiendo a los investigadores simular interacciones celulares a gran escala y optimizar estrategias de tratamiento."
+      },
+      "concepts": [
+        "llm",
+        "rag",
+        "embeddings"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el objetivo principal de CellGemma?",
+        "options": [
+          "Crear nuevos fármacos directamente.",
+          "Predecir las respuestas de las células.",
+          "Analizar datos genéticos de pacientes."
+        ],
+        "answer": 1,
+        "explain": "CellGemma se centra en predecir cómo las células reaccionan a diferentes estímulos, lo que es fundamental para la investigación del cáncer."
+      },
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-01T17:01:46.000Z",
+      "readMin": 2,
+      "originalTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        },
+        {
+          "source": "Hacker News",
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "link": "https://deepmind.google/models/gemma/cellgemma/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "rf2921a4160",
+      "title": "Crecimiento del uso de IA avanzada",
+      "cat": "empresas",
+      "emoji": "📈",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "El interés en las capacidades de la IA está aumentando rápidamente.",
+      "bullets": [
+        "El informe de OpenAI analiza el uso de modelos de razonamiento de vanguardia por parte de empresas.",
+        "Se observa una expansión en el uso de estas herramientas en diferentes funciones.",
+        "La adopción varía según las capacidades que se requieran."
+      ],
+      "why": "Entender cómo las empresas están utilizando la IA avanzada es clave para prever su impacto futuro.",
+      "context": "La inteligencia artificial avanzada (IA) está transformando la forma en que las empresas operan y se adaptan.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente muy inteligente que puede ayudarte con muchas tareas. Las empresas están empezando a usar modelos de IA avanzados como esos asistentes para optimizar sus procesos.",
+        "intermedio": "Estos modelos, también conocidos como [[llm|LLMs]] (Large Language Models), procesan grandes cantidades de información para realizar tareas complejas. Se basan en redes neuronales y algoritmos de [[entrenamiento|entrenamiento]].",
+        "experto": "El uso de estos modelos implica optimizar el entrenamiento con grandes conjuntos de datos y ajustar parámetros como la temperatura para controlar la creatividad de la respuesta. La [[inferencia|inferencia]] eficiente es crucial para su despliegue."
+      },
+      "concepts": [
+        "llm",
+        "entrenamiento",
+        "inferencia"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el foco principal del informe de OpenAI?",
+        "options": [
+          "El desarrollo de nuevos chips para IA.",
+          "El crecimiento del uso de modelos de razonamiento de vanguardia por empresas.",
+          "La regulación de la IA por parte de los gobiernos."
+        ],
+        "answer": 1,
+        "explain": "El texto indica que el informe analiza específicamente cómo las empresas están utilizando modelos de IA avanzada."
+      },
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-02T20:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The demand for frontier intelligence",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "The demand for frontier intelligence",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "r622a06fa28",
+      "title": "Hugging Face avanza con MolmoWeb 2",
+      "cat": "herramientas",
+      "emoji": "🤖",
+      "importance": 1,
+      "hype": 30,
+      "hypeNote": "Un paso adelante en la creación de agentes visuales de código abierto.",
+      "bullets": [
+        "MolmoWeb 2 es una nueva versión del [[agente|agente]] visual de Hugging Face.",
+        "Utiliza aprendizaje por refuerzo para mejorar su capacidad.",
+        "Busca avanzar en la creación de agentes que interactúen con la web."
+      ],
+      "why": "Entender cómo los agentes de IA pueden interactuar con entornos digitales es clave para su desarrollo.",
+      "context": "El desarrollo de agentes de IA capaces de interactuar con la web es un área de investigación activa.",
+      "explain": {
+        "principiante": "Imagina que tienes un robot que aprende a navegar por internet. MolmoWeb 2 es como darle instrucciones y recompensas para que aprenda a hacer cosas en la web, como buscar información o interactuar con páginas.",
+        "intermedio": "El aprendizaje por refuerzo permite al agente ajustar su comportamiento basándose en las consecuencias de sus acciones. Esto significa que aprende a través de la prueba y el error, optimizando su rendimiento con el tiempo.",
+        "experto": "La integración del aprendizaje por refuerzo en un agente visual permite una adaptación dinámica a entornos web complejos, mejorando la eficiencia y la capacidad de completar tareas de forma autónoma."
+      },
+      "concepts": [
+        "agente",
+        "prompt",
+        "entrenamiento"
+      ],
+      "quiz": {
+        "q": "¿Qué técnica se utiliza para mejorar la capacidad de MolmoWeb 2?",
+        "options": [
+          "Aprendizaje supervisado",
+          "Aprendizaje por refuerzo",
+          "Redes neuronales convolucionales"
+        ],
+        "answer": 1,
+        "explain": "MolmoWeb 2 utiliza aprendizaje por refuerzo, que es un método donde el agente aprende a través de recompensas y castigos."
+      },
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-02T15:59:23.000Z",
+      "readMin": 2,
+      "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "r1892b127ca",
+      "title": "EVA-Bench se vuelve multilingüe",
+      "cat": "investigacion",
+      "emoji": "📊",
+      "importance": 1,
+      "hype": 10,
+      "hypeNote": "La evaluación de modelos de lenguaje se expande más allá del inglés.",
+      "bullets": [
+        "Se ha ampliado EVA-Bench para incluir más idiomas.",
+        "La evaluación ahora considera el rendimiento en varios idiomas.",
+        "Los resultados en inglés no reflejan la capacidad total del modelo."
+      ],
+      "why": "Entender la capacidad de los [[llm|modelos de lenguaje]] en diferentes idiomas es crucial para su aplicación global.",
+      "context": "La evaluación de modelos de lenguaje ha estado centrada principalmente en el inglés, lo que limita su comprensión en otros idiomas.",
+      "explain": {
+        "principiante": "Imagina que tienes un traductor. Si solo lo pruebas traduciendo de inglés a inglés, no sabrás realmente lo bien que funciona. Ahora, si lo pruebas traduciendo entre muchos idiomas, tendrás una mejor idea de su calidad.",
+        "intermedio": "EVA-Bench es una herramienta para evaluar modelos de lenguaje. Al expandirse a otros idiomas, se mide la capacidad del modelo para entender y generar texto en diferentes lenguas, utilizando métricas específicas para cada uno.",
+        "experto": "La expansión de EVA-Bench a múltiples idiomas permite una evaluación más robusta y realista del rendimiento de los modelos de lenguaje, considerando las complejidades inherentes a cada idioma y evitando sesgos derivados de la evaluación monolingüe."
+      },
+      "concepts": [
+        "benchmark",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el principal cambio en EVA-Bench?",
+        "options": [
+          "Se ha mejorado la precisión en inglés.",
+          "Ahora evalúa modelos en varios idiomas.",
+          "Se ha centrado en la optimización de la GPU."
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que EVA-Bench se ha ampliado para incluir más idiomas, lo que significa que ahora evalúa modelos en varios idiomas."
+      },
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-02T15:06:47.000Z",
+      "readMin": 2,
+      "originalTitle": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "rbf6d309d26",
+      "title": "Nvidia impulsa la fabricación física con IA",
+      "cat": "empresas",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "La IA física podría transformar la industria manufacturera en EE.UU.",
+      "bullets": [
+        "NVIDIA presenta nuevos modelos de robots humanoides y sistemas de navegación.",
+        "Se lanza un [[gpu|chip]] de IA certificado para seguridad y un robot humanoide de investigación.",
+        "Se invierten 600 mil millones de dólares en infraestructura de IA en EE.UU."
+      ],
+      "why": "Si te interesa la IA, entender cómo se aplica en la industria manufacturera es clave para ver su impacto futuro.",
+      "context": "La IA está pasando de la digitalización a la simulación física, abriendo nuevas posibilidades en la industria.",
+      "explain": {
+        "principiante": "Imagina que la IA es como un chef que necesita ingredientes para cocinar. Ahora, en lugar de solo pedir ingredientes digitales, la IA necesita construir y manipular cosas físicas en el mundo real para poder funcionar a gran escala.",
+        "intermedio": "La IA física utiliza modelos de robots y sistemas de simulación para controlar procesos industriales. Esto permite optimizar la producción, automatizar tareas y crear nuevas soluciones para problemas complejos.",
+        "experto": "La integración de la IA física con la infraestructura de semiconductores y la fabricación en EE.UU. representa un cambio de paradigma, impulsando la innovación y la competitividad en el sector industrial."
+      },
+      "concepts": [
+        "agente",
+        "gpu",
+        "entrenamiento"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el principal objetivo de la inversión en IA física?",
+        "options": [
+          "Desarrollar nuevos algoritmos de aprendizaje automático.",
+          "Construir fábricas digitales para procesar datos.",
+          "Crear infraestructura física para ejecutar IA"
+        ],
+        "answer": 0,
+        "explain": "La noticia indica que la inversión se centra en construir la infraestructura necesaria para que la IA física funcione a gran escala."
+      },
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-02T01:19:00.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
+      "id": "r5633b5e86b",
+      "title": "Nvidia impulsa el cambio con modelos abiertos",
+      "cat": "modelos",
+      "emoji": "🧠",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "El auge de los modelos abiertos está transformando el desarrollo de software.",
+      "bullets": [
+        "NVIDIA está impulsando un cambio fundamental en el desarrollo de software gracias a los modelos abiertos.",
+        "Los modelos abiertos, creados por investigadores, startups y empresas, están siendo utilizados en diversas industrias.",
+        "NVIDIA comparte datos, recetas de entrenamiento y frameworks junto con los pesos de sus modelos abiertos."
+      ],
+      "why": "Si te interesa la IA, entender cómo se están desarrollando los modelos abiertos es clave para el futuro.",
+      "context": "La tendencia hacia modelos de lenguaje grandes ([[llm|LLM]]) y la democratización del acceso a la IA están impulsando la adopción de modelos abiertos.",
+      "explain": {
+        "principiante": "Imagina que tienes un robot que solo sigue tus instrucciones. Ahora, imagina que ese robot puede aprender y tomar decisiones por sí mismo. Los modelos abiertos son como esos robots inteligentes, pero creados por muchas personas y disponibles para todos.",
+        "intermedio": "Los modelos abiertos utilizan redes neuronales entrenadas con grandes cantidades de datos. A diferencia de los modelos propietarios, los pesos y las arquitecturas son accesibles, permitiendo la personalización y el [[fine-tuning|fine-tuning]] para tareas específicas.",
+        "experto": "NVIDIA está adoptando un modelo similar al de sus bibliotecas CUDA-X, liberando conjuntos de datos, recetas de entrenamiento y frameworks para acelerar la innovación en torno a sus modelos abiertos, fomentando la colaboración y el desarrollo de nuevas aplicaciones."
+      },
+      "concepts": [
+        "llm",
+        "fine-tuning",
+        "api"
+      ],
+      "quiz": {
+        "q": "¿Qué estrategia está adoptando NVIDIA con sus modelos abiertos?",
+        "options": [
+          "Solo vender modelos cerrados.",
+          "Compartir datos y frameworks para fomentar la innovación.",
+          "Restringir el acceso a los modelos a grandes empresas."
+        ],
+        "answer": 1,
+        "explain": "NVIDIA está liberando datos, frameworks y recetas de entrenamiento, lo que se alinea con el objetivo de impulsar la innovación en torno a sus modelos abiertos."
+      },
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-01T23:13:57.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    }
+  ]
+}

@@ -93,7 +93,25 @@ const App = (() => {
     if (go) { e.preventDefault(); location.hash = go.dataset.go; }
   }
 
-  function init() {
+  /** Si existe data/news.json (generado por la IA), sustituye a las noticias de ejemplo. */
+  async function loadRealNews() {
+    try {
+      const res = await fetch('data/news.json', { cache: 'no-store' });
+      if (!res.ok) return;
+      const data = await res.json();
+      const cats = CATEGORIES.map(c => c.id);
+      const now = Date.now();
+      const items = (data.items || [])
+        .filter(i => i.id && i.title && cats.includes(i.cat) && i.explain && i.quiz && Array.isArray(i.bullets))
+        .map(i => ({ ...i, minutesAgo: i.published ? Math.max(1, Math.round((now - new Date(i.published)) / 60000)) : 60 }));
+      if (items.length < 3) return;
+      NEWS.splice(0, NEWS.length, ...items);
+      window.PULSO_NEWS_META = { generatedAt: data.generatedAt, model: data.model, provider: data.provider };
+    } catch (e) { /* sin news.json: seguimos con las noticias de ejemplo */ }
+  }
+
+  async function init() {
+    await loadRealNews();
     applyTheme();
     renderNav();
 

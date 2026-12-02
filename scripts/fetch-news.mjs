@@ -43,12 +43,14 @@ function parseFeed(xml) {
   const blocks = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || xml.match(/<entry[\s>][\s\S]*?<\/entry>/gi) || [];
   return blocks.map(b => {
     const date = tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date');
-    const body = tag(b, 'description') || tag(b, 'summary') || tag(b, 'content:encoded') || tag(b, 'content');
+    // Nos quedamos con el texto más largo disponible (algunas fuentes incluyen el artículo entero)
+    const body = [tag(b, 'content:encoded'), tag(b, 'content'), tag(b, 'description'), tag(b, 'summary')]
+      .map(stripHtml).sort((x, y) => y.length - x.length)[0] || '';
     return {
       title: stripHtml(tag(b, 'title')),
       link: linkOf(b),
       published: date ? new Date(stripHtml(date)) : null,
-      snippet: stripHtml(body).slice(0, 500),
+      snippet: body.slice(0, 1500),
     };
   }).filter(i => i.title && i.link);
 }

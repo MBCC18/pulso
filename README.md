@@ -14,6 +14,23 @@ powershell -ExecutionPolicy Bypass -File serve.ps1
 
 Después abre http://localhost:5173 en el navegador. (En el móvil puedes probarla con las herramientas de desarrollador del navegador → modo dispositivo.)
 
+## Actualizar las noticias (pipeline de IA)
+
+Requisitos: Node.js y [Ollama](https://ollama.com) con el modelo descargado (`ollama pull gemma3:4b`).
+
+```powershell
+npm run update
+```
+
+Hace dos pasos (también se pueden lanzar por separado):
+
+1. `npm run fetch`: lee 13 fuentes RSS, filtra lo de IA de las últimas 48 h y agrupa la misma historia contada por varios medios → `data/raw-news.json`.
+2. `npm run summarize`: la IA convierte las 10 historias más importantes en tarjetas en español (puntos clave, explicaciones por nivel, hype, conceptos y quiz) → `data/news.json`.
+
+La app carga `data/news.json` automáticamente; si no existe, muestra las noticias de ejemplo.
+Las noticias ya resumidas no se vuelven a enviar a la IA (caché), así que actualizar a menudo cuesta poco.
+Para usar otra IA (por ejemplo, el plan gratuito de Groq), copia `.env.example` como `.env` y cambia `PULSO_AI`.
+
 ## Qué hay dentro
 
 | Archivo | Qué hace |
@@ -26,6 +43,11 @@ Después abre http://localhost:5173 en el navegador. (En el móvil puedes probar
 | `js/views.js` | Las pantallas: Hoy, Noticias, Detalle, Aprender, Glosario, Laboratorio, Perfil. |
 | `js/app.js` | La navegación: decide qué pantalla mostrar según la URL. |
 | `serve.ps1` | Un mini servidor local para verla en el navegador. |
+| `scripts/sources.mjs` | La lista de fuentes de noticias. Añade o quita fuentes aquí. |
+| `scripts/fetch-news.mjs` | Paso 1: lee las fuentes y agrupa historias. |
+| `scripts/llm.mjs` | El conector de IA: Ollama, Groq o Gemini con la misma función. |
+| `scripts/summarize.mjs` | Paso 2: el prompt del editor de Pulso y la validación de lo que devuelve la IA. |
+| `data/news.json` | Las noticias reales ya resumidas que muestra la app. |
 
 ## Funciones
 
