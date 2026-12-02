@@ -6,6 +6,9 @@ node_modules/
 .env.*
 !.env.example
 
+# Datos intermedios del pipeline (se regeneran con npm run fetch)
+data/raw-news.json
+
 # Archivos temporales
 *.log
 .DS_Store

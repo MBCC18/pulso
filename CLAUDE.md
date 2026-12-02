@@ -5,7 +5,9 @@ La persona que la construye está aprendiendo a usar la IA a fondo: explica siem
 
 ## Estado
 - Fase 1 (prototipo): HTML/CSS/JS sin build ni dependencias. Se sirve con `serve.ps1` (puerto 5173).
-- Node.js 26 LTS y Git 2.56 ya están instalados (desde el 2026-12-02). La fase 2 migra a Next.js + Tailwind, reutilizando los tokens de `css/styles.css` y el contenido de `js/data.js`.
+- Node.js 26 LTS y Git 2.56 ya están instalados (desde el 2026-12-02).
+- **COSTE CERO obligatorio:** nada de servicios de pago ni que pidan tarjeta. Ver la tabla en README.md.
+- Frontend estático (sin Next.js por ahora). Pipeline en `scripts/`: `fetch-news.mjs` (RSS → `data/raw-news.json`, sin dependencias) → [pendiente] resumen con IA gratuita (Ollama en local / plan gratuito de Groq o Gemini) → `data/news.json` que carga la app.
 
 ## Convenciones
 - Contenido en `js/data.js`. El marcado `[[id-concepto|texto]]` crea un término tocable que abre `CONCEPTS[id]`.
