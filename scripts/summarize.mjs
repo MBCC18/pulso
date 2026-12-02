@@ -11,7 +11,7 @@
    ========================================================= */
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { chatJSON, PROVIDER, MODEL } from './llm.mjs';
+import { chatJSON, PROVIDER, MODEL, RateLimitError } from './llm.mjs';
 
 const MAX = Number((process.argv.find(a => a.startsWith('--max=')) || '').split('=')[1]) || 10;
 const KEEP_DAYS = 3; // las noticias resumidas se conservan 3 días
@@ -241,8 +241,15 @@ const chosen = [...raw.stories].sort((a, b) => score(b) - score(a)).slice(0, MAX
 console.log(`IA: ${PROVIDER} · modelo ${MODEL} · ${chosen.length} historias\n`);
 const fresh = [];
 let calls = 0;
+let quotaExhausted = false;
 
 for (const [n, s] of chosen.entries()) {
+  if (quotaExhausted) {
+    // Sin cuota: conservamos la versión anterior si existía y seguimos
+    const id = idOf(s.link);
+    if (cache.has(id)) fresh.push({ ...cache.get(id), sources: s.sourcesCount, coverage: s.coverage });
+    continue;
+  }
   const id = idOf(s.link);
   const label = `[${n + 1}/${chosen.length}]`;
   if (cache.has(id)) {
@@ -266,9 +273,15 @@ for (const [n, s] of chosen.entries()) {
       if (issues.length) { feedback = issues.map(p => `- ${p}`).join('\n'); throw new Error(`verificador: ${issues.join(' | ').slice(0, 160)}`); }
       result = card;
     } catch (e) {
+      if (e instanceof RateLimitError) {
+        console.log(`${label} 🛑 Se agotó el límite gratuito de ${PROVIDER} por ahora. Guardo lo que hay y paro (no se cobra nada).`);
+        quotaExhausted = true;
+        break;
+      }
       console.log(`${label} ⚠️  intento ${attempt}: ${e.message}`);
     }
   }
+  if (quotaExhausted) continue;
   if (!result) { console.log(`${label} ✗ descartada (no superó la verificación): ${s.title.slice(0, 70)}`); continue; }
   const text = [result.bullets.join(' '), result.why, result.context].join(' ');
   // Temas delicados: la app mostrará un aviso para leer la fuente antes de sacar conclusiones

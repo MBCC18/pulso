@@ -31,6 +31,20 @@ La app carga `data/news.json` automáticamente; si no existe, muestra las notici
 Las noticias ya resumidas no se vuelven a enviar a la IA (caché), así que actualizar a menudo cuesta poco.
 Para usar otra IA (por ejemplo, el plan gratuito de Groq), copia `.env.example` como `.env` y cambia `PULSO_AI`.
 
+## Publicar en la nube (gratis)
+
+Todo corre en servidores de GitHub y Groq: tu PC puede estar apagado y la app se abre desde cualquier móvil.
+
+1. **Cuenta de GitHub** (plan gratuito) → https://github.com/signup
+2. **Repositorio público vacío** llamado `pulso` → https://github.com/new (sin README ni .gitignore).
+3. **Cuenta de Groq** (plan gratuito, sin tarjeta) → https://console.groq.com → *API Keys* → *Create API Key*. Copia la clave.
+4. **Guardar la clave como secreto** en GitHub: repositorio → *Settings* → *Secrets and variables* → *Actions* → *New repository secret*. Nombre: `GROQ_API_KEY`. Valor: la clave. (Nunca la pegues en el código ni en un chat.)
+5. **Subir el código**: `git remote add origin https://github.com/TU_USUARIO/pulso.git` y `git push -u origin main`. La primera vez se abre el navegador para iniciar sesión.
+6. **Activar GitHub Pages**: *Settings* → *Pages* → *Deploy from a branch* → `main` / `(root)`. La web quedará en `https://TU_USUARIO.github.io/pulso/`.
+7. **Primera actualización**: pestaña *Actions* → *Actualizar noticias* → *Run workflow*. Después se ejecuta sola cada 6 horas (`.github/workflows/update-news.yml`).
+
+Si Groq llega a su límite gratuito, el proceso se detiene y conserva las noticias anteriores: **no se cobra nada**.
+
 ## Qué hay dentro
 
 | Archivo | Qué hace |
@@ -48,6 +62,7 @@ Para usar otra IA (por ejemplo, el plan gratuito de Groq), copia `.env.example` 
 | `scripts/llm.mjs` | El conector de IA: Ollama, Groq o Gemini con la misma función. |
 | `scripts/summarize.mjs` | Paso 2: el prompt del editor de Pulso y la validación de lo que devuelve la IA. |
 | `data/news.json` | Las noticias reales ya resumidas que muestra la app. |
+| `.github/workflows/update-news.yml` | La automatización en la nube: actualiza las noticias cada 6 horas. |
 
 ## Funciones
 

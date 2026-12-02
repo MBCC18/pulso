@@ -1,0 +1,51 @@
+# =========================================================
+# PULSO · Actualización automática en la nube (gratis)
+# GitHub ejecuta esto cada 6 horas en sus servidores:
+# lee las fuentes, resume con la IA gratuita de Groq y guarda
+# data/news.json en el repositorio. GitHub Pages publica la web
+# con las noticias nuevas. Tu PC puede estar apagado.
+# =========================================================
+name: Actualizar noticias
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'   # cada 6 horas (hora UTC), en el minuto 17
+  workflow_dispatch: {}       # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write             # necesario para guardar news.json
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Leer fuentes y resumir con IA
+        env:
+          PULSO_AI: groq
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: npm run update -- --max=8
+
+      - name: Guardar las noticias nuevas
+        run: |
+          git config user.name "pulso-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No hay cambios en las noticias."
+          else
+            git commit -m "Noticias actualizadas automáticamente"
+            git push
+          fi

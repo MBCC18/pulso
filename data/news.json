@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T22:14:30.621Z",
-  "provider": "ollama",
-  "model": "gemma3:4b",
+  "generatedAt": "2026-12-02T22:25:25.798Z",
+  "provider": "groq",
+  "model": "llama-3.3-70b-versatile",
   "items": [
     {
       "id": "ra7ba952ed8",

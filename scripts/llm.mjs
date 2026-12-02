@@ -8,8 +8,7 @@
      gemini               → plan gratuito de Google. Necesita GEMINI_API_KEY.
 
    Las claves van en variables de entorno o en un archivo .env (que Git ignora).
-   ⚠️ groq y gemini están preparados pero aún sin probar: los probaremos
-   cuando crees la cuenta gratuita (fase 3).
+   ⚠️ groq y gemini están preparados pero aún sin probar con una clave real.
    ========================================================= */
 import { readFileSync, existsSync } from 'node:fs';
 
@@ -30,15 +29,50 @@ const MODELS = {
 };
 export const MODEL = MODELS[PROVIDER];
 
+/* Los planes gratuitos limitan cuántas peticiones por minuto puedes hacer.
+   Esperamos un poco entre llamadas y, si aun así nos frenan (error 429),
+   esperamos lo que diga el servidor y reintentamos. Nunca se paga más:
+   como mucho, va más lento. */
+const MIN_GAP_MS = Number(process.env.PULSO_DELAY_MS) || (PROVIDER === 'ollama' ? 0 : 4000);
+let lastCall = 0;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+export class RateLimitError extends Error {
+  constructor(provider, retryAfter, body) {
+    super(`${provider}: límite del plan gratuito alcanzado (429)`);
+    this.retryAfter = retryAfter;
+    this.body = body;
+  }
+}
+
 /**
  * Pide al modelo una respuesta en JSON y la devuelve ya convertida en objeto.
  * @param {{system: string, user: string, schema: object, temperature?: number}} opts
  */
-export async function chatJSON({ system, user, schema, temperature = 0.2 }) {
-  if (PROVIDER === 'ollama') return ollama({ system, user, schema, temperature });
-  if (PROVIDER === 'groq') return groq({ system, user, schema, temperature });
-  if (PROVIDER === 'gemini') return gemini({ system, user, schema, temperature });
-  throw new Error(`Proveedor desconocido: ${PROVIDER}`);
+export async function chatJSON(opts) {
+  const call = { ollama, groq, gemini }[PROVIDER];
+  if (!call) throw new Error(`Proveedor desconocido: ${PROVIDER}`);
+  const o = { temperature: 0.2, ...opts };
+  for (let attempt = 1; ; attempt++) {
+    const wait = lastCall + MIN_GAP_MS - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastCall = Date.now();
+    try {
+      return await call(o);
+    } catch (e) {
+      if (!(e instanceof RateLimitError) || attempt >= 4) throw e;
+      const secs = Math.min(90, Math.max(5, e.retryAfter || 20 * attempt));
+      console.log(`   ⏳ límite por minuto alcanzado: espero ${secs} s y reintento…`);
+      await sleep(secs * 1000);
+    }
+  }
+}
+
+async function checkResponse(res, provider) {
+  if (res.status === 429) {
+    throw new RateLimitError(provider, Number(res.headers.get('retry-after')) || 0, await res.text());
+  }
+  if (!res.ok) throw new Error(`${provider} respondió ${res.status}: ${(await res.text()).slice(0, 300)}`);
 }
 
 function parseJSON(text) {
@@ -60,7 +94,7 @@ async function ollama({ system, user, schema, temperature }) {
       messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
     }),
   });
-  if (!res.ok) throw new Error(`Ollama respondió ${res.status}: ${await res.text()}`);
+  await checkResponse(res, 'Ollama');
   const data = await res.json();
   return parseJSON(data.message.content);
 }
@@ -81,7 +115,7 @@ async function groq({ system, user, schema, temperature }) {
       ],
     }),
   });
-  if (!res.ok) throw new Error(`Groq respondió ${res.status}: ${await res.text()}`);
+  await checkResponse(res, 'Groq');
   const data = await res.json();
   return parseJSON(data.choices[0].message.content);
 }
@@ -98,7 +132,7 @@ async function gemini({ system, user, schema, temperature }) {
       generationConfig: { temperature, responseMimeType: 'application/json' },
     }),
   });
-  if (!res.ok) throw new Error(`Gemini respondió ${res.status}: ${await res.text()}`);
+  await checkResponse(res, 'Gemini');
   const data = await res.json();
   return parseJSON(data.candidates[0].content.parts[0].text);
 }
