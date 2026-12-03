@@ -148,6 +148,9 @@ a { color: inherit; text-decoration: none; }
   background: linear-gradient(135deg, rgba(139, 92, 246, .2), rgba(34, 211, 238, .1)); border: 1px solid rgba(139, 92, 246, .35);
 }
 .setting .install-card { margin-top: 0; }
+.share-card { margin-top: 22px; background: linear-gradient(135deg, rgba(236, 72, 153, .16), rgba(139, 92, 246, .12)); border-color: rgba(236, 72, 153, .3); }
+.share-emoji { width: 52px; height: 52px; border-radius: 14px; flex: none; display: grid; place-items: center; font-size: 28px; background: var(--card-2); }
+@media (max-width: 420px) { .share-card { flex-wrap: wrap; } .share-card .btn { width: 100%; } .share-card .install-text { flex-basis: calc(100% - 66px); } }
 .install-icon { width: 52px; height: 52px; border-radius: 14px; flex: none; box-shadow: 0 6px 18px rgba(124, 58, 237, .35); }
 .install-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding-right: 18px; }
 .install-text > span { font-size: 13.5px; color: var(--text-2); line-height: 1.45; }

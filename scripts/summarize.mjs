@@ -158,7 +158,7 @@ function validate(c) {
   const card = {
     title: str(c.title),
     cat: CATEGORIES.includes(c.category) ? c.category : 'modelos',
-    emoji: str(c.emoji).slice(0, 4) || '📰',
+    emoji: (/[<>&"'`=\w]/.test(str(c.emoji)) ? '' : str(c.emoji).slice(0, 4)) || '📰', // solo emojis, nunca código
     importance: Math.min(3, Math.max(1, Math.round(Number(c.importance) || 1))),
     hype: Math.min(100, Math.max(0, Math.round(Number(c.hype) || 50))),
     hypeNote: str(c.hypeNote),

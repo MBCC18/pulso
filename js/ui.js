@@ -41,9 +41,12 @@ function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-/** Convierte [[id|texto]] en términos tocables que abren el glosario. */
+/** Convierte [[id|texto]] en términos tocables que abren el glosario.
+    SEGURIDAD: primero se escapa TODO el texto (así un <script> llega como texto
+    inofensivo) y después solo se permiten unas pocas etiquetas de formato. */
 function rich(text) {
-  return String(text).replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, id, label) => {
+  const safe = esc(text).replace(/&lt;(\/?)(b|code)&gt;|&lt;br\s*\/?&gt;/g, (m, close, tag) => (tag ? `<${close}${tag}>` : '<br>'));
+  return safe.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, id, label) => {
     const txt = label || id.replace(/-/g, ' ');
     return CONCEPTS[id] ? `<button class="term" data-concept="${id}">${txt}</button>` : txt;
   });

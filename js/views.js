@@ -540,6 +540,12 @@ const Views = (() => {
         <div class="achv-grid">${ACHIEVEMENTS.map(a => `<div class="achv ${s.achievements.includes(a.id) ? '' : 'locked'}"><span class="a-emoji">${a.emoji}</span><b>${a.title}</b><span>${a.desc}</span></div>`).join('')}</div>
       </section>
 
+      <section class="install-card share-card">
+        <span class="share-emoji">💌</span>
+        <div class="install-text"><b>Invita a un amigo</b><span>Comparte Pulso para aprender IA juntos. Es gratis y no necesita cuenta.</span></div>
+        <button class="btn btn-primary" data-action="share-app">${icon('share')} Compartir</button>
+      </section>
+
       <section class="section">
         <div class="section-head"><h3>Guardadas</h3></div>
         ${saved.length ? `<div class="news-list">${saved.map(newsRow).join('')}</div>` : `<div class="card empty"><span class="e-emoji">🔖</span>Guarda noticias para leerlas más tarde.</div>`}
@@ -977,6 +983,14 @@ const Views = (() => {
       window.PULSO_INSTALL = null;
       if (outcome !== 'accepted') toast('Puedes instalarla cuando quieras desde Perfil');
       App.render();
+    },
+    'share-app': async () => {
+      const url = location.origin + location.pathname;
+      const text = 'Mira Pulso: las noticias de IA explicadas a tu nivel y una ruta para aprender IA desde cero. Gratis 👉';
+      try {
+        if (navigator.share) await navigator.share({ title: 'Pulso', text, url });
+        else { await navigator.clipboard.writeText(`${text} ${url}`); toast('📋 Enlace copiado: pégalo en WhatsApp o donde quieras'); }
+      } catch (e) { /* el usuario canceló */ }
     },
     'install-dismiss': () => {
       try { localStorage.setItem('pulso.installDismissed', '1'); } catch (e) { /* nada */ }

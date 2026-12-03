@@ -7,7 +7,7 @@
      guardada y se actualizan por detrás para la próxima vez.
    Si cambias la lógica de este archivo, sube VERSION para limpiar lo viejo.
    ========================================================= */
-const VERSION = 'pulso-v2';
+const VERSION = 'pulso-v3';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'css/styles.css',

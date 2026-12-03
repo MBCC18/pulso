@@ -52,7 +52,7 @@ function parseFeed(xml) {
       published: date ? new Date(stripHtml(date)) : null,
       snippet: body.slice(0, 1500),
     };
-  }).filter(i => i.title && i.link);
+  }).filter(i => i.title && /^https?:\/\//i.test(i.link)); // solo enlaces web normales (nada de "javascript:")
 }
 
 async function fetchSource(src) {

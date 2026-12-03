@@ -101,9 +101,18 @@ const App = (() => {
       const data = await res.json();
       const cats = CATEGORIES.map(c => c.id);
       const now = Date.now();
+      // SEGURIDAD: las noticias vienen de webs externas; solo aceptamos datos con forma esperada
+      const safeLink = u => (/^https?:\/\//i.test(String(u || '')) ? String(u) : '');
+      const safeEmoji = e => (typeof e === 'string' && e.length <= 8 && !/[<>&"'`=\w]/.test(e) ? e : '📰');
       const items = (data.items || [])
-        .filter(i => i.id && i.title && cats.includes(i.cat) && i.explain && i.quiz && Array.isArray(i.bullets))
-        .map(i => ({ ...i, minutesAgo: i.published ? Math.max(1, Math.round((now - new Date(i.published)) / 60000)) : 60 }));
+        .filter(i => /^[a-z0-9]{1,20}$/i.test(i.id) && i.title && cats.includes(i.cat) && i.explain && i.quiz && Array.isArray(i.bullets))
+        .map(i => ({
+          ...i,
+          emoji: safeEmoji(i.emoji),
+          link: safeLink(i.link),
+          coverage: (i.coverage || []).map(c => ({ ...c, link: safeLink(c.link) })).filter(c => c.link),
+          minutesAgo: i.published ? Math.max(1, Math.round((now - new Date(i.published)) / 60000)) : 60,
+        }));
       if (items.length < 3) return;
       NEWS.splice(0, NEWS.length, ...items);
       window.PULSO_NEWS_META = { generatedAt: data.generatedAt, model: data.model, provider: data.provider };
