@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:31:57.550Z",
+  "generatedAt": "2026-12-03T08:42:00.544Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
@@ -73,55 +73,113 @@
       "sensitive": false
     },
     {
-      "id": "rd34106b09a",
-      "title": "Instagram prohíbe contenido AI realista sin etiquetar en recomendaciones",
+      "id": "r97eeb16efc",
+      "title": "Grandes empresas de IA apoyan adopción rápida de criptografía post‑cuántica",
       "cat": "regulacion",
-      "emoji": "🚫",
+      "emoji": "🛡️",
       "importance": 2,
-      "hype": 40,
-      "hypeNote": "Meta amplía requisitos de etiquetado, pero aún sin pruebas de efectividad",
+      "hype": 30,
+      "hypeNote": "El respaldo de líderes del sector sugiere impulso, pero la medida sigue en fase de estándares y adopción",
       "bullets": [
-        "Meta amplía la norma de etiquetado a imágenes fotorrealistas generadas por IA.",
-        "El contenido AI realista sin etiqueta no podrá aparecer en recomendaciones de Instagram.",
-        "Los creadores recibirán notificaciones si su contenido es detectado y restringido."
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firman una declaración conjunta.",
+        "Exigen que EE. UU. acelere la adopción de los estándares post‑cuánticos de NIST.",
+        "La iniciativa busca proteger datos frente a futuras amenazas cuánticas."
       ],
-      "why": "Te afecta porque aprenderás cómo las plataformas regulan la IA para evitar desinformación y proteger a los usuarios.",
-      "context": "Las redes sociales están bajo presión para marcar y limitar deepfakes y contenido generado por IA que pueda engañar.",
+      "why": "Si estudias IA, entenderás que la seguridad de los datos es clave para entrenar y desplegar modelos confiables.",
+      "context": "NIST está definiendo normas de criptografía resistentes a ordenadores cuánticos; la industria tecnológica pide una adopción más veloz.",
       "explain": {
-        "principiante": "Es como si Instagram pusiera una etiqueta de advertencia obligatoria a cualquier foto que parezca una foto real pero haya sido creada por un programa, y esas fotos sin etiqueta no aparecerán en la sección de sugerencias.",
-        "intermedio": "Meta exige que cualquier imagen fotorrealista creada con IA lleve una marca visible; si no la tiene, el algoritmo la excluye de los feeds recomendados, reduciendo la exposición de contenido potencialmente engañoso.",
-        "experto": "Esta política extiende el etiquetado obligatorio de video y audio a imágenes multimodales, obligando a los creadores a integrar metadatos de origen IA, lo que implica cambios en pipelines de generación y detección de deepfakes a escala."
+        "principiante": "Imagina que la criptografía actual es una cerradura que pronto podrá abrirse con una herramienta cuántica; estas empresas quieren cambiarla antes de que eso sea posible.",
+        "intermedio": "Los estándares post‑cuánticos de NIST reemplazan algoritmos vulnerables a ataques cuánticos por otros que siguen siendo seguros, y las compañías buscan acelerar su integración en infraestructuras cloud y [[api|APIs]].",
+        "experto": "El respaldo conjunto de los principales proveedores de IA y cloud impulsa la presión regulatoria para que NIST finalice sus drafts y que los proveedores actualicen sus pipelines de cifrado, afectando tanto a la capa de transporte como a la de almacenamiento de modelos y datos."
       },
       "concepts": [
-        "llm"
+        "api"
       ],
       "quiz": {
-        "q": "¿Qué tipo de contenido AI será excluido de las recomendaciones de Instagram según la nueva norma?",
+        "q": "¿Cuál de las siguientes compañías NO firmó la declaración conjunta sobre criptografía post‑cuántica?",
         "options": [
-          "Imágenes fotorrealistas sin etiqueta",
-          "Videos con música generada por IA",
-          "Texto generado por chatbots"
+          "Apple",
+          "Meta",
+          "Google"
         ],
-        "answer": 0,
-        "explain": "La norma especifica que el contenido AI realista no etiquetado, en particular imágenes fotorrealistas, no podrá aparecer en recomendaciones."
+        "answer": 1,
+        "explain": "Según la fuente, Apple sí firmó, mientras que Meta no aparece entre los firmantes."
       },
       "sensitive": false,
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-02T08:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Joint statement on transition to post-quantum cryptography",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r757639fcc2",
+      "title": "Instagram exige etiqueta en fotos realistas generadas por IA",
+      "cat": "regulacion",
+      "emoji": "📸",
+      "importance": 2,
+      "hype": 10,
+      "hypeNote": "Política clara, sin promesas extravagantes",
+      "bullets": [
+        "Instagram obliga a indicar cuando una foto realista ha sido creada con IA.",
+        "La medida busca evitar que el contenido se confunda con imágenes auténticas.",
+        "Se aplicará a publicaciones y a recomendaciones dentro de la plataforma."
+      ],
+      "why": "Si estudias IA, debes conocer cómo las plataformas regulan el uso de imágenes generadas por modelos para evitar desinformación.",
+      "context": "Las redes sociales están bajo presión para marcar contenido sintético y evitar confusiones con material real.",
+      "explain": {
+        "principiante": "Es como si en una foto de vacaciones tuvieras que poner una etiqueta que diga ‘hecha con IA’, para que todos sepan que no es una foto real.",
+        "intermedio": "Instagram ha añadido una regla que obliga a los usuarios a añadir una divulgación cuando suben imágenes realistas creadas por modelos de IA, evitando que se presenten como fotos auténticas.",
+        "experto": "Esta política afecta a los flujos de inferencia y a la gestión de metadatos en la plataforma, obligando a los sistemas de recomendación a filtrar contenido sin la etiqueta de divulgación de IA."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Qué exige Instagram para fotos realistas creadas con IA?",
+        "options": [
+          "Que se eliminen del sitio",
+          "Que lleven una etiqueta de divulgación",
+          "Que se publiquen solo en historias"
+        ],
+        "answer": 1,
+        "explain": "La plataforma requiere una divulgación explícita que indique que la imagen fue generada por IA."
+      },
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
       "sources": 2,
       "published": "2026-12-02T16:00:00.000Z",
       "readMin": 2,
-      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "originalTitle": "Instagram cracks down on undisclosed realistic AI-generated content",
       "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
-        },
         {
           "source": "TechCrunch",
           "title": "Instagram cracks down on undisclosed realistic AI-generated content",
           "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
         }
       ],
       "ai": {
@@ -188,6 +246,60 @@
       },
       "editedByHuman": true,
       "sensitive": true
+    },
+    {
+      "id": "r89c5d2b005",
+      "title": "VisionPsy2 lleva los VLMs bajo 1 B de parámetros a dispositivos locales",
+      "cat": "modelos",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 70,
+      "hypeNote": "Promete VLMs muy pequeños para ejecutar en el propio dispositivo",
+      "bullets": [
+        "VisionPsy2 es un modelo de visión‑lenguaje con menos de 1 000 millones de parámetros.",
+        "Está optimizado para funcionar directamente en dispositivos sin necesidad de la nube.",
+        "Busca ampliar la frontera de los VLMs que pueden operar on‑device."
+      ],
+      "why": "Si estudias IA, conocer modelos que caben en dispositivos te abre posibilidades de crear apps sin depender de servidores externos.",
+      "context": "En los últimos años se ha reducido el tamaño de los [[llm|modelos de lenguaje]] y visión para que puedan ejecutarse localmente, mejorando privacidad y latencia.",
+      "explain": {
+        "principiante": "Imagina una app de traducción de fotos que funciona en tu móvil sin conectarse a internet; VisionPsy2 es ese tipo de modelo, pero muy pequeño.",
+        "intermedio": "VisionPsy2 es un Vision‑Language Model (VLM) con menos de 1 B de parámetros, diseñado para inferencia en hardware limitado mediante optimizaciones de arquitectura y cuantización.",
+        "experto": "Al situarse bajo la barrera de 1 B, VisionPsy2 permite despliegues on‑device con GPUs móviles o NPUs, reduciendo coste de inferencia y abriendo casos de uso de IA local sin comprometer demasiado el rendimiento [[multimodal|multimodal]]."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "multimodal",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el objetivo principal de VisionPsy2 según el anuncio?",
+        "options": [
+          "Crear un modelo de visión‑lenguaje con más de 10 B de parámetros",
+          "Reducir el tamaño del VLM a menos de 1 B para que funcione en dispositivos locales",
+          "Mejorar la precisión de los VLMs en servidores en la nube"
+        ],
+        "answer": 1,
+        "explain": "El título indica que VisionPsy2 empuja la frontera de los VLMs on‑device a menos de 1 B de parámetros, es decir, su objetivo es reducir el tamaño para ejecutarse localmente."
+      },
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-03T05:01:31.000Z",
+      "readMin": 2,
+      "originalTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
     },
     {
       "id": "r4f4cd8230e",
