@@ -1,8 +1,445 @@
 {
-  "generatedAt": "2026-12-03T14:22:15.801Z",
+  "generatedAt": "2026-12-03T20:08:58.394Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
+    {
+      "id": "rc794660dc5",
+      "title": "Molmo 3 incorpora comprensión 3D a un modelo vision‑texto abierto",
+      "cat": "modelos",
+      "emoji": "🖼️",
+      "importance": 2,
+      "hype": 20,
+      "hypeNote": "El anuncio presenta una mejora concreta (3D) sin promesas exageradas",
+      "bullets": [
+        "Molmo 3 es un modelo vision‑language de [[modelo-abierto|código abierto]].",
+        "Añade capacidad de entender y situar objetos en tres dimensiones.",
+        "Se centra en el grounding, es decir, conectar texto con partes específicas de la imagen."
+      ],
+      "why": "Te ayuda a conocer la evolución de los modelos [[multimodal|multimodales]] que combinan visión y lenguaje.",
+      "context": "Los modelos vision‑language procesan imágenes y texto simultáneamente, y el grounding mejora la precisión de esa relación.",
+      "explain": {
+        "principiante": "Imagina una app que no solo reconoce una foto, sino que también sabe dónde está cada cosa en 3D, como si dibujara un mapa del espacio.",
+        "intermedio": "Molmo 3 extiende los VLM tradicionales añadiendo una representación tridimensional del contenido visual, lo que permite un grounding más preciso entre texto e imagen.",
+        "experto": "Al integrar 3D grounding en un modelo abierto, Molmo 3 facilita investigaciones y aplicaciones que requieren alineación espacial, reduciendo la dependencia de modelos propietarios y potenciando la interoperabilidad en pipelines multimodales."
+      },
+      "concepts": [
+        "multimodal",
+        "modelo-abierto",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué novedad introduce Molmo 3 respecto a versiones anteriores?",
+        "options": [
+          "Soporta texto en varios idiomas",
+          "Incluye comprensión y grounding en 3D",
+          "Reduce el tamaño del modelo a 1 B parámetros"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que Molmo 3 aporta entendimiento y grounding en tres dimensiones, una mejora respecto a versiones previas."
+      },
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "sources": 2,
+      "published": "2026-12-03T15:55:32.000Z",
+      "readMin": 2,
+      "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "link": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Prelude 9B open European model",
+          "link": "https://openeurollm.eu/blog/prelude-announcement"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcc1f9018dd",
+      "title": "Google AI permite instrucciones y herramientas a mitad de conversación en Gemini API",
+      "cat": "herramientas",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "añade flexibilidad sin necesidad de reiniciar la sesión",
+      "bullets": [
+        "Google AI anuncia que la Gemini [[api|API]] puede recibir nuevas instrucciones durante la conversación.",
+        "Se pueden activar herramientas adicionales sin perder el caché del [[prompt|prompt]] inicial.",
+        "La función busca mejorar la interacción y adaptarse a cambios de contexto en tiempo real."
+      ],
+      "why": "Te permite crear asistentes más dinámicos que se adaptan al flujo de la conversación sin reiniciar.",
+      "context": "Los modelos de lenguaje suelen requerir que el prompt se defina al inicio y no cambiarse después.",
+      "explain": {
+        "principiante": "Imagina que estás hablando con un robot y, a mitad de charla, le das una nueva tarea sin que tenga que olvidar lo que ya dijo.",
+        "intermedio": "La API ahora acepta \"system instructions\" y herramientas durante la sesión, manteniendo el caché del prompt para no perder contexto.",
+        "experto": "Esta capacidad reduce la latencia de re‑prompting y abre posibilidades para flujos de trabajo adaptativos y RAG dinámico en tiempo real."
+      },
+      "concepts": [
+        "api",
+        "prompt",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Qué permite hacer la nueva función de la Gemini API?",
+        "options": [
+          "Reiniciar el modelo desde cero",
+          "Añadir instrucciones y herramientas sin perder el caché del prompt",
+          "Cambiar el modelo a otro proveedor"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que se pueden actualizar instrucciones y herramientas a mitad de conversación manteniendo el caché del prompt."
+      },
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-03T18:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r965a332eb5",
+      "title": "Nvidia afirma que la IA acelera el desarrollo de ordenadores cuánticos",
+      "cat": "empresas",
+      "emoji": "🚀",
+      "importance": 2,
+      "hype": 70,
+      "hypeNote": "Se promete que la IA reducirá drásticamente el tiempo necesario para crear hardware cuántico fiable",
+      "bullets": [
+        "Nvidia muestra avances en hardware cuántico y corrección de errores con sus sistemas Groq 3 LPX.",
+        "Se anuncia colaboración con Atom Computing para calibración autónoma y con Infleqtion para un procesador cuántico en su centro de investigación.",
+        "Stanwyck indica que la IA ya ayuda en el diseño, desarrollo y arquitectura de ordenadores cuánticos."
+      ],
+      "why": "Si estudias IA, verás cómo sus técnicas se aplican a campos emergentes como la computación cuántica, ampliando tus oportunidades profesionales.",
+      "context": "La computación cuántica busca superar a la clásica usando qubits, pero su alta tasa de error dificulta su uso práctico. La IA se está empleando para mitigar esos problemas.",
+      "explain": {
+        "principiante": "Imagina que construir un ordenador cuántico es como armar un mueble muy delicado; la IA actúa como un asistente que te dice exactamente dónde colocar cada pieza y corrige los errores antes de que se rompa.",
+        "intermedio": "La IA optimiza algoritmos y controla la calibración de qubits, reduciendo la tasa de error (≈1/1000 operaciones) y acelerando el diseño de hardware cuántico mediante simulaciones y aprendizaje automático.",
+        "experto": "Integrar IA en la pila cuántica permite reducir recursos de corrección de errores, acelerar la síntesis de arquitectura y mejorar la [[inferencia|inferencia]] de estados cuánticos, lo que podría acortar la hoja de ruta hacia la supremacía cuántica."
+      },
+      "concepts": [
+        "gpu",
+        "entrenamiento",
+        "inferencia"
+      ],
+      "quiz": {
+        "q": "Según Nvidia, ¿qué papel juega la IA en la computación cuántica?",
+        "options": [
+          "Solo en el software de simulación",
+          "En el diseño, desarrollo y hardware del ordenador cuántico",
+          "No tiene ningún papel todavía"
+        ],
+        "answer": 1,
+        "explain": "Stanwyck afirmó que la IA es instrumental en todas las etapas del ordenador cuántico, desde algoritmos hasta arquitectura y hardware."
+      },
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-03T17:43:50.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2823d63cdd",
+      "title": "NVIDIA presenta agentes de IA especializados para la salud",
+      "cat": "empresas",
+      "emoji": "🏥",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "Promete agentes superespecializados sin datos de rendimiento concreto",
+      "bullets": [
+        "NVIDIA anuncia agentes de IA diseñados para tareas específicas en salud, como diseñar hipótesis y ejecutar simulaciones moleculares.",
+        "Destaca herramientas aceleradas por [[gpu|GPU]] como Parabricks, cuPotential y MONAI para genómica, dinámica molecular e imágenes médicas.",
+        "El objetivo es ayudar a cubrir la escasez prevista de 11 millones de profesionales sanitarios para 2030."
+      ],
+      "why": "Si estudias IA, verás cómo se aplican modelos y aceleración GPU a problemas críticos de la medicina.",
+      "context": "Los agentes de IA generales no bastan en entornos de alta complejidad como la investigación biomédica, donde se requieren soluciones especializadas.",
+      "explain": {
+        "principiante": "Imagina un robot de cocina que solo sabe hacer pasteles; NVIDIA crea robots de IA que solo hacen tareas médicas, como analizar genes o simular moléculas.",
+        "intermedio": "Los nuevos agentes usan modelos entrenados para dominios concretos y se ejecutan en GPUs, lo que acelera cálculos intensivos como simulaciones moleculares y análisis de imágenes médicas.",
+        "experto": "Al combinar modelos de IA con bibliotecas como cuPotential y Parabricks, NVIDIA permite un fine‑tuning y despliegue de agentes de inferencia de alta velocidad, reduciendo tiempos de experimentación y potencialmente mitigando la escasez de personal clínico."
+      },
+      "concepts": [
+        "gpu",
+        "modelo-abierto",
+        "fine-tuning"
+      ],
+      "quiz": {
+        "q": "¿Cuál es la principal ventaja que NVIDIA destaca de sus agentes de IA para salud?",
+        "options": [
+          "Son más baratos que los humanos",
+          "Están diseñados para tareas específicas y acelerados por GPU",
+          "Pueden curar enfermedades sin intervención humana"
+        ],
+        "answer": 1,
+        "explain": "NVIDIA enfatiza que sus agentes son superagentes especializados y aprovechan la aceleración GPU para tareas como simulaciones moleculares y análisis de imágenes."
+      },
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-03T16:00:33.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcf4c73d793",
+      "title": "Intuit y OpenAI crean NightFalcon para asegurar flujos de trabajo complejos",
+      "cat": "herramientas",
+      "emoji": "🛡️",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "Promete automatizar investigaciones y guiar la remediación en entornos empresariales",
+      "bullets": [
+        "NightFalcon combina el contexto de negocio de Intuit con capacidades de ciberseguridad de OpenAI.",
+        "La herramienta automatiza investigaciones de incidentes y sugiere acciones de remediación.",
+        "Se dirige a flujos de trabajo complejos donde la seguridad es crítica."
+      ],
+      "why": "Aprenderás cómo la IA puede integrarse en procesos de seguridad y automatizar tareas de investigación.",
+      "context": "Cada vez más empresas usan IA para detectar y responder a amenazas cibernéticas.",
+      "explain": {
+        "principiante": "NightFalcon es como un asistente que, al detectar un problema en tu empresa, busca la causa y te dice qué hacer para arreglarlo, sin que tengas que investigar todo tú mismo.",
+        "intermedio": "La solución usa modelos de IA de OpenAI para analizar datos de seguridad y el conocimiento del negocio de Intuit, generando recomendaciones automáticas de remediación.",
+        "experto": "Integra modelos de lenguaje con datos estructurados de negocio, ofreciendo un [[agente|agente]] de respuesta que reduce la carga de análisis manual y acelera los ciclos de mitigación en entornos críticos."
+      },
+      "concepts": [
+        "agente",
+        "api",
+        "ia-local"
+      ],
+      "quiz": {
+        "q": "¿Cuál es la principal función de NightFalcon?",
+        "options": [
+          "Crear facturas automáticas",
+          "Automatizar investigaciones de seguridad y guiar la remediación",
+          "Desarrollar chatbots de atención al cliente"
+        ],
+        "answer": 1,
+        "explain": "NightFalcon está diseñado para combinar el contexto empresarial de Intuit con la IA de OpenAI para automatizar investigaciones de ciberseguridad y sugerir acciones de remediación."
+      },
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-03T14:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7269235ed2",
+      "title": "Gemini revela tendencias navideñas y sugiere prompts",
+      "cat": "herramientas",
+      "emoji": "🎁",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "Google muestra usos creativos, pero sin datos de impacto comercial.",
+      "bullets": [
+        "Gemini analiza búsquedas de regalos, viajes y cambios en la cocina para 2026.",
+        "El informe incluye ejemplos de [[prompt|prompts]] que los usuarios pueden probar.",
+        "Se destacan patrones de consumo y preferencias estacionales."
+      ],
+      "why": "Entender cómo un modelo como Gemini interpreta tendencias ayuda a crear prompts más útiles y a anticipar demandas del mercado.",
+      "context": "Los modelos de IA de Google, como Gemini, se usan para extraer insights de grandes volúmenes de datos de búsqueda.",
+      "explain": {
+        "principiante": "Imagina que Gemini es como un asistente que revisa lo que la gente busca para saber qué regalos o viajes son populares y luego te sugiere preguntas para explorar esos temas.",
+        "intermedio": "Gemini procesa consultas de búsqueda y datos de comportamiento, detecta patrones estacionales y genera prompts que facilitan la interacción con la información extraída.",
+        "experto": "El modelo emplea análisis de tendencias mediante embeddings y clustering, ofreciendo prompts predefinidos que pueden integrarse en flujos de trabajo de [[rag|RAG]] para personalizar recomendaciones de consumo."
+      },
+      "concepts": [
+        "llm",
+        "prompt",
+        "rag"
+      ],
+      "quiz": {
+        "q": "¿Qué tipo de tendencias analiza Gemini en el artículo?",
+        "options": [
+          "Tendencias de moda y música",
+          "Regalos, viajes y cambios en la cocina",
+          "Tecnología y videojuegos"
+        ],
+        "answer": 1,
+        "explain": "El artículo menciona que Gemini revela tendencias de compras de regalos, planes de viaje y sustituciones en la cocina para la temporada navideña."
+      },
+      "sensitive": true,
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-03T14:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "3 Gemini holiday trends — and prompts to try",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rec02305e0a",
+      "title": "OpenAI explica cómo mide la alineación de sus modelos",
+      "cat": "investigacion",
+      "emoji": "🧭",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "La noticia describe procesos internos sin prometer resultados extraordinarios",
+      "bullets": [
+        "OpenAI usa evaluaciones estáticas para medir alineación.",
+        "También monitoriza el comportamiento durante el entrenamiento y la puesta en producción.",
+        "Realiza auditorías adversarias para detectar fallos de alineación."
+      ],
+      "why": "Entender cómo se controla la alineación ayuda a crear IA más segura y fiable.",
+      "context": "La alineación es el proceso de asegurar que los modelos actúen según los objetivos humanos. Es un tema central en la investigación de IA responsable.",
+      "explain": {
+        "principiante": "Es como probar un coche en diferentes pistas antes de venderlo, para asegurarse de que sigue las reglas de tráfico.",
+        "intermedio": "OpenAI combina pruebas estáticas, vigilancia continua durante el entrenamiento y auditorías diseñadas para engañar al modelo, buscando desviaciones de los objetivos deseados.",
+        "experto": "Las evaluaciones estáticas ofrecen métricas puntuales, la monitorización captura drift en tiempo real, y las auditorías adversarias exploran vulnerabilidades de alineación, complementándose para una cobertura más completa."
+      },
+      "concepts": [
+        "benchmark",
+        "inferencia",
+        "rag"
+      ],
+      "quiz": {
+        "q": "¿Cuál de los siguientes métodos NO menciona OpenAI para medir la alineación?",
+        "options": [
+          "Evaluaciones estáticas",
+          "Monitorización durante el entrenamiento",
+          "Pruebas de velocidad de inferencia"
+        ],
+        "answer": 2,
+        "explain": "La noticia solo habla de evaluaciones estáticas, monitorización y auditorías adversarias; no menciona pruebas de velocidad de inferencia."
+      },
+      "sensitive": false,
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-03T12:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "How we measure alignment",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r66a22631f3",
+      "title": "Pillsbury explora IA para acceder a su conocimiento legal colectivo",
+      "cat": "empresas",
+      "emoji": "⚖️",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Promete mejorar la eficiencia sin sustituir el juicio humano.",
+      "bullets": [
+        "Pillsbury está evaluando usar IA para que los abogados consulten trabajos previos del despacho.",
+        "El objetivo es facilitar el acceso a información interna sin que la IA tome decisiones legales.",
+        "Oz Benamram, Chief AI Officer, asegura que la herramienta mantendrá la responsabilidad del abogado."
+      ],
+      "why": "Entender cómo los bufetes integran IA ayuda a ver aplicaciones reales y límites de la tecnología en profesiones reguladas.",
+      "context": "Los despachos legales buscan herramientas que agilicen la búsqueda de precedentes internos sin perder control humano.",
+      "explain": {
+        "principiante": "Imagina una biblioteca digital donde los abogados pueden buscar rápidamente casos anteriores, pero siguen decidiendo qué usar.",
+        "intermedio": "La IA indexa y recupera documentos internos del bufete, ofreciendo sugerencias basadas en trabajos previos mientras el abogado revisa y valida.",
+        "experto": "Se trata de un sistema de recuperación aumentada que combina [[embeddings|embeddings]] y búsqueda semántica con control de flujo de decisión humana, evitando que el modelo genere juicios autónomos."
+      },
+      "concepts": [
+        "rag",
+        "embeddings",
+        "api"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el papel principal de la IA según Pillsbury?",
+        "options": [
+          "Tomar decisiones legales por completo",
+          "Ayudar a los abogados a buscar trabajos previos manteniendo su juicio",
+          "Reemplazar a los abogados en todas sus tareas"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que la IA sirve para que los abogados accedan a conocimientos previos, pero la decisión final sigue siendo humana."
+      },
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-03T08:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r97eeb16efc",
       "title": "Grandes empresas de IA apoyan adopción rápida de criptografía post‑cuántica",
