@@ -1,77 +1,8 @@
 {
-  "generatedAt": "2026-12-03T08:42:00.544Z",
+  "generatedAt": "2026-12-03T14:22:15.801Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
-    {
-      "id": "ra7ba952ed8",
-      "title": "OpenAI y Salesforce amplían su alianza",
-      "cat": "empresas",
-      "emoji": "🤝",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "La integración de flujos de trabajo de Salesforce en ChatGPT podría aumentar su utilidad para profesionales.",
-      "bullets": [
-        "OpenAI y Salesforce colaboran para integrar workflows.",
-        "La colaboración se extiende a ChatGPT y dots.",
-        "La actualización del plugin facilita el acceso a estos workflows."
-      ],
-      "why": "Entender cómo las herramientas de IA se integran con las plataformas empresariales es clave para su adopción.",
-      "context": "Las empresas buscan cada vez más formas de automatizar tareas y mejorar la eficiencia con la IA.",
-      "explain": {
-        "principiante": "Imagina que ChatGPT es un asistente personal muy inteligente. Esta alianza le permite acceder a herramientas de Salesforce, como si fuera un experto en ventas, para que pueda ayudarte a gestionar tus clientes y tareas de forma más eficiente.",
-        "intermedio": "La actualización del plugin permite a ChatGPT acceder a datos y funcionalidades de Salesforce, creando una conexión bidireccional. Esto significa que ChatGPT puede ejecutar acciones en Salesforce y viceversa, automatizando procesos complejos.",
-        "experto": "La integración se basa en la creación de un [[agente|agente]] (dots) que interactúa con la [[api|API]] de Salesforce, permitiendo la ejecución de workflows complejos y la generación de informes en tiempo real. Se busca optimizar la inferencia de datos para mejorar la eficiencia."
-      },
-      "concepts": [
-        "api",
-        "agente",
-        "prompt-sistema"
-      ],
-      "quiz": {
-        "q": "¿Qué permite la colaboración entre OpenAI y Salesforce?",
-        "options": [
-          "Crear un nuevo modelo de lenguaje.",
-          "Integrar workflows de Salesforce en ChatGPT y dots.",
-          "Desarrollar chips de IA más potentes."
-        ],
-        "answer": 1,
-        "explain": "La opción correcta es B. La noticia indica que la colaboración se centra en integrar workflows de Salesforce en las plataformas de OpenAI."
-      },
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "sources": 3,
-      "published": "2026-12-02T01:05:00.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership"
-        },
-        {
-          "source": "OpenAI",
-          "title": "Bringing dots to more people in ChatGPT",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-        },
-        {
-          "source": "Xataka",
-          "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
-          "link": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
     {
       "id": "r97eeb16efc",
       "title": "Grandes empresas de IA apoyan adopción rápida de criptografía post‑cuántica",
@@ -130,6 +61,65 @@
       }
     },
     {
+      "id": "ra7ba952ed8",
+      "title": "OpenAI y Salesforce amplían su alianza",
+      "cat": "empresas",
+      "emoji": "🤝",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "La integración de flujos de trabajo de Salesforce en ChatGPT podría aumentar su utilidad para profesionales.",
+      "bullets": [
+        "OpenAI y Salesforce colaboran para integrar workflows.",
+        "La colaboración se extiende a ChatGPT y dots.",
+        "La actualización del plugin facilita el acceso a estos workflows."
+      ],
+      "why": "Entender cómo las herramientas de IA se integran con las plataformas empresariales es clave para su adopción.",
+      "context": "Las empresas buscan cada vez más formas de automatizar tareas y mejorar la eficiencia con la IA.",
+      "explain": {
+        "principiante": "Imagina que ChatGPT es un asistente personal muy inteligente. Esta alianza le permite acceder a herramientas de Salesforce, como si fuera un experto en ventas, para que pueda ayudarte a gestionar tus clientes y tareas de forma más eficiente.",
+        "intermedio": "La actualización del plugin permite a ChatGPT acceder a datos y funcionalidades de Salesforce, creando una conexión bidireccional. Esto significa que ChatGPT puede ejecutar acciones en Salesforce y viceversa, automatizando procesos complejos.",
+        "experto": "La integración se basa en la creación de un [[agente|agente]] (dots) que interactúa con la [[api|API]] de Salesforce, permitiendo la ejecución de workflows complejos y la generación de informes en tiempo real. Se busca optimizar la inferencia de datos para mejorar la eficiencia."
+      },
+      "concepts": [
+        "api",
+        "agente",
+        "prompt-sistema"
+      ],
+      "quiz": {
+        "q": "¿Qué permite la colaboración entre OpenAI y Salesforce?",
+        "options": [
+          "Crear un nuevo modelo de lenguaje.",
+          "Integrar workflows de Salesforce en ChatGPT y dots.",
+          "Desarrollar chips de IA más potentes."
+        ],
+        "answer": 1,
+        "explain": "La opción correcta es B. La noticia indica que la colaboración se centra en integrar workflows de Salesforce en las plataformas de OpenAI."
+      },
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-02T01:05:00.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
       "id": "r757639fcc2",
       "title": "Instagram exige etiqueta en fotos realistas generadas por IA",
       "cat": "regulacion",
@@ -186,66 +176,6 @@
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
       }
-    },
-    {
-      "id": "rdbaf8bfa53",
-      "title": "Jensen Huang responde ante el Congreso por su relación con una ejecutiva investigada",
-      "cat": "regulacion",
-      "emoji": "🏛️",
-      "importance": 3,
-      "hype": 80,
-      "hypeNote": "La situación pone en riesgo el futuro de Nvidia y su relación con EEUU.",
-      "bullets": [
-        "Jensen Huang se enfrentó a preguntas durante casi doce horas ante comités de la Cámara de Representantes.",
-        "Las preguntas se centraron en su relación con Alice Huang, ejecutiva de Megaspeed, empresa sobre la que pesan sospechas de espionaje para China.",
-        "Según Xataka, la inteligencia estadounidense sospecha que Alice Huang mantuvo contacto con un oficial del espionaje chino durante más de un año."
-      ],
-      "why": "Aprender sobre IA implica entender las implicaciones geopolíticas y regulatorias que afectan a las empresas tecnológicas.",
-      "context": "Nvidia es una empresa clave en el desarrollo de hardware para IA, y su relación con gobiernos y otros países es crucial.",
-      "explain": {
-        "principiante": "Es como si un deportista famoso fuera sospechoso de un delito. Las autoridades quieren saber si hay pruebas que lo vinculen con la situación.",
-        "intermedio": "La comparecencia busca determinar si hubo una colusión entre Nvidia y una empresa con vínculos con China para facilitar la transferencia de tecnología sensible. Se investiga la posible utilización de la empresa de Singapur como canal de espionaje.",
-        "experto": "La situación plantea interrogantes sobre la supervisión de empresas de IA con presencia global y la posibilidad de que las relaciones comerciales se utilicen para obtener ventajas competitivas ilícitas. Se evalúa el impacto en las licencias y el acceso al mercado estadounidense."
-      },
-      "concepts": [
-        "api",
-        "rag",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿De qué se trata la investigación principal?",
-        "options": [
-          "De la innovación tecnológica de Nvidia.",
-          "De la relación entre Nvidia y una empresa de Singapur.",
-          "De la estrategia de Nvidia en el mercado europeo."
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que la investigación se centra en la relación de Jensen Huang con Alice Huang y la sospecha de espionaje por parte de Megaspeed."
-      },
-      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
-      "source": "Xataka",
-      "sources": 2,
-      "published": "2026-12-02T16:55:23.000Z",
-      "readMin": 2,
-      "originalTitle": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "editedByHuman": true,
-      "sensitive": true
     },
     {
       "id": "r89c5d2b005",
@@ -516,6 +446,66 @@
         "model": "gemma3:4b"
       },
       "sensitive": false
+    },
+    {
+      "id": "rdbaf8bfa53",
+      "title": "Jensen Huang responde ante el Congreso por su relación con una ejecutiva investigada",
+      "cat": "regulacion",
+      "emoji": "🏛️",
+      "importance": 3,
+      "hype": 80,
+      "hypeNote": "La situación pone en riesgo el futuro de Nvidia y su relación con EEUU.",
+      "bullets": [
+        "Jensen Huang se enfrentó a preguntas durante casi doce horas ante comités de la Cámara de Representantes.",
+        "Las preguntas se centraron en su relación con Alice Huang, ejecutiva de Megaspeed, empresa sobre la que pesan sospechas de espionaje para China.",
+        "Según Xataka, la inteligencia estadounidense sospecha que Alice Huang mantuvo contacto con un oficial del espionaje chino durante más de un año."
+      ],
+      "why": "Aprender sobre IA implica entender las implicaciones geopolíticas y regulatorias que afectan a las empresas tecnológicas.",
+      "context": "Nvidia es una empresa clave en el desarrollo de hardware para IA, y su relación con gobiernos y otros países es crucial.",
+      "explain": {
+        "principiante": "Es como si un deportista famoso fuera sospechoso de un delito. Las autoridades quieren saber si hay pruebas que lo vinculen con la situación.",
+        "intermedio": "La comparecencia busca determinar si hubo una colusión entre Nvidia y una empresa con vínculos con China para facilitar la transferencia de tecnología sensible. Se investiga la posible utilización de la empresa de Singapur como canal de espionaje.",
+        "experto": "La situación plantea interrogantes sobre la supervisión de empresas de IA con presencia global y la posibilidad de que las relaciones comerciales se utilicen para obtener ventajas competitivas ilícitas. Se evalúa el impacto en las licencias y el acceso al mercado estadounidense."
+      },
+      "concepts": [
+        "api",
+        "rag",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿De qué se trata la investigación principal?",
+        "options": [
+          "De la innovación tecnológica de Nvidia.",
+          "De la relación entre Nvidia y una empresa de Singapur.",
+          "De la estrategia de Nvidia en el mercado europeo."
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que la investigación se centra en la relación de Jensen Huang con Alice Huang y la sospecha de espionaje por parte de Megaspeed."
+      },
+      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
+      "source": "Xataka",
+      "sources": 2,
+      "published": "2026-12-02T16:55:23.000Z",
+      "readMin": 2,
+      "originalTitle": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
+          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "editedByHuman": true,
+      "sensitive": true
     },
     {
       "id": "r1892b127ca",
