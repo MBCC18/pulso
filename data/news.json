@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:21:10.338Z",
+  "generatedAt": "2026-12-03T02:31:57.550Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
@@ -51,6 +51,11 @@
           "link": "https://openai.com/index/expanding-our-salesforce-partnership"
         },
         {
+          "source": "OpenAI",
+          "title": "Bringing dots to more people in ChatGPT",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
           "source": "TechCrunch",
           "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
           "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
@@ -68,56 +73,55 @@
       "sensitive": false
     },
     {
-      "id": "r757639fcc2",
-      "title": "Instagram exige revelar contenido IA realista",
+      "id": "rd34106b09a",
+      "title": "Instagram prohíbe contenido AI realista sin etiquetar en recomendaciones",
       "cat": "regulacion",
-      "emoji": "📸",
+      "emoji": "🚫",
       "importance": 2,
-      "hype": 30,
-      "hypeNote": "Política interna sin gran novedad tecnológica",
+      "hype": 40,
+      "hypeNote": "Meta amplía requisitos de etiquetado, pero aún sin pruebas de efectividad",
       "bullets": [
-        "Instagram obliga a etiquetar fotos generadas por IA que parezcan reales",
-        "La medida se aplica a todo el contenido que pueda confundirse con una foto auténtica",
-        "El requisito entra en vigor inmediatamente según el anuncio de la empresa"
+        "Meta amplía la norma de etiquetado a imágenes fotorrealistas generadas por IA.",
+        "El contenido AI realista sin etiqueta no podrá aparecer en recomendaciones de Instagram.",
+        "Los creadores recibirán notificaciones si su contenido es detectado y restringido."
       ],
-      "why": "Si aprendes IA, debes saber que las plataformas están regulando cómo se muestra tu trabajo para evitar engaños.",
-      "context": "Las redes sociales están añadiendo normas de divulgación para contenidos generados por IA, siguiendo tendencias regulatorias globales.",
+      "why": "Te afecta porque aprenderás cómo las plataformas regulan la IA para evitar desinformación y proteger a los usuarios.",
+      "context": "Las redes sociales están bajo presión para marcar y limitar deepfakes y contenido generado por IA que pueda engañar.",
       "explain": {
-        "principiante": "Es como si en una fiesta tuvieras que decir cuándo una foto está retocada; Instagram ahora quiere que lo indiques cuando la imagen es creada por IA.",
-        "intermedio": "La política obliga a añadir una etiqueta o metadato que indique que la imagen fue generada por un modelo de IA, evitando que se presente como foto real.",
-        "experto": "Esta medida implica cambios en los pipelines de publicación y en la detección automática de contenido sintético, lo que podría impulsar herramientas de verificación de IA a gran escala."
+        "principiante": "Es como si Instagram pusiera una etiqueta de advertencia obligatoria a cualquier foto que parezca una foto real pero haya sido creada por un programa, y esas fotos sin etiqueta no aparecerán en la sección de sugerencias.",
+        "intermedio": "Meta exige que cualquier imagen fotorrealista creada con IA lleve una marca visible; si no la tiene, el algoritmo la excluye de los feeds recomendados, reduciendo la exposición de contenido potencialmente engañoso.",
+        "experto": "Esta política extiende el etiquetado obligatorio de video y audio a imágenes multimodales, obligando a los creadores a integrar metadatos de origen IA, lo que implica cambios en pipelines de generación y detección de deepfakes a escala."
       },
       "concepts": [
-        "api",
-        "modelo-abierto"
+        "llm"
       ],
       "quiz": {
-        "q": "¿Qué exige Instagram respecto a las imágenes generadas por IA?",
+        "q": "¿Qué tipo de contenido AI será excluido de las recomendaciones de Instagram según la nueva norma?",
         "options": [
-          "Que se publiquen solo en cuentas verificadas",
-          "Que lleven una etiqueta que indique su origen IA",
-          "Que se eliminen del feed"
+          "Imágenes fotorrealistas sin etiqueta",
+          "Videos con música generada por IA",
+          "Texto generado por chatbots"
         ],
-        "answer": 1,
-        "explain": "La política de Instagram requiere una divulgación explícita (etiqueta) para cualquier contenido IA que pueda confundirse con una foto auténtica."
+        "answer": 0,
+        "explain": "La norma especifica que el contenido AI realista no etiquetado, en particular imágenes fotorrealistas, no podrá aparecer en recomendaciones."
       },
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
       "sources": 2,
       "published": "2026-12-02T16:00:00.000Z",
       "readMin": 2,
-      "originalTitle": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-        },
         {
           "source": "The Verge",
           "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
           "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
         }
       ],
       "ai": {
@@ -184,65 +188,6 @@
       },
       "editedByHuman": true,
       "sensitive": true
-    },
-    {
-      "id": "r5568840391",
-      "title": "DeepMind lanza CellGemma para investigar el cáncer",
-      "cat": "investigacion",
-      "emoji": "🧬",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Un nuevo modelo de IA para entender las células y acelerar la investigación contra el cáncer.",
-      "bullets": [
-        "DeepMind ha creado CellGemma, un modelo de IA.",
-        "El modelo predice las respuestas de las células.",
-        "Se busca acelerar la investigación sobre el cáncer."
-      ],
-      "why": "Si te interesa la IA aplicada a la salud, esta noticia puede ser relevante.",
-      "context": "La investigación en cáncer busca constantemente nuevas formas de entender las células y desarrollar tratamientos más eficaces.",
-      "explain": {
-        "principiante": "Imagina que CellGemma es como un detective que estudia cómo reaccionan las células cuando se les da un medicamento.  Ayuda a los científicos a entender mejor cómo funciona el cáncer y a encontrar mejores soluciones.",
-        "intermedio": "CellGemma utiliza modelos de lenguaje grandes ([[llm|LLM]]) entrenados con datos biológicos para predecir el comportamiento celular.  Analiza patrones complejos para simular respuestas a diferentes estímulos.",
-        "experto": "El modelo se basa en la inferencia de datos de alto rendimiento, permitiendo a los investigadores simular interacciones celulares a gran escala y optimizar estrategias de tratamiento."
-      },
-      "concepts": [
-        "llm",
-        "rag",
-        "embeddings"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el objetivo principal de CellGemma?",
-        "options": [
-          "Crear nuevos fármacos directamente.",
-          "Predecir las respuestas de las células.",
-          "Analizar datos genéticos de pacientes."
-        ],
-        "answer": 1,
-        "explain": "CellGemma se centra en predecir cómo las células reaccionan a diferentes estímulos, lo que es fundamental para la investigación del cáncer."
-      },
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "sources": 2,
-      "published": "2026-12-01T17:01:46.000Z",
-      "readMin": 2,
-      "originalTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-        },
-        {
-          "source": "Hacker News",
-          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-          "link": "https://deepmind.google/models/gemma/cellgemma/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
     },
     {
       "id": "r4f4cd8230e",
@@ -353,6 +298,60 @@
       "sensitive": false
     },
     {
+      "id": "r94e1925493",
+      "title": "CIO de Leave a Nest detecta diapositiva anticuada con su dot",
+      "cat": "herramientas",
+      "emoji": "🛠️",
+      "importance": 1,
+      "hype": 10,
+      "hypeNote": "Hecho concreto sin promesas exageradas",
+      "bullets": [
+        "El dot de George Yoshida avisa de una diapositiva desactualizada antes del seminario.",
+        "El mismo dot también gestiona peticiones de TI a través de Slack.",
+        "El CIO comparte la experiencia como ejemplo de IA en el día a día."
+      ],
+      "why": "Muestra cómo una IA integrada puede mejorar la productividad y evitar errores en entornos corporativos.",
+      "context": "Cada vez más empresas incorporan [[agente|agentes]] de IA en plataformas de mensajería para automatizar tareas.",
+      "explain": {
+        "principiante": "Imagina un asistente que, mientras trabajas, te dice si algo está viejo y también te ayuda a pedir soporte técnico en Slack.",
+        "intermedio": "El dot es un agente de IA conectado a Slack que monitoriza contenidos y recibe solicitudes de TI mediante prompts internos.",
+        "experto": "Este agente combina detección de cambios en documentos con integración [[api|API]]‑Slack, ofreciendo automatización de flujo de trabajo y reducción de fricción operativa."
+      },
+      "concepts": [
+        "agente",
+        "api",
+        "ia-local"
+      ],
+      "quiz": {
+        "q": "¿Qué función principal cumplía el dot del CIO según la noticia?",
+        "options": [
+          "Crear presentaciones nuevas",
+          "Detectar diapositivas desactualizadas y gestionar peticiones de TI",
+          "Reemplazar al equipo de soporte técnico"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que el dot avisó de una diapositiva anticuada y ayuda a manejar solicitudes de TI en Slack."
+      },
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-02T20:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "link": "https://openai.com/business/customer-stories/leave-a-nest"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r622a06fa28",
       "title": "Hugging Face avanza con MolmoWeb 2",
       "cat": "herramientas",
@@ -460,6 +459,65 @@
       "sensitive": false
     },
     {
+      "id": "r5568840391",
+      "title": "DeepMind lanza CellGemma para investigar el cáncer",
+      "cat": "investigacion",
+      "emoji": "🧬",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Un nuevo modelo de IA para entender las células y acelerar la investigación contra el cáncer.",
+      "bullets": [
+        "DeepMind ha creado CellGemma, un modelo de IA.",
+        "El modelo predice las respuestas de las células.",
+        "Se busca acelerar la investigación sobre el cáncer."
+      ],
+      "why": "Si te interesa la IA aplicada a la salud, esta noticia puede ser relevante.",
+      "context": "La investigación en cáncer busca constantemente nuevas formas de entender las células y desarrollar tratamientos más eficaces.",
+      "explain": {
+        "principiante": "Imagina que CellGemma es como un detective que estudia cómo reaccionan las células cuando se les da un medicamento.  Ayuda a los científicos a entender mejor cómo funciona el cáncer y a encontrar mejores soluciones.",
+        "intermedio": "CellGemma utiliza modelos de lenguaje grandes ([[llm|LLM]]) entrenados con datos biológicos para predecir el comportamiento celular.  Analiza patrones complejos para simular respuestas a diferentes estímulos.",
+        "experto": "El modelo se basa en la inferencia de datos de alto rendimiento, permitiendo a los investigadores simular interacciones celulares a gran escala y optimizar estrategias de tratamiento."
+      },
+      "concepts": [
+        "llm",
+        "rag",
+        "embeddings"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el objetivo principal de CellGemma?",
+        "options": [
+          "Crear nuevos fármacos directamente.",
+          "Predecir las respuestas de las células.",
+          "Analizar datos genéticos de pacientes."
+        ],
+        "answer": 1,
+        "explain": "CellGemma se centra en predecir cómo las células reaccionan a diferentes estímulos, lo que es fundamental para la investigación del cáncer."
+      },
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-01T17:01:46.000Z",
+      "readMin": 2,
+      "originalTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        },
+        {
+          "source": "Hacker News",
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "link": "https://deepmind.google/models/gemma/cellgemma/"
+        }
+      ],
+      "ai": {
+        "provider": "ollama",
+        "model": "gemma3:4b"
+      },
+      "sensitive": false
+    },
+    {
       "id": "rbf6d309d26",
       "title": "Nvidia impulsa la fabricación física con IA",
       "cat": "empresas",
@@ -505,60 +563,6 @@
           "source": "Nvidia",
           "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
           "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
-    {
-      "id": "r472e764eb8",
-      "title": "ChatGPT Dots llega a todo el mundo",
-      "cat": "empresas",
-      "emoji": "🤖",
-      "importance": 2,
-      "hype": 60,
-      "hypeNote": "La expansión de Dots podría significar un cambio en la forma en que interactuamos con la IA.",
-      "bullets": [
-        "ChatGPT Dots ahora disponible para suscriptores Plus y Pro en todo el mundo.",
-        "El [[agente|agente]] Dots ayuda con tareas cotidianas y funciona en diferentes aplicaciones.",
-        "Dots ofrece asistencia tanto en el hogar como en el trabajo."
-      ],
-      "why": "Si te interesa la automatización de tareas y la integración de la IA en tu vida diaria.",
-      "context": "OpenAI ha estado desarrollando Dots, un asistente de IA, para mejorar la funcionalidad de ChatGPT.",
-      "explain": {
-        "principiante": "Imagina que Dots es como un asistente personal que te recuerda cosas, gestiona tus tareas y te ayuda a encontrar información, todo dentro de ChatGPT.",
-        "intermedio": "Dots utiliza modelos de lenguaje grandes ([[llm|LLM]]) para comprender tus solicitudes y realizar acciones. Se basa en la inferencia para responder a tus preguntas y ejecutar comandos.",
-        "experto": "Dots se integra con diversas aplicaciones a través de [[api|APIs]], permitiendo una automatización más profunda. Su rendimiento depende de la capacidad de procesamiento de la GPU y la optimización de los parámetros del modelo."
-      },
-      "concepts": [
-        "agente",
-        "api",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Qué hace Dots?",
-        "options": [
-          "Solo responde preguntas sobre historia.",
-          "Ayuda con tareas cotidianas y funciona en diferentes aplicaciones.",
-          "Solo genera imágenes a partir de texto."
-        ],
-        "answer": 1,
-        "explain": "La opción B describe la función principal de Dots, según la noticia."
-      },
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-02T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Bringing dots to more people in ChatGPT",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Bringing dots to more people in ChatGPT",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
         }
       ],
       "ai": {
