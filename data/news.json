@@ -1,8 +1,67 @@
 {
-  "generatedAt": "2026-12-04T02:27:45.872Z",
+  "generatedAt": "2026-12-04T07:32:14.814Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
+    {
+      "id": "rc794660dc5",
+      "title": "Molmo 3 incorpora comprensión 3D a un modelo vision‑texto abierto",
+      "cat": "modelos",
+      "emoji": "🖼️",
+      "importance": 2,
+      "hype": 20,
+      "hypeNote": "El anuncio presenta una mejora concreta (3D) sin promesas exageradas",
+      "bullets": [
+        "Molmo 3 es un modelo vision‑language de [[modelo-abierto|código abierto]].",
+        "Añade capacidad de entender y situar objetos en tres dimensiones.",
+        "Se centra en el grounding, es decir, conectar texto con partes específicas de la imagen."
+      ],
+      "why": "Te ayuda a conocer la evolución de los modelos [[multimodal|multimodales]] que combinan visión y lenguaje.",
+      "context": "Los modelos vision‑language procesan imágenes y texto simultáneamente, y el grounding mejora la precisión de esa relación.",
+      "explain": {
+        "principiante": "Imagina una app que no solo reconoce una foto, sino que también sabe dónde está cada cosa en 3D, como si dibujara un mapa del espacio.",
+        "intermedio": "Molmo 3 extiende los VLM tradicionales añadiendo una representación tridimensional del contenido visual, lo que permite un grounding más preciso entre texto e imagen.",
+        "experto": "Al integrar 3D grounding en un modelo abierto, Molmo 3 facilita investigaciones y aplicaciones que requieren alineación espacial, reduciendo la dependencia de modelos propietarios y potenciando la interoperabilidad en pipelines multimodales."
+      },
+      "concepts": [
+        "multimodal",
+        "modelo-abierto",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué novedad introduce Molmo 3 respecto a versiones anteriores?",
+        "options": [
+          "Soporta texto en varios idiomas",
+          "Incluye comprensión y grounding en 3D",
+          "Reduce el tamaño del modelo a 1 B parámetros"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que Molmo 3 aporta entendimiento y grounding en tres dimensiones, una mejora respecto a versiones previas."
+      },
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "sources": 2,
+      "published": "2026-12-03T15:55:32.000Z",
+      "readMin": 2,
+      "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "link": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Prelude 9B open European model",
+          "link": "https://openeurollm.eu/blog/prelude-announcement"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "rdbb2285f26",
       "title": "Qwen 4 llega con IA de última generación para ejecutar en el dispositivo",
@@ -373,60 +432,6 @@
           "source": "Nvidia",
           "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
           "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc794660dc5",
-      "title": "Molmo 3 incorpora comprensión 3D a un modelo vision‑texto abierto",
-      "cat": "modelos",
-      "emoji": "🖼️",
-      "importance": 2,
-      "hype": 20,
-      "hypeNote": "El anuncio presenta una mejora concreta (3D) sin promesas exageradas",
-      "bullets": [
-        "Molmo 3 es un modelo vision‑language de [[modelo-abierto|código abierto]].",
-        "Añade capacidad de entender y situar objetos en tres dimensiones.",
-        "Se centra en el grounding, es decir, conectar texto con partes específicas de la imagen."
-      ],
-      "why": "Te ayuda a conocer la evolución de los modelos [[multimodal|multimodales]] que combinan visión y lenguaje.",
-      "context": "Los modelos vision‑language procesan imágenes y texto simultáneamente, y el grounding mejora la precisión de esa relación.",
-      "explain": {
-        "principiante": "Imagina una app que no solo reconoce una foto, sino que también sabe dónde está cada cosa en 3D, como si dibujara un mapa del espacio.",
-        "intermedio": "Molmo 3 extiende los VLM tradicionales añadiendo una representación tridimensional del contenido visual, lo que permite un grounding más preciso entre texto e imagen.",
-        "experto": "Al integrar 3D grounding en un modelo abierto, Molmo 3 facilita investigaciones y aplicaciones que requieren alineación espacial, reduciendo la dependencia de modelos propietarios y potenciando la interoperabilidad en pipelines multimodales."
-      },
-      "concepts": [
-        "multimodal",
-        "modelo-abierto",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Qué novedad introduce Molmo 3 respecto a versiones anteriores?",
-        "options": [
-          "Soporta texto en varios idiomas",
-          "Incluye comprensión y grounding en 3D",
-          "Reduce el tamaño del modelo a 1 B parámetros"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que Molmo 3 aporta entendimiento y grounding en tres dimensiones, una mejora respecto a versiones previas."
-      },
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-03T15:55:32.000Z",
-      "readMin": 2,
-      "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "link": "https://huggingface.co/blog/allenai/molmo3"
         }
       ],
       "ai": {
