@@ -1,60 +1,163 @@
 {
-  "generatedAt": "2026-12-03T20:08:58.394Z",
+  "generatedAt": "2026-12-04T02:27:45.872Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
     {
-      "id": "rc794660dc5",
-      "title": "Molmo 3 incorpora comprensión 3D a un modelo vision‑texto abierto",
+      "id": "rdbb2285f26",
+      "title": "Qwen 4 llega con IA de última generación para ejecutar en el dispositivo",
       "cat": "modelos",
-      "emoji": "🖼️",
+      "emoji": "🤖",
       "importance": 2,
-      "hype": 20,
-      "hypeNote": "El anuncio presenta una mejora concreta (3D) sin promesas exageradas",
+      "hype": 70,
+      "hypeNote": "El anuncio usa términos como “cutting‑edge” sin datos de rendimiento concreto",
       "bullets": [
-        "Molmo 3 es un modelo vision‑language de [[modelo-abierto|código abierto]].",
-        "Añade capacidad de entender y situar objetos en tres dimensiones.",
-        "Se centra en el grounding, es decir, conectar texto con partes específicas de la imagen."
+        "Qwen 4 es el nuevo modelo anunciado por Hugging Face.",
+        "Se promociona como inteligencia de última generación.",
+        "Está diseñado para funcionar directamente en el dispositivo del usuario."
       ],
-      "why": "Te ayuda a conocer la evolución de los modelos [[multimodal|multimodales]] que combinan visión y lenguaje.",
-      "context": "Los modelos vision‑language procesan imágenes y texto simultáneamente, y el grounding mejora la precisión de esa relación.",
+      "why": "Te interesa porque muestra la tendencia de llevar modelos potentes al borde, sin depender de la nube.",
+      "context": "En los últimos años, los grandes modelos se han ido optimizando para ejecutarse en hardware local, reduciendo latencia y costes de servidor.",
       "explain": {
-        "principiante": "Imagina una app que no solo reconoce una foto, sino que también sabe dónde está cada cosa en 3D, como si dibujara un mapa del espacio.",
-        "intermedio": "Molmo 3 extiende los VLM tradicionales añadiendo una representación tridimensional del contenido visual, lo que permite un grounding más preciso entre texto e imagen.",
-        "experto": "Al integrar 3D grounding en un modelo abierto, Molmo 3 facilita investigaciones y aplicaciones que requieren alineación espacial, reduciendo la dependencia de modelos propietarios y potenciando la interoperabilidad en pipelines multimodales."
+        "principiante": "Imagina un asistente que ya viene instalado en tu móvil y responde sin necesidad de internet, como una app que ya sabe mucho.",
+        "intermedio": "Qwen 4 es un modelo de lenguaje que ha sido comprimido y optimizado para correr en CPUs/GPUs de consumo, manteniendo gran capacidad de razonamiento.",
+        "experto": "El modelo combina técnicas de cuantización y pruning para reducir su huella, facilitando despliegues on‑device y abriendo posibilidades para [[ia-local|IA local]] segura y privada."
       },
       "concepts": [
-        "multimodal",
         "modelo-abierto",
-        "llm"
+        "ia-local",
+        "multimodal"
       ],
       "quiz": {
-        "q": "¿Qué novedad introduce Molmo 3 respecto a versiones anteriores?",
+        "q": "¿Qué característica principal destaca el anuncio de Qwen 4?",
         "options": [
-          "Soporta texto en varios idiomas",
-          "Incluye comprensión y grounding en 3D",
-          "Reduce el tamaño del modelo a 1 B parámetros"
+          "Se ejecuta en la nube con alta potencia",
+          "Funciona directamente en el dispositivo del usuario",
+          "Requiere un superordenador para entrenarse"
         ],
         "answer": 1,
-        "explain": "La noticia indica que Molmo 3 aporta entendimiento y grounding en tres dimensiones, una mejora respecto a versiones previas."
+        "explain": "El titular indica que Qwen 4 ofrece \"intelligence on‑device\", es decir, funciona en el propio dispositivo."
       },
       "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "link": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face",
-      "sources": 2,
-      "published": "2026-12-03T15:55:32.000Z",
+      "sources": 1,
+      "published": "2026-12-04T00:00:00.000Z",
       "readMin": 2,
-      "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "coverage": [
         {
           "source": "Hugging Face",
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "link": "https://huggingface.co/blog/allenai/molmo3"
-        },
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "link": "https://huggingface.co/blog/qwen4"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc42ad53669",
+      "title": "NVIDIA presenta redes que unen miles de GPUs como un solo ordenador",
+      "cat": "chips",
+      "emoji": "🚀",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Promete conectar más de 1.000 GPUs en una única unidad lógica",
+      "bullets": [
+        "Nvidia muestra cinco tipos de redes para unir [[gpu|GPUs]], DPUs y switches en una sola máquina.",
+        "Scale‑up ya enlaza 72 GPUs y planea superar los 1.000 usando NVLink.",
+        "Scale‑out y Scale‑across permiten clusters de cientos de miles de GPUs y conexión entre centros de datos."
+      ],
+      "why": "Entender cómo Nvidia integra hardware a gran escala ayuda a diseñar sistemas de IA más potentes y eficientes.",
+      "context": "Nvidia ha liderado la interconexión de GPUs con NVLink y ahora amplía la arquitectura a nivel de red completa.",
+      "explain": {
+        "principiante": "Imagina que cada servidor es una pieza de LEGO; Nvidia ha creado piezas especiales que las unen todas para formar una mega‑estructura única.",
+        "intermedio": "Usando NVLink, Spectrum‑X y DPUs, Nvidia conecta GPUs y otros componentes en una topología de red que actúa como una sola unidad de cómputo, escalable tanto vertical como horizontalmente.",
+        "experto": "La estrategia de cinco redes (Scale‑up, Scale‑out, Scale‑across, Context‑scale, Scale‑in) combina interconexiones de alta velocidad y procesamiento en el borde (DPUs) para reducir latencias y mejorar la eficiencia en entrenamientos e inferencias masivas, preparando la infraestructura para futuros modelos de super‑inteligencia."
+      },
+      "concepts": [
+        "gpu",
+        "inferencia",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Cuál es el objetivo principal de la red \"Scale‑up\" de Nvidia?",
+        "options": [
+          "Conectar cientos de miles de centros de datos",
+          "Enlazar GPUs en una única unidad lógica",
+          "Reemplazar el almacenamiento tradicional"
+        ],
+        "answer": 1,
+        "explain": "Scale‑up usa NVLink para unir GPUs, creando una única unidad de cómputo; esa es su función principal."
+      },
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-03T23:53:06.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "coverage": [
         {
-          "source": "Hacker News",
-          "title": "Prelude 9B open European model",
-          "link": "https://openeurollm.eu/blog/prelude-announcement"
+          "source": "Nvidia",
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r28e8020381",
+      "title": "Nvidia quiere que sus centros de datos actúen como reguladores de la red eléctrica",
+      "cat": "empresas",
+      "emoji": "⚡",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Promete flexibilidad sin perder productividad, pero aún falta ver su adopción real.",
+      "bullets": [
+        "Nvidia DSX permite que los centros de datos reduzcan su consumo cuando la red está bajo presión.",
+        "Una reducción del 0,5% del tiempo podría liberar hasta 100 GW en EE. UU., equivalente a 50 presas Hoover.",
+        "Los centros pueden mover [[inferencia|inferencia]] a horas de baja demanda y [[entrenamiento|entrenamiento]] a la noche, usando baterías on‑site."
+      ],
+      "why": "Entender cómo la IA y la infraestructura pueden adaptarse a la disponibilidad de energía es clave para diseñar sistemas sostenibles.",
+      "context": "Los centros de datos tradicionales consumen energía de forma constante, mientras que la red eléctrica tiene picos de demanda que pueden sobrecargarse.",
+      "explain": {
+        "principiante": "Imagina una lámpara que puedes atenuar en vez de solo encenderla o apagarla; así los centros de datos pueden usar menos o más energía según lo necesite la red.",
+        "intermedio": "Nvidia DSX gestiona la carga de inferencia y entrenamiento, reduciéndola en momentos de alta demanda eléctrica y desplazándola a periodos con más energía disponible, apoyado en baterías locales.",
+        "experto": "La arquitectura permite control dinámico de la ventana‑contexto de inferencia y la programación de jobs de entrenamiento, optimizando el consumo energético y reduciendo la huella de carbono sin sacrificar throughput."
+      },
+      "concepts": [
+        "inferencia",
+        "entrenamiento",
+        "gpu"
+      ],
+      "quiz": {
+        "q": "Según Nvidia, ¿qué porcentaje de tiempo de reducción de consumo permitiría liberar alrededor de 100 GW en EE. UU.?",
+        "options": [
+          "0,1 %",
+          "0,5 %",
+          "1 %"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que una reducción del 0,5 % del tiempo de consumo podría liberar esa cantidad de capacidad en la red."
+      },
+      "sensitive": true,
+      "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-03T23:41:53.000Z",
+      "readMin": 2,
+      "originalTitle": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "link": "https://blogs.nvidia.com/blog/grid-data-centers/"
         }
       ],
       "ai": {
@@ -171,6 +274,59 @@
       }
     },
     {
+      "id": "r37e2b0d2c2",
+      "title": "Google AI publica sus últimas actualizaciones de noviembre 2026",
+      "cat": "empresas",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Anuncio oficial sin detalles técnicos concretos",
+      "bullets": [
+        "Google AI anunció nuevas actualizaciones de sus tecnologías de IA en noviembre 2026.",
+        "El comunicado proviene directamente de la fuente oficial de Google AI.",
+        "Se trata de la última información disponible sobre los avances de la compañía en IA."
+      ],
+      "why": "Te ayuda a seguir la evolución de los grandes actores del sector y a anticipar posibles cambios en herramientas que usarás.",
+      "context": "Google suele lanzar periódicamente mejoras y nuevos productos de IA que impactan el ecosistema tecnológico.",
+      "explain": {
+        "principiante": "Google ha dicho que tiene novedades en IA, como cuando una empresa lanza una nueva versión de su teléfono.",
+        "intermedio": "En noviembre 2026 Google AI presentó actualizaciones que pueden incluir mejoras en modelos, infraestructura o servicios, aunque no se especifican.",
+        "experto": "Sin datos concretos, solo se sabe que Google está siguiendo su ritmo de innovación en IA, lo que podría influir en la competencia y en la adopción de sus [[api|APIs]] y plataformas."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "api"
+      ],
+      "quiz": {
+        "q": "¿Qué información concreta se proporciona sobre las actualizaciones de Google AI?",
+        "options": [
+          "Detalles técnicos de los nuevos modelos",
+          "Solo que hubo actualizaciones en noviembre 2026",
+          "Lista de productos lanzados"
+        ],
+        "answer": 1,
+        "explain": "La noticia solo indica que Google AI anunció actualizaciones en noviembre 2026, sin detallar su contenido."
+      },
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-03T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The latest AI news we announced in November 2026",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "The latest AI news we announced in November 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r2823d63cdd",
       "title": "NVIDIA presenta agentes de IA especializados para la salud",
       "cat": "empresas",
@@ -217,6 +373,60 @@
           "source": "Nvidia",
           "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
           "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc794660dc5",
+      "title": "Molmo 3 incorpora comprensión 3D a un modelo vision‑texto abierto",
+      "cat": "modelos",
+      "emoji": "🖼️",
+      "importance": 2,
+      "hype": 20,
+      "hypeNote": "El anuncio presenta una mejora concreta (3D) sin promesas exageradas",
+      "bullets": [
+        "Molmo 3 es un modelo vision‑language de [[modelo-abierto|código abierto]].",
+        "Añade capacidad de entender y situar objetos en tres dimensiones.",
+        "Se centra en el grounding, es decir, conectar texto con partes específicas de la imagen."
+      ],
+      "why": "Te ayuda a conocer la evolución de los modelos [[multimodal|multimodales]] que combinan visión y lenguaje.",
+      "context": "Los modelos vision‑language procesan imágenes y texto simultáneamente, y el grounding mejora la precisión de esa relación.",
+      "explain": {
+        "principiante": "Imagina una app que no solo reconoce una foto, sino que también sabe dónde está cada cosa en 3D, como si dibujara un mapa del espacio.",
+        "intermedio": "Molmo 3 extiende los VLM tradicionales añadiendo una representación tridimensional del contenido visual, lo que permite un grounding más preciso entre texto e imagen.",
+        "experto": "Al integrar 3D grounding en un modelo abierto, Molmo 3 facilita investigaciones y aplicaciones que requieren alineación espacial, reduciendo la dependencia de modelos propietarios y potenciando la interoperabilidad en pipelines multimodales."
+      },
+      "concepts": [
+        "multimodal",
+        "modelo-abierto",
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué novedad introduce Molmo 3 respecto a versiones anteriores?",
+        "options": [
+          "Soporta texto en varios idiomas",
+          "Incluye comprensión y grounding en 3D",
+          "Reduce el tamaño del modelo a 1 B parámetros"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que Molmo 3 aporta entendimiento y grounding en tres dimensiones, una mejora respecto a versiones previas."
+      },
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-03T15:55:32.000Z",
+      "readMin": 2,
+      "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "link": "https://huggingface.co/blog/allenai/molmo3"
         }
       ],
       "ai": {
