@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:38:04.709Z",
+  "generatedAt": "2026-12-05T07:24:06.283Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
@@ -119,6 +119,113 @@
       }
     },
     {
+      "id": "r888df71888",
+      "title": "OpenAI quemará 45.000 millones en 2026, 80% más de lo previsto",
+      "cat": "dinero",
+      "emoji": "💸",
+      "importance": 2,
+      "hype": 70,
+      "hypeNote": "Cifras enormes sin detalle de fuentes internas",
+      "bullets": [
+        "OpenAI prevé gastar 45.000 millones de dólares en 2026, un 80 % más de lo planeado.",
+        "El aumento de gasto se debe a más potencia de cálculo, centros de datos y contratación de talento.",
+        "La empresa espera que sus ingresos se tripliquen en 2027, alcanzando unos 105 000 millones de dólares."
+      ],
+      "why": "Entender el nivel de inversión necesario ayuda a valorar la viabilidad y el ritmo de desarrollo de la IA.",
+      "context": "La carrera por modelos más potentes está impulsando un gasto masivo en infraestructura y personal en la industria de IA.",
+      "explain": {
+        "principiante": "Imagina que una empresa compra una flota de ordenadores gigantes para [[entrenamiento|entrenar]] robots; el coste es tan alto que necesita gastar casi 45 mil millones en un año.",
+        "intermedio": "OpenAI está invirtiendo fuertemente en [[gpu|GPU]] y centros de datos para entrenar modelos grandes, lo que eleva sus gastos operativos a niveles históricos.",
+        "experto": "El elevado CAPEX en hardware de entrenamiento y la contratación de talento especializado generan un burn rate que supera los ingresos actuales, aunque se proyecta un crecimiento de ingresos del 200 % para 2027."
+      },
+      "concepts": [
+        "gpu",
+        "entrenamiento",
+        "inferencia"
+      ],
+      "quiz": {
+        "q": "¿Cuál es la principal razón del aumento del gasto de OpenAI en 2026?",
+        "options": [
+          "Mayor inversión en marketing",
+          "Incremento de potencia de cálculo y talento",
+          "Reducción de precios de sus productos"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que el gasto extra proviene de más potencia de cálculo, centros de datos y contratación de talento para seguir la competencia."
+      },
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-05T07:00:25.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+          "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "radf0b0fa9e",
+      "title": "OpenAI publica preprint que refuta la conjetura de Poincaré en 4D",
+      "cat": "investigacion",
+      "emoji": "🧩",
+      "importance": 2,
+      "hype": 70,
+      "hypeNote": "El anuncio genera gran expectación porque implica un avance inesperado en matemáticas usando IA.",
+      "bullets": [
+        "OpenAI subió a GitHub un preprint que afirma haber demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa.",
+        "El trabajo forma parte del repositorio Math de OpenAI y está disponible como PDF para la comunidad.",
+        "Hasta el momento la publicación ha recibido 162 votos y 84 comentarios en Hacker News, donde se debate su validez."
+      ],
+      "why": "Si estudias IA, verás cómo los modelos pueden contribuir a problemas matemáticos de alto nivel, ampliando sus aplicaciones más allá del lenguaje.",
+      "context": "OpenAI ha estado explorando usos de sus modelos en matemáticas, publicando varios preprints que intentan resolver conjeturas clásicas.",
+      "explain": {
+        "principiante": "Imagina que una IA es como un estudiante que revisa cientos de libros de matemáticas y, de repente, encuentra una forma de demostrar que una idea que parecía cierta en realidad no lo es.",
+        "intermedio": "El modelo de OpenAI analizó grandes cantidades de literatura matemática y generó una cadena de razonamientos que culmina en una refutación formal de la conjetura de Poincaré suave en 4D.",
+        "experto": "Este preprint sugiere que los LLM pueden producir pruebas formales que desafían resultados establecidos, lo que plantea preguntas sobre la verificación automática y la colaboración humano‑IA en investigación matemática."
+      },
+      "concepts": [
+        "benchmark",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Qué afirma el preprint publicado por OpenAI?",
+        "options": [
+          "Que la conjetura de Poincaré suave en 4D es verdadera",
+          "Que la conjetura de Poincaré suave en 4D es falsa",
+          "Que la conjetura de Poincaré suave en 4D sigue sin resolverse"
+        ],
+        "answer": 1,
+        "explain": "El documento sostiene que la conjetura de Poincaré suave en cuatro dimensiones ha sido refutada, es decir, que es falsa."
+      },
+      "sensitive": false,
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-05T01:56:13.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rb60826091a",
       "title": "Nvidia retrasa informe trimestral por problemas de \"tone at the top\"",
       "cat": "empresas",
@@ -163,6 +270,60 @@
           "source": "TechCrunch",
           "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
           "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf85323e6db",
+      "title": "Usuario de Hacker News afirma que su OpenAI Dot descubrió algo sin pedirlo",
+      "cat": "herramientas",
+      "emoji": "🤖",
+      "importance": 1,
+      "hype": 30,
+      "hypeNote": "El anuncio carece de detalles técnicos, pero genera curiosidad sobre capacidades inesperadas.",
+      "bullets": [
+        "Un post en Hacker News relata que un OpenAI Dot realizó un descubrimiento sin que el autor lo solicitara.",
+        "La publicación alcanzó 461 puntos y generó 189 comentarios en la comunidad.",
+        "No se especifica la naturaleza ni la relevancia del descubrimiento."
+      ],
+      "why": "Te muestra cómo experimentos con herramientas de IA pueden producir resultados inesperados, algo útil al aprender a usar modelos.",
+      "context": "OpenAI Dot es una herramienta o dispositivo que permite interactuar con modelos de IA de forma local o en la nube.",
+      "explain": {
+        "principiante": "Imagina que tienes una lámpara que, al encenderse, te muestra una idea nueva sin que la pidas. Así ocurrió con el OpenAI Dot.",
+        "intermedio": "El OpenAI Dot, al ejecutar un modelo de IA, generó una salida que el usuario no había solicitado, lo que sugiere comportamientos emergentes del modelo.",
+        "experto": "El caso sugiere que los modelos pueden producir inferencias no guiadas por [[prompt|prompts]] explícitos, lo que plantea preguntas sobre control de generación y detección de [[alucinacion|alucinaciones]]."
+      },
+      "concepts": [
+        "llm",
+        "alucinacion",
+        "prompt"
+      ],
+      "quiz": {
+        "q": "¿Qué información concreta se dio sobre el descubrimiento del OpenAI Dot?",
+        "options": [
+          "Se describió detalladamente el hallazgo.",
+          "Se indicó que fue un descubrimiento inesperado sin más detalles.",
+          "Se explicó que el descubrimiento fue un error de software."
+        ],
+        "answer": 1,
+        "explain": "El artículo solo menciona que el OpenAI Dot hizo un descubrimiento sin que el autor lo pidiera, sin describirlo."
+      },
+      "sensitive": false,
+      "link": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-05T00:32:42.000Z",
+      "readMin": 2,
+      "originalTitle": "My OpenAI Dot made a discovery without me asking",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "link": "https://echo.ls/dots-cwc/"
         }
       ],
       "ai": {
