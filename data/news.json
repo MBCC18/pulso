@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:21:07.218Z",
+  "generatedAt": "2026-12-05T01:38:04.709Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
@@ -111,6 +111,219 @@
           "source": "Hugging Face",
           "title": "Ash: a leading Physical AI model built for the edge",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb60826091a",
+      "title": "Nvidia retrasa informe trimestral por problemas de \"tone at the top\"",
+      "cat": "empresas",
+      "emoji": "📉",
+      "importance": 2,
+      "hype": 20,
+      "hypeNote": "La causa citada es interna y no implica promesas tecnológicas exageradas",
+      "bullets": [
+        "Nvidia admite que su informe trimestral se retrasará.",
+        "La empresa culpa al \"tone at the top\" como motivo del retraso.",
+        "La declaración se hizo en un filing ante la SEC."
+      ],
+      "why": "Entender cómo la cultura corporativa puede afectar la entrega de resultados financieros es clave para cualquier profesional de IA que trabaje en grandes empresas.",
+      "context": "Las presentaciones trimestrales son obligatorias para compañías cotizadas; retrasos suelen generar preocupación en inversores.",
+      "explain": {
+        "principiante": "Es como cuando un jefe no comunica bien y todo el equipo se retrasa en entregar su parte del proyecto.",
+        "intermedio": "El \"tone at the top\" se refiere al liderazgo y la cultura que marca el comportamiento de toda la empresa; si es negativo, puede retrasar procesos críticos como la elaboración de informes financieros.",
+        "experto": "Un entorno directivo deficiente puede impactar la gobernanza de datos, la calidad de los pipelines de IA y la confianza de los stakeholders, afectando tanto la planificación estratégica como la inversión en proyectos de IA."
+      },
+      "concepts": [
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Cuál es la razón que Nvidia dio para el retraso de su informe trimestral?",
+        "options": [
+          "Problemas técnicos en sus GPUs",
+          "Un problema de \"tone at the top\"",
+          "Falta de datos de ventas"
+        ],
+        "answer": 1,
+        "explain": "Nvidia señaló que el retraso se debe a un problema de \"tone at the top\", es decir, a la cultura y liderazgo interno."
+      },
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-05T01:29:08.000Z",
+      "readMin": 2,
+      "originalTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rdde2fffd59",
+      "title": "Los ingresos anualizados de OpenAI rondan los 50.000 millones de dólares",
+      "cat": "dinero",
+      "emoji": "💰",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "Cifras basadas en estimaciones de fuentes periodísticas",
+      "bullets": [
+        "OpenAI reporta ingresos anualizados de unos 50 000 millones de dólares.",
+        "Los ingresos del último trimestre se mantuvieron estancados.",
+        "La empresa tuvo un problema de facturación con sus dos nuevos modelos frontier y el ingreso publicitario parece mejorar."
+      ],
+      "why": "Entender el nivel de financiación de OpenAI ayuda a valorar el ritmo de desarrollo de la IA y sus oportunidades de empleo.",
+      "context": "OpenAI es uno de los principales proveedores de modelos de IA generativa a nivel mundial.",
+      "explain": {
+        "principiante": "Imagina que OpenAI es una tienda que vende suscripciones a herramientas de IA; este trimestre la venta no creció, pero sigue facturando alrededor de 50 mil millones al año.",
+        "intermedio": "Los ingresos anualizados estimados son 50 B USD, aunque el último trimestre estuvo plano y hubo un error de facturación con dos nuevos modelos, mientras la publicidad parece subir.",
+        "experto": "Con ingresos de 50 B USD, OpenAI mantiene su posición de capital intensivo; la facturación problemática de los modelos frontier indica retos operativos, y el repunte de ingresos publicitarios sugiere diversificación de flujos."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "quiz": {
+        "q": "Según la noticia, ¿qué situación tuvo OpenAI con sus dos nuevos modelos frontier?",
+        "options": [
+          "Un aumento de ingresos inesperado",
+          "Un problema de facturación",
+          "Un lanzamiento sin publicidad"
+        ],
+        "answer": 1,
+        "explain": "La fuente indica que OpenAI tuvo un problema de facturación con sus dos nuevos modelos frontier."
+      },
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-05T00:14:47.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r0e8759300a",
+      "title": "TSMC invierte 100 000 millones en su fábrica de Arizona",
+      "cat": "empresas",
+      "emoji": "🏭",
+      "importance": 2,
+      "hype": 30,
+      "hypeNote": "La cifra es alta pero la noticia solo confirma la inversión anunciada.",
+      "bullets": [
+        "TSMC anunció una inversión adicional de 100 000 millones de dólares.",
+        "La inversión se destina a su nueva fábrica de [[gpu|chips]] en Arizona.",
+        "Busca ampliar la capacidad de producción ante la alta demanda de chips."
+      ],
+      "why": "Los chips son la base del hardware que ejecuta los modelos de IA que estudias.",
+      "context": "TSMC es el mayor fabricante de semiconductores y su capacidad afecta al suministro global de hardware para IA.",
+      "explain": {
+        "principiante": "Imagina que una fábrica de galletas decide comprar más máquinas para producir mucho más; TSMC hará lo mismo con sus máquinas de chips.",
+        "intermedio": "TSMC está destinando 100 000 millones de dólares a ampliar su planta en Arizona, aumentando la oferta de siliconas para GPUs y otros procesadores usados en IA.",
+        "experto": "Esta inversión refuerza la cadena de suministro de wafers avanzados, reduciendo cuellos de botella para GPUs de alto rendimiento y acelerando la disponibilidad de hardware para [[entrenamiento|entrenamiento]] e inferencia a gran escala."
+      },
+      "concepts": [
+        "gpu",
+        "entrenamiento",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Cuánto dinero añadirá TSMC a su fábrica de Arizona?",
+        "options": [
+          "$10 mil millones",
+          "$100 mil millones",
+          "$1 billón"
+        ],
+        "answer": 1,
+        "explain": "La noticia indica que TSMC invertirá otros 100 000 millones de dólares en la planta."
+      },
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-04T22:07:35.000Z",
+      "readMin": 2,
+      "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra37aed59ac",
+      "title": "OpenAI limita a evaluadores independientes en su laboratorio",
+      "cat": "empresas",
+      "emoji": "🚧",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "Restricciones generan incertidumbre sobre la evaluación externa",
+      "bullets": [
+        "OpenAI lanzó un piloto para que evaluadores externos trabajen en su laboratorio.",
+        "Apollo Research indica que OpenAI está imponiendo restricciones a esos evaluadores.",
+        "Ya se reportan quejas por la limitación de acceso y autonomía."
+      ],
+      "why": "Afecta la transparencia y la validación externa de los modelos, algo clave para quien estudia IA.",
+      "context": "OpenAI había abierto su laboratorio a evaluadores externos, pero ahora controla más el proceso.",
+      "explain": {
+        "principiante": "Es como invitar a críticos a probar tu comida y luego prohibirles usar ciertos utensilios.",
+        "intermedio": "OpenAI permite a investigadores externos evaluar sus modelos, pero impone reglas que limitan qué datos o herramientas pueden usar, reduciendo su independencia.",
+        "experto": "Las restricciones pueden comprometer la reproducibilidad y la confianza en métricas de [[benchmark|benchmark]], dificultando la validación externa y favoreciendo métricas internas."
+      },
+      "concepts": [
+        "benchmark",
+        "api",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "Según la noticia, ¿qué está haciendo OpenAI con los evaluadores independientes?",
+        "options": [
+          "Ampliando su acceso sin condiciones",
+          "Imponiendo restricciones que generan quejas",
+          "Cancelando el programa"
+        ],
+        "answer": 1,
+        "explain": "La fuente indica que OpenAI está imponiendo restricciones, lo que ha provocado quejas entre los evaluadores."
+      },
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-04T21:02:42.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
         }
       ],
       "ai": {
@@ -934,65 +1147,6 @@
       }
     },
     {
-      "id": "ra7ba952ed8",
-      "title": "OpenAI y Salesforce amplían su alianza",
-      "cat": "empresas",
-      "emoji": "🤝",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "La integración de flujos de trabajo de Salesforce en ChatGPT podría aumentar su utilidad para profesionales.",
-      "bullets": [
-        "OpenAI y Salesforce colaboran para integrar workflows.",
-        "La colaboración se extiende a ChatGPT y dots.",
-        "La actualización del plugin facilita el acceso a estos workflows."
-      ],
-      "why": "Entender cómo las herramientas de IA se integran con las plataformas empresariales es clave para su adopción.",
-      "context": "Las empresas buscan cada vez más formas de automatizar tareas y mejorar la eficiencia con la IA.",
-      "explain": {
-        "principiante": "Imagina que ChatGPT es un asistente personal muy inteligente. Esta alianza le permite acceder a herramientas de Salesforce, como si fuera un experto en ventas, para que pueda ayudarte a gestionar tus clientes y tareas de forma más eficiente.",
-        "intermedio": "La actualización del plugin permite a ChatGPT acceder a datos y funcionalidades de Salesforce, creando una conexión bidireccional. Esto significa que ChatGPT puede ejecutar acciones en Salesforce y viceversa, automatizando procesos complejos.",
-        "experto": "La integración se basa en la creación de un [[agente|agente]] (dots) que interactúa con la [[api|API]] de Salesforce, permitiendo la ejecución de workflows complejos y la generación de informes en tiempo real. Se busca optimizar la inferencia de datos para mejorar la eficiencia."
-      },
-      "concepts": [
-        "api",
-        "agente",
-        "prompt-sistema"
-      ],
-      "quiz": {
-        "q": "¿Qué permite la colaboración entre OpenAI y Salesforce?",
-        "options": [
-          "Crear un nuevo modelo de lenguaje.",
-          "Integrar workflows de Salesforce en ChatGPT y dots.",
-          "Desarrollar chips de IA más potentes."
-        ],
-        "answer": 1,
-        "explain": "La opción correcta es B. La noticia indica que la colaboración se centra en integrar workflows de Salesforce en las plataformas de OpenAI."
-      },
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-02T01:05:00.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
-    {
       "id": "r757639fcc2",
       "title": "Instagram exige etiqueta en fotos realistas generadas por IA",
       "cat": "regulacion",
@@ -1434,114 +1588,6 @@
       "sensitive": false
     },
     {
-      "id": "rbf6d309d26",
-      "title": "Nvidia impulsa la fabricación física con IA",
-      "cat": "empresas",
-      "emoji": "🤖",
-      "importance": 2,
-      "hype": 60,
-      "hypeNote": "La IA física podría transformar la industria manufacturera en EE.UU.",
-      "bullets": [
-        "NVIDIA presenta nuevos modelos de robots humanoides y sistemas de navegación.",
-        "Se lanza un [[gpu|chip]] de IA certificado para seguridad y un robot humanoide de investigación.",
-        "Se invierten 600 mil millones de dólares en infraestructura de IA en EE.UU."
-      ],
-      "why": "Si te interesa la IA, entender cómo se aplica en la industria manufacturera es clave para ver su impacto futuro.",
-      "context": "La IA está pasando de la digitalización a la simulación física, abriendo nuevas posibilidades en la industria.",
-      "explain": {
-        "principiante": "Imagina que la IA es como un chef que necesita ingredientes para cocinar. Ahora, en lugar de solo pedir ingredientes digitales, la IA necesita construir y manipular cosas físicas en el mundo real para poder funcionar a gran escala.",
-        "intermedio": "La IA física utiliza modelos de robots y sistemas de simulación para controlar procesos industriales. Esto permite optimizar la producción, automatizar tareas y crear nuevas soluciones para problemas complejos.",
-        "experto": "La integración de la IA física con la infraestructura de semiconductores y la fabricación en EE.UU. representa un cambio de paradigma, impulsando la innovación y la competitividad en el sector industrial."
-      },
-      "concepts": [
-        "agente",
-        "gpu",
-        "entrenamiento"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el principal objetivo de la inversión en IA física?",
-        "options": [
-          "Desarrollar nuevos algoritmos de aprendizaje automático.",
-          "Construir fábricas digitales para procesar datos.",
-          "Crear infraestructura física para ejecutar IA"
-        ],
-        "answer": 0,
-        "explain": "La noticia indica que la inversión se centra en construir la infraestructura necesaria para que la IA física funcione a gran escala."
-      },
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-02T01:19:00.000Z",
-      "readMin": 2,
-      "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
-    {
-      "id": "rd477ee79a8",
-      "title": "Voice Code Bench se incorpora al Open ASR Leaderboard",
-      "cat": "modelos",
-      "emoji": "📊",
-      "importance": 2,
-      "hype": 20,
-      "hypeNote": "Anuncio breve sin detalles técnicos adicionales",
-      "bullets": [
-        "Voice Code Bench ha sido añadido al Open ASR Leaderboard.",
-        "Se trata de una herramienta de reconocimiento automático de voz.",
-        "Su inclusión permite comparar su rendimiento con otros [[modelo-abierto|modelos abiertos]]."
-      ],
-      "why": "Te ayuda a conocer qué sistemas de reconocimiento de voz están disponibles y cómo se posicionan en la comunidad.",
-      "context": "Los leaderboards de código abierto recopilan métricas de rendimiento de modelos para facilitar comparaciones públicas.",
-      "explain": {
-        "principiante": "Imagina una tabla donde se puntúan diferentes programas que convierten voz en texto; Voice Code Bench ahora está en esa tabla.",
-        "intermedio": "Voice Code Bench, un modelo de ASR, ha sido registrado en el Open ASR Leaderboard, que muestra métricas como precisión y velocidad para modelos abiertos.",
-        "experto": "Su presencia en el leaderboard brinda visibilidad y datos de [[benchmark|benchmark]] que pueden influir en adopción y mejoras futuras del modelo."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "benchmark",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Qué significa que Voice Code Bench se haya unido al Open ASR Leaderboard?",
-        "options": [
-          "Ha sido eliminado de la lista de modelos abiertos",
-          "Ha sido añadido a una tabla pública de métricas de reconocimiento de voz",
-          "Ha dejado de funcionar"
-        ],
-        "answer": 1,
-        "explain": "Unirse al leaderboard implica que el modelo ahora aparece en una tabla pública que muestra su rendimiento frente a otros sistemas de ASR."
-      },
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-02T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Voice Code Bench joins the Open ASR Leaderboard",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Voice Code Bench joins the Open ASR Leaderboard",
-          "link": "https://huggingface.co/blog/voice-code-bench"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r902bface95",
       "title": "WireGuard menciona post‑cuántico, versión 2 y descubrimientos de IA",
       "cat": "empresas",
@@ -1647,60 +1693,6 @@
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
       }
-    },
-    {
-      "id": "r5633b5e86b",
-      "title": "Nvidia impulsa el cambio con modelos abiertos",
-      "cat": "modelos",
-      "emoji": "🧠",
-      "importance": 2,
-      "hype": 60,
-      "hypeNote": "El auge de los modelos abiertos está transformando el desarrollo de software.",
-      "bullets": [
-        "NVIDIA está impulsando un cambio fundamental en el desarrollo de software gracias a los modelos abiertos.",
-        "Los modelos abiertos, creados por investigadores, startups y empresas, están siendo utilizados en diversas industrias.",
-        "NVIDIA comparte datos, recetas de entrenamiento y frameworks junto con los pesos de sus modelos abiertos."
-      ],
-      "why": "Si te interesa la IA, entender cómo se están desarrollando los modelos abiertos es clave para el futuro.",
-      "context": "La tendencia hacia modelos de lenguaje grandes ([[llm|LLM]]) y la democratización del acceso a la IA están impulsando la adopción de modelos abiertos.",
-      "explain": {
-        "principiante": "Imagina que tienes un robot que solo sigue tus instrucciones. Ahora, imagina que ese robot puede aprender y tomar decisiones por sí mismo. Los modelos abiertos son como esos robots inteligentes, pero creados por muchas personas y disponibles para todos.",
-        "intermedio": "Los modelos abiertos utilizan redes neuronales entrenadas con grandes cantidades de datos. A diferencia de los modelos propietarios, los pesos y las arquitecturas son accesibles, permitiendo la personalización y el [[fine-tuning|fine-tuning]] para tareas específicas.",
-        "experto": "NVIDIA está adoptando un modelo similar al de sus bibliotecas CUDA-X, liberando conjuntos de datos, recetas de entrenamiento y frameworks para acelerar la innovación en torno a sus modelos abiertos, fomentando la colaboración y el desarrollo de nuevas aplicaciones."
-      },
-      "concepts": [
-        "llm",
-        "fine-tuning",
-        "api"
-      ],
-      "quiz": {
-        "q": "¿Qué estrategia está adoptando NVIDIA con sus modelos abiertos?",
-        "options": [
-          "Solo vender modelos cerrados.",
-          "Compartir datos y frameworks para fomentar la innovación.",
-          "Restringir el acceso a los modelos a grandes empresas."
-        ],
-        "answer": 1,
-        "explain": "NVIDIA está liberando datos, frameworks y recetas de entrenamiento, lo que se alinea con el objetivo de impulsar la innovación en torno a sus modelos abiertos."
-      },
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-01T23:13:57.000Z",
-      "readMin": 2,
-      "originalTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
     }
   ]
 }
