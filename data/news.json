@@ -1,58 +1,53 @@
 {
-  "generatedAt": "2026-12-05T13:16:10.839Z",
+  "generatedAt": "2026-12-05T19:02:19.079Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
     {
-      "id": "rb8ef158788",
-      "title": "Jensen Huang intensifica polémica tras testimonio en Capitol Hill",
+      "id": "r819f28e69b",
+      "title": "OpenAI y Anthropic piden adopción rápida de estándares post‑cuánticos de NIST",
       "cat": "regulacion",
-      "emoji": "🏛️",
+      "emoji": "🛡️",
       "importance": 2,
-      "hype": 45,
-      "hypeNote": "El testimonio generó más atención mediática que la historia original",
+      "hype": 30,
+      "hypeNote": "Promueven estándares ya definidos por NIST, sin promesas tecnológicas nuevas",
       "bullets": [
-        "Jensen Huang compareció ante autoridades de EE.UU. para negar un rumor sobre contrabando de chips",
-        "Su intervención provocó mayor cobertura mediática que la acusación inicial",
-        "La situación dejó incertidumbre sobre la posición de Nvidia en EE.UU."
+        "OpenAI y Anthropic advierten debilidades en criptografía actual usada en internet.",
+        "Apoyan la adopción acelerada de los estándares post‑cuánticos de NIST.",
+        "Los estándares propuestos son resistentes a ataques de ordenadores cuánticos."
       ],
-      "why": "Entender cómo los testimonios de líderes tech pueden influir en la percepción regulatoria es clave para quien estudia IA.",
-      "context": "Los ejecutivos de empresas de hardware a menudo son llamados a testificar cuando surgen sospechas de prácticas ilegales.",
+      "why": "Entender la seguridad de los sistemas IA y por qué es crucial que la infraestructura criptográfica evolucione.",
+      "context": "NIST está definiendo normas criptográficas que puedan resistir ataques de futuros ordenadores cuánticos.",
       "explain": {
-        "principiante": "Es como cuando un famoso niega un rumor en la tele y, en vez de calmar, el rumor se vuelve más grande.",
-        "intermedio": "Huang intentó desmentir una supuesta trama de contrabando de chips ante legisladores, pero su aparición aumentó la exposición del tema.",
-        "experto": "El testimonio de un CEO de un fabricante de GPUs ante comités regulatorios puede amplificar la atención pública y afectar la percepción de riesgo legal y de mercado para la compañía."
+        "principiante": "Es como cambiar la cerradura de tu casa porque se ha descubierto que la actual se puede abrir con una ganzúa nueva; la nueva cerradura (estándar post‑cuántico) es mucho más segura.",
+        "intermedio": "Los algoritmos actuales (RSA, ECC) pueden romperse con computación cuántica; los estándares post‑cuánticos usan problemas matemáticos que siguen siendo difíciles incluso para ordenadores cuánticos.",
+        "experto": "La adopción rápida de los estándares NIST mitigará riesgos de vulnerabilidades emergentes en protocolos TLS/HTTPS, obligando a proveedores de IA a actualizar sus pipelines de cifrado y gestión de claves."
       },
       "concepts": [
         "llm"
       ],
       "quiz": {
-        "q": "¿Cuál fue el objetivo de Jensen Huang al comparecer ante autoridades de EE.UU.?",
+        "q": "¿Qué tipo de estándares de criptografía apoyan OpenAI y Anthropic?",
         "options": [
-          "Negar un rumor sobre contrabando de chips",
-          "Anunciar un nuevo producto de Nvidia",
-          "Defender una política de precios"
+          "Estándares clásicos RSA",
+          "Estándares post‑cuánticos de NIST",
+          "Nuevos algoritmos de IA"
         ],
-        "answer": 0,
-        "explain": "Según la fuente, Huang fue a Capitol Hill para intentar desmentir la historia del contrabando de chips."
+        "answer": 1,
+        "explain": "La declaración menciona explícitamente el apoyo a los estándares post‑cuánticos de NIST, diseñados para resistir ataques cuánticos."
       },
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-04T14:04:56.000Z",
+      "sensitive": false,
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-05T09:00:00.000Z",
       "readMin": 2,
-      "originalTitle": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "coverage": [
         {
-          "source": "TechCrunch",
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          "source": "OpenAI",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ],
       "ai": {
@@ -61,51 +56,52 @@
       }
     },
     {
-      "id": "r294380d1fa",
-      "title": "Ash, modelo de IA física líder para el edge",
-      "cat": "modelos",
-      "emoji": "🤖",
+      "id": "rad0bab3d15",
+      "title": "YouTube corta pagos a pistas totalmente IA",
+      "cat": "dinero",
+      "emoji": "💰",
       "importance": 2,
-      "hype": 40,
-      "hypeNote": "El anuncio genera expectación por su enfoque en IA física en dispositivos de borde.",
+      "hype": 30,
+      "hypeNote": "La medida se basa en una política interna, sin datos de impacto amplio aún",
       "bullets": [
-        "Ash es un modelo de IA física anunciado por Hugging Face.",
-        "Está diseñado para ejecutarse en hardware de edge computing.",
-        "Se presenta como líder en su categoría de modelos físicos para el borde."
+        "YouTube anunció que no pagará a pistas generadas completamente por IA en su programa de suscripciones.",
+        "La decisión se limita a esas pistas; otras con contenido humano siguen monetizadas.",
+        "YouTube no elimina ni desmonetiza totalmente la música generada por IA, solo restringe los pagos de suscripción."
       ],
-      "why": "Te interesa porque muestra cómo la IA se está adaptando a dispositivos con recursos limitados.",
-      "context": "Los modelos de IA para el edge permiten [[inferencia|inferencia]] local sin depender de la nube, reduciendo latencia y consumo de datos.",
+      "why": "Si aprendes IA, debes saber cómo las plataformas pueden valorar o limitar el contenido que produces.",
+      "context": "Los servicios de streaming están definiendo reglas para el contenido creado con inteligencia artificial.",
       "explain": {
-        "principiante": "Imagina una aplicación de IA que funciona directamente en tu móvil sin necesidad de internet, como un traductor offline.",
-        "intermedio": "Ash es un modelo entrenado para tareas físicas y optimizado para correr en dispositivos con poca potencia, usando técnicas de compresión y cuantización.",
-        "experto": "El modelo combina arquitectura física‑aware con optimizaciones de inferencia en edge, lo que podría abrir nuevos casos de uso en IoT y robótica sin depender de servidores centrales."
+        "principiante": "Imagina que YouTube es una tienda que paga a los músicos; ahora decide no pagar a las canciones hechas 100 % por robots.",
+        "intermedio": "YouTube ha introducido una política que excluye de los ingresos por suscripción a las pistas cuya producción sea totalmente automática mediante IA.",
+        "experto": "Esta restricción afecta los flujos de monetización de modelos generativos de audio, señalando una diferenciación de derechos entre contenido humano y sintético en plataformas de gran escala."
       },
       "concepts": [
+        "llm",
         "modelo-abierto",
-        "inferencia"
+        "embeddings"
       ],
       "quiz": {
-        "q": "¿Cuál es la principal característica de Ash según el anuncio?",
+        "q": "¿Qué cambio anunció YouTube respecto a la música generada por IA?",
         "options": [
-          "Es un modelo de IA física para el edge",
-          "Es una nueva GPU para IA",
-          "Es una plataforma de datos en la nube"
+          "Dejará de pagar cualquier pista de IA, incluso si incluye elementos humanos",
+          "No pagará a pistas que sean 100 % generadas por IA en su programa de suscripciones",
+          "Eliminará todas las pistas de IA de su catálogo"
         ],
-        "answer": 0,
-        "explain": "El título indica que Ash es un modelo de IA física diseñado para ejecutarse en dispositivos de borde (edge)."
+        "answer": 1,
+        "explain": "La noticia indica que YouTube corta los pagos de suscripción solo a las pistas totalmente generadas por IA, no a todas las pistas de IA ni elimina el contenido."
       },
       "sensitive": false,
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
       "sources": 1,
-      "published": "2026-12-04T15:30:06.000Z",
+      "published": "2026-12-05T18:51:03.000Z",
       "readMin": 2,
-      "originalTitle": "Ash: a leading Physical AI model built for the edge",
+      "originalTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "coverage": [
         {
-          "source": "Hugging Face",
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          "source": "TechCrunch",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         }
       ],
       "ai": {
@@ -210,7 +206,7 @@
       "coverage": [
         {
           "source": "Xataka",
-          "title": "Spotify etiqueta la música hecha con IA, pero YouTube va a hacer algo que duele más: no pagarla con las suscripciones",
+          "title": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
           "link": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones"
         }
       ],
@@ -374,6 +370,116 @@
           "source": "Xataka",
           "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
           "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb8ef158788",
+      "title": "Jensen Huang intensifica polémica tras testimonio en Capitol Hill",
+      "cat": "regulacion",
+      "emoji": "🏛️",
+      "importance": 2,
+      "hype": 45,
+      "hypeNote": "El testimonio generó más atención mediática que la historia original",
+      "bullets": [
+        "Jensen Huang compareció ante autoridades de EE.UU. para negar un rumor sobre contrabando de chips",
+        "Su intervención provocó mayor cobertura mediática que la acusación inicial",
+        "La situación dejó incertidumbre sobre la posición de Nvidia en EE.UU."
+      ],
+      "why": "Entender cómo los testimonios de líderes tech pueden influir en la percepción regulatoria es clave para quien estudia IA.",
+      "context": "Los ejecutivos de empresas de hardware a menudo son llamados a testificar cuando surgen sospechas de prácticas ilegales.",
+      "explain": {
+        "principiante": "Es como cuando un famoso niega un rumor en la tele y, en vez de calmar, el rumor se vuelve más grande.",
+        "intermedio": "Huang intentó desmentir una supuesta trama de contrabando de chips ante legisladores, pero su aparición aumentó la exposición del tema.",
+        "experto": "El testimonio de un CEO de un fabricante de GPUs ante comités regulatorios puede amplificar la atención pública y afectar la percepción de riesgo legal y de mercado para la compañía."
+      },
+      "concepts": [
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Cuál fue el objetivo de Jensen Huang al comparecer ante autoridades de EE.UU.?",
+        "options": [
+          "Negar un rumor sobre contrabando de chips",
+          "Anunciar un nuevo producto de Nvidia",
+          "Defender una política de precios"
+        ],
+        "answer": 0,
+        "explain": "Según la fuente, Huang fue a Capitol Hill para intentar desmentir la historia del contrabando de chips."
+      },
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-04T14:04:56.000Z",
+      "readMin": 2,
+      "originalTitle": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r294380d1fa",
+      "title": "Ash, modelo de IA física líder para el edge",
+      "cat": "modelos",
+      "emoji": "🤖",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "El anuncio genera expectación por su enfoque en IA física en dispositivos de borde.",
+      "bullets": [
+        "Ash es un modelo de IA física anunciado por Hugging Face.",
+        "Está diseñado para ejecutarse en hardware de edge computing.",
+        "Se presenta como líder en su categoría de modelos físicos para el borde."
+      ],
+      "why": "Te interesa porque muestra cómo la IA se está adaptando a dispositivos con recursos limitados.",
+      "context": "Los modelos de IA para el edge permiten [[inferencia|inferencia]] local sin depender de la nube, reduciendo latencia y consumo de datos.",
+      "explain": {
+        "principiante": "Imagina una aplicación de IA que funciona directamente en tu móvil sin necesidad de internet, como un traductor offline.",
+        "intermedio": "Ash es un modelo entrenado para tareas físicas y optimizado para correr en dispositivos con poca potencia, usando técnicas de compresión y cuantización.",
+        "experto": "El modelo combina arquitectura física‑aware con optimizaciones de inferencia en edge, lo que podría abrir nuevos casos de uso en IoT y robótica sin depender de servidores centrales."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "inferencia"
+      ],
+      "quiz": {
+        "q": "¿Cuál es la principal característica de Ash según el anuncio?",
+        "options": [
+          "Es un modelo de IA física para el edge",
+          "Es una nueva GPU para IA",
+          "Es una plataforma de datos en la nube"
+        ],
+        "answer": 0,
+        "explain": "El título indica que Ash es un modelo de IA física diseñado para ejecutarse en dispositivos de borde (edge)."
+      },
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-04T15:30:06.000Z",
+      "readMin": 2,
+      "originalTitle": "Ash: a leading Physical AI model built for the edge",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ],
       "ai": {
@@ -1460,64 +1566,6 @@
       }
     },
     {
-      "id": "r757639fcc2",
-      "title": "Instagram exige etiqueta en fotos realistas generadas por IA",
-      "cat": "regulacion",
-      "emoji": "📸",
-      "importance": 2,
-      "hype": 10,
-      "hypeNote": "Política clara, sin promesas extravagantes",
-      "bullets": [
-        "Instagram obliga a indicar cuando una foto realista ha sido creada con IA.",
-        "La medida busca evitar que el contenido se confunda con imágenes auténticas.",
-        "Se aplicará a publicaciones y a recomendaciones dentro de la plataforma."
-      ],
-      "why": "Si estudias IA, debes conocer cómo las plataformas regulan el uso de imágenes generadas por modelos para evitar desinformación.",
-      "context": "Las redes sociales están bajo presión para marcar contenido sintético y evitar confusiones con material real.",
-      "explain": {
-        "principiante": "Es como si en una foto de vacaciones tuvieras que poner una etiqueta que diga ‘hecha con IA’, para que todos sepan que no es una foto real.",
-        "intermedio": "Instagram ha añadido una regla que obliga a los usuarios a añadir una divulgación cuando suben imágenes realistas creadas por modelos de IA, evitando que se presenten como fotos auténticas.",
-        "experto": "Esta política afecta a los flujos de inferencia y a la gestión de metadatos en la plataforma, obligando a los sistemas de recomendación a filtrar contenido sin la etiqueta de divulgación de IA."
-      },
-      "concepts": [
-        "llm",
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "¿Qué exige Instagram para fotos realistas creadas con IA?",
-        "options": [
-          "Que se eliminen del sitio",
-          "Que lleven una etiqueta de divulgación",
-          "Que se publiquen solo en historias"
-        ],
-        "answer": 1,
-        "explain": "La plataforma requiere una divulgación explícita que indique que la imagen fue generada por IA."
-      },
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-02T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r89c5d2b005",
       "title": "VisionPsy2 lleva los VLMs bajo 1 B de parámetros a dispositivos locales",
       "cat": "modelos",
@@ -1732,173 +1780,6 @@
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
       }
-    },
-    {
-      "id": "r622a06fa28",
-      "title": "Hugging Face avanza con MolmoWeb 2",
-      "cat": "herramientas",
-      "emoji": "🤖",
-      "importance": 1,
-      "hype": 30,
-      "hypeNote": "Un paso adelante en la creación de agentes visuales de código abierto.",
-      "bullets": [
-        "MolmoWeb 2 es una nueva versión del [[agente|agente]] visual de Hugging Face.",
-        "Utiliza aprendizaje por refuerzo para mejorar su capacidad.",
-        "Busca avanzar en la creación de agentes que interactúen con la web."
-      ],
-      "why": "Entender cómo los agentes de IA pueden interactuar con entornos digitales es clave para su desarrollo.",
-      "context": "El desarrollo de agentes de IA capaces de interactuar con la web es un área de investigación activa.",
-      "explain": {
-        "principiante": "Imagina que tienes un robot que aprende a navegar por internet. MolmoWeb 2 es como darle instrucciones y recompensas para que aprenda a hacer cosas en la web, como buscar información o interactuar con páginas.",
-        "intermedio": "El aprendizaje por refuerzo permite al agente ajustar su comportamiento basándose en las consecuencias de sus acciones. Esto significa que aprende a través de la prueba y el error, optimizando su rendimiento con el tiempo.",
-        "experto": "La integración del aprendizaje por refuerzo en un agente visual permite una adaptación dinámica a entornos web complejos, mejorando la eficiencia y la capacidad de completar tareas de forma autónoma."
-      },
-      "concepts": [
-        "agente",
-        "prompt",
-        "entrenamiento"
-      ],
-      "quiz": {
-        "q": "¿Qué técnica se utiliza para mejorar la capacidad de MolmoWeb 2?",
-        "options": [
-          "Aprendizaje supervisado",
-          "Aprendizaje por refuerzo",
-          "Redes neuronales convolucionales"
-        ],
-        "answer": 1,
-        "explain": "MolmoWeb 2 utiliza aprendizaje por refuerzo, que es un método donde el agente aprende a través de recompensas y castigos."
-      },
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-02T15:59:23.000Z",
-      "readMin": 2,
-      "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "link": "https://huggingface.co/blog/allenai/molmoweb2"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
-    {
-      "id": "rdbaf8bfa53",
-      "title": "Jensen Huang responde ante el Congreso por su relación con una ejecutiva investigada",
-      "cat": "regulacion",
-      "emoji": "🏛️",
-      "importance": 3,
-      "hype": 80,
-      "hypeNote": "La situación pone en riesgo el futuro de Nvidia y su relación con EEUU.",
-      "bullets": [
-        "Jensen Huang se enfrentó a preguntas durante casi doce horas ante comités de la Cámara de Representantes.",
-        "Las preguntas se centraron en su relación con Alice Huang, ejecutiva de Megaspeed, empresa sobre la que pesan sospechas de espionaje para China.",
-        "Según Xataka, la inteligencia estadounidense sospecha que Alice Huang mantuvo contacto con un oficial del espionaje chino durante más de un año."
-      ],
-      "why": "Aprender sobre IA implica entender las implicaciones geopolíticas y regulatorias que afectan a las empresas tecnológicas.",
-      "context": "Nvidia es una empresa clave en el desarrollo de hardware para IA, y su relación con gobiernos y otros países es crucial.",
-      "explain": {
-        "principiante": "Es como si un deportista famoso fuera sospechoso de un delito. Las autoridades quieren saber si hay pruebas que lo vinculen con la situación.",
-        "intermedio": "La comparecencia busca determinar si hubo una colusión entre Nvidia y una empresa con vínculos con China para facilitar la transferencia de tecnología sensible. Se investiga la posible utilización de la empresa de Singapur como canal de espionaje.",
-        "experto": "La situación plantea interrogantes sobre la supervisión de empresas de IA con presencia global y la posibilidad de que las relaciones comerciales se utilicen para obtener ventajas competitivas ilícitas. Se evalúa el impacto en las licencias y el acceso al mercado estadounidense."
-      },
-      "concepts": [
-        "api",
-        "rag",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿De qué se trata la investigación principal?",
-        "options": [
-          "De la innovación tecnológica de Nvidia.",
-          "De la relación entre Nvidia y una empresa de Singapur.",
-          "De la estrategia de Nvidia en el mercado europeo."
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que la investigación se centra en la relación de Jensen Huang con Alice Huang y la sospecha de espionaje por parte de Megaspeed."
-      },
-      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
-      "source": "Xataka",
-      "sources": 2,
-      "published": "2026-12-02T16:55:23.000Z",
-      "readMin": 2,
-      "originalTitle": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "editedByHuman": true,
-      "sensitive": true
-    },
-    {
-      "id": "r1892b127ca",
-      "title": "EVA-Bench se vuelve multilingüe",
-      "cat": "investigacion",
-      "emoji": "📊",
-      "importance": 1,
-      "hype": 10,
-      "hypeNote": "La evaluación de modelos de lenguaje se expande más allá del inglés.",
-      "bullets": [
-        "Se ha ampliado EVA-Bench para incluir más idiomas.",
-        "La evaluación ahora considera el rendimiento en varios idiomas.",
-        "Los resultados en inglés no reflejan la capacidad total del modelo."
-      ],
-      "why": "Entender la capacidad de los [[llm|modelos de lenguaje]] en diferentes idiomas es crucial para su aplicación global.",
-      "context": "La evaluación de modelos de lenguaje ha estado centrada principalmente en el inglés, lo que limita su comprensión en otros idiomas.",
-      "explain": {
-        "principiante": "Imagina que tienes un traductor. Si solo lo pruebas traduciendo de inglés a inglés, no sabrás realmente lo bien que funciona. Ahora, si lo pruebas traduciendo entre muchos idiomas, tendrás una mejor idea de su calidad.",
-        "intermedio": "EVA-Bench es una herramienta para evaluar modelos de lenguaje. Al expandirse a otros idiomas, se mide la capacidad del modelo para entender y generar texto en diferentes lenguas, utilizando métricas específicas para cada uno.",
-        "experto": "La expansión de EVA-Bench a múltiples idiomas permite una evaluación más robusta y realista del rendimiento de los modelos de lenguaje, considerando las complejidades inherentes a cada idioma y evitando sesgos derivados de la evaluación monolingüe."
-      },
-      "concepts": [
-        "benchmark",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el principal cambio en EVA-Bench?",
-        "options": [
-          "Se ha mejorado la precisión en inglés.",
-          "Ahora evalúa modelos en varios idiomas.",
-          "Se ha centrado en la optimización de la GPU."
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que EVA-Bench se ha ampliado para incluir más idiomas, lo que significa que ahora evalúa modelos en varios idiomas."
-      },
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-02T15:06:47.000Z",
-      "readMin": 2,
-      "originalTitle": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
     },
     {
       "id": "r902bface95",
