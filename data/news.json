@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:24:06.283Z",
+  "generatedAt": "2026-12-05T13:16:10.839Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "items": [
@@ -39,7 +39,7 @@
       "sensitive": true,
       "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch",
-      "sources": 3,
+      "sources": 2,
       "published": "2026-12-04T14:04:56.000Z",
       "readMin": 2,
       "originalTitle": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -53,11 +53,6 @@
           "source": "The Verge",
           "title": "Trump is flip-flopping on Jensen Huang — or is he?",
           "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-        },
-        {
-          "source": "Xataka",
-          "title": "El interrogatorio del senado de EEUU a Jensen Huang deja una duda en el aire: en qué posición queda Nvidia ahora",
-          "link": "https://www.xataka.com/empresas-y-economia/interrogatorio-senado-eeuu-a-jensen-huang-deja-duda-aire-que-posicion-queda-nvidia-ahora"
         }
       ],
       "ai": {
@@ -111,6 +106,220 @@
           "source": "Hugging Face",
           "title": "Ash: a leading Physical AI model built for the edge",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r22347ce305",
+      "title": "Bill Gates advierte IA como amenaza para bancos y hospitales",
+      "cat": "empresas",
+      "emoji": "🚨",
+      "importance": 2,
+      "hype": 70,
+      "hypeNote": "Alarma alta basada en opiniones, sin datos concretos de incidentes futuros.",
+      "bullets": [
+        "Gates dice que la IA puede descubrir y explotar fallos en software crítico de bancos, hospitales y redes eléctricas.",
+        "Según él, corregir esas vulnerabilidades requeriría alrededor de cinco años de trabajo.",
+        "Prevé un aumento drástico de ciberataques en los próximos años si se usan herramientas de IA de [[modelo-abierto|código abierto]]."
+      ],
+      "why": "Entender estos riesgos te ayuda a diseñar IA más segura y a anticipar desafíos de ciberseguridad en el sector.",
+      "context": "Los sistemas críticos dependen de software complejo; la IA puede tanto reforzar como vulnerar esas infraestructuras.",
+      "explain": {
+        "principiante": "Imagina que la IA es como un ladrón muy listo que puede encontrar puertas traseras en un edificio muy protegido; arreglar esas puertas lleva tiempo.",
+        "intermedio": "Los modelos de IA pueden analizar código y detectar vulnerabilidades que humanos pasarían por alto, pero corregirlas implica reescribir y probar extensas bases de software.",
+        "experto": "La disponibilidad de modelos de código abierto acelera la capacidad de actores malintencionados para generar exploits automatizados, mientras que la mitigación requiere ciclos extensos de hardening, auditoría y actualización de dependencias."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "llm",
+        "token"
+      ],
+      "quiz": {
+        "q": "Según Bill Gates, ¿cuánto tiempo estima necesario para rehacer el software crítico tras los riesgos de IA?",
+        "options": [
+          "Un año",
+          "Cinco años",
+          "Diez años"
+        ],
+        "answer": 1,
+        "explain": "Gates menciona que corregir esas vulnerabilidades llevaría 'del orden de cinco años de trabajo'."
+      },
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-05T11:00:26.000Z",
+      "readMin": 2,
+      "originalTitle": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+          "link": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r404e0935cf",
+      "title": "YouTube excluye pagos por suscripción a música hecha con IA",
+      "cat": "empresas",
+      "emoji": "🎵",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "Cambio de modelo de monetización para contenido generado por IA",
+      "bullets": [
+        "YouTube no pagará a los creadores de música IA con el fondo de suscripciones, solo con publicidad.",
+        "Lanzará una herramienta para detectar imitaciones de voces humanas y permitirá a los artistas solicitar su retirada.",
+        "Reducirá la recomendación de música IA de baja calidad y etiquetará la destacada en YouTube Music."
+      ],
+      "why": "Entenderás cómo las plataformas pueden limitar la rentabilidad de la IA en contenidos musicales, clave para futuros creadores y desarrolladores.",
+      "context": "Las plataformas de streaming están ajustando sus políticas para equilibrar ingresos y protección de artistas humanos frente al auge de la música generada por IA.",
+      "explain": {
+        "principiante": "YouTube seguirá dejando escuchar canciones creadas por IA, pero los creadores no recibirán dinero de las suscripciones, solo de los anuncios.",
+        "intermedio": "La medida elimina la parte del reparto de ingresos por suscripción para música IA, añade detección de voces falsas y prioriza contenido humano en recomendaciones.",
+        "experto": "Esta política reduce la viabilidad económica de modelos generativos de música en YouTube, presiona a los desarrolladores a mejorar calidad y a los artistas a usar herramientas de detección para proteger sus derechos."
+      },
+      "concepts": [
+        "llm"
+      ],
+      "quiz": {
+        "q": "¿Qué cambio hará YouTube con la música generada por IA?",
+        "options": [
+          "Pagará a los creadores con suscripciones",
+          "Solo generará ingresos publicitarios para esa música",
+          "Eliminará todo el contenido IA de la plataforma"
+        ],
+        "answer": 1,
+        "explain": "YouTube permitirá que la música IA siga en la plataforma, pero los ingresos provendrán exclusivamente de publicidad, no del fondo de suscripciones."
+      },
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-05T10:00:29.000Z",
+      "readMin": 2,
+      "originalTitle": "Spotify etiqueta la música hecha con IA, pero YouTube va a hacer algo que duele más: no pagarla con las suscripciones",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Spotify etiqueta la música hecha con IA, pero YouTube va a hacer algo que duele más: no pagarla con las suscripciones",
+          "link": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rfb09fee1b5",
+      "title": "Jack Dorsey recorta 40% de la plantilla de X para crear una empresa más plana",
+      "cat": "empresas",
+      "emoji": "✂️",
+      "importance": 2,
+      "hype": 60,
+      "hypeNote": "Se habla mucho de IA como sustituto de cargos intermedios, pero aún no hay pruebas de que lo haga a gran escala.",
+      "bullets": [
+        "Dorsey redujo la plantilla de X de más de 10.000 a menos de 6.000 empleados (40%).",
+        "El recorte se justifica como una reorganización para eliminar la cadena de mando y usar IA en la coordinación.",
+        "Según la carta a inversores, el equipo más pequeño, apoyado por herramientas de IA, puede ser más productivo."
+      ],
+      "why": "Entender cómo los líderes usan la IA para replantear la estructura organizativa ayuda a anticipar cambios en el mercado laboral de la IA.",
+      "context": "En los últimos años, la IA ha empezado a automatizar tareas de gestión y coordinación, lo que lleva a algunas empresas a probar estructuras más planas.",
+      "explain": {
+        "principiante": "Imagina una oficina donde, en vez de que un jefe le diga al siguiente qué hacer, una aplicación inteligente asigna tareas directamente a cada trabajador.",
+        "intermedio": "Dorsey apuesta a que una IA puede actuar como [[agente|agente]] de coordinación, reduciendo la necesidad de cargos intermedios y permitiendo que equipos pequeños gestionen proyectos completos.",
+        "experto": "La estrategia implica confiar en sistemas de IA para la orquestación de flujos de trabajo, lo que podría disminuir la dependencia de capas jerárquicas y requerir inversiones en infraestructuras de IA y APIs de automatización."
+      },
+      "concepts": [
+        "agente",
+        "ia-local",
+        "modelo-abierto"
+      ],
+      "quiz": {
+        "q": "¿Cuál es la razón principal que dio Jack Dorsey para recortar la plantilla de X?",
+        "options": [
+          "Reducir costes por bajas ganancias",
+          "Mejorar la coordinación usando IA y eliminar la cadena de mando",
+          "Cumplir con nuevas regulaciones laborales"
+        ],
+        "answer": 1,
+        "explain": "Dorsey explicó que el objetivo era crear una empresa más plana, usando herramientas de IA para coordinar el trabajo y eliminar la cadena de mando."
+      },
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/jack-dorsey-acaba-explicar-que-despidio-a-4-000-personas-cadena-mando-frenaba-buena-parte-informacion",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-05T09:46:18.000Z",
+      "readMin": 2,
+      "originalTitle": "Jack Dorsey acaba de explicar por qué despidió a 4.000 personas: \"La cadena de mando frenaba buena parte de la información\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Jack Dorsey acaba de explicar por qué despidió a 4.000 personas: \"La cadena de mando frenaba buena parte de la información\"",
+          "link": "https://www.xataka.com/empresas-y-economia/jack-dorsey-acaba-explicar-que-despidio-a-4-000-personas-cadena-mando-frenaba-buena-parte-informacion"
+        }
+      ],
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rda5a734739",
+      "title": "Más uso de IA, más temor según estudio",
+      "cat": "investigacion",
+      "emoji": "📊",
+      "importance": 2,
+      "hype": 40,
+      "hypeNote": "La correlación entre adopción y miedo genera expectación, aunque proviene de encuestas y estimaciones.",
+      "bullets": [
+        "El gráfico combina uso de IA (Microsoft AI Diffusion Report) y miedo (encuesta Pew 2026).",
+        "Muestra que países con mayor adopción también reportan mayor temor entre la población.",
+        "La muestra incluye 42.151 personas en 36 países, enfocada en adultos de 15‑64 años."
+      ],
+      "why": "Entender la relación entre adopción y percepción ayuda a anticipar retos de aceptación y regulación al aprender IA.",
+      "context": "Estudios previos vinculaban mayor conocimiento con menos miedo, pero este informe muestra lo contrario en varios países.",
+      "explain": {
+        "principiante": "Es como si a más gente le gustara una nueva canción, pero también le diera más miedo porque no sabe bien de qué trata.",
+        "intermedio": "El informe combina datos de uso real de IA con encuestas de percepción, revelando una correlación positiva entre ambos indicadores.",
+        "experto": "La metodología cruza métricas de adopción (porcentaje de población 15‑64 usando IA) con indicadores de temor (escala de Pew), sugiriendo que la exposición sin educación adecuada aumenta la ansiedad pública."
+      },
+      "concepts": [
+        "llm",
+        "razonamiento",
+        "benchmark"
+      ],
+      "quiz": {
+        "q": "Según el informe, ¿qué relación se observa entre el uso de IA y el temor a la IA en los países analizados?",
+        "options": [
+          "A mayor uso, menor temor",
+          "A mayor uso, mayor temor",
+          "No hay relación clara"
+        ],
+        "answer": 1,
+        "explain": "El gráfico muestra que los países que usan más IA también reportan mayor nivel de temor, según los datos combinados del Microsoft AI Diffusion Report y la encuesta Pew."
+      },
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-05T09:00:26.000Z",
+      "readMin": 2,
+      "originalTitle": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
+          "link": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme"
         }
       ],
       "ai": {
@@ -1243,63 +1452,6 @@
           "source": "OpenAI",
           "title": "Pillsbury is rethinking access to its collective legal knowledge",
           "link": "https://openai.com/business/customer-stories/pillsbury"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r97eeb16efc",
-      "title": "Grandes empresas de IA apoyan adopción rápida de criptografía post‑cuántica",
-      "cat": "regulacion",
-      "emoji": "🛡️",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "El respaldo de líderes del sector sugiere impulso, pero la medida sigue en fase de estándares y adopción",
-      "bullets": [
-        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firman una declaración conjunta.",
-        "Exigen que EE. UU. acelere la adopción de los estándares post‑cuánticos de NIST.",
-        "La iniciativa busca proteger datos frente a futuras amenazas cuánticas."
-      ],
-      "why": "Si estudias IA, entenderás que la seguridad de los datos es clave para entrenar y desplegar modelos confiables.",
-      "context": "NIST está definiendo normas de criptografía resistentes a ordenadores cuánticos; la industria tecnológica pide una adopción más veloz.",
-      "explain": {
-        "principiante": "Imagina que la criptografía actual es una cerradura que pronto podrá abrirse con una herramienta cuántica; estas empresas quieren cambiarla antes de que eso sea posible.",
-        "intermedio": "Los estándares post‑cuánticos de NIST reemplazan algoritmos vulnerables a ataques cuánticos por otros que siguen siendo seguros, y las compañías buscan acelerar su integración en infraestructuras cloud y [[api|APIs]].",
-        "experto": "El respaldo conjunto de los principales proveedores de IA y cloud impulsa la presión regulatoria para que NIST finalice sus drafts y que los proveedores actualicen sus pipelines de cifrado, afectando tanto a la capa de transporte como a la de almacenamiento de modelos y datos."
-      },
-      "concepts": [
-        "api"
-      ],
-      "quiz": {
-        "q": "¿Cuál de las siguientes compañías NO firmó la declaración conjunta sobre criptografía post‑cuántica?",
-        "options": [
-          "Apple",
-          "Meta",
-          "Google"
-        ],
-        "answer": 1,
-        "explain": "Según la fuente, Apple sí firmó, mientras que Meta no aparece entre los firmantes."
-      },
-      "sensitive": false,
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-02T08:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Joint statement on transition to post-quantum cryptography",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
         }
       ],
       "ai": {
