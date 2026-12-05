@@ -1,114 +1,67 @@
 /* =========================================================
-   PULSO · Store (estado del usuario)
-   Guarda el progreso (XP, racha, lecciones, guardados…) en el
-   navegador con localStorage. En la fase 3 esto pasará a una
-   base de datos real (Supabase) para que funcione en cualquier
-   dispositivo.
+   PULSO · Estado del usuario
+   Se guarda solo en este navegador (localStorage), nunca en un servidor.
+   Versión 2: sin puntos ni rachas; solo lo útil para leer y aprender.
+   Al arrancar se migran los datos de la versión 1 (que no se borra).
    ========================================================= */
 const Store = (() => {
-  const KEY = 'pulso.v1';
+  const KEY = 'pulso.v2';
+  const OLD_KEY = 'pulso.v1';
 
   const defaults = () => ({
-    onboarded: false,
-    name: '',
-    level: 'principiante',
-    interests: [],
-    theme: 'dark',
-    xp: 0,
-    activeDays: [],
-    completedLessons: [],
+    level: 'intermedio',          // nivel de explicación por defecto
+    theme: 'auto',                // auto | light | dark
+    textSize: 'normal',           // normal | large
+    interests: [],                // categorías para «Para ti»
     readNews: [],
-    saved: [],
-    learnedConcepts: [],
-    achievements: [],
-    quizDone: null,
-    perfectQuiz: false,
-    briefingDone: null,
-    labBest: {},
-    miniQuiz: {},
+    savedNews: [],
+    savedTerms: [],
+    knownTerms: [],
+    completedLessons: [],
+    completedExercises: [],
+    promptDrafts: {},             // borradores del taller de prompts
+    introDismissed: false,
   });
 
-  let state = defaults();
-  try {
-    const raw = localStorage.getItem(KEY);
-    if (raw) state = Object.assign(defaults(), JSON.parse(raw));
-  } catch (e) { /* almacenamiento no disponible: seguimos con el estado por defecto */ }
+  function load() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw) return Object.assign(defaults(), JSON.parse(raw));
+      const old = JSON.parse(localStorage.getItem(OLD_KEY) || 'null');
+      if (old) {
+        // Migración desde la versión 1 (con XP y rachas): conservamos lo útil
+        const s = defaults();
+        if (LEVEL_LABEL[old.level]) s.level = old.level;
+        if (Array.isArray(old.interests)) s.interests = old.interests;
+        if (Array.isArray(old.readNews)) s.readNews = old.readNews;
+        if (Array.isArray(old.saved)) s.savedNews = old.saved;
+        if (Array.isArray(old.learnedConcepts)) s.knownTerms = old.learnedConcepts;
+        if (Array.isArray(old.completedLessons)) s.completedLessons = old.completedLessons;
+        s.introDismissed = !!old.onboarded;
+        return s;
+      }
+    } catch (e) { /* almacenamiento no disponible: valores por defecto */ }
+    return defaults();
+  }
 
-  const hooks = { xp: null, achievement: null, levelup: null };
-
-  const LEVELS = [
-    { min: 0, name: 'Curioso' },
-    { min: 100, name: 'Aprendiz' },
-    { min: 250, name: 'Explorador' },
-    { min: 500, name: 'Constructor' },
-    { min: 900, name: 'Creador' },
-    { min: 1400, name: 'Experto' },
-    { min: 2000, name: 'Maestro de la IA' },
-  ];
-
-  const pad = n => String(n).padStart(2, '0');
-  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  let state = load();
 
   function persist() {
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* sin almacenamiento */ }
   }
 
-  function streak() {
-    const d = new Date();
-    if (!state.activeDays.includes(dayKey(d))) d.setDate(d.getDate() - 1);
-    let n = 0;
-    while (state.activeDays.includes(dayKey(d))) { n++; d.setDate(d.getDate() - 1); }
-    return n;
+  /** Modifica el estado y lo guarda. Uso: Store.update(s => { s.level = 'experto'; }) */
+  function update(fn) { fn(state); persist(); }
+
+  /** Añade o quita un valor de una lista del estado. Devuelve true si queda dentro. */
+  function toggle(list, value) {
+    const has = state[list].includes(value);
+    update(s => { s[list] = has ? s[list].filter(v => v !== value) : [...s[list], value]; });
+    return !has;
   }
 
-  function levelInfo(xp = state.xp) {
-    let i = 0;
-    while (i < LEVELS.length - 1 && xp >= LEVELS[i + 1].min) i++;
-    const cur = LEVELS[i], next = LEVELS[i + 1] || null;
-    const pct = next ? ((xp - cur.min) / (next.min - cur.min)) * 100 : 100;
-    return { n: i + 1, name: cur.name, next, pct, toNext: next ? next.min - xp : 0 };
-  }
-
-  function checkAchievements() {
-    const s = state;
-    const rules = {
-      'briefing': !!s.briefingDone,
-      'primera-leccion': s.completedLessons.length >= 1,
-      'lector-5': s.readNews.length >= 5,
-      'quiz-perfecto': s.perfectQuiz,
-      'prompt-80': Object.values(s.labBest).some(v => v >= 80),
-      'conceptos-10': s.learnedConcepts.length >= 10,
-      'racha-3': streak() >= 3,
-      'unidad': UNITS.some(u => u.lessons.every(l => s.completedLessons.includes(l.id))),
-      'racha-7': streak() >= 7,
-    };
-    for (const a of ACHIEVEMENTS) {
-      if (rules[a.id] && !s.achievements.includes(a.id)) {
-        s.achievements.push(a.id);
-        if (hooks.achievement) hooks.achievement(a);
-      }
-    }
-  }
-
-  /** Modifica el estado y lo guarda. Uso: Store.update(s => { s.name = 'Ana'; }) */
-  function update(fn) {
-    fn(state);
-    checkAchievements();
-    persist();
-  }
-
-  /** Suma experiencia, marca el día como activo (racha) y avisa de subidas de nivel. */
-  function addXP(n) {
-    if (!n) return;
-    const before = levelInfo().n;
-    state.xp += n;
-    const k = dayKey();
-    if (!state.activeDays.includes(k)) state.activeDays.push(k);
-    checkAchievements();
-    persist();
-    if (hooks.xp) hooks.xp(n);
-    const L = levelInfo();
-    if (L.n > before && hooks.levelup) hooks.levelup(L);
+  function addOnce(list, value) {
+    if (!state[list].includes(value)) update(s => { s[list].push(value); });
   }
 
   function reset() {
@@ -116,8 +69,6 @@ const Store = (() => {
     try { localStorage.removeItem(KEY); } catch (e) { /* nada */ }
   }
 
-  return {
-    get state() { return state; },
-    hooks, LEVELS, dayKey, streak, levelInfo, update, addXP, reset,
-  };
+  persist();
+  return { get state() { return state; }, update, toggle, addOnce, reset };
 })();

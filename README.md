@@ -1,8 +1,8 @@
-# ⚡ Pulso
+# Pulso
 
-**Las noticias de IA que importan, explicadas a tu nivel, y una ruta para dominar la inteligencia artificial.**
+**Las noticias de inteligencia artificial explicadas a tu nivel, un glosario de más de 200 términos y un taller para aprender a escribir prompts.**
 
-Fase actual: **1 · Prototipo** (diseño y experiencia completos, con noticias de ejemplo).
+En producción: https://mbcc18.github.io/pulso/ · Gratis, sin cuentas y sin publicidad.
 
 ## Cómo abrirla
 
@@ -25,9 +25,9 @@ npm run update
 Hace dos pasos (también se pueden lanzar por separado):
 
 1. `npm run fetch`: lee 13 fuentes RSS, filtra lo de IA de las últimas 48 h y agrupa la misma historia contada por varios medios → `data/raw-news.json`.
-2. `npm run summarize`: la IA convierte las 10 historias más importantes en tarjetas en español (puntos clave, explicaciones por nivel, hype, conceptos y quiz) → `data/news.json`.
+2. `npm run summarize`: descarga el artículo original de las 10 historias más importantes y la IA redacta una noticia propia en español (subtítulo, puntos clave, desarrollo, por qué importa, contexto, qué vigilar, explicación por niveles y grado de confirmación). Un segundo modelo la contrasta con la fuente → `data/news.json`.
 
-La app carga `data/news.json` automáticamente; si no existe, muestra las noticias de ejemplo.
+La app carga `data/news.json` automáticamente.
 Las noticias ya resumidas no se vuelven a enviar a la IA (caché), así que actualizar a menudo cuesta poco.
 Para usar otra IA (por ejemplo, el plan gratuito de Groq), copia `.env.example` como `.env` y cambia `PULSO_AI`.
 
@@ -51,16 +51,21 @@ Si Groq llega a su límite gratuito, el proceso se detiene y conserva las notici
 |---|---|
 | `index.html` | El esqueleto de la página. Carga el estilo y los scripts. |
 | `css/styles.css` | Todo el diseño. Arriba están los **tokens** (colores, radios…): cambia uno y cambia toda la app. |
-| `js/data.js` | Todo el contenido: noticias, glosario, lecciones, retos y logros. |
-| `js/store.js` | El progreso del usuario (XP, racha, lecciones…). Se guarda en el navegador. |
-| `js/ui.js` | Piezas reutilizables: iconos, avisos, confeti, ventanas, voz. |
-| `js/views.js` | Las pantallas: Hoy, Noticias, Detalle, Aprender, Glosario, Laboratorio, Perfil. |
-| `js/app.js` | La navegación: decide qué pantalla mostrar según la URL. |
+| `js/data.js` | Categorías de noticias y el curso (unidades y lecciones). |
+| `js/prompts.js` | El taller de prompts: técnicas, plantillas, ejercicios y el analizador. |
+| `js/store.js` | Tus guardados, tu progreso y tus ajustes. Se guardan solo en tu navegador. |
+| `js/ui.js` | Piezas reutilizables: iconos, escapado seguro de texto, fechas, avisos, panel lateral y voz. |
+| `js/views-core.js` | Pantallas de portada, noticias, búsqueda, biblioteca, ajustes y metodología. |
+| `js/views-learn.js` | Pantallas del curso, las lecciones y el glosario. |
+| `js/views-prompts.js` | Pantallas del taller de prompts. |
+| `js/app.js` | El arranque y la navegación: decide qué pantalla mostrar según la dirección. |
+| `content/glossary/` | El glosario, un archivo por categoría. `npm run glossary` lo une en `data/glossary.json`. |
 | `serve.ps1` | Un mini servidor local para verla en el navegador. |
 | `scripts/sources.mjs` | La lista de fuentes de noticias. Añade o quita fuentes aquí. |
 | `scripts/fetch-news.mjs` | Paso 1: lee las fuentes y agrupa historias. |
 | `scripts/llm.mjs` | El conector de IA: Ollama, Groq o Gemini con la misma función. |
-| `scripts/summarize.mjs` | Paso 2: el prompt del editor de Pulso y la validación de lo que devuelve la IA. |
+| `scripts/summarize.mjs` | Paso 2: descarga el artículo, el prompt del redactor de Pulso, la verificación y la validación. |
+| `scripts/build-glossary.mjs` | Une y valida el glosario. |
 | `data/news.json` | Las noticias reales ya resumidas que muestra la app. |
 | `.github/workflows/update-news.yml` | La automatización en la nube: actualiza las noticias cada 6 horas. |
 | `manifest.webmanifest` | La «ficha» de la app instalable: nombre, iconos, colores y accesos directos. |
@@ -69,24 +74,22 @@ Si Groq llega a su límite gratuito, el proceso se detiene y conserva las notici
 
 ## Instalar en el móvil
 
-- **Android (Chrome):** abre la web y pulsa **Instalar** en la tarjeta de la pantalla Hoy (o menú ⋮ → *Instalar aplicación*).
+- **Android (Chrome):** abre la web y ve a **Ajustes → Instalar Pulso** (o menú ⋮ → *Instalar aplicación*).
 - **iPhone (Safari):** botón **Compartir** → **Añadir a pantalla de inicio**.
 
 Una vez instalada se abre a pantalla completa y funciona sin conexión con las últimas noticias guardadas.
 
 ## Funciones
 
-- **☀️ Briefing de la mañana** en formato stories, con **modo audio** (lee las noticias en voz alta).
-- **📰 Feed** con categorías, «Para ti» según tus intereses y buscador.
-- **🧠 Noticia con superpoderes:** lo esencial en 30 s, «Explícamelo» en 3 niveles, por qué importa, contexto, **medidor de hype** y mini quiz.
-- **🧩 Conceptos tocables:** las palabras subrayadas abren una ficha para aprender ese concepto al momento.
-- **🗺️ Rutas de aprendizaje** estilo Duolingo: 6 unidades y 18 lecciones, de «¿Qué es un LLM?» a «Lanzar y conseguir usuarios».
-- **📖 Glosario** de 26 conceptos que se van «coleccionando».
-- **🧪 Laboratorio de prompts:** retos con nota de 0 a 100, checklist y plantilla mejorada.
-- **🔥 Gamificación:** XP, 7 niveles, rachas, quiz diario y 9 logros.
-- Modo claro y oscuro, diseño adaptado a móvil y escritorio, bienvenida guiada.
+- **Portada diaria:** la noticia principal, las destacadas, la última hora con su hora de publicación y un repaso por temas. El resumen del día se puede escuchar en voz alta.
+- **Noticias con profundidad:** cada una tiene resumen, desarrollo, por qué importa, contexto, qué vigilar, una explicación en tres niveles, el **grado de confirmación** (confirmado, anuncio, información periodística, análisis o sin confirmar) y enlaces a todas sus fuentes.
+- **Glosario de referencia:** 221 términos en 15 categorías, con nombre en inglés, explicación, ejemplo y términos relacionados. Los términos se enlazan dentro de las noticias y las lecciones.
+- **Curso:** 6 unidades y 18 lecciones en formato artículo, con preguntas para comprobar lo aprendido.
+- **Taller de prompts:** 16 técnicas con ejemplos flojos y sólidos, 14 plantillas rellenables, un constructor, un analizador con 11 criterios y 8 ejercicios con solución de referencia.
+- **Buscador global**, biblioteca de guardados, página de metodología y fuentes.
+- Modo claro y oscuro, tamaño de texto ajustable, diseño para móvil y escritorio, app instalable y lectura sin conexión.
 
-## Regla de oro: coste cero 💸
+## Regla de oro: coste cero
 
 Pulso se construye **sin gastar nada**. Ningún servicio usado debe pedir tarjeta de crédito; si alguno la pide, paramos y buscamos otra opción.
 

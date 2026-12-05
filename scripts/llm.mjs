@@ -97,9 +97,10 @@ async function ollama({ system, user, schema, temperature }) {
       model: MODELS.ollama,
       stream: false,
       format: schema, // "salida estructurada": obliga al modelo a seguir el esquema
-      // num_ctx = memoria de contexto. 4096 tokens bastan para una noticia y
-      // permiten que el modelo quepa mejor en una GPU de 4 GB (más rápido).
-      options: { temperature, num_ctx: Number(process.env.OLLAMA_CTX) || 4096 },
+      // num_ctx = memoria de contexto: el artículo completo, las instrucciones y una
+      // respuesta larga necesitan unos 8.000 tokens. num_predict limita la respuesta
+      // para cortar los bucles en los que a veces caen los modelos pequeños.
+      options: { temperature, num_ctx: Number(process.env.OLLAMA_CTX) || 8192, num_predict: 3000 },
       messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
     }),
   });

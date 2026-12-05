@@ -1,169 +1,171 @@
 /* =========================================================
-   PULSO · Arranque y navegación
-   Decide qué pantalla mostrar según la URL (#/hoy, #/noticias…)
-   y conecta los clics con las acciones de views.js.
+   PULSO · Arranque, rutas y navegación
+   1. Carga el glosario (data/glossary.json) y las noticias (data/news.json).
+   2. Decide qué pantalla mostrar según la dirección (#/noticias, #/glosario/rag…).
+   3. Conecta los clics con las acciones registradas en Actions.
    ========================================================= */
 const App = (() => {
   const NAV = [
-    { id: 'hoy', label: 'Hoy', icon: 'home' },
-    { id: 'noticias', label: 'Noticias', icon: 'newspaper' },
-    { id: 'aprender', label: 'Aprender', icon: 'book' },
-    { id: 'glosario', label: 'Glosario', icon: 'library', sideOnly: true },
-    { id: 'lab', label: 'Lab', side: 'Laboratorio', icon: 'flask' },
-    { id: 'perfil', label: 'Perfil', icon: 'user' },
+    { id: 'portada', href: '#/', label: 'Portada', icon: 'home' },
+    { id: 'noticias', href: '#/noticias', label: 'Noticias', icon: 'news' },
+    { id: 'aprender', href: '#/aprender', label: 'Aprender', icon: 'book' },
+    { id: 'glosario', href: '#/glosario', label: 'Glosario', icon: 'glossary' },
+    { id: 'prompts', href: '#/prompts', label: 'Prompts', icon: 'prompt' },
+  ];
+  const SECONDARY = [
+    { id: 'biblioteca', href: '#/biblioteca', label: 'Biblioteca', icon: 'library' },
+    { id: 'ajustes', href: '#/ajustes', label: 'Ajustes', icon: 'settings' },
+    { id: 'acerca', href: '#/acerca', label: 'Cómo funciona', icon: 'info' },
   ];
   const view = document.getElementById('view');
   let lastKey = null;
 
-  function applyTheme() {
-    const theme = Store.state.theme;
-    document.documentElement.dataset.theme = theme;
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = theme === 'light' ? '#f5f5fa' : '#07070c';
+  /* ---------- Carga de datos ---------- */
+  async function loadGlossary() {
+    try {
+      const res = await fetch('data/glossary.json');
+      if (!res.ok) return;
+      const data = await res.json();
+      GLOSSARY_CATEGORIES.push(...data.categories);
+      Object.assign(CONCEPTS, data.terms);
+    } catch (e) { /* sin glosario, los términos se muestran como texto normal */ }
   }
 
-  function renderNav() {
-    const light = Store.state.theme === 'light';
-    document.getElementById('sidebar').innerHTML = `
-      <a class="brand" href="#/hoy">${LOGO}<span>Pulso</span></a>
-      <nav class="side-nav">${NAV.map(n => `<a class="nav-link" href="#/${n.id}" data-nav="${n.id}">${icon(n.icon)}<span>${n.side || n.label}</span></a>`).join('')}</nav>
-      <div class="side-foot">
-        <button class="nav-link" data-action="toggle-theme">${icon(light ? 'moon' : 'sun')}<span>${light ? 'Modo oscuro' : 'Modo claro'}</span></button>
-        <p class="side-note">Beta · gratis y en la nube</p>
-      </div>`;
-    document.getElementById('tabbar').innerHTML = NAV.filter(n => !n.sideOnly)
-      .map(n => `<a class="tab" href="#/${n.id}" data-tab="${n.id}">${icon(n.icon)}<span>${n.label}</span></a>`).join('');
-  }
-
-  function parse() {
-    const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
-    return { name: name || 'hoy', id };
-  }
-
-  function render() {
-    const r = parse();
-    const key = `${r.name}/${r.id || ''}`;
-    const changed = key !== lastKey;
-    lastKey = key;
-
-    const screens = {
-      hoy: () => Views.hoy(),
-      noticias: () => Views.feed(),
-      noticia: () => Views.detail(r.id),
-      aprender: () => Views.learn(),
-      glosario: () => Views.glossary(),
-      lab: () => Views.lab(),
-      perfil: () => Views.profile(),
-    };
-    view.innerHTML = (screens[r.name] || screens.hoy)();
-    Views.mount(r);
-
-    if (changed) {
-      window.scrollTo(0, 0);
-      view.classList.remove('page-in');
-      void view.offsetWidth;
-      view.classList.add('page-in');
-      stopSpeak();
-    }
-
-    const sideActive = r.name === 'noticia' ? 'noticias' : r.name;
-    const tabActive = r.name === 'noticia' ? 'noticias' : r.name === 'glosario' ? 'aprender' : r.name;
-    document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === sideActive));
-    document.querySelectorAll('[data-tab]').forEach(a => a.classList.toggle('active', a.dataset.tab === tabActive));
-    document.getElementById('rail').innerHTML = Views.rail();
-  }
-
-  /** Refresca solo los contadores (XP, racha) sin redibujar la pantalla. */
-  function refreshChrome() {
-    document.getElementById('rail').innerHTML = Views.rail();
-    document.querySelectorAll('.view .head-chips').forEach(e => { e.outerHTML = Views.statChips(); });
-  }
-
-  function onClick(e) {
-    const t = e.target;
-    const concept = t.closest('[data-concept]');
-    if (concept) { e.preventDefault(); Views.openConcept(concept.dataset.concept); return; }
-    const act = t.closest('[data-action]');
-    if (act) {
-      const fn = Views.actions[act.dataset.action];
-      if (fn) { e.preventDefault(); fn(act, e); }
-      return;
-    }
-    const go = t.closest('[data-go]');
-    if (go) { e.preventDefault(); location.hash = go.dataset.go; }
-  }
-
-  /** Si existe data/news.json (generado por la IA), sustituye a las noticias de ejemplo. */
-  async function loadRealNews() {
+  async function loadNews() {
     try {
       const res = await fetch('data/news.json', { cache: 'no-store' });
       if (!res.ok) return;
       const data = await res.json();
       const cats = CATEGORIES.map(c => c.id);
-      const now = Date.now();
-      // SEGURIDAD: las noticias vienen de webs externas; solo aceptamos datos con forma esperada
+      // SEGURIDAD: las noticias vienen de webs externas; solo aceptamos datos con la forma esperada
       const safeLink = u => (/^https?:\/\//i.test(String(u || '')) ? String(u) : '');
-      const safeEmoji = e => (typeof e === 'string' && e.length <= 8 && !/[<>&"'`=\w]/.test(e) ? e : '📰');
+      const str = v => (typeof v === 'string' ? v : '');
       const items = (data.items || [])
-        .filter(i => /^[a-z0-9]{1,20}$/i.test(i.id) && i.title && cats.includes(i.cat) && i.explain && i.quiz && Array.isArray(i.bullets))
+        .filter(i => /^[a-z0-9]{1,20}$/i.test(i.id) && str(i.title) && cats.includes(i.cat) && Array.isArray(i.bullets))
         .map(i => ({
           ...i,
-          emoji: safeEmoji(i.emoji),
           link: safeLink(i.link),
-          coverage: (i.coverage || []).map(c => ({ ...c, link: safeLink(c.link) })).filter(c => c.link),
-          minutesAgo: i.published ? Math.max(1, Math.round((now - new Date(i.published)) / 60000)) : 60,
+          coverage: (i.coverage || []).map(c => ({ source: str(c.source), title: str(c.title), link: safeLink(c.link) })).filter(c => c.link),
+          body: Array.isArray(i.body) ? i.body.filter(p => typeof p === 'string') : null,
+          published: i.published || data.generatedAt,
+          sources: Number(i.sources) || 1,
+          importance: Number(i.importance) || 1,
         }));
-      if (items.length < 3) return;
       NEWS.splice(0, NEWS.length, ...items);
-      window.PULSO_NEWS_META = { generatedAt: data.generatedAt, model: data.model, provider: data.provider };
-    } catch (e) { /* sin news.json: seguimos con las noticias de ejemplo */ }
+      window.PULSO_NEWS_META = { generatedAt: data.generatedAt, model: data.model, sourcesList: Array.isArray(data.sourcesList) ? data.sourcesList : null };
+    } catch (e) { /* sin conexión y sin copia guardada: la portada lo explica */ }
   }
 
-  async function init() {
-    await loadRealNews();
-    applyTheme();
-    renderNav();
+  /* ---------- Preferencias visuales ---------- */
+  function applyPrefs() {
+    const { theme, textSize } = Store.state;
+    const root = document.documentElement;
+    if (theme === 'auto') root.removeAttribute('data-theme'); else root.dataset.theme = theme;
+    root.dataset.text = textSize;
+    const dark = theme === 'dark' || (theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#121821' : '#f4f6f8';
+  }
 
-    Store.hooks.xp = n => { xpPop(n); refreshChrome(); };
-    Store.hooks.achievement = a => setTimeout(() => toast(`${a.emoji} Logro desbloqueado: <b>${esc(a.title)}</b>`, 'achv'), 700);
-    Store.hooks.levelup = L => setTimeout(() => { toast(`🚀 ¡Nivel ${L.n}: ${esc(L.name)}!`, 'achv'); confetti(); }, 400);
+  /* ---------- Navegación ---------- */
+  function renderChrome() {
+    const link = (n, cls) => `<a class="${cls}" href="${n.href}" data-nav="${n.id}">${icon(n.icon)}<span>${n.label}</span></a>`;
+    document.getElementById('sidebar').innerHTML = `
+      <a class="brand" href="#/" aria-label="Pulso, portada">${LOGO_MARK}<span>Pulso</span></a>
+      <a class="side-search" href="#/buscar">${icon('search')}<span>Buscar</span><kbd>/</kbd></a>
+      <nav class="side-nav" aria-label="Principal">${NAV.map(n => link(n, 'nav-link')).join('')}</nav>
+      <nav class="side-nav side-secondary" aria-label="Secundaria">${SECONDARY.map(n => link(n, 'nav-link')).join('')}</nav>`;
+    document.getElementById('topbar').innerHTML = `
+      <a class="brand" href="#/" aria-label="Pulso, portada">${LOGO_MARK}<span>Pulso</span></a>
+      <div class="topbar-actions">
+        <a class="icon-btn" href="#/buscar" aria-label="Buscar">${icon('search')}</a>
+        <button class="icon-btn" data-action="open-menu" aria-label="Más opciones">${icon('menu')}</button>
+      </div>`;
+    document.getElementById('tabbar').innerHTML = NAV.map(n => link(n, 'tab')).join('');
+  }
 
-    document.addEventListener('click', onClick);
-    document.addEventListener('keydown', e => {
-      if (e.key !== 'Escape') return;
-      if (document.querySelector('.sheet-wrap')) closeSheet();
-      else closeOverlay();
+  function parse() {
+    const [name, id, sub] = location.hash.replace(/^#\/?/, '').split('/');
+    return { name: name || 'portada', id: id ? decodeURIComponent(id) : '', sub: sub ? decodeURIComponent(sub) : '' };
+  }
+
+  const ROUTES = {
+    portada: () => Views.home(),
+    noticias: r => Views.news(r),
+    noticia: r => Views.article(r),
+    aprender: () => Views.learn(),
+    leccion: r => Views.lesson(r),
+    glosario: r => (CONCEPTS[r.id] ? Views.term(r) : Views.glossary(r)),
+    prompts: r => Views.prompts(r),
+    buscar: r => Views.search(r),
+    biblioteca: () => Views.library(),
+    ajustes: () => Views.settings(),
+    acerca: () => Views.about(),
+  };
+  const SECTION_OF = { noticia: 'noticias', leccion: 'aprender', buscar: 'buscar' };
+
+  const TITLES = { portada: '', noticias: 'Noticias', aprender: 'Aprender', glosario: 'Glosario', prompts: 'Taller de prompts', buscar: 'Buscar', biblioteca: 'Biblioteca', ajustes: 'Ajustes', acerca: 'Cómo funciona' };
+
+  function render() {
+    const r = parse();
+    const key = `${r.name}/${r.id}/${r.sub}`;
+    const changed = key !== lastKey;
+    lastKey = key;
+    view.innerHTML = (ROUTES[r.name] || ROUTES.portada)(r);
+    Views.mountCore(r); Views.mountLearn(r); Views.mountPrompts(r);
+
+    const section = SECTION_OF[r.name] || r.name;
+    document.querySelectorAll('[data-nav]').forEach(a => {
+      const on = a.dataset.nav === section;
+      a.classList.toggle('is-active', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
-    window.addEventListener('hashchange', render);
+    const h1 = view.querySelector('h1');
+    document.title = r.name === 'portada' ? 'Pulso · Noticias y aprendizaje de IA' : `${h1 ? h1.textContent.trim() : TITLES[r.name] || 'Pulso'} · Pulso`;
+    if (changed) {
+      window.scrollTo(0, 0);
+      stopSpeak();
+      if (r.name !== 'portada') view.focus({ preventScroll: true });
+    }
+  }
 
-    render();
-    if (!Store.state.onboarded) Views.openOnboarding();
-    setupPWA();
+  /* ---------- Clics ---------- */
+  function onClick(e) {
+    const concept = e.target.closest('[data-concept]');
+    if (concept && !e.ctrlKey && !e.metaKey) { e.preventDefault(); Views.openTerm(concept.dataset.concept); return; }
+    const act = e.target.closest('[data-action]');
+    if (act) {
+      const fn = Actions[act.dataset.action];
+      if (fn) { e.preventDefault(); fn(act, e); }
+    }
   }
 
   /* ---------- App instalable y modo sin conexión ---------- */
   function setupPWA() {
-    // El service worker solo funciona en http(s) (no al abrir el archivo directamente)
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-      navigator.serviceWorker.register('sw.js').catch(() => { /* sin modo offline, la app sigue funcionando */ });
+      navigator.serviceWorker.register('sw.js').catch(() => { /* sin modo sin conexión; la app sigue funcionando */ });
     }
-    // Android / Chrome / Edge: el navegador nos da un aviso de instalación que guardamos para nuestro botón
-    window.addEventListener('beforeinstallprompt', e => {
-      e.preventDefault();
-      window.PULSO_INSTALL = e;
-      render();
-    });
-    window.addEventListener('appinstalled', () => {
-      window.PULSO_INSTALL = null;
-      toast('🎉 Pulso instalada. Ya la tienes en tu pantalla de inicio');
-      render();
-    });
-    window.addEventListener('offline', () => toast('📴 Sin conexión: verás las últimas noticias guardadas'));
-    window.addEventListener('online', () => toast('🌐 Conexión recuperada'));
-    if (!navigator.onLine) setTimeout(() => toast('📴 Sin conexión: verás las últimas noticias guardadas'), 800);
+    window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.PULSO_INSTALL = e; if (parse().name === 'ajustes') render(); });
+    window.addEventListener('appinstalled', () => { window.PULSO_INSTALL = null; toast('Pulso se ha instalado en tu dispositivo'); });
+    window.addEventListener('offline', () => toast('Sin conexión. Se muestran las últimas noticias guardadas.'));
   }
 
-  return { render, refreshChrome, applyTheme, renderNav, init };
+  async function init() {
+    applyPrefs();
+    renderChrome();
+    view.innerHTML = '<p class="loading">Cargando…</p>';
+    await Promise.all([loadGlossary(), loadNews()]);
+    document.addEventListener('click', onClick);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeSheet();
+      if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); location.hash = '#/buscar'; }
+    });
+    window.addEventListener('hashchange', render);
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyPrefs);
+    render();
+    setupPWA();
+  }
+
+  return { render, applyPrefs, init };
 })();
 
 App.init();

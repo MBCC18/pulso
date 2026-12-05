@@ -7,11 +7,13 @@
      guardada y se actualizan por detrás para la próxima vez.
    Si cambias la lógica de este archivo, sube VERSION para limpiar lo viejo.
    ========================================================= */
-const VERSION = 'pulso-v3';
+const VERSION = 'pulso-v4';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'css/styles.css',
-  'js/data.js', 'js/store.js', 'js/ui.js', 'js/views.js', 'js/app.js',
+  'js/data.js', 'js/prompts.js', 'js/store.js', 'js/ui.js',
+  'js/views-core.js', 'js/views-learn.js', 'js/views-prompts.js', 'js/app.js',
+  'data/glossary.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png',
 ];
 

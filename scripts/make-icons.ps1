@@ -10,13 +10,9 @@ function New-PulsoIcon([int]$size, [string]$file, [double]$padding, [bool]$round
   $g.SmoothingMode = 'AntiAlias'
   $g.Clear([System.Drawing.Color]::Transparent)
 
-  # Fondo con degradado violeta → cian
+  # Fondo liso azul ultramar (el color de acento de la app, #2a44c9)
   $rect = New-Object System.Drawing.RectangleF 0, 0, $size, $size
-  $brush = New-Object System.Drawing.Drawing2D.LinearGradientBrush $rect, ([System.Drawing.Color]::FromArgb(139, 92, 246)), ([System.Drawing.Color]::FromArgb(34, 211, 238)), 45
-  $blend = New-Object System.Drawing.Drawing2D.ColorBlend 3
-  $blend.Colors = @([System.Drawing.Color]::FromArgb(139, 92, 246), [System.Drawing.Color]::FromArgb(99, 102, 241), [System.Drawing.Color]::FromArgb(34, 211, 238))
-  $blend.Positions = @(0.0, 0.45, 1.0)
-  $brush.InterpolationColors = $blend
+  $brush = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(42, 68, 201))
   if ($rounded) {
     $r = $size * 0.22
     $path = New-Object System.Drawing.Drawing2D.GraphicsPath

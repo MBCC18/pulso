@@ -1,0 +1,17 @@
+[
+  { "id": "fundamentos", "label": "Fundamentos", "desc": "Los conceptos básicos que sostienen todo lo demás." },
+  { "id": "lenguaje", "label": "Modelos de lenguaje", "desc": "Cómo funcionan los LLM y los términos para describirlos." },
+  { "id": "entrenamiento", "label": "Entrenamiento y ajuste", "desc": "Cómo aprenden los modelos y cómo se especializan." },
+  { "id": "inferencia", "label": "Inferencia y despliegue", "desc": "Cómo se usan los modelos en la práctica: APIs, costes, velocidad." },
+  { "id": "prompting", "label": "Prompting", "desc": "Técnicas para dar instrucciones a un modelo." },
+  { "id": "agentes", "label": "Agentes y herramientas", "desc": "IA que actúa: usa herramientas, planifica y ejecuta tareas." },
+  { "id": "rag", "label": "RAG y búsqueda", "desc": "Cómo conectar modelos con documentos y datos propios." },
+  { "id": "multimodal", "label": "Imagen, audio y vídeo", "desc": "Modelos que ven, escuchan, hablan y generan imágenes." },
+  { "id": "evaluacion", "label": "Evaluación", "desc": "Cómo se mide si un modelo o una aplicación funciona bien." },
+  { "id": "hardware", "label": "Hardware e infraestructura", "desc": "Chips, memoria y centros de datos que hacen funcionar la IA." },
+  { "id": "seguridad", "label": "Seguridad y ética", "desc": "Riesgos, ataques, sesgos y alineamiento." },
+  { "id": "regulacion", "label": "Regulación y sociedad", "desc": "Leyes, derechos y gobernanza de la IA." },
+  { "id": "negocio", "label": "Industria y negocio", "desc": "Cómo se financia, se vende y compite la IA." },
+  { "id": "ml-clasico", "label": "Aprendizaje automático clásico", "desc": "Técnicas y matemáticas que preceden a los LLM y siguen vigentes." },
+  { "id": "plataformas", "label": "Plataformas y herramientas", "desc": "Software y servicios que aparecen a menudo en el sector." }
+]

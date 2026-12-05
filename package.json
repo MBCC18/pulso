@@ -9,6 +9,7 @@
     "fetch": "node scripts/fetch-news.mjs",
     "summarize": "node scripts/summarize.mjs",
     "update": "node scripts/fetch-news.mjs && node scripts/summarize.mjs",
+    "glossary": "node scripts/build-glossary.mjs",
     "serve": "powershell -NoProfile -ExecutionPolicy Bypass -File serve.ps1"
   }
 }

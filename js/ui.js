@@ -1,192 +1,142 @@
 /* =========================================================
-   PULSO · Piezas de interfaz reutilizables
-   Iconos, avisos (toasts), ventanas superpuestas, confeti y voz.
+   PULSO · Piezas de interfaz compartidas
+   Iconos, escapado seguro de texto, fechas, avisos, panel
+   lateral (sheet), voz y portapapeles.
+   Views y Actions son los registros que rellenan los archivos views-*.js.
    ========================================================= */
+const Views = {};
+const Actions = {};
 
 const ICONS = {
-  home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/>',
-  newspaper: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 8.5h10M7 12h10M7 15.5h6"/>',
-  book: '<path d="M2 4.5h6.5A3.5 3.5 0 0 1 12 8v12.5a2.5 2.5 0 0 0-2.5-2.5H2z"/><path d="M22 4.5h-6.5A3.5 3.5 0 0 0 12 8v12.5a2.5 2.5 0 0 1 2.5-2.5H22z"/>',
-  library: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
-  flask: '<path d="M9 3h6M10 3v6.5L4.6 18.6A1.6 1.6 0 0 0 6 21h12a1.6 1.6 0 0 0 1.4-2.4L14 9.5V3"/><path d="M7.5 15h9"/>',
-  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
-  flame: '<path d="M12 2.5c.8 3.6 4.5 5.4 4.5 10a4.5 4.5 0 0 1-9 0c0-1.9.9-3.3 1.9-4.3.1 1.8.9 2.8 1.9 2.8 0-3-1-5.4.7-8.5z"/>',
-  bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
-  bookmark: '<path d="M6 3h12v18l-6-4-6 4z"/>',
-  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
-  sparkles: '<path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>',
-  x: '<path d="M18 6 6 18M6 6l12 12"/>',
-  'chevron-left': '<path d="m15 18-6-6 6-6"/>',
-  'chevron-right': '<path d="m9 18 6-6-6-6"/>',
-  play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>',
-  check: '<path d="M20 6 9 17l-5-5"/>',
-  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
-  headphones: '<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/>',
-  share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
-  external: '<path d="M14 3h7v7M21 3l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/>',
-  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
-  moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
-  'share-ios': '<path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>',
-  copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
+  home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>',
+  news: '<rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M8 9h8M8 12.5h8M8 16h5"/>',
+  book: '<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5Z"/><path d="M12 6.5v13"/>',
+  glossary: '<path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M5 18a2 2 0 0 1 2-2h11"/><path d="M9 8h5"/>',
+  prompt: '<path d="m5 8 4 4-4 4"/><path d="M12 16h7"/>',
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  back: '<path d="M15 5 8 12l7 7"/>',
+  chevron: '<path d="m9 6 6 6-6 6"/>',
+  external: '<path d="M14 5h5v5"/><path d="m19 5-8 8"/><path d="M17 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4"/>',
+  bookmark: '<path d="M7 4h10v16l-5-3.5L7 20Z"/>',
+  headphones: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6" rx="1"/><rect x="16.5" y="14" width="4" height="6" rx="1"/>',
+  stop: '<rect x="7" y="7" width="10" height="10" rx="1"/>',
+  share: '<path d="M12 4v11"/><path d="m8 8 4-4 4 4"/><path d="M6 13v6h12v-6"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  copy: '<rect x="8.5" y="8.5" width="11" height="11" rx="1.5"/><path d="M15.5 8.5V5.5a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/>',
+  settings: '<circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/>',
+  info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/>',
+  library: '<path d="M5 4v16M9.5 4v16"/><path d="m13.5 5 4.5-1 2.5 15.5-4.5 1Z"/>',
+  alert: '<path d="M12 4 21 19H3Z"/><path d="M12 10v4M12 16.8h.01"/>',
 };
 
 function icon(name, cls = '') {
-  return `<svg class="i ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg>`;
+  return `<svg class="i ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg>`;
 }
 
-const LOGO = `<span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.5-6 5 12 2.5-6H22"/></svg></span>`;
+/* La marca: una línea de pulso dentro de un cuadrado (también es el icono de la app) */
+const LOGO_MARK = `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--accent)"/><path d="M5 17h5l3-8 6 14 3-6h5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 /** Escapa texto para meterlo en HTML sin riesgos. */
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-/** Convierte [[id|texto]] en términos tocables que abren el glosario.
-    SEGURIDAD: primero se escapa TODO el texto (así un <script> llega como texto
-    inofensivo) y después solo se permiten unas pocas etiquetas de formato. */
+/** Convierte [[id|texto]] en enlaces al glosario.
+    SEGURIDAD: primero se escapa TODO el texto y después solo se
+    permiten <b>, <code> y <br>. Cualquier otra etiqueta queda como texto. */
 function rich(text) {
   const safe = esc(text).replace(/&lt;(\/?)(b|code)&gt;|&lt;br\s*\/?&gt;/g, (m, close, tag) => (tag ? `<${close}${tag}>` : '<br>'));
   return safe.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, id, label) => {
     const txt = label || id.replace(/-/g, ' ');
-    return CONCEPTS[id] ? `<button class="term" data-concept="${id}">${txt}</button>` : txt;
+    return CONCEPTS[id] ? `<a class="term" href="#/glosario/${id}" data-concept="${id}">${txt}</a>` : txt;
   });
 }
 
-/** Versión en texto plano (para leer en voz alta o mostrar sin enlaces). */
+/** Texto plano (para leer en voz alta o para buscar). */
 function plain(text) {
-  return String(text)
+  return String(text ?? '')
     .replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, id, label) => label || id.replace(/-/g, ' '))
     .replace(/<br\s*\/?>/g, ' ')
     .replace(/<[^>]+>/g, '');
 }
 
-const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const norm = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-function timeAgo(min) {
+/* ---------- Fechas ---------- */
+function timeAgo(date) {
+  const min = Math.max(1, Math.round((Date.now() - new Date(date)) / 60000));
   if (min < 60) return `hace ${min} min`;
-  if (min < 1440) return `hace ${Math.round(min / 60)} h`;
-  return `hace ${Math.round(min / 1440)} d`;
+  if (min < 1440) { const h = Math.round(min / 60); return `hace ${h} ${h === 1 ? 'hora' : 'horas'}`; }
+  const d = Math.round(min / 1440);
+  return `hace ${d} ${d === 1 ? 'día' : 'días'}`;
 }
-const fmtDate = () => new Intl.DateTimeFormat('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
-const fmtDateShort = () => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'short' }).format(new Date());
-function greeting() {
-  const h = new Date().getHours();
-  if (h < 6) return 'Buenas noches';
-  if (h < 13) return 'Buenos días';
-  if (h < 20) return 'Buenas tardes';
-  return 'Buenas noches';
+const fmtLongDate = (d = new Date()) => new Intl.DateTimeFormat('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
+const fmtClock = d => new Intl.DateTimeFormat('es-ES', { hour: '2-digit', minute: '2-digit' }).format(new Date(d));
+function dayLabel(d) {
+  const date = new Date(d), today = new Date();
+  const key = x => `${x.getFullYear()}-${x.getMonth()}-${x.getDate()}`;
+  const yest = new Date(); yest.setDate(today.getDate() - 1);
+  if (key(date) === key(today)) return 'Hoy';
+  if (key(date) === key(yest)) return 'Ayer';
+  const s = new Intl.DateTimeFormat('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).format(date);
+  return s.charAt(0).toUpperCase() + s.slice(1);
 }
+const capitalize = s => s.charAt(0).toUpperCase() + s.slice(1);
 
-function shuffle(arr) {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  return a;
-}
-/** Orden "aleatorio" pero siempre igual para la misma semilla. */
-function seededOrder(len, seed) {
-  let h = 0;
-  for (const ch of String(seed)) h = (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0;
-  const arr = [...Array(len).keys()];
-  for (let i = len - 1; i > 0; i--) {
-    h = (Math.imul(h, 1103515245) + 12345) >>> 0;
-    const j = h % (i + 1);
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
-/* ---------- Avisos ---------- */
-function toast(html, kind = '') {
+/* ---------- Avisos breves ---------- */
+function toast(text) {
   const root = document.getElementById('toast-root');
   const el = document.createElement('div');
-  el.className = `toast ${kind}`;
-  el.innerHTML = html;
+  el.className = 'toast';
+  el.setAttribute('role', 'status');
+  el.textContent = text;
   root.appendChild(el);
-  setTimeout(() => el.remove(), 3000);
+  setTimeout(() => el.remove(), 2800);
 }
 
-function xpPop(n) {
-  const el = document.createElement('div');
-  el.className = 'xp-pop';
-  el.textContent = `+${n} XP`;
-  document.body.appendChild(el);
-  setTimeout(() => el.remove(), 1300);
-}
-
-function confetti() {
-  const colors = ['#8b5cf6', '#22d3ee', '#f43f5e', '#eab308', '#10b981', '#f97316'];
-  for (let i = 0; i < 70; i++) {
-    const c = document.createElement('div');
-    c.className = 'confetti';
-    c.style.left = Math.random() * 100 + 'vw';
-    c.style.background = colors[i % colors.length];
-    c.style.setProperty('--x', (Math.random() * 200 - 100) + 'px');
-    c.style.setProperty('--r', (Math.random() * 900 - 450) + 'deg');
-    c.style.setProperty('--d', (1.4 + Math.random() * 1.4) + 's');
-    c.style.animationDelay = Math.random() * .25 + 's';
-    document.body.appendChild(c);
-    setTimeout(() => c.remove(), 3200);
-  }
-}
-
-/* ---------- Pantallas superpuestas ---------- */
-let overlayState = null;
-
-function openOverlay(html, opts = {}) {
-  closeOverlay(true, true);
-  const root = document.getElementById('overlay-root');
-  root.innerHTML = `<div class="overlay" role="dialog" aria-modal="true">${html}</div>`;
-  document.body.classList.add('locked');
-  overlayState = { onClose: opts.onClose, locked: !!opts.locked };
-  return root.firstElementChild;
-}
-
-function closeOverlay(silent = false, force = false) {
-  const root = document.getElementById('overlay-root');
-  if (!root.firstElementChild) return;
-  if (overlayState && overlayState.locked && !force) return;
-  const cb = overlayState && overlayState.onClose;
-  overlayState = null;
-  root.innerHTML = '';
-  if (!document.querySelector('.sheet-wrap')) document.body.classList.remove('locked');
-  if (cb) cb();
-  if (!silent) App.render();
-}
-
-function openSheet(html) {
+/* ---------- Panel superpuesto (definiciones rápidas, menú) ---------- */
+let sheetReturnFocus = null;
+function openSheet(html, label = 'Panel') {
   const root = document.getElementById('sheet-root');
-  const existing = root.querySelector('.sheet');
-  if (existing) {
-    existing.innerHTML = `<div class="sheet-handle"></div>${html}`;
-    existing.scrollTop = 0;
-    return;
-  }
-  root.innerHTML = `<div class="sheet-wrap"><div class="sheet-backdrop" data-action="close-sheet"></div><div class="sheet" role="dialog" aria-modal="true"><div class="sheet-handle"></div>${html}</div></div>`;
+  sheetReturnFocus = document.activeElement;
+  root.innerHTML = `<div class="sheet-wrap"><div class="sheet-backdrop" data-action="close-sheet"></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(label)}" tabindex="-1">
+      <button class="sheet-close icon-btn" data-action="close-sheet" aria-label="Cerrar">${icon('x')}</button>
+      ${html}
+    </div></div>`;
   document.body.classList.add('locked');
+  root.querySelector('.sheet').focus();
 }
-
-function closeSheet(silent = false) {
+function closeSheet() {
   const root = document.getElementById('sheet-root');
   if (!root.firstElementChild) return;
   root.innerHTML = '';
-  const overlayOpen = !!document.querySelector('#overlay-root .overlay');
-  if (!overlayOpen) document.body.classList.remove('locked');
-  if (!silent && !overlayOpen) App.render();
+  document.body.classList.remove('locked');
+  if (sheetReturnFocus && sheetReturnFocus.focus) sheetReturnFocus.focus();
 }
 
-/* ---------- Voz (Web Speech API, gratis y sin internet) ---------- */
-function speak(text, onend) {
+/* ---------- Voz (Web Speech API, gratis y sin conexión) ---------- */
+let speakingId = null;
+function speak(text, id = 'x', onend) {
   if (!('speechSynthesis' in window)) { toast('Tu navegador no permite leer en voz alta'); return false; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'es-ES';
   const voice = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith('es'));
   if (voice) u.voice = voice;
-  u.rate = 1.03;
-  if (onend) u.onend = onend;
+  u.onend = () => { if (speakingId === id) speakingId = null; if (onend) onend(); };
+  speakingId = id;
   speechSynthesis.speak(u);
   return true;
 }
 function stopSpeak() {
+  speakingId = null;
   if ('speechSynthesis' in window) speechSynthesis.cancel();
+}
+
+async function copyText(text, done = 'Copiado') {
+  try { await navigator.clipboard.writeText(text); toast(done); }
+  catch (e) { toast('No se pudo copiar. Selecciona el texto y cópialo a mano.'); }
 }

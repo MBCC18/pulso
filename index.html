@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Pulso · Noticias y aprendizaje de IA</title>
-  <meta name="description" content="Las noticias de IA que importan, explicadas a tu nivel, y una ruta para dominar la inteligencia artificial.">
-  <meta name="theme-color" content="#07070c">
+  <meta name="description" content="Las noticias de inteligencia artificial explicadas a tu nivel, un glosario de más de 200 términos y un taller para aprender a escribir prompts.">
+  <meta name="theme-color" content="#f4f6f8">
 
   <!-- App instalable (PWA): ficha de la app, iconos y ajustes para iPhone -->
   <link rel="manifest" href="manifest.webmanifest">
@@ -14,29 +14,34 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Pulso">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <!-- Tipografía IBM Plex: Sans Condensed para titulares, Serif para leer, Sans para la interfaz, Mono para los prompts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <div class="app">
+  <a class="skip-link" href="#view">Saltar al contenido</a>
+  <header class="topbar" id="topbar"></header>
+  <div class="layout">
     <aside class="sidebar" id="sidebar"></aside>
-    <main class="view" id="view"></main>
-    <aside class="rail" id="rail"></aside>
+    <main class="view" id="view" tabindex="-1"></main>
   </div>
-  <nav class="tabbar" id="tabbar"></nav>
+  <nav class="tabbar" id="tabbar" aria-label="Principal"></nav>
 
-  <div id="overlay-root"></div>
   <div id="sheet-root"></div>
-  <div id="toast-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
 
-  <!-- El orden importa: primero los datos, luego la lógica, al final la app -->
+  <!-- El orden importa: datos, contenido, estado, interfaz, pantallas y, al final, el arranque -->
   <script src="js/data.js"></script>
+  <script src="js/prompts.js"></script>
   <script src="js/store.js"></script>
   <script src="js/ui.js"></script>
-  <script src="js/views.js"></script>
+  <script src="js/views-core.js"></script>
+  <script src="js/views-learn.js"></script>
+  <script src="js/views-prompts.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
