@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:23:27.413Z",
+  "generatedAt": "2026-12-06T13:11:35.197Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -90,7 +90,7 @@
       "sensitive": false,
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
-      "sources": 4,
+      "sources": 5,
       "published": "2026-12-05T09:00:00.000Z",
       "readMin": 2,
       "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -101,14 +101,19 @@
           "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         },
         {
+          "source": "TechCrunch",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
           "source": "The Verge",
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
         },
         {
-          "source": "TechCrunch",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          "source": "Xataka",
+          "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+          "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
         },
         {
           "source": "Hacker News",
@@ -123,59 +128,261 @@
       }
     },
     {
-      "id": "r4e02ed2490",
+      "id": "r8925283b2a",
       "schema": 2,
-      "title": "Trump defiende a Jensen Huang tras comparecencia ante el Senado",
-      "dek": "El presidente estadounidense mantiene su apoyo al CEO de Nvidia pese a las preguntas del Comité Bancario, mientras su familia sigue operando con acciones de la compañía.",
+      "title": "Jensen Huang responde con \"no recuerdo\" a preguntas clave en el Comité de Asuntos Exteriores",
+      "dek": "El CEO de Nvidia repitió cientos de veces que no recordaba o desconocía detalles sobre su autorización de seguridad y la relación con Megaspeed, según el acta pública del testimonio.",
       "cat": "empresas",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "La información proviene de varios medios que citan la comparecencia y declaraciones de Trump.",
+      "evidenceNote": "La información proviene del artículo de TechCrunch que cita el comunicado del comité y la transcripción del testimonio.",
       "bullets": [
-        "Trump afirmó que no encontró indicios de delito tras el interrogatorio de Huang al Senado.",
-        "El presidente ha realizado entre 27 y 97,5 millones de dólares en operaciones con acciones de Nvidia.",
-        "Los hijos de Trump también están vinculados a fondos con exposición a Nvidia, bajo investigación del Congreso."
+        "Huang utilizó \"no recuerdo\" 138 veces y \"no sé\" 122 en su comparecencia ante el Comité de Asuntos Exteriores de la Cámara.",
+        "El presidente del comité, Brian Mast, criticó la falta de claridad del CEO sobre su nivel de autorización de seguridad y su vínculo con la empresa Megaspeed.",
+        "Nvidia anunció un retraso en una presentación regulatoria para investigar el asunto del supuesto affair de Huang y otras posibles irregularidades."
       ],
       "body": [
-        "El presidente Donald Trump declaró que, tras la comparecencia de Jensen Huang ante el Comité Bancario del Senado, no percibe indicios de conducta criminal en la gestión de Nvidia. Estas palabras contrastan con comentarios previos donde parecía dudar del CEO.",
-        "Trump ha realizado numerosas transacciones con acciones de Nvidia a través de la Trump Organization, con un valor estimado entre 27 y 97,5 millones de dólares. La compañía vio una caída tras la dimisión de Huang y una rápida recuperación cuando fue reinstalado, lo que provocó una pausa breve en los futuros del NASDAQ‑100.",
-        "Los hijos de Trump, Eric y Donald Jr., ocupan cargos en firmas que mantienen relaciones con Nvidia. Un fondo liderado por Donald Jr., 1789 Capital, está bajo investigación del representante Jamie Raskin por su volumen de operaciones."
+        "Jensen Huang, director ejecutivo de Nvidia, compareció ante el Comité de Asuntos Exteriores de la Cámara de Representantes en una sesión cerrada. Durante el interrogatorio, el presidente del comité, Brian Mast, señaló que Huang respondió con \"no recuerdo\" o \"no sé\" en más de 250 ocasiones, incluyendo preguntas sobre su autorización de seguridad y su relación con la empresa de chips Singapur Megaspeed.",
+        "El testimonio también abordó la supuesta relación personal de Huang con Alice Huang, ejecutiva de Megaspeed, y su posible acceso a información sensible. Huang afirmó no haber visto documentos de diligencia y negó haber recibido instrucciones del Gobierno para su testimonio. El comité describió la actitud del CEO como \"ciego voluntario\" y pidió que se apruebe legislación de control de exportaciones antes de fin de año."
       ],
-      "why": "Entender la relación entre la política y los grandes inversores ayuda a contextualizar la influencia que pueden ejercer en el mercado de la IA y los semiconductores. Es relevante para quienes siguen la evolución de Nvidia y su impacto en la industria.",
-      "context": "Nvidia es el principal fabricante de [[gpu|GPUs]] usadas para [[entrenamiento|entrenamiento]] e [[inferencia|inferencia]] de modelos de IA. Su CEO, Jensen Huang, ha sido objeto de escrutinio político por la magnitud de su influencia en el sector tecnológico.",
-      "watch": "Seguirá la investigación del Congreso sobre los fondos vinculados a la familia Trump y cualquier posible cambio en la política de inversión del presidente.",
+      "why": "Este episodio pone de relieve la exposición de Nvidia a riesgos de seguridad nacional y a la presión regulatoria en EE. UU. Los seguidores de la IA deben vigilar cómo afecta a la confianza en la empresa y a sus futuras operaciones internacionales.",
+      "context": "Nvidia es el principal fabricante de [[gpu|GPUs]] usadas en entrenamiento e inferencia de modelos de IA. Sus productos son estratégicos para la defensa y la investigación, lo que los sitúa bajo escrutinio de autoridades de seguridad.",
+      "watch": "Seguir la evolución de la legislación de exportación de chips y cualquier nueva declaración de Nvidia sobre la investigación interna del asunto.",
       "explain": {
-        "principiante": "Es como si un presidente apoyara a un director de una gran fábrica porque sus decisiones hacen que el valor de la fábrica suba, y además él mismo compra y vende acciones de esa fábrica.",
-        "intermedio": "Trump respalda al CEO de Nvidia, empresa clave en chips para IA, mientras su familia invierte grandes sumas en sus acciones, lo que genera sospechas de conflicto de intereses y ha llamado la atención del Congreso.",
-        "experto": "La defensa pública de Trump a Huang, combinada con transacciones significativas en Nvidia y la exposición de fondos familiares, plantea riesgos de manipulación de mercado y posibles conflictos regulatorios, especialmente bajo la creciente vigilancia de actividades financieras vinculadas a la IA."
+        "principiante": "Imagínate que el director de una empresa es interrogado y, cuando le preguntan cosas importantes, responde que no lo recuerda. Eso genera dudas sobre si la empresa está cumpliendo con las normas de seguridad.",
+        "intermedio": "El CEO de Nvidia, cuya compañía suministra GPUs críticas para IA, respondió repetidamente que no recordaba detalles sobre su autorización de seguridad y su relación con una empresa de chips, lo que ha generado críticas de los legisladores estadounidenses.",
+        "experto": "El testimonio revela posibles brechas de cumplimiento en la gestión de autorizaciones de seguridad y relaciones con entidades vinculadas a China, lo que podría desencadenar sanciones regulatorias y afectar la cadena de suministro de GPUs para IA."
       },
       "concepts": [
         "gpu",
-        "entrenamiento",
-        "inferencia"
+        "modelo"
       ],
-      "sensitive": true,
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge",
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
       "sources": 2,
       "published": "2026-12-04T18:45:03.000Z",
       "readMin": 3,
-      "originalTitle": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "originalTitle": "Jensen Huang does not recall",
       "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-        },
         {
           "source": "TechCrunch",
           "title": "Jensen Huang does not recall",
           "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
         },
         {
-          "source": "TechCrunch",
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+          "source": "The Verge",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r858d1ef60a",
+      "schema": 2,
+      "title": "Un agente de IA organiza el amigo invisible a través de WhatsApp",
+      "dek": "El autor de Xataka describe cómo su Dot de ChatGPT gestiona emparejamientos y envía mensajes en un grupo de regalo secreto.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
+      "bullets": [
+        "El [[agente|agente]] Dot de ChatGPT recibe la lista de participantes y genera los emparejamientos del amigo invisible.",
+        "A través de un número secundario de WhatsApp conectado al navegador, el agente envía los mensajes de asignación a cada participante.",
+        "El autor advierte sobre riesgos de [[privacidad|privacidad]] y la necesidad de obtener el consentimiento de los contactos antes de usar la IA."
+      ],
+      "body": [
+        "En un artículo de Xataka, el autor relata cómo ha utilizado su Dot, un agente basado en ChatGPT, para organizar el amigo invisible de su grupo de amigos. Después de cargar la lista de participantes, el agente se encargó de crear los emparejamientos y redactar los mensajes de notificación.",
+        "Para enviar los avisos, el autor conectó un número secundario de WhatsApp al navegador del agente, permitiendo que Dot enviara los mensajes directamente. Señala que, aunque es posible hacerlo sin esa configuración, la solución simplifica la gestión y evita la necesidad de aplicaciones adicionales.",
+        "El texto también subraya los riesgos de privacidad asociados al uso de agentes de IA con contactos personales, recomendando solicitar permiso a los participantes y ser consciente de las políticas de WhatsApp que podrían limitar este tipo de automatización."
+      ],
+      "why": "Esta práctica muestra cómo los agentes de IA pueden automatizar tareas sociales cotidianas, lo que interesa a usuarios que buscan simplificar la organización de eventos grupales.",
+      "context": "Los agentes de IA, como Dot, permiten ejecutar acciones mediante [[prompt|prompts]] y pueden integrarse con aplicaciones de mensajería mediante navegadores o APIs. Su uso está creciendo en entornos personales y profesionales.",
+      "watch": "Será importante observar la evolución de las políticas de WhatsApp y la aceptación de los usuarios respecto al uso de IA para comunicaciones privadas.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente virtual que, con una lista de nombres, decide quién regala a quién y envía los avisos por WhatsApp, ahorrándote el trabajo manual.",
+        "intermedio": "El agente Dot recibe un prompt con la lista de participantes, genera emparejamientos mediante un [[llm|modelo de lenguaje]] y, usando un número de WhatsApp conectado al navegador, envía los mensajes automáticamente.",
+        "experto": "Esta integración combina la generación de texto de un LLM con la automatización de mensajería mediante control de navegador, planteando desafíos de privacidad, cumplimiento de políticas de plataformas y gestión de credenciales."
+      },
+      "concepts": [
+        "agente",
+        "privacidad",
+        "prompt",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-06T13:02:20.000Z",
+      "readMin": 2,
+      "originalTitle": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+          "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3020862a51",
+      "schema": 2,
+      "title": "Xiaomi prevé alargar ciclo de sustitución de móviles a cuatro o cinco años",
+      "dek": "Ante la crisis de precios de memorias NAND y DRAM, el presidente de Xiaomi indica que el ciclo de renovación de smartphones podría extenderse hasta cinco años.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en declaraciones de Lu Weibing en la presentación de resultados de Xiaomi y datos de estudios de mercado citados por Xataka.",
+      "bullets": [
+        "Xiaomi anticipa que el ciclo de sustitución pasará de tres a cuatro o cinco años por el encarecimiento de componentes.",
+        "Counterpoint Research y la GSMA ya observan una tendencia al alargamiento de los ciclos, con medias cercanas a los 43 meses.",
+        "Los envíos mundiales de móviles cayeron 21,2 % en el tercer trimestre de 2026, reflejando la presión de la crisis de memorias."
+      ],
+      "body": [
+        "En la conferencia de resultados del tercer trimestre, Lu Weibing, presidente de Xiaomi, señaló que el ciclo de sustitución de smartphones, que antes rondaba los tres años, podría extenderse a cuatro o cinco años. Argumenta que el aumento de los costes de componentes, especialmente la DRAM, obliga a que los nuevos modelos ofrezcan mejoras sustanciales para justificar la compra.",
+        "Estudios de Counterpoint Research indican que el ciclo global alcanzó 43,4 meses en 2023 y se mantuvo en 43 meses en 2024, mientras que la encuesta de la GSMA de 2024 muestra que el 40 % de los usuarios planea conservar su teléfono más allá de los tres años. Otros informes, como el de Assurant, revelan una antigüedad media de los dispositivos entregados en 2026 cercana a los cuatro años.",
+        "Los datos de IDC confirman una caída del 21,2 % en los envíos mundiales de móviles en el tercer trimestre de 2026, con una disminución del 29,2 % para Xiaomi. La empresa atribuye este descenso a la crisis de memorias y al encarecimiento de los componentes, previendo que el precio medio de venta siga subiendo."
+      ],
+      "why": "Este posible alargamiento del ciclo de sustitución afecta a fabricantes, operadores y consumidores, pues modifica la dinámica de ventas y la estrategia de precios en un mercado ya tensionado.",
+      "context": "La escasez y el aumento de precios de memorias NAND y DRAM están presionando a toda la cadena de suministro tecnológica, lo que se traduce en mayores costes de producción de smartphones.",
+      "watch": "Será clave observar si los ciclos de renovación se prolongan efectivamente en los próximos trimestres y cómo reaccionan los precios y la oferta de dispositivos.",
+      "explain": {
+        "principiante": "Imagina que tu coche necesita reparaciones cada tres años; si las piezas se vuelven más caras, decides usarlo más tiempo antes de comprar uno nuevo. Lo mismo ocurre con los móviles.",
+        "intermedio": "El aumento de los precios de componentes críticos, como la DRAM, eleva el coste total de los smartphones, lo que lleva a los usuarios a posponer la compra de un nuevo modelo hasta que la mejora justifique el gasto.",
+        "experto": "La prolongación del ciclo de sustitución implica una presión a la baja en los volúmenes de venta, potencialmente reduciendo los márgenes de los OEM y obligando a una mayor diferenciación de producto para mantener la demanda."
+      },
+      "concepts": [
+        "razonamiento",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-06T12:30:23.000Z",
+      "readMin": 3,
+      "originalTitle": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
+          "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf8ed5972d4",
+      "schema": 2,
+      "title": "OpenAI enfrenta dificultades financieras y retrasa su salida a bolsa",
+      "dek": "La empresa no logra cerrar una ronda de 20.000 millones y reporta pérdidas de más de 10.000 millones de dólares en el último trimestre.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos extraídos del reportaje del Financial Times citado por Xataka.",
+      "bullets": [
+        "OpenAI no ha conseguido cerrar una ronda de financiación de 20.000 millones de dólares, rebajando la [[valoracion|valoración]] prevista.",
+        "Según el FT, la compañía perdió 13.000 millones de dólares en el tercer trimestre, con un margen operativo de -109 %.",
+        "Se estima que el gasto en [[inferencia|inferencia]] alcanzará 14.000 millones de dólares en 2026, mientras solo el 8 % de los 1.200 millones de usuarios semanales paga."
+      ],
+      "body": [
+        "OpenAI sigue sin lograr una ronda de financiación de 20.000 millones de dólares, una cifra que había sido inicialmente de 30.000 millones con una valoración de 1,4 billones. La falta de inversión ha obligado a la empresa a reducir la valoración esperada y a posponer su salida a bolsa, ahora prevista para algún momento de 2027.",
+        "El Financial Times indica que OpenAI registró una pérdida de 13.000 millones de dólares en el tercer trimestre, mientras que el Wall Street Journal reporta una cifra ligeramente menor de 10.900 millones, ambas con un margen operativo negativo del 109 %. Estas pérdidas superan ampliamente las de Anthropic, que en el mismo periodo perdió 567 millones de dólares.",
+        "ChatGPT sigue siendo el chatbot más usado, con 1.200 millones de usuarios semanales, pero solo alrededor del 8 % son suscriptores de pago. La empresa estima que el gasto en inferencia alcanzará los 14.000 millones de dólares en 2026, gran parte del cual corresponde a usuarios gratuitos."
+      ],
+      "why": "Entender la situación financiera de OpenAI es clave para inversores y observadores del sector IA, ya que afecta la viabilidad de sus productos y su capacidad para competir con rivales como Anthropic.",
+      "context": "OpenAI depende de rondas de capital privado y de ingresos por suscripciones para financiar su infraestructura de [[computo|cómputo]], que es intensiva en recursos. La presión del mercado ha llevado a la empresa a considerar una salida a bolsa.",
+      "watch": "Se seguirá de cerca la evolución de la ronda de financiación y la fecha definitiva de la IPO, así como cualquier ajuste en los márgenes operativos.",
+      "explain": {
+        "principiante": "OpenAI gasta mucho dinero en mantener su chatbot funcionando y, al no conseguir suficiente inversión, está en aprietos financieros, como una tienda que vende mucho pero pocos clientes pagan.",
+        "intermedio": "La empresa pierde más de 10 000 millones de dólares trimestrales y necesita capital para cubrir los altos costes de inferencia, que son los cálculos que hacen sus modelos para responder a los usuarios.",
+        "experto": "Las pérdidas reflejan márgenes operativos negativos del -109 % y una dependencia de usuarios gratuitos que diluye la rentabilidad. La revaluación de la ronda y el retraso de la IPO indican incertidumbre en la valoración de mercado frente a competidores regulados como Anthropic."
+      },
+      "concepts": [
+        "valoracion",
+        "inferencia",
+        "centro-datos",
+        "computo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-06T11:00:23.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI tiene mala pinta",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "OpenAI tiene mala pinta",
+          "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6f63632d11",
+      "schema": 2,
+      "title": "Tiago Forte revisa su método “Second Brain” tras la llegada de ChatGPT",
+      "dek": "El creador del método de productividad admite que la IA ha cambiado la forma de organizar la información personal.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo publicado en Xataka.",
+      "bullets": [
+        "Forte dejó de impartir Building a Second Brain en 2023 tras 6.000 alumnos y la aparición de ChatGPT.",
+        "En 2026 relanza una formación adaptada a la IA, centrada en el concepto de “contexto”.",
+        "El nuevo enfoque reduce la carga de clasificación manual, pero mantiene la responsabilidad del criterio humano."
+      ],
+      "body": [
+        "Tiago Forte, autor del método “Second Brain”, anunció en 2023 que dejaría de ser el instructor principal de Building a Second Brain después de seis años y unos 6.000 alumnos. La decisión estuvo motivada por la aparición de ChatGPT, que según él, hacía obsoletos muchos de los pasos de captura y organización tradicionales.",
+        "Tras tres años de reflexión, Forte volvió a lanzar una formación en 2026, pero con un enfoque diferente. El nuevo programa se basa en la capacidad de los modelos de IA para buscar relaciones y recuperar información sin la necesidad de etiquetar y clasificar exhaustivamente cada documento.",
+        "Aunque la IA aligera la carga de gestión de datos, Forte advierte que el criterio humano sigue siendo esencial. El concepto de “contexto” pasa a ser central: las notas deben estar claras para que la máquina pueda utilizarlas, pero la selección y valoración de la información sigue siendo responsabilidad del usuario."
+      ],
+      "why": "Esta evolución muestra cómo la IA está transformando herramientas de productividad personal, relevante para profesionales y estudiantes que buscan optimizar su gestión del conocimiento.",
+      "context": "El método “Second Brain” se basa en capturar, organizar, destilar y expresar información. La llegada de grandes [[llm|modelos de lenguaje]] ha permitido búsquedas semánticas avanzadas, reduciendo la necesidad de estructuras rígidas.",
+      "watch": "Seguir la adopción de la nueva formación de Forte y observar cómo otras metodologías de productividad incorporan IA para la gestión del conocimiento.",
+      "explain": {
+        "principiante": "Antes guardabas notas en carpetas para que tu yo del futuro las encontrara; ahora la IA busca esas notas por ti, pero sigue siendo tu decisión qué guardar.",
+        "intermedio": "Los modelos de lenguaje como ChatGPT pueden relacionar documentos y responder preguntas sin que los usuarios los etiqueten previamente, aunque el criterio de selección sigue siendo humano.",
+        "experto": "La integración de LLM en flujos de PKM (Personal Knowledge Management) reduce la carga de clasificación manual, pero plantea desafíos de alineación de contexto y control de la calidad de la información almacenada."
+      },
+      "concepts": [
+        "modelo",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-06T10:02:23.000Z",
+      "readMin": 2,
+      "originalTitle": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
+          "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo"
         }
       ],
       "fullArticle": true,
@@ -225,8 +432,61 @@
       "coverage": [
         {
           "source": "Xataka",
-          "title": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones dólares",
+          "title": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones de dólares",
           "link": "https://www.xataka.com/magnet/elon-musk-quiere-convertir-sol-negocio-definitivo-tiene-mente-cifra-128-trillones-dolares"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra7a4aabf90",
+      "schema": 2,
+      "title": "MAI Transcribe 2.5 supera a sus rivales en precisión y velocidad",
+      "dek": "El nuevo modelo de reconocimiento de voz procesa una hora de audio en menos de 6 s, cubre 65 idiomas y cuesta 0,10 USD por hora.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del comunicado oficial de MAI sobre el lanzamiento de Transcribe 2.5.",
+      "bullets": [
+        "Procesa una hora de audio en menos de 6 segundos, 7‑9 veces más rápido que los principales competidores.",
+        "Alcanza un WER medio del 4,5 % y reduce el WDER un 66 % en reuniones complejas.",
+        "Soporta 65 idiomas, hasta 10 000 palabras clave y está disponible a 0,10 USD por hora de audio."
+      ],
+      "body": [
+        "MAI ha puesto a disposición MAI Transcribe 2.5, una versión mejorada de su anterior modelo de reconocimiento de voz. Según el anuncio, el nuevo sistema es más rápido y preciso, procesando una hora de audio en menos de seis segundos y manteniendo un coste de 0,10 USD por hora.",
+        "En pruebas de referencia, Transcribe 2.5 lidera el [[benchmark|benchmark]] FLEURS en 64 idiomas con un error de palabra medio del 4,5 %, superando a Scribe v3, Gemini 3.5 Transcribe y GPT‑Transcribe. También ocupa el primer puesto en la tabla de clasificación independiente de David AI, que evalúa conversaciones reales en 21 lenguas.",
+        "El avance más destacado es la diarización de hablantes: el modelo reduce el Word Diarization Error Rate en un 66 % frente a la generación anterior, mejorando la atribución de palabras en entornos ruidosos y con acentos diversos."
+      ],
+      "why": "Este lanzamiento es relevante para profesionales que dependen de transcripciones precisas y rápidas, como centros de atención telefónica, podcasters y equipos de reuniones. La mejora en diarización y velocidad abre nuevas posibilidades de análisis en tiempo real.",
+      "context": "Los sistemas de reconocimiento de voz compiten en precisión (WER) y [[latencia|latencia]], y la diarización sigue siendo un reto en entornos ruidosos. Los benchmarks como FLEURS y David AI se usan para comparar el rendimiento real de los modelos.",
+      "watch": "Seguir la adopción de MAI Transcribe 2.5 en plataformas como Microsoft Foundry y OpenRouter, y observar futuras actualizaciones de precios o mejoras de cobertura lingüística.",
+      "explain": {
+        "principiante": "Imagina que tienes una grabación de una reunión y, en pocos segundos, obtienes un texto con lo que dijo cada persona, sin errores ni palabras inventadas.",
+        "intermedio": "MAI Transcribe 2.5 combina un modelo de reconocimiento de voz con técnicas avanzadas de diarización, logrando un bajo Word Error Rate y reduciendo el Word Diarization Error Rate, todo con una latencia mínima.",
+        "experto": "El modelo sitúa su punto en la frontera precisión‑latencia, ofreciendo 7,5‑8,7× mayor velocidad que competidores como Scribe v3 y GPT‑Transcribe, mientras mantiene un WER de 4,5 % y mejora significativamente la diarización, lo que lo hace atractivo para aplicaciones de análisis en tiempo real."
+      },
+      "concepts": [
+        "benchmark",
+        "leaderboard",
+        "latencia",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-06T04:03:56.000Z",
+      "readMin": 3,
+      "originalTitle": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "link": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ],
       "fullArticle": true,
@@ -1828,114 +2088,6 @@
           "source": "Google AI",
           "title": "3 Gemini holiday trends — and prompts to try",
           "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rec02305e0a",
-      "title": "OpenAI explica cómo mide la alineación de sus modelos",
-      "cat": "investigacion",
-      "emoji": "🧭",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "La noticia describe procesos internos sin prometer resultados extraordinarios",
-      "bullets": [
-        "OpenAI usa evaluaciones estáticas para medir alineación.",
-        "También monitoriza el comportamiento durante el entrenamiento y la puesta en producción.",
-        "Realiza auditorías adversarias para detectar fallos de alineación."
-      ],
-      "why": "Entender cómo se controla la alineación ayuda a crear IA más segura y fiable.",
-      "context": "La alineación es el proceso de asegurar que los modelos actúen según los objetivos humanos. Es un tema central en la investigación de IA responsable.",
-      "explain": {
-        "principiante": "Es como probar un coche en diferentes pistas antes de venderlo, para asegurarse de que sigue las reglas de tráfico.",
-        "intermedio": "OpenAI combina pruebas estáticas, vigilancia continua durante el entrenamiento y auditorías diseñadas para engañar al modelo, buscando desviaciones de los objetivos deseados.",
-        "experto": "Las evaluaciones estáticas ofrecen métricas puntuales, la monitorización captura drift en tiempo real, y las auditorías adversarias exploran vulnerabilidades de alineación, complementándose para una cobertura más completa."
-      },
-      "concepts": [
-        "benchmark",
-        "inferencia",
-        "rag"
-      ],
-      "quiz": {
-        "q": "¿Cuál de los siguientes métodos NO menciona OpenAI para medir la alineación?",
-        "options": [
-          "Evaluaciones estáticas",
-          "Monitorización durante el entrenamiento",
-          "Pruebas de velocidad de inferencia"
-        ],
-        "answer": 2,
-        "explain": "La noticia solo habla de evaluaciones estáticas, monitorización y auditorías adversarias; no menciona pruebas de velocidad de inferencia."
-      },
-      "sensitive": false,
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-03T12:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "How we measure alignment",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How we measure alignment",
-          "link": "https://openai.com/index/how-we-measure-alignment"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r66a22631f3",
-      "title": "Pillsbury explora IA para acceder a su conocimiento legal colectivo",
-      "cat": "empresas",
-      "emoji": "⚖️",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Promete mejorar la eficiencia sin sustituir el juicio humano.",
-      "bullets": [
-        "Pillsbury está evaluando usar IA para que los abogados consulten trabajos previos del despacho.",
-        "El objetivo es facilitar el acceso a información interna sin que la IA tome decisiones legales.",
-        "Oz Benamram, Chief AI Officer, asegura que la herramienta mantendrá la responsabilidad del abogado."
-      ],
-      "why": "Entender cómo los bufetes integran IA ayuda a ver aplicaciones reales y límites de la tecnología en profesiones reguladas.",
-      "context": "Los despachos legales buscan herramientas que agilicen la búsqueda de precedentes internos sin perder control humano.",
-      "explain": {
-        "principiante": "Imagina una biblioteca digital donde los abogados pueden buscar rápidamente casos anteriores, pero siguen decidiendo qué usar.",
-        "intermedio": "La IA indexa y recupera documentos internos del bufete, ofreciendo sugerencias basadas en trabajos previos mientras el abogado revisa y valida.",
-        "experto": "Se trata de un sistema de recuperación aumentada que combina [[embeddings|embeddings]] y búsqueda semántica con control de flujo de decisión humana, evitando que el modelo genere juicios autónomos."
-      },
-      "concepts": [
-        "rag",
-        "embeddings",
-        "api"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el papel principal de la IA según Pillsbury?",
-        "options": [
-          "Tomar decisiones legales por completo",
-          "Ayudar a los abogados a buscar trabajos previos manteniendo su juicio",
-          "Reemplazar a los abogados en todas sus tareas"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que la IA sirve para que los abogados accedan a conocimientos previos, pero la decisión final sigue siendo humana."
-      },
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-03T08:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "link": "https://openai.com/business/customer-stories/pillsbury"
         }
       ],
       "ai": {
