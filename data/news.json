@@ -1,45 +1,96 @@
 {
-  "generatedAt": "2026-12-05T19:02:19.079Z",
+  "generatedAt": "2026-12-06T01:27:46.411Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
+  "sourcesList": [
+    {
+      "name": "OpenAI",
+      "type": "oficial"
+    },
+    {
+      "name": "Google DeepMind",
+      "type": "oficial"
+    },
+    {
+      "name": "Google AI",
+      "type": "oficial"
+    },
+    {
+      "name": "Nvidia",
+      "type": "oficial"
+    },
+    {
+      "name": "Hugging Face",
+      "type": "oficial"
+    },
+    {
+      "name": "Microsoft AI",
+      "type": "oficial"
+    },
+    {
+      "name": "TechCrunch",
+      "type": "medio"
+    },
+    {
+      "name": "The Verge",
+      "type": "medio"
+    },
+    {
+      "name": "Ars Technica",
+      "type": "medio"
+    },
+    {
+      "name": "MIT Technology Review",
+      "type": "medio"
+    },
+    {
+      "name": "VentureBeat",
+      "type": "medio"
+    },
+    {
+      "name": "Xataka",
+      "type": "medio"
+    },
+    {
+      "name": "Hacker News",
+      "type": "comunidad"
+    }
+  ],
   "items": [
     {
       "id": "r819f28e69b",
-      "title": "OpenAI y Anthropic piden adopción rápida de estándares post‑cuánticos de NIST",
-      "cat": "regulacion",
-      "emoji": "🛡️",
+      "schema": 2,
+      "title": "OpenAI y Anthropic detectan vulnerabilidades en criptografía actual",
+      "dek": "Los hallazgos, que no afectan a los estándares post‑cuánticos de NIST, se han comunicado al gobierno de EE. UU. y se acelerará la migración a criptografía resistente al quantum.",
+      "cat": "investigacion",
       "importance": 2,
-      "hype": 30,
-      "hypeNote": "Promueven estándares ya definidos por NIST, sin promesas tecnológicas nuevas",
+      "evidence": "anuncio",
+      "evidenceNote": "Declaración conjunta publicada por OpenAI y Anthropic.",
       "bullets": [
-        "OpenAI y Anthropic advierten debilidades en criptografía actual usada en internet.",
-        "Apoyan la adopción acelerada de los estándares post‑cuánticos de NIST.",
-        "Los estándares propuestos son resistentes a ataques de ordenadores cuánticos."
+        "Investigadores de OpenAI y Anthropic hallaron debilidades matemáticas en criptografía usada en Internet.",
+        "Los fallos no comprometen los estándares post‑cuánticos de NIST y no suponen una amenaza inmediata.",
+        "Ambas compañías acelerarán la migración de sus sistemas a criptografía post‑cuántica antes de mediados de 2027."
       ],
-      "why": "Entender la seguridad de los sistemas IA y por qué es crucial que la infraestructura criptográfica evolucione.",
-      "context": "NIST está definiendo normas criptográficas que puedan resistir ataques de futuros ordenadores cuánticos.",
+      "body": [
+        "OpenAI y Anthropic han comunicado que, durante pruebas internas de modelos no publicados, identificaron debilidades en la matemática que sustenta parte de la criptografía de Internet. Según la declaración conjunta, esas vulnerabilidades siempre han existido y no afectan a los estándares post‑cuánticos aprobados por NIST.",
+        "Las empresas informaron de inmediato al gobierno de EE. UU., que incluyó la referencia en su anuncio del 2 de diciembre. Ambas compañías apoyan la convocatoria oficial para acelerar la adopción de criptografía post‑cuántica, que emplea principios matemáticos diferentes y no comparte esas debilidades.",
+        "OpenAI y Anthropic han restringido el acceso a los detalles de sus hallazgos, reforzado la seguridad de sus modelos más avanzados y adelantado la migración de sus sistemas críticos a criptografía resistente al quantum, con una fecha objetivo antes de la primera mitad de 2027."
+      ],
+      "why": "Entender estas vulnerabilidades ayuda a los profesionales de IA y seguridad a anticipar riesgos y a planificar la transición a criptografía post‑cuántica, un paso clave para la protección de datos a largo plazo.",
+      "context": "Los modelos de IA pueden probar la resistencia de los algoritmos criptográficos antes de su despliegue. La comunidad ha advertido desde hace años la necesidad de migrar a estándares post‑cuánticos ante la amenaza de la computación cuántica.",
+      "watch": "Seguirá la evolución de la migración de sistemas a criptografía post‑cuántica y cualquier posible divulgación de métodos de ataque.",
       "explain": {
-        "principiante": "Es como cambiar la cerradura de tu casa porque se ha descubierto que la actual se puede abrir con una ganzúa nueva; la nueva cerradura (estándar post‑cuántico) es mucho más segura.",
-        "intermedio": "Los algoritmos actuales (RSA, ECC) pueden romperse con computación cuántica; los estándares post‑cuánticos usan problemas matemáticos que siguen siendo difíciles incluso para ordenadores cuánticos.",
-        "experto": "La adopción rápida de los estándares NIST mitigará riesgos de vulnerabilidades emergentes en protocolos TLS/HTTPS, obligando a proveedores de IA a actualizar sus pipelines de cifrado y gestión de claves."
+        "principiante": "Es como descubrir que una cerradura antigua tiene una pieza débil: aunque no se pueda abrir fácilmente ahora, es mejor cambiarla antes de que aparezca una herramienta que lo haga.",
+        "intermedio": "Los investigadores probaron sus modelos de IA contra algoritmos criptográficos y encontraron fallos en la matemática subyacente, aunque los nuevos estándares post‑cuánticos siguen siendo seguros.",
+        "experto": "Los hallazgos revelan vulnerabilidades en algoritmos basados en problemas clásicos, sin impactar los esquemas basados en problemas de retícula o lattices. La respuesta coordinada con el gobierno y la aceleración de la migración a criptografía post‑cuántica son críticas para mitigar riesgos futuros."
       },
       "concepts": [
         "llm"
       ],
-      "quiz": {
-        "q": "¿Qué tipo de estándares de criptografía apoyan OpenAI y Anthropic?",
-        "options": [
-          "Estándares clásicos RSA",
-          "Estándares post‑cuánticos de NIST",
-          "Nuevos algoritmos de IA"
-        ],
-        "answer": 1,
-        "explain": "La declaración menciona explícitamente el apoyo a los estándares post‑cuánticos de NIST, diseñados para resistir ataques cuánticos."
-      },
       "sensitive": false,
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
-      "sources": 1,
+      "sources": 4,
       "published": "2026-12-05T09:00:00.000Z",
       "readMin": 2,
       "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -48,8 +99,181 @@
           "source": "OpenAI",
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "source": "The Verge",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "link": "https://www.anthropic.com/news/joint-statement-cryptography"
         }
       ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8925283b2a",
+      "schema": 2,
+      "title": "Jensen Huang responde con “no recuerdo” a preguntas clave del Congreso",
+      "dek": "El CEO de Nvidia repitió “no recuerdo” y “no sé” en su comparecencia ante el Comité de Asuntos Exteriores y el Senado, según el texto publicado por el comité.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch publica el texto de la comparecencia y la declaración del comité.",
+      "bullets": [
+        "Huang utilizó “no recuerdo” 138 veces y “no sé” 122 durante su testimonio ante el Comité de Asuntos Exteriores de la Cámara.",
+        "Los congresistas cuestionaron su nivel de autorización de seguridad y su relación con la empresa Singapurí Megaspeed, a la que respondió sin datos concretos.",
+        "Tras la comparecencia, Nvidia retrasó una presentación regulatoria para investigar la aventura de Huang con Alice Huang y otras posibles implicaciones."
+      ],
+      "body": [
+        "El presidente de Nvidia, Jensen Huang, compareció ante el Comité de Asuntos Exteriores de la Cámara y, según el texto publicado por el comité, respondió con “no recuerdo” 138 veces y “no sé” 122. Los legisladores, encabezados por el presidente del comité Brian Mast, criticaron su aparente falta de conocimiento sobre su propia autorización de seguridad y sobre la empresa de chips Singapurí Megaspeed.",
+        "En el intercambio, Huang admitió haber tenido una aventura con Alice Huang y reconoció que probablemente poseía una autorización de seguridad en ese periodo, pero no pudo precisar fechas ni documentos revisados. También negó haber recibido instrucciones del Consejo de la Casa Blanca para su testimonio.",
+        "Tras la comparecencia, Nvidia anunció la postergación de una presentación regulatoria para investigar la aventura de Huang y la conducta de otros ejecutivos, mientras el Congreso exigía legislación de control de exportaciones antes de fin de año."
+      ],
+      "why": "La falta de claridad del CEO de Nvidia ante el Congreso genera incertidumbre sobre la gestión de riesgos de seguridad nacional vinculados a sus chips. Es relevante para inversores, reguladores y profesionales que siguen la relación entre la industria de semiconductores y la política exterior.",
+      "context": "Nvidia es líder mundial en [[gpu|GPU]] y suministra componentes críticos para centros de datos y aplicaciones de IA. El Congreso de EE. UU. ha intensificado la supervisión de exportaciones de tecnología a China por motivos de seguridad.",
+      "watch": "Se observará si el Congreso aprueba nuevas leyes de control de exportaciones y cómo Nvidia responde a la investigación interna sobre la aventura de su CEO.",
+      "explain": {
+        "principiante": "Imagina que el jefe de una empresa importante es interrogado y, en vez de dar respuestas claras, dice que no recuerda nada. Eso genera dudas sobre si la empresa está bien gestionada.",
+        "intermedio": "Huang, al no poder confirmar su nivel de autorización de seguridad ni su conocimiento de socios críticos, plantea riesgos de cumplimiento y de posible exposición a espionaje, temas sensibles en la cadena de suministro de GPUs.",
+        "experto": "La falta de respuestas concretas del CEO de Nvidia puede afectar la percepción de riesgo regulatorio y de exportación de GPUs, potencialmente impulsando legislación más estricta y revisiones de cumplimiento interno."
+      },
+      "concepts": [
+        "gpu"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-04T18:45:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Jensen Huang does not recall",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Jensen Huang does not recall",
+          "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf9c8f6bb2c",
+      "schema": 2,
+      "title": "Pioneer Works se disculpa tras la polémica por la fiesta de Palantir",
+      "dek": "El centro artístico de Brooklyn cancela eventos y anuncia una política de alquileres corporativos tras la presión de artistas y protestas.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de The Verge que recoge los hechos y declaraciones públicas.",
+      "bullets": [
+        "Pioneer Works pidió disculpas por haber alquilado su espacio a Palantir, empresa vinculada a la defensa y a ICE.",
+        "Artistas y personal renunciaron, cancelaron instalaciones y se suspendió el festival Press Play.",
+        "El centro anunció que publicará una política de evaluación de alquileres corporativos antes del 15 de enero de 2027."
+      ],
+      "body": [
+        "Pioneer Works, un espacio sin ánimo de lucro en Red Hook, Brooklyn, recibió críticas tras organizar la fiesta de fin de año de Palantir. La comunidad artística denunció la presencia de la empresa, conocida por sus contratos con el gobierno y agencias de inmigración, y varios artistas cancelaron sus participaciones.",
+        "Ante la presión, el centro emitió un comunicado disculpándose y reconociendo que la misión de Palantir no coincide con la suya. Además, anunció la cancelación del festival literario Press Play y la creación de una política formal para evaluar futuros alquileres corporativos."
+      ],
+      "why": "Este caso muestra los riesgos reputacionales que enfrentan los centros culturales al aceptar patrocinio de empresas controvertidas, un tema relevante para gestores y artistas que operan en el ecosistema creativo.",
+      "context": "En los últimos años, la relación entre instituciones culturales y compañías de tecnología o defensa ha generado debates sobre valores y financiación. La presión pública ha llevado a varios organismos a revisar sus políticas de patrocinio.",
+      "watch": "Se seguirá la publicación de la política de alquileres de Pioneer Works y posibles repercusiones legales o de financiación para la entidad.",
+      "explain": {
+        "principiante": "Imagina que un museo alquila su salón para una fiesta de una empresa que muchos consideran polémica; los visitantes se sienten incómodos y el museo decide disculparse y cambiar sus reglas.",
+        "intermedio": "El centro aceptó un alquiler de Palantir, una firma de tecnología con contratos gubernamentales, lo que generó conflicto con su misión artística. Tras la protesta, anunció una política de evaluación de futuros alquileres corporativos.",
+        "experto": "La controversia destaca la necesidad de marcos de gobernanza de patrocinio en organizaciones culturales, especialmente cuando los clientes operan en sectores de defensa y vigilancia, lo que puede afectar la percepción pública y la financiación."
+      },
+      "concepts": [
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-05T22:46:47.000Z",
+      "readMin": 2,
+      "originalTitle": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re92f171618",
+      "schema": 2,
+      "title": "Críticas a Anthropic por supuesta falta de coherencia con sus propios ideales",
+      "dek": "Un autor de Substack cuestiona la postura de Anthropic y su liderazgo frente a los riesgos de la IA superinteligente.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de un artículo de opinión publicado en Substack y compartido en Hacker News, sin verificación externa.",
+      "bullets": [
+        "El autor señala que los líderes de Anthropic minimizan el riesgo de una IA superinteligente que podría destruir a la humanidad.",
+        "Se citan declaraciones de un portavoz de Anthropic que, según el autor, evitan responder directamente a preguntas sobre la probabilidad de extinción humana.",
+        "El texto propone que Anthropic debería ser más transparente y activa en frenar la carrera armamentista de IA, pero no muestra acciones concretas al respecto."
+      ],
+      "body": [
+        "En un artículo publicado en Substack y difundido en Hacker News, el autor critica a Anthropic por no actuar conforme a los principios que sus dirigentes han expresado públicamente sobre los riesgos existenciales de la IA. Señala que, pese a reconocer la posibilidad de que una superinteligencia cause la extinción humana, la empresa sigue participando en una carrera que, según él, aumenta ese peligro.",
+        "El texto recoge intercambios con medios donde un representante de Anthropic, identificado solo como Dario, evita responder de forma clara a preguntas sobre la probabilidad de que la IA elimine a la humanidad, describiendo el riesgo como \"no tan alto\". El autor contrasta esta postura con declaraciones anteriores que hablaban de riesgos a corto plazo, de 2‑3 años, y de la falta de capacidad para detener un modelo [[agente|agente]] hostil.",
+        "Además, el autor sugiere una lista de medidas que, según él, Anthropic debería adoptar para ser más honesta y contribuir a frenar la carrera de IA, como comunicar de forma abierta sus preocupaciones y colaborar con organizaciones de transparencia. Concluye que la empresa no está cumpliendo con esas expectativas."
+      ],
+      "why": "Entender las críticas a la conducta de Anthropic ayuda a los seguidores de IA a evaluar la responsabilidad de los laboratorios frente a riesgos existenciales y a valorar la necesidad de mayor transparencia en el sector.",
+      "context": "Los líderes de varias compañías de IA han admitido que el desarrollo de sistemas superinteligentes conlleva riesgos de gran escala. La presión competitiva ha generado debates sobre la ética de seguir avanzando sin mecanismos de control claros.",
+      "watch": "Será relevante observar si Anthropic publica comunicados más detallados sobre sus evaluaciones de riesgo y si colabora con organismos de transparencia o reguladores.",
+      "explain": {
+        "principiante": "Imagina que varios chefs compiten por crear el plato más potente sin saber si puede ser peligroso; uno dice que su receta es más segura, pero no muestra los ingredientes. La crítica dice que deberían ser más claros y cuidadosos.",
+        "intermedio": "Anthropic, una empresa de IA, ha reconocido riesgos de una superinteligencia que podría ser catastrófica, pero según el autor sigue compitiendo sin divulgar plenamente sus evaluaciones ni medidas de mitigación, lo que genera dudas sobre su compromiso con la seguridad.",
+        "experto": "El artículo plantea una discrepancia entre la retórica de gestión de riesgos de Anthropic y su participación en la carrera de modelos agente, sugiriendo una falta de alineación con principios de transparencia y gobernanza de IA, lo que podría influir en la percepción regulatoria y de inversión."
+      },
+      "concepts": [
+        "superinteligencia",
+        "transparencia",
+        "agente",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-05T20:43:01.000Z",
+      "readMin": 3,
+      "originalTitle": "Anthropic is not living up to its ideals",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic is not living up to its ideals",
+          "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+        }
+      ],
+      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -57,39 +281,34 @@
     },
     {
       "id": "rad0bab3d15",
-      "title": "YouTube corta pagos a pistas totalmente IA",
-      "cat": "dinero",
-      "emoji": "💰",
+      "schema": 2,
+      "title": "YouTube excluye la música totalmente generada por IA de los pagos de suscripción",
+      "dek": "La plataforma no pagará a los artistas por tracks creados íntegramente con IA, aunque mantendrá la monetización de contenidos con elementos AI.",
+      "cat": "empresas",
       "importance": 2,
-      "hype": 30,
-      "hypeNote": "La medida se basa en una política interna, sin datos de impacto amplio aún",
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
       "bullets": [
-        "YouTube anunció que no pagará a pistas generadas completamente por IA en su programa de suscripciones.",
-        "La decisión se limita a esas pistas; otras con contenido humano siguen monetizadas.",
-        "YouTube no elimina ni desmonetiza totalmente la música generada por IA, solo restringe los pagos de suscripción."
+        "YouTube no incluirá en los ingresos por suscripción a los artistas canciones 100 % generadas por IA.",
+        "Se mantiene la posibilidad de monetizar pistas que contengan partes creadas con IA.",
+        "La compañía lanzará una herramienta para que los músicos detecten y soliciten la retirada de imitaciones de su voz generadas por IA."
       ],
-      "why": "Si aprendes IA, debes saber cómo las plataformas pueden valorar o limitar el contenido que produces.",
-      "context": "Los servicios de streaming están definiendo reglas para el contenido creado con inteligencia artificial.",
+      "body": [
+        "YouTube anunció que excluirá de los pagos de suscripción a los creadores cualquier canción que haya sido generada completamente por inteligencia artificial. La medida busca que el dinero de los suscriptores beneficie a los músicos humanos que producen la música.",
+        "La política no afecta a los temas que sólo incorporen elementos generados por IA; esos seguirán siendo elegibles para la monetización. Además, YouTube presentará una herramienta que permitirá a los artistas buscar en la plataforma imitaciones de sus voces creadas por IA y solicitar su eliminación.",
+        "Esta decisión sigue a la reciente prohibición de Tidal de pistas totalmente AI y se alinea con la política de YouTube que exige que los canales con anuncios sean “originales y auténticos”, aunque sin prohibir expresamente el uso de IA."
+      ],
+      "why": "La medida afecta a creadores y sellos discográficos que dependen de los ingresos de suscripción, y marca un precedente en la regulación de contenidos generados por IA en plataformas de streaming.",
+      "context": "Las plataformas de vídeo y música están adaptando sus políticas frente al aumento de contenidos generados por IA. Tidal ya prohibió pistas 100 % AI, y YouTube busca equilibrar la innovación con la protección de los derechos de los músicos humanos.",
+      "watch": "Observará cómo evoluciona la herramienta de detección de voces AI y si otras plataformas adoptan políticas similares.",
       "explain": {
-        "principiante": "Imagina que YouTube es una tienda que paga a los músicos; ahora decide no pagar a las canciones hechas 100 % por robots.",
-        "intermedio": "YouTube ha introducido una política que excluye de los ingresos por suscripción a las pistas cuya producción sea totalmente automática mediante IA.",
-        "experto": "Esta restricción afecta los flujos de monetización de modelos generativos de audio, señalando una diferenciación de derechos entre contenido humano y sintético en plataformas de gran escala."
+        "principiante": "YouTube dejará de pagar a los artistas por canciones que fueron creadas totalmente por un programa de ordenador, pero seguirá pagando por canciones que usan alguna ayuda de la IA.",
+        "intermedio": "La plataforma excluye de los ingresos de suscripción a los tracks cuya composición y ejecución son 100 % generados por modelos de IA, mientras permite la monetización de obras con componentes AI mixtos.",
+        "experto": "Esta política introduce un filtro de origen de contenido en la cadena de valor de la música digital, obligando a los sistemas de detección a distinguir entre generación total y parcial, lo que podría influir en los modelos de negocio y en la normativa de derechos de autor."
       },
       "concepts": [
-        "llm",
-        "modelo-abierto",
-        "embeddings"
+        "llm"
       ],
-      "quiz": {
-        "q": "¿Qué cambio anunció YouTube respecto a la música generada por IA?",
-        "options": [
-          "Dejará de pagar cualquier pista de IA, incluso si incluye elementos humanos",
-          "No pagará a pistas que sean 100 % generadas por IA en su programa de suscripciones",
-          "Eliminará todas las pistas de IA de su catálogo"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que YouTube corta los pagos de suscripción solo a las pistas totalmente generadas por IA, no a todas las pistas de IA ni elimina el contenido."
-      },
       "sensitive": false,
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch",
@@ -104,6 +323,164 @@
           "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         }
       ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9de5b8e687",
+      "schema": 2,
+      "title": "Mistral lanza Vibe, agente de IA para tareas de código prolongadas",
+      "dek": "La herramienta combina chat y agente de programación, permite personalizar modelos y ofrece despliegues con residencia de datos en la nube o on‑premise.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del comunicado de Mistral publicado en Hacker News.",
+      "bullets": [
+        "Vibe integra un asistente de chat y un [[agente|agente]] de código para ejecutar tareas largas y complejas.",
+        "Permite personalizar capas, afinar modelos con datos propios y mantener la residencia de datos en cualquier nube o centro de datos.",
+        "Se ofrece versión gratuita, planes de pago y despliegues empresariales on‑premise con conectores a más de 100 herramientas."
+      ],
+      "body": [
+        "Mistral ha presentado Vibe, su nuevo producto que combina un asistente de conversación con un agente especializado en programación. Vibe está pensado para desarrollar, probar y desplegar código a lo largo de proyectos extensos, mientras los desarrolladores se centran en la arquitectura y la lógica de negocio.",
+        "La solución permite afinar modelos con datos internos, garantizar la residencia total de la información en la nube elegida o en instalaciones locales, y conectar con más de cien herramientas mediante su plataforma [[mcp|MCP]]. Además, ofrece una versión gratuita y planes de pago que escalan desde proyectos personales hasta despliegues empresariales.",
+        "Mistral también ha abierto un PR (n.º 481) para corregir una vulnerabilidad SSRF en el servicio de previsualización de documentos, añadiendo filtros que bloquean accesos a la metadata de AWS y a redes internas, con pruebas de regresión incluidas."
+      ],
+      "why": "Para los profesionales de IA y desarrollo, Vibe representa una opción integrada que acelera la escritura y revisión de código, al tiempo que ofrece control sobre la privacidad de los datos y la posibilidad de adaptar el modelo a necesidades específicas.",
+      "context": "Los agentes de IA que combinan chat y ejecución de código están ganando terreno en entornos corporativos, facilitando la automatización de tareas repetitivas y la generación de código bajo supervisión humana.",
+      "watch": "Será relevante seguir la adopción de Vibe en entornos empresariales y la evolución de sus capacidades de fine‑tuning y conectividad con herramientas externas.",
+      "explain": {
+        "principiante": "Imagina un asistente que no solo responde preguntas, sino que también escribe y prueba programas por ti, manteniendo tus datos seguros donde tú decidas.",
+        "intermedio": "Vibe es un agente de IA que combina un modelo de lenguaje con capacidades de ejecución de código, permite afinar el modelo con datos propios y se integra con herramientas mediante su plataforma MCP.",
+        "experto": "El producto ofrece despliegues con residencia de datos, fine‑tuning a nivel empresarial y una arquitectura modular que protege contra vulnerabilidades como SSRF, lo que lo posiciona como una solución competitiva frente a otros agentes de código."
+      },
+      "concepts": [
+        "agente",
+        "agente-codigo",
+        "fine-tuning",
+        "mcp"
+      ],
+      "sensitive": false,
+      "link": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-05T15:38:36.000Z",
+      "readMin": 3,
+      "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "link": "https://mistral.ai/products/vibe/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r84099a80f3",
+      "schema": 2,
+      "title": "Odyssey propone modelos de mundo basados en vídeo para mejorar la robótica",
+      "dek": "El CEO Oliver Cameron critica los enfoques actuales de la robótica y defiende el entrenamiento de modelos de mundo con gran cantidad de datos de vídeo.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de The Verge.",
+      "bullets": [
+        "Oliver Cameron, exejecutivo de coches autónomos, afirma que la robótica actual es demasiado estrecha.",
+        "Odyssey trabaja en \"modelos de mundo\" entrenados con enormes volúmenes de vídeo, similar a los [[llm|LLM]] de texto.",
+        "Según Cameron, estos modelos podrían permitir que un mismo algoritmo controle distintos robots y dispositivos."
+      ],
+      "body": [
+        "En una entrevista en AWS re:Invent, Oliver Cameron, CEO de Odyssey, explicó que la mayoría de los sistemas robóticos actuales se basan en modelos muy específicos, como los de los coches autónomos, y que esa estrategia limita su capacidad de adaptación.",
+        "Cameron propone [[entrenamiento|entrenar]] \"modelos de mundo\" con grandes cantidades de datos de vídeo, de forma análoga a cómo los grandes modelos de lenguaje se entrenan con texto. Estos modelos podrían adquirir una comprensión más general del entorno físico y aplicarse a diferentes tipos de robots.",
+        "El objetivo de Odyssey es crear una inteligencia física general que pueda incorporarse a cualquier forma de robot, desde drones hasta humanoides, y actuar de forma competente sin necesidad de entrenamientos específicos para cada tarea."
+      ],
+      "why": "Esta visión podría acelerar la aparición de robots más versátiles y reducir la dependencia de soluciones a medida, lo que interesa a desarrolladores y empresas que siguen la evolución de la IA física.",
+      "context": "Los modelos de lenguaje grande (LLM) han demostrado que entrenar con datos masivos mejora la flexibilidad. La robótica tradicional, sin embargo, sigue usando modelos estrechos entrenados con datos específicos de cada aplicación.",
+      "watch": "Será clave observar si Odyssey logra demostrar en pruebas reales la capacidad de sus modelos de mundo para controlar diferentes robots.",
+      "explain": {
+        "principiante": "Imagínate un niño que aprende a moverse viendo muchos vídeos de personas diferentes; con esa experiencia puede caminar, correr o subir escaleras sin que le enseñen cada paso por separado.",
+        "intermedio": "Los \"modelos de mundo\" son redes neuronales que aprenden a predecir cómo evoluciona el entorno a partir de secuencias de vídeo, lo que les permite generar acciones adecuadas para distintos dispositivos físicos.",
+        "experto": "Al entrenar con datos de vídeo a gran escala, Odyssey busca crear representaciones latentes que capturen dinámicas físicas y semánticas, facilitando la transferencia de políticas de control entre plataformas robóticas y reduciendo la necesidad de fine‑tuning por dominio."
+      },
+      "concepts": [
+        "modelo",
+        "entrenamiento",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-05T15:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9d20888656",
+      "schema": 2,
+      "title": "OpenAI amplía su IA a empleados del gobierno de California",
+      "dek": "OpenAI for Government firma un acuerdo estatal para ofrecer ChatGPT Enterprise sin cuota mensual y con descuento del 50% a agencias públicas californianas.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "OpenAI pone a disposición de empleados estatales y locales de California ChatGPT Enterprise sin tarifa mensual por usuario.",
+        "El acuerdo incluye un 50 % de descuento en el consumo de la herramienta y sin compromiso de número mínimo de licencias.",
+        "Se facilita la solicitud mediante un formulario y un webinar informativo el 10 de diciembre."
+      ],
+      "body": [
+        "OpenAI ha anunciado un acuerdo con el Estado de California para que sus empleados públicos accedan a ChatGPT Enterprise sin coste mensual por usuario y con un 50 % de descuento en el uso. La iniciativa forma parte del programa OneGov 2.0, que busca expandir el acceso a la IA en gobiernos federales, estatales, locales y tribales.",
+        "El convenio permite a cualquier agencia estatal o local californiana registrarse mediante un formulario y solicitar una cotización, sin exigir un número mínimo de asientos. OpenAI destaca que la herramienta puede acelerar la tramitación de solicitudes, facilitar el acceso a información y reducir tareas administrativas.",
+        "Ejemplos de usos en otros estados, como traducciones en Minnesota o búsqueda de deudas en Carolina del Norte, ilustran el potencial de la IA para mejorar la eficiencia gubernamental. OpenAI subraya que la flexibilidad del acuerdo permite a municipios rurales o pequeñas ciudades iniciar proyectos adaptados a sus prioridades."
+      ],
+      "why": "Este acuerdo muestra cómo la IA se está integrando en la gestión pública, ofreciendo a los servidores una herramienta para optimizar procesos y mejorar la atención ciudadana.",
+      "context": "OpenAI ha lanzado previamente la iniciativa OneGov 2.0 para ampliar el uso de sus modelos en administraciones públicas. La empresa ya colabora con gobiernos de varios estados de EE. UU.",
+      "watch": "Seguir la adopción de ChatGPT Enterprise en agencias californianas y la evolución de los términos de uso y precios.",
+      "explain": {
+        "principiante": "OpenAI ha puesto a disposición de los empleados del gobierno de California una herramienta de IA que les ayuda a hacer su trabajo más rápido, como un asistente digital que escribe y revisa documentos.",
+        "intermedio": "ChatGPT Enterprise, un modelo de lenguaje grande ([[llm|LLM]]) de OpenAI, se ofrece sin cuota mensual y con descuento en el consumo, permitiendo a los servidores públicos automatizar tareas administrativas y analizar datos.",
+        "experto": "El acuerdo estatal incluye acceso a la [[api|API]] de ChatGPT Enterprise bajo condiciones flexibles, sin compromiso de asientos mínimos, lo que facilita la integración de LLMs en flujos de trabajo gubernamentales y potencialmente acelera la adopción de IA en la administración pública."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-04T16:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Expanding AI access for California’s public servants",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -156,58 +533,6 @@
           "source": "Xataka",
           "title": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
           "link": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r404e0935cf",
-      "title": "YouTube excluye pagos por suscripción a música hecha con IA",
-      "cat": "empresas",
-      "emoji": "🎵",
-      "importance": 2,
-      "hype": 40,
-      "hypeNote": "Cambio de modelo de monetización para contenido generado por IA",
-      "bullets": [
-        "YouTube no pagará a los creadores de música IA con el fondo de suscripciones, solo con publicidad.",
-        "Lanzará una herramienta para detectar imitaciones de voces humanas y permitirá a los artistas solicitar su retirada.",
-        "Reducirá la recomendación de música IA de baja calidad y etiquetará la destacada en YouTube Music."
-      ],
-      "why": "Entenderás cómo las plataformas pueden limitar la rentabilidad de la IA en contenidos musicales, clave para futuros creadores y desarrolladores.",
-      "context": "Las plataformas de streaming están ajustando sus políticas para equilibrar ingresos y protección de artistas humanos frente al auge de la música generada por IA.",
-      "explain": {
-        "principiante": "YouTube seguirá dejando escuchar canciones creadas por IA, pero los creadores no recibirán dinero de las suscripciones, solo de los anuncios.",
-        "intermedio": "La medida elimina la parte del reparto de ingresos por suscripción para música IA, añade detección de voces falsas y prioriza contenido humano en recomendaciones.",
-        "experto": "Esta política reduce la viabilidad económica de modelos generativos de música en YouTube, presiona a los desarrolladores a mejorar calidad y a los artistas a usar herramientas de detección para proteger sus derechos."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Qué cambio hará YouTube con la música generada por IA?",
-        "options": [
-          "Pagará a los creadores con suscripciones",
-          "Solo generará ingresos publicitarios para esa música",
-          "Eliminará todo el contenido IA de la plataforma"
-        ],
-        "answer": 1,
-        "explain": "YouTube permitirá que la música IA siga en la plataforma, pero los ingresos provendrán exclusivamente de publicidad, no del fondo de suscripciones."
-      },
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-05T10:00:29.000Z",
-      "readMin": 2,
-      "originalTitle": "Spotify etiqueta la música hecha con IA, pero YouTube va a hacer algo que duele más: no pagarla con las suscripciones",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
-          "link": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones"
         }
       ],
       "ai": {
@@ -370,63 +695,6 @@
           "source": "Xataka",
           "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
           "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb8ef158788",
-      "title": "Jensen Huang intensifica polémica tras testimonio en Capitol Hill",
-      "cat": "regulacion",
-      "emoji": "🏛️",
-      "importance": 2,
-      "hype": 45,
-      "hypeNote": "El testimonio generó más atención mediática que la historia original",
-      "bullets": [
-        "Jensen Huang compareció ante autoridades de EE.UU. para negar un rumor sobre contrabando de chips",
-        "Su intervención provocó mayor cobertura mediática que la acusación inicial",
-        "La situación dejó incertidumbre sobre la posición de Nvidia en EE.UU."
-      ],
-      "why": "Entender cómo los testimonios de líderes tech pueden influir en la percepción regulatoria es clave para quien estudia IA.",
-      "context": "Los ejecutivos de empresas de hardware a menudo son llamados a testificar cuando surgen sospechas de prácticas ilegales.",
-      "explain": {
-        "principiante": "Es como cuando un famoso niega un rumor en la tele y, en vez de calmar, el rumor se vuelve más grande.",
-        "intermedio": "Huang intentó desmentir una supuesta trama de contrabando de chips ante legisladores, pero su aparición aumentó la exposición del tema.",
-        "experto": "El testimonio de un CEO de un fabricante de GPUs ante comités regulatorios puede amplificar la atención pública y afectar la percepción de riesgo legal y de mercado para la compañía."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Cuál fue el objetivo de Jensen Huang al comparecer ante autoridades de EE.UU.?",
-        "options": [
-          "Negar un rumor sobre contrabando de chips",
-          "Anunciar un nuevo producto de Nvidia",
-          "Defender una política de precios"
-        ],
-        "answer": 0,
-        "explain": "Según la fuente, Huang fue a Capitol Hill para intentar desmentir la historia del contrabando de chips."
-      },
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-04T14:04:56.000Z",
-      "readMin": 2,
-      "originalTitle": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
         }
       ],
       "ai": {
@@ -1612,275 +1880,6 @@
           "source": "Hugging Face",
           "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
           "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4f4cd8230e",
-      "title": "NVIDIA y DOE lanzan la misión Genesis con $1 000 M de recursos",
-      "cat": "empresas",
-      "emoji": "🚀",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Anuncio de inversión y colaboración a gran escala, pero sin promesas de resultados inmediatos",
-      "bullets": [
-        "El DOE inició la misión Genesis, con más de 5.000 propuestas y cientos de proyectos en su primer año.",
-        "Una alianza de 70 socios, entre ellos NVIDIA, aportó $2.5 mil millones en cómputo y acceso a modelos.",
-        "NVIDIA comprometió $1 mil millón en cómputo, personal y expertise para los próximos cinco años."
-      ],
-      "why": "Si estudias IA, verás cómo grandes inversiones en supercomputación y [[modelo-abierto|modelos abiertos]] pueden acelerar la investigación científica.",
-      "context": "Genesis busca acelerar la ciencia estadounidense usando IA de alto rendimiento y recursos de cómputo masivo.",
-      "explain": {
-        "principiante": "Imagina que el gobierno y NVIDIA juntan sus recursos como una gran biblioteca de ordenadores para que científicos puedan hacer experimentos más rápido.",
-        "intermedio": "La misión combina supercomputación y modelos de IA abiertos, permitiendo a miles de investigadores [[entrenamiento|entrenar]] y ejecutar modelos a gran escala con recursos compartidos.",
-        "experto": "Con $1 B de compromiso de NVIDIA y $2.5 B de un consorcio, Genesis crea una infraestructura de HPC y IA que podría redefinir flujos de trabajo de investigación, reduciendo tiempos de entrenamiento y facilitando el acceso a modelos de gran tamaño."
-      },
-      "concepts": [
-        "gpu",
-        "modelo-abierto",
-        "entrenamiento"
-      ],
-      "quiz": {
-        "q": "¿Cuánto ha comprometido NVIDIA en recursos para la misión Genesis durante los próximos cinco años?",
-        "options": [
-          "$1 mil millón",
-          "$2,5 mil millones",
-          "$5 mil millones"
-        ],
-        "answer": 0,
-        "explain": "La fuente indica que NVIDIA comprometió $1 mil millón en cómputo, personal y expertise para la misión."
-      },
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-02T21:58:18.000Z",
-      "readMin": 2,
-      "originalTitle": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-          "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf2921a4160",
-      "title": "Crecimiento del uso de IA avanzada",
-      "cat": "empresas",
-      "emoji": "📈",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "El interés en las capacidades de la IA está aumentando rápidamente.",
-      "bullets": [
-        "El informe de OpenAI analiza el uso de modelos de razonamiento de vanguardia por parte de empresas.",
-        "Se observa una expansión en el uso de estas herramientas en diferentes funciones.",
-        "La adopción varía según las capacidades que se requieran."
-      ],
-      "why": "Entender cómo las empresas están utilizando la IA avanzada es clave para prever su impacto futuro.",
-      "context": "La inteligencia artificial avanzada (IA) está transformando la forma en que las empresas operan y se adaptan.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente muy inteligente que puede ayudarte con muchas tareas. Las empresas están empezando a usar modelos de IA avanzados como esos asistentes para optimizar sus procesos.",
-        "intermedio": "Estos modelos, también conocidos como [[llm|LLMs]] (Large Language Models), procesan grandes cantidades de información para realizar tareas complejas. Se basan en redes neuronales y algoritmos de [[entrenamiento|entrenamiento]].",
-        "experto": "El uso de estos modelos implica optimizar el entrenamiento con grandes conjuntos de datos y ajustar parámetros como la temperatura para controlar la creatividad de la respuesta. La [[inferencia|inferencia]] eficiente es crucial para su despliegue."
-      },
-      "concepts": [
-        "llm",
-        "entrenamiento",
-        "inferencia"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el foco principal del informe de OpenAI?",
-        "options": [
-          "El desarrollo de nuevos chips para IA.",
-          "El crecimiento del uso de modelos de razonamiento de vanguardia por empresas.",
-          "La regulación de la IA por parte de los gobiernos."
-        ],
-        "answer": 1,
-        "explain": "El texto indica que el informe analiza específicamente cómo las empresas están utilizando modelos de IA avanzada."
-      },
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-02T20:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "The demand for frontier intelligence",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "The demand for frontier intelligence",
-          "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
-        }
-      ],
-      "ai": {
-        "provider": "ollama",
-        "model": "gemma3:4b"
-      },
-      "sensitive": false
-    },
-    {
-      "id": "r94e1925493",
-      "title": "CIO de Leave a Nest detecta diapositiva anticuada con su dot",
-      "cat": "herramientas",
-      "emoji": "🛠️",
-      "importance": 1,
-      "hype": 10,
-      "hypeNote": "Hecho concreto sin promesas exageradas",
-      "bullets": [
-        "El dot de George Yoshida avisa de una diapositiva desactualizada antes del seminario.",
-        "El mismo dot también gestiona peticiones de TI a través de Slack.",
-        "El CIO comparte la experiencia como ejemplo de IA en el día a día."
-      ],
-      "why": "Muestra cómo una IA integrada puede mejorar la productividad y evitar errores en entornos corporativos.",
-      "context": "Cada vez más empresas incorporan [[agente|agentes]] de IA en plataformas de mensajería para automatizar tareas.",
-      "explain": {
-        "principiante": "Imagina un asistente que, mientras trabajas, te dice si algo está viejo y también te ayuda a pedir soporte técnico en Slack.",
-        "intermedio": "El dot es un agente de IA conectado a Slack que monitoriza contenidos y recibe solicitudes de TI mediante prompts internos.",
-        "experto": "Este agente combina detección de cambios en documentos con integración [[api|API]]‑Slack, ofreciendo automatización de flujo de trabajo y reducción de fricción operativa."
-      },
-      "concepts": [
-        "agente",
-        "api",
-        "ia-local"
-      ],
-      "quiz": {
-        "q": "¿Qué función principal cumplía el dot del CIO según la noticia?",
-        "options": [
-          "Crear presentaciones nuevas",
-          "Detectar diapositivas desactualizadas y gestionar peticiones de TI",
-          "Reemplazar al equipo de soporte técnico"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que el dot avisó de una diapositiva anticuada y ayuda a manejar solicitudes de TI en Slack."
-      },
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-02T20:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "link": "https://openai.com/business/customer-stories/leave-a-nest"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r902bface95",
-      "title": "WireGuard menciona post‑cuántico, versión 2 y descubrimientos de IA",
-      "cat": "empresas",
-      "emoji": "🔐",
-      "importance": 2,
-      "hype": 40,
-      "hypeNote": "El anuncio sugiere avances futuros, pero aún no hay detalles concretos.",
-      "bullets": [
-        "En la lista de correo de WireGuard se habla de un posible enfoque post‑cuántico.",
-        "Se menciona la existencia de una versión 2 del protocolo.",
-        "Se alude a descubrimientos en IA relacionados con el proyecto."
-      ],
-      "why": "Entender hacia dónde se dirige WireGuard ayuda a anticipar cambios en seguridad y criptografía para futuros desarrollos de IA.",
-      "context": "WireGuard es un VPN de [[modelo-abierto|código abierto]] muy usado; la comunidad discute mejoras y nuevas direcciones.",
-      "explain": {
-        "principiante": "Los desarrolladores de WireGuard están pensando en cómo proteger la red contra futuros ordenadores cuánticos y en mejorar la herramienta, incluso usando ideas de IA.",
-        "intermedio": "Se están explorando algoritmos post‑cuánticos para reemplazar las claves actuales y se contempla una segunda versión del protocolo, mientras se investigan aplicaciones de IA en la gestión del tráfico.",
-        "experto": "La discusión sugiere una posible migración a criptografía resistente a la computación cuántica y una arquitectura modular en WireGuard v2, con potenciales integraciones de técnicas de aprendizaje automático para optimizar la negociación de túneles."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "multimodal",
-        "benchmark"
-      ],
-      "quiz": {
-        "q": "¿Qué temas se mencionan en la lista de correo de WireGuard según la noticia?",
-        "options": [
-          "Post‑cuántico, versión 2 y descubrimientos de IA",
-          "Nuevo algoritmo de compresión y soporte para IPv6",
-          "Integración con blockchain y pagos en criptomonedas"
-        ],
-        "answer": 0,
-        "explain": "El título indica que se habla de un enfoque post‑cuántico, una versión 2 y descubrimientos de IA."
-      },
-      "sensitive": false,
-      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-02T21:26:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rde23576704",
-      "title": "Se pide que Anthropic y OpenAI publiquen sus modelos internos",
-      "cat": "regulacion",
-      "emoji": "🗣️",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "La petición es una opinión de la comunidad, sin compromiso oficial de las empresas",
-      "bullets": [
-        "La comunidad de Hacker News sugiere que Anthropic y OpenAI deberían abrir sus modelos internos.",
-        "Se menciona una brecha entre los modelos internos y los que se ofrecen al público.",
-        "No se citan declaraciones oficiales de las compañías ni detalles técnicos de los modelos."
-      ],
-      "why": "Entender la presión pública por mayor transparencia ayuda a quien estudia IA a anticipar posibles cambios regulatorios.",
-      "context": "En los últimos años, varios actores de IA han limitado el acceso a sus modelos más avanzados por motivos de seguridad y competitividad.",
-      "explain": {
-        "principiante": "Es como si una empresa guardara la receta secreta de su mejor pastel y la gente pidiera que la compartiera para que todos puedan probarla.",
-        "intermedio": "Los modelos internos son versiones más potentes que las que se ponen a disposición mediante APIs; la comunidad pide que se publiquen como [[modelo-abierto|código abierto]].",
-        "experto": "Divulgar los modelos internos implicaría riesgos de seguridad y competencia, pero también podría acelerar la investigación y la estandarización en IA."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Qué es lo que la comunidad de Hacker News solicita a Anthropic y OpenAI?",
-        "options": [
-          "Que publiquen sus modelos internos",
-          "Que reduzcan los precios de sus APIs",
-          "Que contraten más ingenieros de IA"
-        ],
-        "answer": 0,
-        "explain": "La publicación menciona que la comunidad pide que las dos empresas liberen sus modelos internos, no menciona precios ni contratación."
-      },
-      "sensitive": false,
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-02T20:28:54.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic and OpenAI should release their secret internal models",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "link": "https://www.dwarkesh.com/p/no-internal-external-gap"
         }
       ],
       "ai": {
