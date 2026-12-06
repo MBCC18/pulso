@@ -117,21 +117,112 @@ function closeSheet() {
   if (sheetReturnFocus && sheetReturnFocus.focus) sheetReturnFocus.focus();
 }
 
-/* ---------- Voz (Web Speech API, gratis y sin conexión) ---------- */
+/* =========================================================
+   VOZ (Web Speech API: gratis, usa las voces del propio dispositivo)
+   La calidad depende del dispositivo: iPhone/Mac tienen voces «Mejoradas»
+   y «Premium», Android las de Google y Microsoft Edge voces «Natural».
+   Elegimos la más natural disponible y dejamos cambiarla en Ajustes.
+   ========================================================= */
+const VOICE_REGION = { ES: 'España', MX: 'México', US: 'Estados Unidos', AR: 'Argentina', CO: 'Colombia', CL: 'Chile', PE: 'Perú', VE: 'Venezuela', '419': 'Latinoamérica' };
+let voiceCache = [];
+
+/** Carga las voces en español (algunos navegadores las entregan con retraso). */
+function loadVoices() {
+  return new Promise(resolve => {
+    if (!('speechSynthesis' in window)) return resolve([]);
+    const get = () => speechSynthesis.getVoices().filter(v => /^es([-_]|$)/i.test(v.lang));
+    const now = get();
+    if (now.length) return resolve(voiceCache = now);
+    const done = () => resolve(voiceCache = get());
+    speechSynthesis.addEventListener('voiceschanged', done, { once: true });
+    setTimeout(done, 2500);
+  });
+}
+
+/** Puntuación de naturalidad según el nombre y el tipo de voz. */
+function voiceQuality(v) {
+  const n = v.name;
+  let s = 0;
+  if (/natural|neural/i.test(n)) s += 100;
+  if (/premium/i.test(n)) s += 90;
+  if (/enhanced|mejorad/i.test(n)) s += 70;
+  if (/google/i.test(n)) s += 50;
+  if (!v.localService) s += 15;
+  if (/espeak|compact/i.test(n)) s -= 60;
+  return s;
+}
+const isNaturalVoice = v => voiceQuality(v) >= 50;
+
+function voiceLabel(v) {
+  const region = VOICE_REGION[(v.lang.split(/[-_]/)[1] || '').toUpperCase()] || v.lang;
+  let name = v.name
+    .replace(/^Microsoft\s+/i, '').replace(/\s+Online/i, '').replace(/\s*\((Natural|Neural)\)/i, '')
+    .replace(/\s*-\s*Spanish.*$/i, '').replace(/^Google\s+español(\s+de\s+.+)?$/i, 'Google').trim();
+  if (/premium/i.test(v.name)) name = name.replace(/\s*\(premium\)/i, '') + ', premium';
+  else if (/enhanced|mejorad/i.test(v.name)) name = name.replace(/\s*\((enhanced|mejorada)\)/i, '') + ', mejorada';
+  return `${name} (${region})`;
+}
+
+/** Voces ordenadas: primero las más naturales; a igualdad, las de España. */
+function sortedVoices() {
+  return [...voiceCache].sort((a, b) => voiceQuality(b) - voiceQuality(a) || (b.lang === 'es-ES') - (a.lang === 'es-ES') || a.name.localeCompare(b.name));
+}
+function currentVoice() {
+  const uri = Store.state.voiceURI;
+  return voiceCache.find(v => v.voiceURI === uri) || sortedVoices()[0] || null;
+}
+
+/** Adapta el texto para que suene natural al leerlo en voz alta. */
+function speechText(text) {
+  return plain(text)
+    .replace(/https?:\/\/\S+?(?=[.,;:)]*(\s|$))/g, '')
+    .replace(/\s*%/g, ' por ciento')
+    .replace(/\s&\s/g, ' y ')
+    .replace(/\s+[—–]\s+/g, ', ')
+    .replace(/\bvs\.?\s/gi, 'frente a ')
+    .replace(/[«»"“”]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/* Divide el texto en frases: suena más natural y evita que Chrome corte las lecturas largas */
+function speechChunks(text) {
+  const sentences = speechText(text).split(/(?<=[.!?…:;])\s+/);
+  const chunks = [];
+  for (const s of sentences) {
+    const last = chunks[chunks.length - 1];
+    if (last && last.length + s.length < 180) chunks[chunks.length - 1] = `${last} ${s}`;
+    else chunks.push(s);
+  }
+  return chunks.filter(Boolean);
+}
+
 let speakingId = null;
+let speakToken = 0;
 function speak(text, id = 'x', onend) {
   if (!('speechSynthesis' in window)) { toast('Tu navegador no permite leer en voz alta'); return false; }
   speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'es-ES';
-  const voice = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith('es'));
-  if (voice) u.voice = voice;
-  u.onend = () => { if (speakingId === id) speakingId = null; if (onend) onend(); };
+  const token = ++speakToken;
+  const chunks = speechChunks(text);
+  const voice = currentVoice();
   speakingId = id;
-  speechSynthesis.speak(u);
+  let i = 0;
+  const next = () => {
+    if (token !== speakToken) return;
+    if (i >= chunks.length) { if (speakingId === id) speakingId = null; if (onend) onend(); return; }
+    const u = new SpeechSynthesisUtterance(chunks[i++]);
+    if (voice) u.voice = voice;
+    u.lang = voice ? voice.lang : 'es-ES';
+    u.rate = Store.state.speechRate || 1;
+    u.onend = next;
+    u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') next(); };
+    speechSynthesis.speak(u);
+  };
+  next();
   return true;
 }
 function stopSpeak() {
+  speakToken++;
   speakingId = null;
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }

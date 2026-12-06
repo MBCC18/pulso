@@ -163,6 +163,8 @@ const App = (() => {
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyPrefs);
     render();
     setupPWA();
+    // Las voces llegan con retraso en algunos navegadores: al tenerlas, refrescamos Ajustes
+    loadVoices().then(() => { if (parse().name === 'ajustes') render(); });
   }
 
   return { render, applyPrefs, init };

@@ -12,6 +12,8 @@ const Store = (() => {
     level: 'intermedio',          // nivel de explicación por defecto
     theme: 'auto',                // auto | light | dark
     textSize: 'normal',           // normal | large
+    voiceURI: '',                 // voz elegida para leer en voz alta ('' = la más natural disponible)
+    speechRate: 1,                // velocidad de lectura
     interests: [],                // categorías para «Para ti»
     readNews: [],
     savedNews: [],

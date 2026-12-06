@@ -279,6 +279,40 @@
   const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
+  /* ---------- Ajuste de voz ---------- */
+  function voiceTip(voices) {
+    const ua = navigator.userAgent;
+    const hasNatural = voices.some(isNaturalVoice);
+    if (isIOS()) return 'Para voces más humanas en iPhone o iPad: Ajustes > Accesibilidad > Contenido leído > Voces > Español, y descarga una voz «Mejorada» o «Premium». Después vuelve a esta pantalla.';
+    if (/Android/i.test(ua)) return 'Para voces más humanas en Android, instala o actualiza «Servicios de voz de Google» y descarga los datos de voz en español desde los ajustes de texto a voz del móvil (el nombre del menú cambia según el fabricante).';
+    if (/Macintosh/i.test(ua)) return 'Para voces más humanas en Mac: Ajustes del Sistema > Accesibilidad > Contenido leído > Voz del sistema > Gestionar voces, y descarga una voz en español «Mejorada» o «Premium».';
+    if (/Windows/i.test(ua) && !/Edg\//.test(ua) && !hasNatural) return 'En Windows, abre Pulso con Microsoft Edge: incluye voces naturales gratuitas como Elvira o Álvaro.';
+    return hasNatural ? '' : 'Este navegador solo ofrece voces básicas. Prueba desde otro navegador o desde el móvil.';
+  }
+
+  function voiceSetting() {
+    if (!('speechSynthesis' in window)) return '';
+    const voices = sortedVoices();
+    const current = currentVoice();
+    const rate = Store.state.speechRate || 1;
+    const natural = voices.filter(isNaturalVoice), basic = voices.filter(v => !isNaturalVoice(v));
+    const opt = v => `<option value="${esc(v.voiceURI)}" ${current && v.voiceURI === current.voiceURI ? 'selected' : ''}>${esc(voiceLabel(v))}</option>`;
+    const tip = voiceTip(voices);
+    return `<section class="setting setting-wide" id="voice-setting">
+      <div><h2>Voz de lectura</h2><p>La voz con la que se leen las noticias y el resumen del día. Pulso usa las voces de tu dispositivo; las de la lista «Voces naturales» suenan mucho más humanas.</p></div>
+      ${voices.length ? `<div class="voice-controls">
+        <label class="field-select"><span class="sr-only">Voz</span><select id="voice-select">
+          ${natural.length ? `<optgroup label="Voces naturales">${natural.map(opt).join('')}</optgroup>` : ''}
+          ${basic.length ? `<optgroup label="${natural.length ? 'Otras voces' : 'Voces disponibles'}">${basic.map(opt).join('')}</optgroup>` : ''}
+        </select></label>
+        <button class="btn" data-action="voice-test">${icon('headphones')}<span>Probar</span></button>
+      </div>
+      <div class="voice-rate"><span>Velocidad</span><div class="segmented">${[[0.9, 'Más lenta'], [1, 'Normal'], [1.15, 'Más rápida']].map(([v, l]) => `<button class="${rate === v ? 'is-active' : ''}" aria-pressed="${rate === v}" data-action="set-rate" data-value="${v}">${l}</button>`).join('')}</div></div>`
+      : '<p class="muted">Este dispositivo no tiene voces en español instaladas.</p>'}
+      ${tip ? `<p class="voice-tip">${icon('info')}<span>${esc(tip)}</span></p>` : ''}
+    </section>`;
+  }
+
   Views.settings = () => {
     const s = S();
     const seg = (action, current, opts) => `<div class="segmented">${opts.map(([v, l]) => `<button class="${current === v ? 'is-active' : ''}" aria-pressed="${current === v}" data-action="${action}" data-value="${v}">${l}</button>`).join('')}</div>`;
@@ -296,6 +330,7 @@
           ${seg('set-theme', s.theme, [['auto', 'Automática'], ['light', 'Clara'], ['dark', 'Oscura']])}</section>
         <section class="setting"><div><h2>Tamaño del texto</h2><p>Afecta a los textos largos de noticias, lecciones y glosario.</p></div>
           ${seg('set-text', s.textSize, [['normal', 'Normal'], ['large', 'Grande']])}</section>
+        ${voiceSetting()}
         <section class="setting setting-wide"><div><h2>Temas que te interesan</h2><p>Se usan en el filtro «Para ti» de Noticias.</p></div>
           <div class="chips">${CATEGORIES.map(c => `<button class="chip ${s.interests.includes(c.id) ? 'is-active' : ''}" aria-pressed="${s.interests.includes(c.id)}" data-action="toggle-interest" data-cat="${c.id}">${esc(c.label)}</button>`).join('')}</div></section>
         <section class="setting"><div><h2>Aplicación</h2><p>Instala Pulso para abrirla a pantalla completa y leer sin conexión.</p></div>${install}</section>
@@ -373,6 +408,10 @@
       document.getElementById('search-form').onsubmit = e => { e.preventDefault(); input.blur(); };
       if (!input.value) input.focus();
     }
+    if (route.name === 'ajustes') {
+      const select = document.getElementById('voice-select');
+      if (select) select.onchange = () => { Store.update(s => { s.voiceURI = select.value; }); speak(VOICE_SAMPLE, 'sample'); };
+    }
     if (route.name === 'noticia') {
       if (NEWS.some(n => n.id === route.id)) Store.addOnce('readNews', route.id);
       explainLevel = null;
@@ -380,6 +419,7 @@
   };
 
   const newsById = id => NEWS.find(n => n.id === id);
+  const VOICE_SAMPLE = 'Hola. Así suena esta voz leyendo las noticias de Pulso. Si no te convence, elige otra en la lista.';
 
   Object.assign(Actions, {
     'reload': () => location.reload(),
@@ -434,6 +474,8 @@
     'set-theme': el => { Store.update(s => { s.theme = el.dataset.value; }); App.applyPrefs(); App.render(); },
     'set-text': el => { Store.update(s => { s.textSize = el.dataset.value; }); App.applyPrefs(); App.render(); },
     'toggle-interest': el => { Store.toggle('interests', el.dataset.cat); App.render(); },
+    'voice-test': () => speak(VOICE_SAMPLE, 'sample'),
+    'set-rate': el => { Store.update(s => { s.speechRate = Number(el.dataset.value); }); App.render(); speak(VOICE_SAMPLE, 'sample'); },
     'install': async () => {
       const p = window.PULSO_INSTALL;
       if (!p) return;

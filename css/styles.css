@@ -469,6 +469,13 @@ a.term:hover { text-decoration-color: var(--accent); }
 .setting p { color: var(--ink-2); font-size: 14.5px; max-width: 52ch; }
 @media (min-width: 760px) { .setting:not(.setting-wide) { flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; } }
 
+.voice-controls { display: flex; flex-wrap: wrap; gap: 10px; }
+.voice-controls .field-select { flex: 1 1 260px; }
+.voice-controls select { width: 100%; }
+.voice-rate { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font-size: 14.5px; color: var(--ink-2); }
+.voice-tip { display: flex; gap: 10px; padding: 12px 14px; border-radius: 8px; background: var(--surface-2); color: var(--ink-2); font-size: 14.5px; max-width: none; }
+.voice-tip .i { margin-top: 2px; color: var(--accent); }
+
 .empty { padding: 32px 0; max-width: 56ch; color: var(--ink-2); }
 .empty p + p, .empty .btn { margin-top: 10px; }
 .empty a { color: var(--accent); }
