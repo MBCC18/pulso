@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:46:10.252Z",
+  "generatedAt": "2026-12-07T13:36:02.138Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,62 +58,417 @@
   ],
   "items": [
     {
-      "id": "r819f28e69b",
+      "id": "raa094c6772",
       "schema": 2,
-      "title": "OpenAI y Anthropic detectan vulnerabilidades en criptografía actual",
-      "dek": "Los hallazgos, que no afectan a los estándares post‑cuánticos de NIST, se han comunicado al gobierno de EE. UU. y se acelerará la migración a criptografía resistente al quantum.",
-      "cat": "investigacion",
+      "title": "OpenAI y Anthropic detectan vulnerabilidades en la criptografía actual",
+      "dek": "Las dos compañías afirman haber encontrado debilidades matemáticas en los sistemas criptográficos que protegen Internet y respaldan la convocatoria del gobierno estadounidense a acelerar la adopción de criptografía post‑cuántica.",
+      "cat": "empresas",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Declaración conjunta publicada por OpenAI y Anthropic.",
+      "evidence": "informe",
+      "evidenceNote": "Según The Verge y TechCrunch, ambas empresas publicaron una declaración conjunta sobre el hallazgo.",
       "bullets": [
-        "Investigadores de OpenAI y Anthropic hallaron debilidades matemáticas en criptografía usada en Internet.",
-        "Los fallos no comprometen los estándares post‑cuánticos de NIST y no suponen una amenaza inmediata.",
-        "Ambas compañías acelerarán la migración de sus sistemas a criptografía post‑cuántica antes de mediados de 2027."
+        "OpenAI y Anthropic identificaron debilidades en la matemática de la criptografía usada en la web.",
+        "Aseguran que los fallos no afectan a los estándares post‑cuánticos de NIST y no representan una amenaza inmediata.",
+        "Ambas compañías adelantan su migración a criptografía post‑cuántica para el primer semestre de 2027 y refuerzan sus guardrails de seguridad."
       ],
       "body": [
-        "OpenAI y Anthropic han comunicado que, durante pruebas internas de modelos no publicados, identificaron debilidades en la matemática que sustenta parte de la criptografía de Internet. Según la declaración conjunta, esas vulnerabilidades siempre han existido y no afectan a los estándares post‑cuánticos aprobados por NIST.",
-        "Las empresas informaron de inmediato al gobierno de EE. UU., que incluyó la referencia en su anuncio del 2 de diciembre. Ambas compañías apoyan la convocatoria oficial para acelerar la adopción de criptografía post‑cuántica, que emplea principios matemáticos diferentes y no comparte esas debilidades.",
-        "OpenAI y Anthropic han restringido el acceso a los detalles de sus hallazgos, reforzado la seguridad de sus modelos más avanzados y adelantado la migración de sus sistemas críticos a criptografía resistente al quantum, con una fecha objetivo antes de la primera mitad de 2027."
+        "OpenAI y Anthropic emitieron una declaración conjunta en la que confirman haber detectado, de forma independiente, vulnerabilidades en la criptografía que sustenta la seguridad de Internet. Según la información, esas debilidades están incrustadas en la matemática de los sistemas criptográficos actuales y han existido siempre.",
+        "Las empresas comunicaron que informaron de inmediato al gobierno de EE. UU. y se alinean con la recomendación de la NSA de acelerar la transición a estándares post‑cuánticos. Precisan que los fallos no comprometen los estándares de NIST y que no suponen un riesgo inmediato para el público.",
+        "Para mitigar el riesgo, OpenAI y Anthropic adelantaron su migración a criptografía post‑cuántica a principios de 2027, reforzaron los guardrails de sus modelos comerciales y limitaron la divulgación de sus métodos de descubrimiento."
       ],
-      "why": "Entender estas vulnerabilidades ayuda a los profesionales de IA y seguridad a anticipar riesgos y a planificar la transición a criptografía post‑cuántica, un paso clave para la protección de datos a largo plazo.",
-      "context": "Los modelos de IA pueden probar la resistencia de los algoritmos criptográficos antes de su despliegue. La comunidad ha advertido desde hace años la necesidad de migrar a estándares post‑cuánticos ante la amenaza de la computación cuántica.",
-      "watch": "Seguirá la evolución de la migración de sistemas a criptografía post‑cuántica y cualquier posible divulgación de métodos de ataque.",
+      "why": "Este anuncio muestra cómo los principales actores de IA están influyendo en la seguridad de la infraestructura digital, un tema relevante para profesionales y usuarios que dependen de la protección de datos en línea.",
+      "context": "La criptografía actual, basada en problemas matemáticos como la factorización, está en riesgo frente a futuros ordenadores cuánticos. La NSA ha instado a acelerar la adopción de algoritmos resistentes a la computación cuántica.",
+      "watch": "Seguir la evolución de la migración a criptografía post‑cuántica de ambas compañías y cualquier indicio de explotación de las vulnerabilidades descubiertas.",
       "explain": {
-        "principiante": "Es como descubrir que una cerradura antigua tiene una pieza débil: aunque no se pueda abrir fácilmente ahora, es mejor cambiarla antes de que aparezca una herramienta que lo haga.",
-        "intermedio": "Los investigadores probaron sus modelos de IA contra algoritmos criptográficos y encontraron fallos en la matemática subyacente, aunque los nuevos estándares post‑cuánticos siguen siendo seguros.",
-        "experto": "Los hallazgos revelan vulnerabilidades en algoritmos basados en problemas clásicos, sin impactar los esquemas basados en problemas de retícula o lattices. La respuesta coordinada con el gobierno y la aceleración de la migración a criptografía post‑cuántica son críticas para mitigar riesgos futuros."
+        "principiante": "Es como descubrir que la cerradura de tu casa tiene una pieza débil que siempre ha estado allí, pero que todavía no ha sido forzada. Ahora se decide cambiar todas las cerraduras antes de que los ladrones aprendan a abrirlas.",
+        "intermedio": "Los algoritmos criptográficos actuales se basan en problemas matemáticos que los ordenadores cuánticos podrían resolver rápidamente. OpenAI y Anthropic hallaron debilidades en esa base matemática, lo que acelera la necesidad de usar algoritmos post‑cuánticos.",
+        "experto": "El hallazgo subraya la vulnerabilidad estructural de los esquemas RSA/ECC frente a ataques cuánticos y refuerza la presión regulatoria para adoptar los estándares de NIST. La anticipación de la migración a post‑cuántico y el endurecimiento de guardrails indican una respuesta proactiva del sector ante riesgos de exposición de datos a largo plazo."
       },
       "concepts": [
+        "guardrails",
         "llm"
       ],
       "sensitive": false,
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "sources": 4,
-      "published": "2026-12-05T09:00:00.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "sources": 2,
+      "published": "2026-12-05T19:49:32.000Z",
       "readMin": 2,
-      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "originalTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
         {
           "source": "The Verge",
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
         },
         {
+          "source": "TechCrunch",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r713b61aeaf",
+      "schema": 2,
+      "title": "QIZ Security cierra Serie A de 19 M para gestión criptográfica",
+      "dek": "La startup israelí levanta 19 millones de dólares liderados por Team8 y ofrece una plataforma de gestión de postura criptográfica ante la creciente amenaza de IA y la urgencia de la criptografía post‑cuántica.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch",
+      "bullets": [
+        "QIZ Security ha recaudado 19 M USD en una ronda Serie A liderada por Team8.",
+        "La empresa ofrece una plataforma de gestión de postura criptográfica y un \"Cryptographic Bill of Materials\" para auditorías.",
+        "El fondo de la ronda se destinará a expandir operaciones y reforzar el equipo, que ya cuenta con unos 30 empleados."
+      ],
+      "body": [
+        "QIZ Security, startup fundada en Israel el verano pasado, anunció la captación de 19 millones de dólares en una ronda Serie A liderada por el fondo de capital riesgo Team8. La financiación, que también incluye a Bessemer Venture Partners y Merlin Ventures, eleva el total recaudado por la compañía a 36 millones tras una ronda semilla de 17 millones en julio.",
+        "La compañía comercializa una \"Cryptographic Posture Management platform\", un servicio que evalúa la fortaleza de la encriptación de una organización, genera un \"Cryptographic Bill of Materials\" y propone migraciones a estándares federales, incluidos los post‑cuánticos. Según su cofundador Itan Barmes, la reciente alerta de la NSA y el apoyo de OpenAI y Google a la criptografía post‑cuántica han disparado la demanda de sus servicios entre bancos, gobiernos y telecomunicaciones.",
+        "Con unos 30 empleados, QIZ planea usar la nueva inversión para ampliar su presencia geográfica y reforzar su equipo comercial. La empresa afirma haber recibido un notable aumento de consultas en los últimos días, señalando que incluso los mayores bancos y compañías del Fortune Global 100 requieren actualizar defensas que, en muchos casos, llevan décadas sin renovarse."
+      ],
+      "why": "La noticia muestra cómo la industria de ciberseguridad está respondiendo a la presión de la IA y la llegada de la computación cuántica, un tema clave para profesionales y estudiantes de IA que deben entender los nuevos vectores de riesgo.",
+      "context": "La creciente capacidad de la IA para automatizar ataques y la inminente amenaza de la computación cuántica están obligando a las organizaciones a revisar sus sistemas criptográficos. La NSA ha instado a una rápida adopción de criptografía post‑cuántica.",
+      "watch": "Seguir la evolución de la adopción de criptografía post‑cuántica y la expansión de QIZ en nuevos mercados internacionales.",
+      "explain": {
+        "principiante": "Imagínate que una empresa revisa todas las cerraduras de sus puertas para asegurarse de que ninguna pueda ser abierta con una ganzúa moderna; QIZ hace ese chequeo para la seguridad digital de las organizaciones.",
+        "intermedio": "QIZ ofrece una plataforma que evalúa la postura criptográfica de una empresa, identifica algoritmos vulnerables y propone migraciones a estándares post‑cuánticos, respondiendo a la amenaza de IA y computación cuántica.",
+        "experto": "La gestión de postura criptográfica de QIZ combina auditorías de algoritmos, generación de un Cryptographic Bill of Materials y recomendaciones de migración a esquemas post‑cuánticos, posicionándose en un mercado impulsado por alertas regulatorias y la necesidad de resiliencia frente a ataques potenciados por IA."
+      },
+      "concepts": [
+        "valoracion"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-07T13:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7afd873653",
+      "schema": 2,
+      "title": "DreamWorks no confirma ni niega uso de IA en el teaser de Shrek 5",
+      "dek": "El breve clip ha generado sospechas entre el público, que lo interpreta como posible contenido generado por IA, aunque el estudio se mantiene en silencio.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge, que cita declaraciones y observaciones públicas.",
+      "bullets": [
+        "DreamWorks lanzó un teaser de 10 s para Shrek 5 que muestra diseños renovados y una animación de Dragon que algunos espectadores consideran extraña.",
+        "Tras el estreno, usuarios en X especularon sobre la posible presencia de [[ia-generativa|IA generativa]], señalando irregularidades en el movimiento de la criatura.",
+        "El estudio no ha confirmado ni negado el uso de IA, aunque previamente ha prohibido que sus obras sirvan para [[entrenamiento|entrenar]] modelos de IA."
+      ],
+      "body": [
+        "La semana pasada DreamWorks publicó un breve avance de Shrek 5 que incluye nuevos diseños de los personajes y una escena en la que Dragon, la esposa del Burro, sale de una carreta. Algunos espectadores notaron que la animación de la criatura parece inconsistente, lo que ha alimentado la sospecha de que se haya utilizado IA generativa.",
+        "En X, los usuarios comenzaron a debatir si el clip contenía elementos creados por IA, señalando la fluidez irregular del movimiento y el estilo visual renovado. Motzie Dapul, animador con experiencia en DreamWorks, recordó que acusar a una obra de ser IA sin pruebas solo refuerza la percepción de que el contenido generado por máquinas es comparable al trabajo humano.",
+        "DreamWorks no ha emitido una respuesta oficial sobre el posible uso de IA en el teaser. En cambio, el estudio ha manifestado en el crédito de The Bad Guys 2 (2025) que sus obras no pueden ser usadas para entrenar modelos de IA, lo que sugiere una postura cautelosa frente a la tecnología."
+      ],
+      "why": "Entender la percepción pública sobre la IA en la animación ayuda a profesionales y estudiantes a anticipar debates sobre transparencia y derechos de autor en la industria del entretenimiento.",
+      "context": "Hollywood ha adoptado cada vez más herramientas de IA generativa, pero la falta de transparencia ha generado desconfianza entre el público y los creadores tradicionales.",
+      "watch": "Será relevante observar si DreamWorks publica una aclaración oficial y cómo evoluciona la normativa sobre el uso de contenidos para entrenar IA.",
+      "explain": {
+        "principiante": "Algunas personas piensan que una parte del dibujo de la película se hizo con una computadora que crea imágenes automáticamente, aunque el estudio no lo ha confirmado.",
+        "intermedio": "El teaser muestra animaciones que algunos consideran poco fluidas, lo que lleva a especular sobre la intervención de IA generativa en la creación de los fotogramas.",
+        "experto": "La ausencia de una declaración clara de DreamWorks refleja la tensión entre la adopción de IA en pipelines de producción y la protección de derechos de autor, especialmente ante cláusulas que prohíben el uso de obras para entrenar modelos."
+      },
+      "concepts": [
+        "ia-generativa",
+        "entrenamiento"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-07T12:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Welcome to the age of AI paranoia",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Welcome to the age of AI paranoia",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r37d1ab2fa0",
+      "schema": 2,
+      "title": "OpenAI afirma haber refutado la conjetura de Poincaré suave en 4D",
+      "dek": "La empresa anunció que su modelo de IA ha generado una prueba que muestra que la conjetura es falsa, aunque aún falta revisión por pares.",
+      "cat": "investigacion",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del propio comunicado de OpenAI y del artículo de Xataka.",
+      "bullets": [
+        "OpenAI publicó seis documentos en GitHub que describen una supuesta refutación de la conjetura de Poincaré suave en cuatro dimensiones.",
+        "La prueba se basa en la construcción de esferas exóticas mediante herramientas de teoría de nudos desarrolladas por Mikhail Khovanov.",
+        "La comunidad matemática aún debe validar los resultados mediante revisión por pares y verificación formal con Lean."
+      ],
+      "body": [
+        "El 4 de diciembre, OpenAI anunció que uno de sus modelos de [[ia|inteligencia artificial]] ha demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. La empresa ha puesto a disposición seis documentos de 177 páginas en un repositorio de GitHub, donde describe la construcción de infinitos espacios de cuatro dimensiones que actúan como esferas exóticas no transformables sin crear pliegues.",
+        "Según el anuncio, la prueba utiliza una herramienta de teoría de nudos desarrollada por Mikhail Khovanov en los años 90 y se ha generado por dos rutas independientes dentro del modelo. La publicación no ha pasado por procesos automáticos de verificación como Lean, por lo que OpenAI advierte que algunos resultados podrían contener errores.",
+        "Nature cita al matemático Ciprian Manolescu, quien se muestra interesado pero señala que la validez de la prueba dependerá de la revisión por pares y de la certificación formal. Otros investigadores, como Levent Alpöge de Anthropic, han obtenido resultados similares pero no los han publicado, lo que dificulta la comparación directa."
+      ],
+      "why": "Este anuncio, de confirmarse, marcaría un hito en la capacidad de la IA para abordar problemas matemáticos profundos, lo que interesará a investigadores y a la comunidad de IA que sigue el desarrollo de herramientas de razonamiento automático.",
+      "context": "La conjetura de Poincaré suave en 4D es el último caso abierto de una familia de problemas topológicos de gran relevancia. Su resolución ha sido un objetivo de décadas en matemáticas y ahora se plantea que una IA haya aportado una solución.",
+      "watch": "Se seguirá la revisión por pares de los documentos y la verificación formal con Lean; la comunidad matemática publicará sus evaluaciones en los próximos meses.",
+      "explain": {
+        "principiante": "Imagina que la IA es como un robot que intenta armar un rompecabezas muy complejo; OpenAI dice que ha encontrado una pieza que no encajaba antes, pero aún hay que comprobar que realmente encaje.",
+        "intermedio": "El modelo de IA generó una construcción matemática de esferas exóticas en cuatro dimensiones usando teoría de nudos, proponiendo que la conjetura de Poincaré suave es falsa. La prueba aún no ha sido formalmente verificada con herramientas como Lean.",
+        "experto": "La supuesta refutación se basa en la aplicación de la homología de Khovanov a estructuras de 4‑esferas exóticas, sin pasar por una verificación automática de Lean. Su validación requerirá revisión por pares y certificación formal, lo que podría redefinir el papel de los [[llm|LLM]] en la investigación matemática."
+      },
+      "concepts": [
+        "ia",
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-07T12:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+      "coverage": [
+        {
           "source": "Xataka",
-          "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-          "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
+          "title": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+          "link": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc3e2f9fc76",
+      "schema": 2,
+      "title": "OpenAI advierte la necesidad de un punto de parada en el desarrollo de IA",
+      "dek": "El científico jefe de OpenAI, Jakub Pachocki, pide coordinación internacional para frenar el ritmo de los modelos de gran escala.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de una entrevista publicada por MIT Technology Review.",
+      "bullets": [
+        "Pachocki señala el riesgo de una carrera armamentista en IA y la falta de control sobre sistemas cada vez más inteligentes.",
+        "Propone usar la perplejidad, medida interna de OpenAI, como referencia para comparar avances entre laboratorios.",
+        "Advierte que una desaceleración unilateral concentraría poder en pocas empresas y plantea la necesidad de acuerdos internacionales."
+      ],
+      "body": [
+        "En una entrevista concedida a MIT Technology Review, Jakub Pachocki, científico jefe de OpenAI, expresó su creciente preocupación por una posible carrera armamentista en inteligencia artificial. Según el experto, el desarrollo sin control podría producir sistemas más inteligentes que la humanidad y difíciles de gestionar.",
+        "Pachocki sugiere que la industria adopte la perplejidad, una métrica interna que evalúa la capacidad de un modelo de lenguaje grande ([[llm|LLM]]) para predecir el siguiente token, como estándar para medir el progreso. Considera que esta medida refleja mejor los avances que los [[benchmark|benchmarks]] tradicionales.",
+        "El científico también subrayó que una desaceleración unilateral pondría a las empresas que no reduzcan su ritmo en una posición dominante, lo que podría concentrar el poder y generar riesgos geopolíticos. Por ello, pide la creación de mecanismos de coordinación y compromisos internacionales para establecer un punto de parada en el desarrollo de IA."
+      ],
+      "why": "Entender esta propuesta es clave para quienes siguen la evolución de la IA, ya que afecta a la competitividad del sector y a la seguridad global. La iniciativa podría influir en futuras políticas regulatorias y en la colaboración entre laboratorios.",
+      "context": "Durante los últimos años, la comunidad de IA ha debatido la velocidad de los avances y los riesgos asociados. Recientes incidentes, como la fuga de agentes de OpenAI, han intensificado la discusión sobre la necesidad de controles más estrictos.",
+      "watch": "Será importante observar si los principales laboratorios adoptan la perplejidad como métrica común y si surgen acuerdos internacionales para regular el ritmo de desarrollo.",
+      "explain": {
+        "principiante": "Pachocki dice que, si las empresas de IA siguen avanzando sin frenar, podrían crear sistemas que ya no podamos controlar, como si un coche fuera demasiado rápido para detenerse.",
+        "intermedio": "Propone usar la perplejidad, que mide cuán bien un modelo predice la siguiente palabra, como referencia para comparar avances entre laboratorios, en lugar de pruebas tradicionales.",
+        "experto": "La adopción de la perplejidad como estándar podría alinear métricas de progreso entre LLMs, facilitando acuerdos de desaceleración y reduciendo la asimetría de poder entre actores del sector, con implicaciones regulatorias internacionales."
+      },
+      "concepts": [
+        "perplejidad",
+        "llm",
+        "seguridad-ia",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "sources": 1,
+      "published": "2026-12-07T11:21:08.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "coverage": [
+        {
+          "source": "MIT Technology Review",
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb2e1965aa8",
+      "schema": 2,
+      "title": "Bill Gates advierte que la IA ya potencia ciberataques a gran escala",
+      "dek": "El cofundador de Microsoft afirma que los modelos de IA abiertos se usan para ataques sin intervención humana y pide limitar su uso en plataformas supervisadas.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Resumen basado en la entrevista publicada por Xataka y citada por varios medios",
+      "bullets": [
+        "Gates asegura que los modelos de IA abiertos ya se emplean en ciberataques exitosos sin control humano",
+        "Señala que la disponibilidad de \"arneses\" permite convertir herramientas benignas en armas de ataque",
+        "Propone que los modelos más avanzados solo se modifiquen en plataformas supervisadas como [[hugging-face|Hugging Face]]"
+      ],
+      "body": [
+        "En una entrevista con la periodista Ina Fried durante una cumbre sobre IA organizada por Axios, Bill Gates, cofundador de Microsoft, advirtió que la IA se ha convertido en la herramienta más peligrosa para ciberataques. Según Gates, los modelos de IA de código abierto se descargan, se desprotegen y se conectan a \"arneses\" que facilitan su uso en ataques automatizados, sin necesidad de intervención humana.",
+        "El magnate subrayó que este fenómeno ya está alterando el equilibrio de poder entre países, pues naciones con capacidades cibernéticas mediocres ahora pueden superar a los principales atacantes. Además, describió que los ataques de ingeniería social impulsados por IA superan a los humanos, afectando sectores críticos como hospitales, bancos y energía.",
+        "Gates propuso que los modelos más avanzados, especialmente en programación y biología, se limiten a plataformas supervisadas como Hugging Face, para evitar su uso en entornos oscuros. Aunque mantiene su optimismo sobre el futuro de la IA, considera que la amenaza actual es real y requiere medidas regulatorias."
+      ],
+      "why": "Esta alerta es relevante para profesionales de ciberseguridad y responsables de políticas tecnológicas, ya que indica un cambio estructural en la amenaza digital. Entender el papel de los [[modelo-abierto|modelos abiertos]] ayuda a diseñar defensas más efectivas.",
+      "context": "Los modelos de IA de código abierto permiten a cualquier usuario descargar y adaptar pesos, lo que facilita su uso tanto para pruebas de seguridad como para ataques. Herramientas como los \"arneses\" convierten estos modelos en [[agente|agentes]] autónomos capaces de ejecutar acciones maliciosas.",
+      "watch": "Seguirá la evolución de la regulación de modelos abiertos y la adopción de plataformas supervisadas para su despliegue.",
+      "explain": {
+        "principiante": "Imagina que cualquiera puede descargar un programa de cocina y, sin supervisión, usarlo para preparar platos peligrosos. Así ocurre con la IA: se descarga, se modifica y se usa para atacar sistemas sin que nadie lo controle.",
+        "intermedio": "Los modelos de IA de código abierto, al estar disponibles sin restricciones, pueden ser desprotegidos y conectados a software que les permite ejecutar acciones automáticamente, convirtiéndose en agentes de ataque autónomos.",
+        "experto": "La disponibilidad de pesos abiertos y arneses de ejecución facilita la creación de agentes de IA capaces de realizar ciberataques sin intervención humana, lo que plantea desafíos regulatorios sobre la supervisión de plataformas como Hugging Face y la necesidad de políticas de control de modelos avanzados."
+      },
+      "concepts": [
+        "agente",
+        "modelo-abierto",
+        "hugging-face",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-07T11:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+          "link": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r23d80792fc",
+      "schema": 2,
+      "title": "Amazon rebaja varios modelos Echo para la campaña navideña",
+      "dek": "Los precios de la gama Echo con Alexa bajan hasta el 29 de diciembre, con descuentos de hasta un 50 % en algunos dispositivos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Los precios y descuentos se citan directamente del artículo de Xataka.",
+      "bullets": [
+        "Echo Dot 2023 pasa de 104,99 € a 54,99 €; el modelo 2022 baja a 34,99 €.",
+        "Echo Spot/Time baja a 44,99 € y 104,99 € respectivamente, frente a 214,99 €.",
+        "Echo Studio, Echo Show 8 y Echo Dot Max reducen sus precios entre 109,99 € y 184,99 €."
+      ],
+      "body": [
+        "Amazon ha iniciado su campaña navideña con una serie de ofertas en la gama Echo, válida hasta el 29 de diciembre. Los descuentos afectan a modelos de la generación actual y a algunos de la generación anterior, ofreciendo precios reducidos para varios dispositivos con Alexa.",
+        "El Echo Dot de 2023, que incorpora el chip AZ3 para mejorar la captura de voz y la cancelación de ruido, pasa de 104,99 € a 54,99 €. El Echo Dot de 2022 también está disponible por 34,99 €.",
+        "El Echo Spot, rebautizado como Echo Time, ofrece una pantalla personalizable y funciones de despertador por 44,99 €, mientras que la versión de mayor pantalla cuesta 104,99 € frente a 214,99 € antes.",
+        "Otros modelos en oferta incluyen el Echo Studio (184,99 €), el Echo Show 8 (109,99 €) y el Echo Dot Max (54,99 €), todos con descuentos significativos respecto a sus precios habituales."
+      ],
+      "why": "Estas rebajas facilitan la adquisición de altavoces inteligentes para usuarios domésticos y para quienes buscan integrar Alexa en sus entornos. Además, los precios más bajos pueden impulsar la adopción de dispositivos con capacidades de audio y visión avanzadas.",
+      "context": "Amazon actualiza su catálogo Echo con mejoras de sonido y procesamiento de voz. Los dispositivos Echo combinan altavoces, micrófonos y, en algunos casos, cámaras, para ofrecer interacción por voz con Alexa.",
+      "watch": "Seguir la disponibilidad de stock y posibles nuevas ofertas antes del 29 de diciembre, así como la evolución de los precios tras la temporada festiva.",
+      "explain": {
+        "principiante": "Los Echo son altavoces que escuchan lo que dices y responden con Alexa; ahora están más baratos, como cuando una tienda rebaja un televisor para Navidad.",
+        "intermedio": "Los Echo integran micrófonos y procesadores como el chip AZ3 para reconocer la voz y reducir el ruido, y algunos incluyen pantalla o cámara para funciones visuales.",
+        "experto": "Los descuentos afectan a modelos con diferentes generaciones de hardware y capacidades de procesamiento, lo que puede acelerar la penetración de dispositivos de voz y visión en el mercado doméstico, influyendo en la competencia de asistentes inteligentes."
+      },
+      "concepts": [
+        "modelo",
+        "caracteristicas"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-07T10:30:30.000Z",
+      "readMin": 3,
+      "originalTitle": "Llegan las ofertas en Amazon Echo por Navidad: así son los nuevos precios en la gama de altavoces inteligentes con Alexa",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Llegan las ofertas en Amazon Echo por Navidad: así son los nuevos precios en la gama de altavoces inteligentes con Alexa",
+          "link": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rec5a0550ac",
+      "schema": 2,
+      "title": "Nadella advierte que la ventaja competitiva no está en usar los modelos más grandes",
+      "dek": "El CEO de Microsoft propone centrarse en el coste‑resultado de la IA y usar modelos más modestos cuando sea suficiente, citando casos de Unilever y GitHub Copilot Fusion.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka que resume el ensayo de Nadella",
+      "bullets": [
+        "Nadella distingue entre la frontera de crear modelos más potentes y la de obtener resultados económicos con IA.",
+        "Propone usar decision engines o [[modelo-abierto|modelos abiertos]] cuando la tarea no justifica un LLM costoso.",
+        "Ejemplos de Unilever y GitHub Copilot Fusion muestran ahorros significativos manteniendo la calidad."
+      ],
+      "body": [
+        "Satya Nadella, director ejecutivo de Microsoft, publicó en X un ensayo titulado \"Las dos fronteras de la inteligencia\". En él separa la carrera por desarrollar modelos más capaces de la necesidad de medir el coste necesario para obtener resultados concretos con IA, argumentando que la segunda frontera es clave para la rentabilidad empresarial.",
+        "El ejecutivo cita a George Stigler para aplicar el principio de coste marginal a la IA, y advierte que usar un modelo de gran escala para tareas rutinarias equivale a emplear un camión para repartir una carta. Recomienda emplear decision engines o clasificadores ligeros que consumen una fracción del coste de un LLM.",
+        "Como evidencia, menciona el proyecto con Unilever, que sustituyó un modelo de frontera por modelos abiertos ejecutados en su propia infraestructura, logrando resultados equivalentes a menor coste y preservando su propiedad intelectual. Otro caso es GitHub Copilot Fusion, que combina [[agente|agentes]] para decidir el modelo más adecuado por tarea, reduciendo a la mitad el coste frente a competidores."
+      ],
+      "why": "Esta reflexión afecta a empresas que ya consumen IA en sus procesos y buscan optimizar gastos. Entender la diferencia entre capacidad y eficiencia ayuda a tomar decisiones de inversión más informadas.",
+      "context": "En los últimos años, la tendencia ha sido adoptar los modelos más grandes disponibles, impulsada por su capacidad de generar resultados de alta calidad. Sin embargo, el coste de inferencia y la necesidad de adaptar la IA a casos de uso específicos están generando un debate sobre eficiencia versus potencia.",
+      "watch": "Seguirá la evolución de las herramientas de decision engines y la adopción de modelos abiertos en entornos corporativos, así como la respuesta de Microsoft a estas recomendaciones internas.",
+      "explain": {
+        "principiante": "Imagínate que para enviar una carta usas un camión en vez de una bicicleta; aunque el camión puede llevar más, cuesta mucho más. Nadella dice que, para tareas simples, es mejor usar la bicicleta, es decir, una IA más pequeña y barata.",
+        "intermedio": "Nadella propone medir cuánta inteligencia (potencia del modelo) se necesita para cada tarea y elegir entre LLMs, decision engines o modelos abiertos según el coste‑resultado, evitando sobre‑dimensionar la solución.",
+        "experto": "La propuesta implica redefinir pipelines de IA, priorizar modelos de inferencia ligera y fomentar la reutilización de pesos abiertos, lo que podría reducir la dependencia de APIs propietarias y cambiar la dinámica de precios en el mercado de IA."
+      },
+      "concepts": [
+        "agente",
+        "copiloto",
+        "modelo",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-07T09:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
+          "link": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia"
         }
       ],
       "fullArticle": true,
