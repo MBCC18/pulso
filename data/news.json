@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:04:08.505Z",
+  "generatedAt": "2026-12-07T01:27:30.010Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -90,7 +90,7 @@
       "sensitive": false,
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
-      "sources": 4,
+      "sources": 3,
       "published": "2026-12-05T09:00:00.000Z",
       "readMin": 2,
       "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -109,11 +109,309 @@
           "source": "The Verge",
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-        },
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf336363ab7",
+      "schema": 2,
+      "title": "Anything cierra su creador de apps IA tras una valoración de 100 M $",
+      "dek": "La startup de San Francisco anuncia el cierre de su plataforma de construcción de aplicaciones mediante descripción en lenguaje natural y la fase de salida de su producto Skydive.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Anything desactivará el editor de apps el 11 de diciembre y el hosting el 4 de enero de 2027.",
+        "Los usuarios podrán exportar sus proyectos hasta el 4 de marzo antes de la eliminación definitiva.",
+        "La decisión llega tras conflictos con Apple y la paralización del producto Skydive, cuyo cierre está previsto para el 4 de enero."
+      ],
+      "body": [
+        "Anything, la startup de vibe‑coding con sede en San Francisco, ha comunicado el cierre de su creador de aplicaciones impulsado por IA. La empresa desactivará el editor de apps el 11 de diciembre y cesará el hosting el 4 de enero de 2027, dejando fuera línea las aplicaciones existentes.",
+        "Los usuarios dispondrán hasta el 4 de marzo para exportar o migrar sus proyectos, incluyendo código, bases de datos y activos, antes de que se eliminen de forma permanente. La compañía sugiere trasladar los proyectos a Replit o descargar todo en un archivo ZIP.",
+        "Fundada por Dhruv Amin y Marcus Lowe, Anything había recaudado 11 millones de dólares con una [[valoracion|valoración]] de 100 millones el año pasado, y había alcanzado una facturación de 2 millones de dólares en sus primeras dos semanas. Recientemente, la empresa también anunció la retirada de su plataforma Skydive, que permitirá a los usuarios crear [[agente|agentes]] de IA, con cierre previsto para el 4 de enero."
+      ],
+      "why": "El cierre afecta a más de un millón de desarrolladores que utilizan la herramienta para crear aplicaciones sin código, y muestra la volatilidad del mercado de plataformas de vibe‑coding impulsadas por IA.",
+      "context": "Las plataformas de vibe‑coding permiten generar aplicaciones describiendo su funcionalidad en lenguaje natural, una tendencia que ha crecido tras el éxito de modelos de lenguaje grande. Empresas como Replit y Emergent compiten en este segmento.",
+      "watch": "Seguir la evolución de la estrategia de Anything y si lanzará nuevos productos, así como la respuesta de competidores como Replit en el mercado de publicidad integrada.",
+      "explain": {
+        "principiante": "Imagina una caja de herramientas que, con solo decirle lo que quieres, crea una aplicación para ti. Anything cerró esa caja, por lo que ahora tendrás que usar otra o construirla tú mismo.",
+        "intermedio": "Anything ofrecía una plataforma donde los usuarios describían en inglés la app que necesitaban y un modelo de IA generaba el código y la infraestructura. La empresa ha decidido desactivar el editor y el hosting, obligando a los usuarios a exportar sus proyectos.",
+        "experto": "El cese de Anything refleja desafíos de sostenibilidad en el modelo de negocio de plataformas de generación de código mediante LLM, especialmente tras conflictos de distribución con Apple y la paralización de su producto Skydive, lo que podría reconfigurar la competencia en el segmento de vibe‑coding."
+      },
+      "concepts": [
+        "vibe-coding",
+        "ronda-financiacion",
+        "valoracion",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-06T21:42:49.000Z",
+      "readMin": 3,
+      "originalTitle": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1280a6591c",
+      "schema": 2,
+      "title": "SNL parodia la comparecencia senatorial de Jensen Huang",
+      "dek": "El programa de Saturday Night Live dedicó un sketch al testimonio de Nvidia ante el Senado de EE. UU., con Bowen Yang interpretando al CEO.",
+      "cat": "empresas",
+      "importance": 1,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch, medio de comunicación.",
+      "bullets": [
+        "SNL abrió su episodio con una parodia del testimonio de Jensen Huang ante el Senado.",
+        "Bowen Yang interpretó a Huang, mientras Kate McKinnon hizo de la senadora Elizabeth Warren.",
+        "El sketch incluyó frases cómicas sobre la gestión de Nvidia y la complejidad de la empresa."
+      ],
+      "body": [
+        "El último programa de Saturday Night Live dedicó su apertura a una sátira del testimonio de Jensen Huang, CEO de Nvidia, ante el Senado de Estados Unidos. El sketch, presentado por Bowen Yang, mostró a Huang declarando que es el único capaz de dirigir la compañía y que no entiende su propio negocio.",
+        "Kate McKinnon apareció como la senadora Elizabeth Warren, introduciendo el segmento con un tono humorístico y referencias a la cultura popular. La parodia reflejó la percepción de que la comparecencia real fue ya de por sí exagerada, convirtiéndose en material para la comedia televisiva.",
+        "El programa ha incluido recientemente a varios ejecutivos tecnológicos en sus sketches, como Dario Amodei y Elon Musk, señalando el creciente interés de la audiencia en los temas de inteligencia artificial y tecnología."
+      ],
+      "why": "Entender cómo los medios de comunicación popularizan los debates sobre IA ayuda a contextualizar la percepción pública y la influencia de grandes empresas como Nvidia.",
+      "context": "Nvidia ha sido protagonista de discusiones regulatorias en EE. UU. por su papel en la IA. Las comparecencias senatoriales son seguidas de cerca por la prensa y el público.",
+      "watch": "Seguirá la cobertura mediática de futuras comparecencias de ejecutivos tecnológicos y su tratamiento en la cultura popular.",
+      "explain": {
+        "principiante": "Imagina que un programa de humor hace una parodia de una entrevista importante de un jefe de empresa, exagerando sus palabras para divertir al público.",
+        "intermedio": "SNL utilizó un sketch para caricaturizar el testimonio de Jensen Huang ante el Senado, resaltando la complejidad de gestionar una compañía de IA y la atención que genera en los medios.",
+        "experto": "La parodia refleja la creciente intersección entre la regulación de IA y la percepción pública, donde los ejecutivos de compañías clave como Nvidia se convierten en figuras de debate político y cultural."
+      },
+      "concepts": [
+        "gpu",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-06T21:03:40.000Z",
+      "readMin": 2,
+      "originalTitle": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rab3860f6a0",
+      "schema": 2,
+      "title": "El fiscal general de EE.UU. afirma no haber pruebas contra Nvidia",
+      "dek": "Todd Blanche declara que no existen indicios de que la empresa haya infringido la legislación penal, pese a las acusaciones en el Congreso.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de TechCrunch que cita declaraciones del fiscal.",
+      "bullets": [
+        "El fiscal general Todd Blanche asegura que no hay evidencia de delitos cometidos por Nvidia.",
+        "Blanche menciona investigaciones del DOJ sobre la exportación de servidores a China, no sobre delitos penales.",
+        "Rechaza las acusaciones de miembros del Congreso que sugieren posible engaño por parte de Jensen Huang."
+      ],
+      "body": [
+        "El fiscal general de Estados Unidos, Todd Blanche, declaró en varios programas de noticias que no dispone de pruebas que Nvidia haya violado leyes penales. Reiteró que la compañía se considera un buen ciudadano corporativo y que, según su valoración, no hay indicios de delito alguno.",
+        "Blanche señaló que el Departamento de Justicia mantiene varias investigaciones para determinar cómo se envían los servidores de Nvidia a China, indicando que cualquier irregularidad en ese proceso implicaría mentir a la empresa, no a la propia Nvidia. Estas declaraciones se produjeron tras la comparecencia del CEO Jensen Huang ante comités del Congreso, donde se le acusó de posible engaño y de negligencia en cuestiones de seguridad nacional."
+      ],
+      "why": "Es relevante para quienes siguen la regulación y la percepción pública de las grandes empresas de IA, ya que afecta la confianza institucional y posibles futuras sanciones.",
+      "context": "Nvidia ha sido objeto de escrutinio político por su papel en la cadena de suministro de hardware de IA y por la influencia de su CEO en el Congreso. Las acusaciones se enmarcan en un debate más amplio sobre la seguridad nacional y la exportación de tecnología avanzada.",
+      "watch": "Seguirá la evolución de las investigaciones del DOJ sobre la exportación de servidores a China y cualquier posible acción legislativa contra Nvidia.",
+      "explain": {
+        "principiante": "Imagina que una empresa es como una tienda que vende productos. El fiscal dice que, hasta ahora, no ha encontrado pruebas de que la tienda haya hecho nada ilegal.",
+        "intermedio": "El fiscal general revisa si Nvidia ha infringido leyes penales, pero solo ha iniciado investigaciones sobre la forma en que sus servidores llegan a China, sin encontrar delito alguno aún.",
+        "experto": "Aunque el DOJ no ha hallado evidencia penal contra Nvidia, mantiene investigaciones sobre la cadena de suministro de hardware, lo que podría generar presión regulatoria y afectar la estrategia de exportación de la compañía."
+      },
+      "concepts": [
+        "gpu"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-06T20:29:22.000Z",
+      "readMin": 2,
+      "originalTitle": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9365393c5c",
+      "schema": 2,
+      "title": "El secretario de Comercio habría obstaculizado investigaciones sobre exportaciones de chips Nvidia a China",
+      "dek": "Según CBS News, Howard Lutnick y el subsecretario Jeffrey Kessler habrían interferido en al menos 50‑60 casos del BIS, que llegaron al FBI.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información provista por CBS News y citada en Hacker News.",
+      "bullets": [
+        "Lutnick y Kessler habrían bloqueado investigaciones del BIS sobre exportaciones de chips Nvidia a China.",
+        "Los investigadores del Departamento de Comercio remitieron el caso al FBI tras percibir obstrucción.",
+        "Se reportan entre 50 y 60 investigaciones, incluida una que involucró a Megaspeed y una compra de $13 mil millones en servidores Nvidia."
+      ],
+      "body": [
+        "El secretario de Comercio, Howard Lutnick, habría impedido que el Bureau of Industry and Security (BIS) del Departamento de Comercio siguiera adelante con investigaciones sobre la exportación de chips Nvidia a China, según informa CBS News. Los propios investigadores, al no poder ejercer su autoridad, enviaron el expediente al FBI.",
+        "Las fuentes citadas por CBS indican que Lutnick y el subsecretario Jeffrey Kessler mantuvieron conversaciones frecuentes con el abogado de Nvidia, Tim Teter, y que, tras reuniones con el CEO Jensen Huang, los casos fueron “macheteados”. Se estima que entre 50 y 60 investigaciones fueron cerradas sin resultados.",
+        "Una de las investigaciones involucró a la empresa Megaspeed, cuyo CEO, Alice Huang, habría mantenido una relación personal con Jensen Huang. Megaspeed adquirió servidores Nvidia por un valor de 13 mil millones de dólares, pese a las sospechas de contrabando."
+      ],
+      "why": "El caso muestra posibles conflictos de interés entre autoridades regulatorias y grandes empresas tecnológicas, lo que afecta la confianza en la supervisión de exportaciones sensibles.",
+      "context": "El BIS controla la exportación de tecnologías consideradas críticas para la seguridad nacional. En los últimos años, EE. UU. ha reforzado las restricciones a la venta de chips avanzados a China.",
+      "watch": "Seguirá la respuesta del Departamento de Comercio y cualquier acción legal del FBI o del Congreso sobre estas supuestas interferencias.",
+      "explain": {
+        "principiante": "Es como si un árbitro dejara de revisar jugadas sospechosas porque el capitán del equipo le pide que no lo haga; al final, el caso pasa a la policía.",
+        "intermedio": "El BIS investiga si se están violando normas de exportación de chips avanzados. Según la denuncia, el secretario de Comercio y su subsecretario habrían bloqueado esas investigaciones, obligando a los investigadores a acudir al FBI.",
+        "experto": "La presunta colusión entre el Departamento de Comercio y Nvidia compromete la integridad del proceso de control de exportaciones de tecnología crítica, lo que podría generar sanciones regulatorias y afectar la política de suministro de semiconductores."
+      },
+      "concepts": [
+        "gpu"
+      ],
+      "sensitive": false,
+      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-06T20:21:36.000Z",
+      "readMin": 2,
+      "originalTitle": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rde9e873ad9",
+      "schema": 2,
+      "title": "Apple podría crear una App Store para agentes de IA",
+      "dek": "Según Bloomberg, Apple estudiaría una tienda de aplicaciones dedicada a agentes de IA que se integren con Siri, manteniendo su modelo de distribución tradicional.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por The Verge a partir de fuentes de Bloomberg.",
+      "bullets": [
+        "Apple estudiaría una App Store específica para [[agente|agentes]] de IA que Siri pueda invocar.",
+        "La propuesta permitiría actualizar el modelo de IA sin abandonar la arquitectura de la App Store.",
+        "Mark Gurman califica la estrategia como un enfoque \"legacy\" que podría no ser suficiente para cerrar la brecha con la competencia."
+      ],
+      "body": [
+        "Bloomberg, citado por The Verge, indica que Apple está considerando una tienda de aplicaciones centrada en agentes de inteligencia artificial. La idea sería que cada agente se distribuya como una app, permitiendo a Siri conectar con ellos y ejecutar tareas específicas para el usuario.",
+        "Este modelo mantendría la infraestructura de la App Store, que ha sido clave para el ecosistema de Apple, pero añadiría una capa de agentes autónomos que podrían actuar como gestores domésticos o asistentes proactivos. Gurman señala que, aunque la propuesta es interesante, la califica como un \"enfoque legacy\" que quizá no basta para que Apple recupere terreno frente a competidores más ágiles en IA."
+      ],
+      "why": "Es relevante porque muestra la dirección que Apple podría tomar para integrar IA generativa sin romper su modelo de negocio. Los desarrolladores y usuarios de iOS deberán adaptarse a posibles nuevas normas de distribución de agentes de IA.",
+      "context": "Apple ha estado trabajando para convertir a Siri en un chatbot con capacidades de agente. La integración de extensiones de terceros ha sido objeto de especulación, y ahora se plantea una tienda dedicada a esos agentes.",
+      "watch": "Seguir los anuncios oficiales de Apple sobre la posible App Store de IA y cualquier cambio en las políticas de revisión de apps para agentes autónomos.",
+      "explain": {
+        "principiante": "Imagínate una tienda donde, en vez de comprar juegos, descargas pequeños robots que pueden hacer tareas por ti, como encender la luz o recordarte citas, y que Siri los controla.",
+        "intermedio": "Apple podría crear una sección de la App Store donde cada aplicación sea un agente de IA, es decir, un programa que actúa de forma autónoma y se conecta con Siri mediante una [[api|API]] para ejecutar acciones en nombre del usuario.",
+        "experto": "La propuesta implica distribuir agentes como paquetes de software bajo el modelo de revisión y monetización de la App Store, lo que requeriría definir APIs de interacción, políticas de seguridad y posibles limitaciones de sandboxing para evitar comportamientos no deseados."
+      },
+      "concepts": [
+        "agente",
+        "modelo",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-06T19:11:59.000Z",
+      "readMin": 2,
+      "originalTitle": "Apple could build an App Store for AI agents",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Apple could build an App Store for AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r62cea85f18",
+      "schema": 2,
+      "title": "Una manada de bisontes europeos se instala en El Recuenco para probar su efecto contra incendios",
+      "dek": "Nueve bisontes, introducidos por Rewilding Spain, pastan en 400 ha de monte vigilado con GPS y análisis para evaluar su capacidad de reducir el combustible vegetal.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka, que cita a Rewilding Spain y a fuentes como Eldiario.es.",
+      "bullets": [
+        "Nueve bisontes europeos llegan a El Recuenco, un pueblo de 80 habitantes en Guadalajara, para pastar en 400 ha de monte público.",
+        "Los animales son monitorizados con GPS y análisis hormonales, de heces y ADN para medir estrés y dieta.",
+        "El proyecto busca comprobar si la presencia de grandes herbívoros disminuye la vegetación combustible y, por tanto, el riesgo de incendios forestales."
+      ],
+      "body": [
+        "Rewilding Spain trasladó a principios de año una manada de cinco hembras y cuatro machos, procedentes de Polonia y Países Bajos, a un cercado de 400 ha en el monte público de El Recuenco. Allí los bisontes pastan en semilibertad bajo vigilancia visual y mediante dispositivos GPS, además de someterse a análisis hormonales, de heces y de ADN para registrar su estado y alimentación.",
+        "El objetivo del experimento es evaluar si la presencia de estos grandes herbívoros reduce la cantidad de vegetación seca, considerada el principal combustible de los incendios. En 2025 España registró 393.079 ha quemadas, la cifra más alta desde 1994, lo que ha impulsado la búsqueda de medidas preventivas basadas en la gestión del ecosistema."
+      ],
+      "why": "El proyecto podría ofrecer una herramienta natural para la prevención de incendios, relevante para gestores forestales y comunidades rurales que enfrentan cada vez más episodios de fuego.",
+      "context": "Los incendios forestales en España han aumentado en los últimos años por factores climáticos y la acumulación de combustible vegetal. La reintroducción de grandes herbívoros se ha propuesto como método para controlar esa biomasa.",
+      "watch": "Se seguirá la evolución de la manada y los datos de consumo vegetal; los resultados determinarán si el modelo se replica en otras áreas vulnerables.",
+      "explain": {
+        "principiante": "Imagínate que los bisontes son como una gran cortadora de hierba que se pasea por el bosque, comiendo la planta seca que alimenta al fuego.",
+        "intermedio": "Los bisontes, al ser herbívoros de gran tamaño, consumen vegetación leñosa y arbustiva, reduciendo la carga de combustible que alimenta los incendios; su comportamiento se monitoriza con GPS y análisis biológicos para validar el efecto.",
+        "experto": "El estudio combina ecología de herbívoros con gestión de riesgo de incendios, usando telemetría y biomarcadores para cuantificar estrés y dieta, lo que permitirá modelar la reducción de combustible y evaluar la viabilidad de rewilding como medida de mitigación a escala regional."
+      },
+      "concepts": [
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-06T19:00:23.000Z",
+      "readMin": 2,
+      "originalTitle": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
+      "coverage": [
         {
           "source": "Xataka",
-          "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-          "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
+          "title": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
+          "link": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes"
         }
       ],
       "fullArticle": true,
@@ -1741,168 +2039,6 @@
           "source": "TechCrunch",
           "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
           "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rdbb2285f26",
-      "title": "Qwen 4 llega con IA de última generación para ejecutar en el dispositivo",
-      "cat": "modelos",
-      "emoji": "🤖",
-      "importance": 2,
-      "hype": 70,
-      "hypeNote": "El anuncio usa términos como “cutting‑edge” sin datos de rendimiento concreto",
-      "bullets": [
-        "Qwen 4 es el nuevo modelo anunciado por Hugging Face.",
-        "Se promociona como inteligencia de última generación.",
-        "Está diseñado para funcionar directamente en el dispositivo del usuario."
-      ],
-      "why": "Te interesa porque muestra la tendencia de llevar modelos potentes al borde, sin depender de la nube.",
-      "context": "En los últimos años, los grandes modelos se han ido optimizando para ejecutarse en hardware local, reduciendo latencia y costes de servidor.",
-      "explain": {
-        "principiante": "Imagina un asistente que ya viene instalado en tu móvil y responde sin necesidad de internet, como una app que ya sabe mucho.",
-        "intermedio": "Qwen 4 es un modelo de lenguaje que ha sido comprimido y optimizado para correr en CPUs/GPUs de consumo, manteniendo gran capacidad de razonamiento.",
-        "experto": "El modelo combina técnicas de cuantización y pruning para reducir su huella, facilitando despliegues on‑device y abriendo posibilidades para [[ia-local|IA local]] segura y privada."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "ia-local",
-        "multimodal"
-      ],
-      "quiz": {
-        "q": "¿Qué característica principal destaca el anuncio de Qwen 4?",
-        "options": [
-          "Se ejecuta en la nube con alta potencia",
-          "Funciona directamente en el dispositivo del usuario",
-          "Requiere un superordenador para entrenarse"
-        ],
-        "answer": 1,
-        "explain": "El titular indica que Qwen 4 ofrece \"intelligence on‑device\", es decir, funciona en el propio dispositivo."
-      },
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-04T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "link": "https://huggingface.co/blog/qwen4"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc42ad53669",
-      "title": "NVIDIA presenta redes que unen miles de GPUs como un solo ordenador",
-      "cat": "chips",
-      "emoji": "🚀",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Promete conectar más de 1.000 GPUs en una única unidad lógica",
-      "bullets": [
-        "Nvidia muestra cinco tipos de redes para unir [[gpu|GPUs]], DPUs y switches en una sola máquina.",
-        "Scale‑up ya enlaza 72 GPUs y planea superar los 1.000 usando NVLink.",
-        "Scale‑out y Scale‑across permiten clusters de cientos de miles de GPUs y conexión entre centros de datos."
-      ],
-      "why": "Entender cómo Nvidia integra hardware a gran escala ayuda a diseñar sistemas de IA más potentes y eficientes.",
-      "context": "Nvidia ha liderado la interconexión de GPUs con NVLink y ahora amplía la arquitectura a nivel de red completa.",
-      "explain": {
-        "principiante": "Imagina que cada servidor es una pieza de LEGO; Nvidia ha creado piezas especiales que las unen todas para formar una mega‑estructura única.",
-        "intermedio": "Usando NVLink, Spectrum‑X y DPUs, Nvidia conecta GPUs y otros componentes en una topología de red que actúa como una sola unidad de cómputo, escalable tanto vertical como horizontalmente.",
-        "experto": "La estrategia de cinco redes (Scale‑up, Scale‑out, Scale‑across, Context‑scale, Scale‑in) combina interconexiones de alta velocidad y procesamiento en el borde (DPUs) para reducir latencias y mejorar la eficiencia en entrenamientos e inferencias masivas, preparando la infraestructura para futuros modelos de super‑inteligencia."
-      },
-      "concepts": [
-        "gpu",
-        "inferencia",
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "¿Cuál es el objetivo principal de la red \"Scale‑up\" de Nvidia?",
-        "options": [
-          "Conectar cientos de miles de centros de datos",
-          "Enlazar GPUs en una única unidad lógica",
-          "Reemplazar el almacenamiento tradicional"
-        ],
-        "answer": 1,
-        "explain": "Scale‑up usa NVLink para unir GPUs, creando una única unidad de cómputo; esa es su función principal."
-      },
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-03T23:53:06.000Z",
-      "readMin": 2,
-      "originalTitle": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r28e8020381",
-      "title": "Nvidia quiere que sus centros de datos actúen como reguladores de la red eléctrica",
-      "cat": "empresas",
-      "emoji": "⚡",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Promete flexibilidad sin perder productividad, pero aún falta ver su adopción real.",
-      "bullets": [
-        "Nvidia DSX permite que los centros de datos reduzcan su consumo cuando la red está bajo presión.",
-        "Una reducción del 0,5% del tiempo podría liberar hasta 100 GW en EE. UU., equivalente a 50 presas Hoover.",
-        "Los centros pueden mover [[inferencia|inferencia]] a horas de baja demanda y [[entrenamiento|entrenamiento]] a la noche, usando baterías on‑site."
-      ],
-      "why": "Entender cómo la IA y la infraestructura pueden adaptarse a la disponibilidad de energía es clave para diseñar sistemas sostenibles.",
-      "context": "Los centros de datos tradicionales consumen energía de forma constante, mientras que la red eléctrica tiene picos de demanda que pueden sobrecargarse.",
-      "explain": {
-        "principiante": "Imagina una lámpara que puedes atenuar en vez de solo encenderla o apagarla; así los centros de datos pueden usar menos o más energía según lo necesite la red.",
-        "intermedio": "Nvidia DSX gestiona la carga de inferencia y entrenamiento, reduciéndola en momentos de alta demanda eléctrica y desplazándola a periodos con más energía disponible, apoyado en baterías locales.",
-        "experto": "La arquitectura permite control dinámico de la ventana‑contexto de inferencia y la programación de jobs de entrenamiento, optimizando el consumo energético y reduciendo la huella de carbono sin sacrificar throughput."
-      },
-      "concepts": [
-        "inferencia",
-        "entrenamiento",
-        "gpu"
-      ],
-      "quiz": {
-        "q": "Según Nvidia, ¿qué porcentaje de tiempo de reducción de consumo permitiría liberar alrededor de 100 GW en EE. UU.?",
-        "options": [
-          "0,1 %",
-          "0,5 %",
-          "1 %"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que una reducción del 0,5 % del tiempo de consumo podría liberar esa cantidad de capacidad en la red."
-      },
-      "sensitive": true,
-      "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-03T23:41:53.000Z",
-      "readMin": 2,
-      "originalTitle": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-          "link": "https://blogs.nvidia.com/blog/grid-data-centers/"
         }
       ],
       "ai": {
