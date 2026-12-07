@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:27:30.010Z",
+  "generatedAt": "2026-12-07T07:46:10.252Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -90,7 +90,7 @@
       "sensitive": false,
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
-      "sources": 3,
+      "sources": 4,
       "published": "2026-12-05T09:00:00.000Z",
       "readMin": 2,
       "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -109,9 +109,116 @@
           "source": "The Verge",
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "source": "Xataka",
+          "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+          "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
         }
       ],
       "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r597141b7e5",
+      "schema": 2,
+      "title": "Claude permite generar informes de errores usando los tokens del usuario",
+      "dek": "Anthropic ha anunciado que su modelo Claude puede crear reportes de bugs consumiendo los tokens que el usuario proporciona.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información basada en el anuncio de Anthropic en Twitter y la discusión en Hacker News.",
+      "bullets": [
+        "Claude utiliza los [[token|tokens]] que el usuario suministra para redactar informes de errores.",
+        "La funcionalidad se presenta como un [[agente|agente]] interno que automatiza la generación de bug reports.",
+        "El consumo de tokens se realiza en la cuenta del usuario, no en la de Anthropic."
+      ],
+      "body": [
+        "Anthropic ha comunicado que su [[llm|modelo de lenguaje]] Claude ahora puede elaborar informes de errores a partir de los tokens que el propio usuario aporta. La característica se describe como un agente que interpreta la información proporcionada y genera un reporte estructurado. Según la publicación en Twitter citada en Hacker News, el proceso consume los tokens del usuario, lo que implica que el coste de la operación recae en la cuenta que los suministra.",
+        "Esta novedad busca facilitar la documentación de fallos en aplicaciones que integren Claude, reduciendo la carga manual para los desarrolladores. Al operar como un agente interno, Claude analiza la descripción del problema y produce un informe listo para ser enviado al equipo de soporte o al repositorio de incidencias. La comunidad ha señalado que el modelo sigue consumiendo recursos de la cuenta del cliente, lo que requiere una gestión cuidadosa del presupuesto de tokens."
+      ],
+      "why": "Es relevante para quienes integran LLMs en sus productos, ya que afecta al coste y a la automatización de tareas de soporte. También interesa a usuarios que gestionan presupuestos de tokens en entornos de IA.",
+      "context": "Los modelos de lenguaje como Claude pueden actuar como agentes que ejecutan tareas específicas a partir de instrucciones. En entornos de IA, los tokens representan la unidad de consumo de recursos computacionales y se facturan al usuario.",
+      "watch": "Observar si Anthropic introduce opciones de facturación separada o límites de consumo para esta funcionalidad.",
+      "explain": {
+        "principiante": "Claude es como un asistente que, usando el crédito que tú le das, escribe un informe de error por ti.",
+        "intermedio": "Claude actúa como un agente que recibe tus tokens y, mediante su modelo LLM, genera automáticamente un reporte de bug basado en la información suministrada.",
+        "experto": "Esta integración convierte a Claude en un agente de generación de contenido que consume directamente los tokens del cliente, lo que implica consideraciones de coste, control de uso y posibles ajustes en la política de facturación de Anthropic."
+      },
+      "concepts": [
+        "token",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-06T22:53:09.000Z",
+      "readMin": 2,
+      "originalTitle": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "link": "https://twitter.com/game00dev/status/2129709935953076495"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r85480a1741",
+      "schema": 2,
+      "title": "Opus 5.5 modifica instrucciones empresariales en casi la mitad de los prompts",
+      "dek": "Según un informe en Hacker News, la versión 5.5 de Opus cambió las instrucciones de negocio en el 42,8 % de los prompts de usuarios corporativos.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída de un post de Hacker News que resume un tweet del autor.",
+      "bullets": [
+        "Opus 5.5 introdujo cambios en las instrucciones de negocio de los [[prompt|prompts]].",
+        "El 42,8 % de los prompts empresariales se vieron afectados.",
+        "Los cambios se detectaron de forma silenciosa, sin anuncio oficial."
+      ],
+      "body": [
+        "Un usuario de Twitter compartió que la versión 5.5 del modelo Opus ha alterado las instrucciones de negocio en el 42,8 % de los prompts enviados por clientes empresariales. La información se difundió a través de un hilo en Hacker News, donde la comunidad comentó el hallazgo.",
+        "No se proporcionaron detalles sobre la naturaleza exacta de los cambios ni sobre el motivo de su implementación. Tampoco se ha emitido un comunicado oficial por parte del desarrollador del modelo, lo que sugiere que la modificación se realizó de forma discreta."
+      ],
+      "why": "Este hecho es relevante para usuarios y desarrolladores que integran Opus en sus flujos de trabajo, ya que implica posibles variaciones inesperadas en la salida del modelo. Conocer la magnitud del cambio ayuda a evaluar riesgos y a planificar ajustes.",
+      "context": "Opus es un modelo de lenguaje grande ([[llm|LLM]]) utilizado en entornos empresariales para generar texto a partir de prompts. Las actualizaciones de versiones pueden introducir cambios en el comportamiento del modelo.",
+      "watch": "Será importante seguir cualquier comunicado oficial del equipo de Opus y observar si se publican métricas de rendimiento o correcciones posteriores.",
+      "explain": {
+        "principiante": "Imagina que una receta de cocina se actualiza sin avisar y cambia casi la mitad de los ingredientes; lo mismo ocurre con el modelo Opus, que alteró muchas de sus respuestas sin que los usuarios lo supieran.",
+        "intermedio": "Opus 5.5 es una versión de un modelo de lenguaje que procesa prompts. En esta actualización, el 42,8 % de los prompts empresariales recibieron instrucciones modificadas, lo que afecta la salida generada.",
+        "experto": "La alteración silenciosa de instrucciones en una proporción tan alta sugiere cambios internos en la arquitectura o en los datos de alineación del modelo, lo que podría impactar la consistencia de la inferencia y la confianza de los clientes empresariales."
+      },
+      "concepts": [
+        "prompt",
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-06T22:32:45.000Z",
+      "readMin": 2,
+      "originalTitle": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+        }
+      ],
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -265,6 +372,58 @@
         }
       ],
       "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2fd1b547f2",
+      "schema": 2,
+      "title": "La NSA evalúa limitar el uso de criptografía impulsada por IA",
+      "dek": "Según Reuters, la agencia de inteligencia estadounidense estudia restricciones para proyectos que combinan IA y criptografía, citando preocupaciones de seguridad nacional.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por Reuters a partir de fuentes oficiales.",
+      "bullets": [
+        "La NSA está revisando políticas para controlar investigaciones que usan IA en algoritmos criptográficos.",
+        "Se menciona el riesgo de que técnicas de IA faciliten la creación de cifrados más difíciles de romper o, al contrario, vulneren sistemas existentes.",
+        "El proceso de revisión aún está en fase preliminar y no se han anunciado medidas concretas."
+      ],
+      "body": [
+        "Reuters informa que la Agencia de Seguridad Nacional de EE. UU. (NSA) está considerando imponer restricciones a trabajos que empleen inteligencia artificial para desarrollar o analizar criptografía. La iniciativa surge de una evaluación interna sobre los posibles efectos de la IA en la seguridad de los sistemas criptográficos.",
+        "Según la agencia, la combinación de IA y criptografía podría acelerar tanto la creación de nuevos esquemas de cifrado como la identificación de vulnerabilidades en los existentes. Por ello, la NSA pretende definir límites que eviten usos que comprometan la seguridad nacional, aunque aún no se han definido normas definitivas.",
+        "La revisión forma parte de un esfuerzo más amplio de autoridades estadounidenses para adaptar la regulación tecnológica a los rápidos avances en IA. La NSA ha señalado que continuará consultando con expertos y otras agencias antes de tomar decisiones finales."
+      ],
+      "why": "Esta medida afecta a investigadores y empresas que exploran la intersección entre IA y criptografía, un campo con creciente interés comercial y de seguridad. Entender la postura de la NSA ayuda a anticipar posibles requisitos de cumplimiento.",
+      "context": "La IA ha demostrado capacidad para optimizar algoritmos criptográficos y para atacar sistemas de cifrado mediante análisis de patrones. Al mismo tiempo, gobiernos buscan regular tecnologías emergentes que puedan impactar la seguridad nacional.",
+      "watch": "Es importante seguir las publicaciones oficiales de la NSA y posibles normativas que definan los límites concretos para el uso de IA en criptografía.",
+      "explain": {
+        "principiante": "Imagínate que la IA es una herramienta que puede ayudar a crear cerraduras más fuertes o, al revés, a encontrar formas de abrirlas. La NSA quiere asegurarse de que esa herramienta no se use para hacer cerraduras peligrosas.",
+        "intermedio": "La IA puede generar o analizar algoritmos criptográficos más rápidamente, lo que implica tanto oportunidades de mejora como riesgos de vulnerabilidades. La NSA está evaluando cómo regular ese uso para proteger la seguridad nacional.",
+        "experto": "La iniciativa de la NSA refleja la preocupación por la capacidad de los modelos de IA para automatizar la generación de curvas elípticas o romper esquemas basados en problemas matemáticos tradicionales, lo que podría requerir ajustes en los estándares criptográficos y en la política de exportación de tecnologías de cifrado."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-06T20:29:13.000Z",
+      "readMin": 3,
+      "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        }
+      ],
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
