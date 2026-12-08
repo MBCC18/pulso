@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:36:02.138Z",
+  "generatedAt": "2026-12-08T01:31:44.421Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,423 @@
     }
   ],
   "items": [
+    {
+      "id": "r9dc88386aa",
+      "schema": 2,
+      "title": "Nvidia impulsa la reindustrialización de EE UU con sus proveedores",
+      "dek": "En GTC Washington, representantes de Amkor, Corning, Micron y Rockwell Automation destacan la necesidad de energía, talento y automatización para volver a fabricar en EE UU.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Nvidia y la charla de su vicepresidente en GTC.",
+      "bullets": [
+        "Nvidia y sus proveedores ven una oportunidad para volver a fabricar en EE UU usando IA y automatización.",
+        "Micron anunció inversiones superiores a 250 000 MUSD para hasta seis nuevas fábricas de memoria, creando 90 000 puestos.",
+        "Se estima una escasez de 67 000 trabajadores especializados en fabricación para 2030."
+      ],
+      "body": [
+        "En la sesión de GTC Washington, el vicepresidente de Physical AI Simulation de Nvidia, Lebaredian, reunió a representantes de Amkor, Corning, Micron Technology y Rockwell Automation para hablar de la reindustrialización de EE UU. Todos coincidieron en que la combinación de IA, simulación y robótica permite volver a montar fábricas con mayor eficiencia que en décadas anteriores.",
+        "Micron anunció una inversión de más de 250 000 millones de dólares para construir hasta seis nuevas fábricas de memoria, lo que generaría más de 90 000 empleos. Los ejecutivos subrayaron que, además del capital, se necesita energía abundante y barata, así como una cadena de suministro nacional robusta para que los proyectos sean viables.",
+        "El factor humano se presentó como el mayor desafío: la Semiconductor Industry Association prevé una falta de 67 000 trabajadores cualificados para 2030. Los panelistas insistieron en la necesidad de atraer talento a la manufactura, ofreciendo formación y mostrando la industria como una opción de carrera atractiva."
+      ],
+      "why": "Esta iniciativa muestra cómo la IA y la automatización pueden revitalizar la manufactura estadounidense, creando empleo y fortaleciendo la cadena de suministro. Es relevante para quienes siguen la evolución de la IA aplicada a la industria.",
+      "context": "Durante los últimos años, la IA ha pasado de ser principalmente software a influir en procesos físicos, facilitando simulaciones y automatizaciones en fábricas. EE UU busca reducir su dependencia de la producción offshore.",
+      "watch": "Seguiremos la puesta en marcha de las nuevas fábricas de Micron y la evolución de los programas de capacitación para cubrir la escasez de mano de obra.",
+      "explain": {
+        "principiante": "Imagina que antes de construir una casa, la diseñas en un ordenador y simulas cada paso; ahora, con la IA, las fábricas hacen lo mismo para producir productos antes de empezar a construirlos.",
+        "intermedio": "La IA permite crear simulaciones detalladas de procesos de fabricación y optimizar la automatización, reduciendo costes y tiempo de puesta en marcha de nuevas plantas.",
+        "experto": "El uso de [[gpu|GPUs]] para Physical AI Simulation acelera la validación de diseños de fábricas, mientras que la integración de proveedores locales y la inversión de capital buscan cerrar la brecha de capacidad energética y de talento especializado."
+      },
+      "concepts": [
+        "gpu",
+        "inferencia"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-07T23:05:46.000Z",
+      "readMin": 3,
+      "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+          "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf54128ca3b",
+      "schema": 2,
+      "title": "NVIDIA lanza modelos abiertos para investigadores en NeurIPS",
+      "dek": "NVIDIA presenta Nemotron-Labs‑Sigma, Nemotron‑Cascade y STRATA, y ofrece herramientas y datasets en Hugging Face para acelerar la IA física y los agentes.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del anuncio oficial de NVIDIA y de la cobertura del evento NeurIPS.",
+      "bullets": [
+        "Nemotron‑Labs‑Sigma genera bloques de texto en vez de palabra a palabra, alcanzando más de 16 tokens por paso y mejorando la velocidad de los [[agente|agentes]].",
+        "Nemotron‑Cascade, modelo de 14 B parámetros, supera a su teacher en pruebas de codificación y obtuvo medalla de plata en la OI 2025.",
+        "STRATA, [[modelo-abierto|modelo abierto]] para simular la atmósfera planetaria, se ofrece en [[hugging-face|Hugging Face]] con alta eficiencia energética."
+      ],
+      "body": [
+        "En la edición actual de NeurIPS, NVIDIA ha puesto a disposición de la comunidad investigadora una serie de modelos abiertos y herramientas diseñadas para acelerar el desarrollo de agentes y la IA física. Entre los lanzamientos destaca Nemotron‑Labs‑Sigma, que genera bloques de texto a partir de ruido, reduciendo significativamente los tiempos de inferencia para tareas de razonamiento y codificación.",
+        "El equipo también presentó Nemotron‑Cascade, un modelo de 14 mil millones de parámetros entrenado mediante un enfoque de cascada que preserva habilidades previas y mejora su rendimiento en benchmarks de programación, superando a su modelo teacher DeepSeek‑R1‑0528. Además, NVIDIA mostró STRATA, un modelo abierto que simula la atmósfera terrestre con gran eficiencia energética, disponible en Hugging Face.",
+        "Complementando los modelos, NVIDIA ofreció datasets y frameworks como NeMo User Sim y Cosmos, que facilitan la prueba de agentes en entornos simulados y la generación de [[datos-sinteticos|datos sintéticos]] para IA física. Más de 150 trabajos, charlas y talleres de los investigadores de NVIDIA se presentaron en la conferencia."
+      ],
+      "why": "Estos recursos permiten a investigadores y desarrolladores acelerar la creación y evaluación de agentes y sistemas de IA física sin depender de datos propietarios, ampliando la base de innovación en la comunidad.",
+      "context": "NeurIPS es una de las principales conferencias de aprendizaje automático, donde se presentan avances de vanguardia. NVIDIA ha venido impulsando la apertura de sus modelos y herramientas para fomentar la colaboración académica y de investigación.",
+      "watch": "Seguir la adopción de Nemotron‑Labs‑Sigma y STRATA en proyectos reales y la evolución de los benchmarks de velocidad y eficiencia en agentes.",
+      "explain": {
+        "principiante": "NVIDIA ha puesto a disposición de cualquier investigador modelos de IA que pueden usarse y modificarse libremente, como si fueran piezas de LEGO que se pueden combinar para crear nuevas aplicaciones.",
+        "intermedio": "Los nuevos modelos, como Nemotron‑Labs‑Sigma, generan bloques de texto simultáneamente, lo que acelera la respuesta de los agentes. STRATA permite simular la atmósfera terrestre de forma eficiente, reduciendo la necesidad de costosos superordenadores.",
+        "experto": "La arquitectura de generación por bloques de Sigma mejora la latencia en pipelines de agentes, mientras que el entrenamiento en cascada de Nemotron‑Cascade preserva habilidades intermedias y supera a su teacher en benchmarks de código. STRATA abre la puerta a simulaciones climáticas de alta resolución con menor consumo energético, facilitando la investigación de IA física mediante datos sintéticos."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "hugging-face",
+        "agente",
+        "datos-sinteticos"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-07T22:09:17.000Z",
+      "readMin": 3,
+      "originalTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbe4a6b22ba",
+      "schema": 2,
+      "title": "Google y Kaggle lanzan un curso gratuito de evaluación de IA",
+      "dek": "El programa de cinco días, que se celebrará del 25 al 29 de enero de 2027, enseña a crear pruebas rigurosas y repetibles para agentes de IA.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Google AI en su comunicado oficial.",
+      "bullets": [
+        "El curso, de cinco días, se impartirá del 25 al 29 de enero de 2027 y es gratuito.",
+        "Incluye guías escritas, podcasts, codelabs y sesiones en directo dirigidas por ingenieros de Google y Kaggle.",
+        "Al finalizar, los participantes podrán diseñar evaluaciones reproducibles para cualquier [[agente|agente]] de IA, independientemente del modelo o framework."
+      ],
+      "body": [
+        "Google AI y Kaggle han anunciado la apertura de inscripciones para su nuevo AI Evaluation Intensive, un programa intensivo de cinco días que se celebrará del 25 al 29 de enero de 2027. El curso, gratuito, está dirigido a desarrolladores y ingenieros que ya han puesto en producción agentes de IA y buscan pasar de pruebas superficiales a evaluaciones sistemáticas.",
+        "El programa combina documentos técnicos, podcasts, laboratorios de código y estudios de caso basados en [[benchmark|benchmarks]] públicos de Kaggle. Cada día se ofrece contenido teórico y práctico, con sesiones en directo donde los instructores de Google explican cómo medir el rendimiento real y detectar fallos antes de que lleguen a los usuarios.",
+        "Según el anuncio, más de dos millones de usuarios han participado en ediciones anteriores de los cursos de Google y Kaggle. Esta nueva edición se presenta como una oportunidad para que los equipos de IA adopten metodologías de evaluación independientes del modelo, framework o pila tecnológica utilizada."
+      ],
+      "why": "Aprender a evaluar agentes de IA de forma rigurosa reduce riesgos de errores en producción y mejora la confianza del usuario. El curso es útil para profesionales que ya despliegan IA y quieren validar su desempeño de manera sistemática.",
+      "context": "En los últimos años, la falta de métricas estandarizadas ha dificultado la comparación de agentes de IA. Los benchmarks de Kaggle ofrecen referencias públicas que facilitan la evaluación cruzada de modelos.",
+      "watch": "Será importante seguir la respuesta de la comunidad y la disponibilidad de materiales posteriores al curso para medir su impacto real.",
+      "explain": {
+        "principiante": "Imagina que antes de lanzar un coche al mercado lo pruebas en diferentes pistas para asegurarte de que funciona bien; el curso enseña a hacer pruebas similares con programas de IA.",
+        "intermedio": "El programa muestra cómo diseñar pruebas reproducibles que comparan el comportamiento de un agente de IA con métricas definidas en benchmarks, independientemente del modelo subyacente.",
+        "experto": "Al proporcionar metodologías de evaluación neutral al framework, el curso facilita la validación de agentes en entornos de producción, potenciando la adopción de métricas estandarizadas y reduciendo la dependencia de pruebas ad‑hoc."
+      },
+      "concepts": [
+        "agente",
+        "benchmark",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-07T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb9c85b8a18",
+      "schema": 2,
+      "title": "DoorDash se asocia con Instinct para pedidos vía agente de IA",
+      "dek": "Los usuarios podrán ordenar comida y otros productos enviando mensajes de texto a un agente de IA conectado a su cuenta de DoorDash.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch.",
+      "bullets": [
+        "Instinct permite a los usuarios pedir a través de un [[agente|agente]] de IA enviando un SMS, sin abrir la app de DoorDash.",
+        "El agente puede extraer datos de calendarios o fotos de listas para completar el pedido automáticamente.",
+        "La alianza se produce mientras DoorDash afronta un reciente brecha de datos que afectó a 273 millones de clientes."
+      ],
+      "body": [
+        "DoorDash y la startup Instinct, especializada en agentes de IA, anunciaron una colaboración que permite a los usuarios realizar pedidos mediante mensajes de texto. Según el CEO de Instinct, Noah Shinn, basta conectar la cuenta de DoorDash una sola vez y luego enviar al agente lo que se necesite.",
+        "El agente de Instinct puede integrar información de otras fuentes digitales, como fechas y direcciones extraídas de invitaciones, o interpretar listas de la compra a partir de capturas de pantalla. De este modo, el proceso de pedido se simplifica al eliminar la necesidad de abrir la aplicación y navegar por ella.",
+        "La iniciativa llega en un momento en que DoorDash está impulsando la automatización, incluida una expansión de su servicio de drones con Wing. Sin embargo, la compañía también está gestionando una brecha de seguridad que expuso datos de más de 273 millones de usuarios, según Have I Been Pwned."
+      ],
+      "why": "Esta integración muestra cómo la IA puede reducir la fricción en el comercio electrónico, un tema relevante para usuarios y desarrolladores que siguen la evolución de los agentes conversacionales.",
+      "context": "Los agentes de IA han ganado popularidad en el último año, con productos como Muse de Meta y herramientas de OpenAI. DoorDash busca diferenciarse mediante automatización en un mercado competitivo.",
+      "watch": "Será importante observar la adopción real del servicio y si la asociación ayuda a mitigar la percepción negativa tras la brecha de datos.",
+      "explain": {
+        "principiante": "Imagina que puedes mandar un mensaje de texto a un asistente virtual que, sin que abras ninguna app, hace el pedido de comida o compra lo que necesitas.",
+        "intermedio": "El agente de Instinct actúa como una capa de software que, conectado a la cuenta de DoorDash, interpreta mensajes de texto y extrae datos de otras fuentes para rellenar automáticamente el carrito de compra.",
+        "experto": "Esta integración combina APIs de DoorDash con un modelo de lenguaje capaz de procesar texto y visión, ofreciendo una experiencia de compra multimodal que podría influir en la estrategia de automatización y en la gestión de riesgos de datos de la empresa."
+      },
+      "concepts": [
+        "agente",
+        "valoracion"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-07T23:21:34.000Z",
+      "readMin": 3,
+      "originalTitle": "Instinct and DoorDash team up for agent-led deliveries",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9b4ea3bd6d",
+      "schema": 2,
+      "title": "Nvidia firmó acuerdo no público con reguladores chinos que facilitó el uso de su tecnología en laboratorios de IA",
+      "dek": "El pacto permitió a laboratorios chinos como DeepSeek entrenar modelos con chips H800 y redes InfiniBand, eludiendo restricciones de exportación.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch.",
+      "bullets": [
+        "En 2019, Nvidia aceptó condiciones de reguladores antimonopolio chinos para que su adquisición de Mellanox siguiera adelante.",
+        "El acuerdo incluía que la tecnología crítica de Mellanox no se trasladara a EE. UU., manteniéndola disponible para China.",
+        "DeepSeek utilizó chips H800 y ocho NIC InfiniBand de 400 G para compensar la menor capacidad de comunicación del hardware."
+      ],
+      "body": [
+        "Durante un interrogatorio de legisladores, el CEO de Nvidia, Jensen Huang, describió como un \"acuerdo no público\" la relación entre su empresa y los reguladores chinos. El pacto surgió en 2019, cuando Nvidia buscó adquirir Mellanox, una firma israelí de equipos de interconexión de alta velocidad, y los reguladores chinos exigieron cláusulas que garantizasen el acceso continuo a la tecnología.",
+        "Una de esas cláusulas impidió que la tecnología esencial de Mellanox se trasladara a EE. UU., evitando que las autoridades estadounidenses pudieran bloquear su exportación. Según el informe, DeepSeek, un laboratorio chino que desarrolla un modelo rival a ChatGPT, aprovechó esa excepción para [[entrenamiento|entrenar]] su modelo V3 con chips H800, una versión aprobada para exportación pero con enlaces de comunicación más lentos que los H100.",
+        "Para compensar la menor velocidad de los H800, DeepSeek configuró redes InfiniBand con ocho tarjetas NIC de 400 G por nodo, mejorando la capacidad de escala y mitigando el déficit de ancho de banda entre [[gpu|GPUs]]. El uso de la tecnología de Mellanox, no restringida por el acuerdo, permitió a los laboratorios chinos sortear parte de las limitaciones del régimen de exportación de EE. UU."
+      ],
+      "why": "Esta información muestra cómo acuerdos regulatorios pueden influir en la disponibilidad de hardware de IA en mercados restringidos, relevante para quienes siguen la evolución de la competencia tecnológica global.",
+      "context": "Nvidia compró Mellanox en 2020 por 6.900 millones de dólares, integrando su tecnología de interconexión en servidores GPU. Las restricciones de exportación de EE. UU. buscan limitar el acceso a chips avanzados por parte de China.",
+      "watch": "Se observará si las autoridades estadounidenses intensifican la supervisión de acuerdos similares y si se imponen nuevas limitaciones a la exportación de componentes de red.",
+      "explain": {
+        "principiante": "Es como si una empresa vendiera una pieza clave de un coche a otro país, pero con la condición de que esa pieza siga disponible allí, lo que permite a los mecánicos locales seguir construyendo coches sin importar las reglas de exportación.",
+        "intermedio": "Nvidia aceptó que la tecnología de interconexión de Mellanox no se trasladara a EE. UU., lo que mantuvo disponible el hardware InfiniBand en China. Con chips H800 menos potentes, los laboratorios chinos compensaron la velocidad usando múltiples tarjetas de red de alta capacidad.",
+        "experto": "El acuerdo no público con reguladores chinos evitó la reubicación de IP de Mellanox, creando una vía para que laboratorios como DeepSeek utilicen infraestructuras InfiniBand de alto ancho de banda y chips H800, mitigando restricciones de exportación y potencialmente afectando la eficacia de los regímenes de control de tecnología avanzada."
+      },
+      "concepts": [
+        "gpu",
+        "llm",
+        "modelo",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-07T21:23:35.000Z",
+      "readMin": 3,
+      "originalTitle": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9c635c989e",
+      "schema": 2,
+      "title": "Suno crea nueva etiqueta para distinguir música con intervención humana",
+      "dek": "La startup lanzará una etiqueta que indica si una canción generada con IA incluye aportes humanos, tras la polémica de plataformas de streaming.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Suno presentará una etiqueta que señala la participación humana en pistas creadas con IA.",
+        "Se introduce también la función “Linear Notes” para compartir enlaces de divulgación a plataformas y colaboradores.",
+        "La empresa ya aplica [[marca-agua|marcas de agua]] y ha limitado descargas para evitar usos indebidos."
+      ],
+      "body": [
+        "Suno, la plataforma de creación musical basada en IA, anunció que incorporará una nueva etiqueta que indica el nivel de intervención humana en una pista. Según el cofundador y CEO Mikey Shulman, los temas generados a partir de un único prompt se considerarán totalmente IA y deberán llevar la etiqueta correspondiente, mientras que los que requieran varios [[prompt|prompts]] se marcarán como con aporte humano.",
+        "La medida llega en un contexto de creciente restricción por parte de servicios de streaming, que han prohibido o desmonetizado música generada íntegramente por IA. Suno también lanzará “Linear Notes”, enlaces que los usuarios podrán compartir con plataformas o sellos discográficos, aunque no hay garantía de que sean aceptados como prueba de la etiqueta.",
+        "Desde agosto, Suno empezó a aplicar marcas de agua a sus pistas y a limitar la descarga de canciones para prevenir abusos. Además, la compañía ha puesto en marcha un modelo entrenado con datos con derechos de autor, reforzando su política de divulgación y protección de los artistas."
+      ],
+      "why": "Esta iniciativa afecta a creadores y plataformas que deben gestionar la transparencia de la música generada por IA. Entender la etiqueta ayuda a los usuarios a reconocer la participación humana y a los servicios a cumplir sus políticas.",
+      "context": "Plataformas como YouTube, Bandcamp y Tidal han tomado medidas contra la música totalmente generada por IA, exigiendo divulgación o eliminando esas pistas. Suno busca adaptarse a esas normas mientras protege la privacidad de los artistas.",
+      "watch": "Será relevante observar si los principales servicios de streaming aceptan la etiqueta y los enlaces “Linear Notes” como evidencia válida.",
+      "explain": {
+        "principiante": "Imagina que una canción es como una receta: si solo usas una instrucción rápida, la etiqueta dirá que es casi totalmente automática; si añades varios pasos, se marcará que hubo intervención humana.",
+        "intermedio": "La etiqueta distingue entre pistas creadas con un solo prompt (entrada única al modelo) y aquellas que requieren varios prompts, indicando mayor participación humana en el proceso creativo.",
+        "experto": "Al introducir una etiqueta de divulgación y marcas de agua, Suno busca cumplir con las políticas de streaming y mitigar riesgos legales, mientras que “Linear Notes” podría servir como metadato verificable para auditorías de contenido generado por IA."
+      },
+      "concepts": [
+        "etiqueta",
+        "marca-agua",
+        "prompt",
+        "streaming"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-07T20:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Suno wants to redefine what counts as AI-generated music with new label",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7c6e87c8ff",
+      "schema": 2,
+      "title": "Empresas de IA y agencias de seguridad advierten sobre vulnerabilidades criptográficas",
+      "dek": "OpenAI, Anthropic y otras compañías aceleran la transición a cifrados resistentes a la IA y a la computación cuántica tras publicar debilidades en algoritmos de cifrado.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de MIT Technology Review que resume declaraciones públicas y publicaciones de las empresas y agencias.",
+      "bullets": [
+        "OpenAI y Anthropic anunciaron haber detectado debilidades en criptografía basada en retículas, aunque sin riesgo inmediato.",
+        "El NSA y otras agencias gubernamentales recomiendan una transición inmediata a cifrados resistentes a la IA y a la computación cuántica.",
+        "Las empresas del sector, incluido Cloudflare, adelantaron sus planes de migración a cifrados más fuertes para principios de 2027."
+      ],
+      "body": [
+        "En una serie de comunicados publicados a finales de noviembre, OpenAI y Anthropic confirmaron haber encontrado vulnerabilidades en la criptografía basada en retículas, el método considerado más avanzado para proteger datos frente a ataques cuánticos. Según el artículo, los hallazgos requieren un ordenador cuántico de dimensiones impracticables, por lo que no representan una amenaza inmediata, pero sí indican que la IA puede acelerar la identificación de fallos.",
+        "El NSA, junto a otras agencias de ciberseguridad, reiteró sus advertencias previas y pidió a las empresas migrar a esquemas de cifrado post‑cuántico lo antes posible. La recomendación fue respaldada por varias compañías de IA y por Cloudflare, que adelantó su calendario de transición a principios de 2027.",
+        "El debate público se vio alimentado por rumores en redes sociales y por declaraciones de figuras como Elon Musk, que afirmó que ninguna criptomoneda estaba segura, aunque la información no estaba respaldada por evidencia. El profesor Vinod Vaikuntanathan, de MIT, criticó la difusión de pánico y subrayó la rapidez con la que avanza el campo, señalando la necesidad de una comunicación más clara entre el sector privado y los organismos gubernamentales."
+      ],
+      "why": "Esta noticia muestra cómo los avances de la IA pueden impactar la seguridad de la información, un tema crucial para desarrolladores, empresas y usuarios que dependen del cifrado para proteger datos sensibles.",
+      "context": "La criptografía post‑cuántica se está adoptando para anticipar la llegada de ordenadores cuánticos capaces de romper los algoritmos actuales. La IA ha demostrado capacidad para explorar vulnerabilidades matemáticas de forma más rápida que los métodos tradicionales.",
+      "watch": "Seguir las próximas directrices del NSA y observar si se imponen límites a la investigación criptográfica de OpenAI, Anthropic y Google.",
+      "explain": {
+        "principiante": "Imagínate que la cerradura de tu casa es muy fuerte, pero ahora hay una herramienta nueva que ayuda a encontrar puntos débiles más rápido. Aunque todavía no pueda abrir la puerta, muestra que la cerradura podría necesitar mejoras pronto.",
+        "intermedio": "Los modelos de IA como Claude han analizado la matemática de la criptografía basada en retículas y han identificado debilidades teóricas que, en teoría, podrían explotarse con un ordenador cuántico extremadamente grande. Esto impulsa la migración a algoritmos post‑cuánticos más seguros.",
+        "experto": "Los hallazgos resaltan la capacidad de los LLM para explorar espacios de problemas criptográficos complejos, acelerando la identificación de vulnerabilidades en esquemas post‑cuánticos. La respuesta coordinada de agencias como el NSA y la anticipada regulación sobre la investigación criptográfica de grandes modelos podrían redefinir el panorama de la seguridad de la información."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "algoritmo"
+      ],
+      "sensitive": false,
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "sources": 1,
+      "published": "2026-12-07T18:28:21.000Z",
+      "readMin": 3,
+      "originalTitle": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "coverage": [
+        {
+          "source": "MIT Technology Review",
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3f1b15fb07",
+      "schema": 2,
+      "title": "Nvidia, Microsoft y OpenAI impulsan estándares para agentes de IA interoperables",
+      "dek": "Las compañías anuncian el plan “Interoperable Context” para compartir habilidades, plugins e instrucciones entre diferentes agentes de IA.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La noticia se basa en la cobertura de The Verge, que cita el anuncio conjunto de las empresas.",
+      "bullets": [
+        "OpenAI, Nvidia, Microsoft y Notion se comprometen a adoptar y crear estándares de contexto interoperable.",
+        "El objetivo es permitir que [[agente|agentes]] de IA compartan habilidades, plugins e instrucciones sin necesidad de reentrenamiento.",
+        "Se reconocerán iniciativas existentes como Model Context Protocol, AGENTS.md, Agent [[skill|Skills]] y Agent Plugins."
+      ],
+      "body": [
+        "Un consorcio formado por OpenAI, Nvidia, Microsoft y Notion ha anunciado un plan llamado “Interoperable Context”. En su comunicado, las empresas afirman que adoptarán estándares ya existentes y desarrollarán nuevos cuando sea necesario, con el fin de que los agentes de IA puedan intercambiar habilidades y plugins entre plataformas.",
+        "Según el anuncio, la interoperabilidad permitirá a usuarios y empresas cambiar de agente sin volver a enseñar sus funciones, ampliando la elección y reduciendo la fricción. Reconocen iniciativas previas como Model Context Protocol, AGENTS.md, Agent Skills y Agent Plugins, pero consideran que son solo el comienzo de un ecosistema más amplio.",
+        "El grupo se compromete a ampliar el soporte para estos estándares, extendiéndolos donde ya existan y creando nuevos cuando falten, con la intención de que la capacidad de contexto de los agentes evolucione de forma conjunta."
+      ],
+      "why": "Esta iniciativa facilita la integración de diferentes agentes de IA, lo que beneficia a desarrolladores y usuarios que buscan soluciones más flexibles y menos dependientes de un único proveedor.",
+      "context": "Hasta ahora, cada proveedor ha desarrollado sus propios formatos y [[api|APIs]], lo que dificulta la comunicación entre agentes de distintas plataformas.",
+      "watch": "Será importante seguir la evolución de los estándares propuestos y su adopción por parte de otros actores del sector.",
+      "explain": {
+        "principiante": "Imagínate que cada asistente virtual habla un idioma diferente; este plan busca crear un traductor común para que todos puedan entenderse y compartir sus trucos.",
+        "intermedio": "El proyecto “Interoperable Context” define normas que permiten a los agentes de IA intercambiar habilidades y plugins mediante APIs compatibles, reduciendo la necesidad de reentrenamiento al cambiar de agente.",
+        "experto": "Al estandarizar el intercambio de contexto, se habilita una capa de abstracción que facilita la composición de agentes heterogéneos, potencialmente acelerando la innovación y creando presión competitiva en torno a la adopción de protocolos como [[mcp|MCP]]."
+      },
+      "concepts": [
+        "agente",
+        "skill",
+        "api",
+        "mcp"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-07T18:26:12.000Z",
+      "readMin": 2,
+      "originalTitle": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "raa094c6772",
       "schema": 2,
@@ -1293,61 +1710,6 @@
       }
     },
     {
-      "id": "r8925283b2a",
-      "schema": 2,
-      "title": "Jensen Huang responde con \"no recuerdo\" a preguntas clave en el Comité de Asuntos Exteriores",
-      "dek": "El CEO de Nvidia repitió cientos de veces que no recordaba o desconocía detalles sobre su autorización de seguridad y la relación con Megaspeed, según el acta pública del testimonio.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch que cita el comunicado del comité y la transcripción del testimonio.",
-      "bullets": [
-        "Huang utilizó \"no recuerdo\" 138 veces y \"no sé\" 122 en su comparecencia ante el Comité de Asuntos Exteriores de la Cámara.",
-        "El presidente del comité, Brian Mast, criticó la falta de claridad del CEO sobre su nivel de autorización de seguridad y su vínculo con la empresa Megaspeed.",
-        "Nvidia anunció un retraso en una presentación regulatoria para investigar el asunto del supuesto affair de Huang y otras posibles irregularidades."
-      ],
-      "body": [
-        "Jensen Huang, director ejecutivo de Nvidia, compareció ante el Comité de Asuntos Exteriores de la Cámara de Representantes en una sesión cerrada. Durante el interrogatorio, el presidente del comité, Brian Mast, señaló que Huang respondió con \"no recuerdo\" o \"no sé\" en más de 250 ocasiones, incluyendo preguntas sobre su autorización de seguridad y su relación con la empresa de chips Singapur Megaspeed.",
-        "El testimonio también abordó la supuesta relación personal de Huang con Alice Huang, ejecutiva de Megaspeed, y su posible acceso a información sensible. Huang afirmó no haber visto documentos de diligencia y negó haber recibido instrucciones del Gobierno para su testimonio. El comité describió la actitud del CEO como \"ciego voluntario\" y pidió que se apruebe legislación de control de exportaciones antes de fin de año."
-      ],
-      "why": "Este episodio pone de relieve la exposición de Nvidia a riesgos de seguridad nacional y a la presión regulatoria en EE. UU. Los seguidores de la IA deben vigilar cómo afecta a la confianza en la empresa y a sus futuras operaciones internacionales.",
-      "context": "Nvidia es el principal fabricante de [[gpu|GPUs]] usadas en entrenamiento e inferencia de modelos de IA. Sus productos son estratégicos para la defensa y la investigación, lo que los sitúa bajo escrutinio de autoridades de seguridad.",
-      "watch": "Seguir la evolución de la legislación de exportación de chips y cualquier nueva declaración de Nvidia sobre la investigación interna del asunto.",
-      "explain": {
-        "principiante": "Imagínate que el director de una empresa es interrogado y, cuando le preguntan cosas importantes, responde que no lo recuerda. Eso genera dudas sobre si la empresa está cumpliendo con las normas de seguridad.",
-        "intermedio": "El CEO de Nvidia, cuya compañía suministra GPUs críticas para IA, respondió repetidamente que no recordaba detalles sobre su autorización de seguridad y su relación con una empresa de chips, lo que ha generado críticas de los legisladores estadounidenses.",
-        "experto": "El testimonio revela posibles brechas de cumplimiento en la gestión de autorizaciones de seguridad y relaciones con entidades vinculadas a China, lo que podría desencadenar sanciones regulatorias y afectar la cadena de suministro de GPUs para IA."
-      },
-      "concepts": [
-        "gpu",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-04T18:45:03.000Z",
-      "readMin": 3,
-      "originalTitle": "Jensen Huang does not recall",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Jensen Huang does not recall",
-          "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r858d1ef60a",
       "schema": 2,
       "title": "Un agente de IA organiza el amigo invisible a través de WhatsApp",
@@ -1753,110 +2115,6 @@
           "source": "The Verge",
           "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9d20888656",
-      "schema": 2,
-      "title": "OpenAI amplía su IA a empleados del gobierno de California",
-      "dek": "OpenAI for Government firma un acuerdo estatal para ofrecer ChatGPT Enterprise sin cuota mensual y con descuento del 50% a agencias públicas californianas.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "OpenAI pone a disposición de empleados estatales y locales de California ChatGPT Enterprise sin tarifa mensual por usuario.",
-        "El acuerdo incluye un 50 % de descuento en el consumo de la herramienta y sin compromiso de número mínimo de licencias.",
-        "Se facilita la solicitud mediante un formulario y un webinar informativo el 10 de diciembre."
-      ],
-      "body": [
-        "OpenAI ha anunciado un acuerdo con el Estado de California para que sus empleados públicos accedan a ChatGPT Enterprise sin coste mensual por usuario y con un 50 % de descuento en el uso. La iniciativa forma parte del programa OneGov 2.0, que busca expandir el acceso a la IA en gobiernos federales, estatales, locales y tribales.",
-        "El convenio permite a cualquier agencia estatal o local californiana registrarse mediante un formulario y solicitar una cotización, sin exigir un número mínimo de asientos. OpenAI destaca que la herramienta puede acelerar la tramitación de solicitudes, facilitar el acceso a información y reducir tareas administrativas.",
-        "Ejemplos de usos en otros estados, como traducciones en Minnesota o búsqueda de deudas en Carolina del Norte, ilustran el potencial de la IA para mejorar la eficiencia gubernamental. OpenAI subraya que la flexibilidad del acuerdo permite a municipios rurales o pequeñas ciudades iniciar proyectos adaptados a sus prioridades."
-      ],
-      "why": "Este acuerdo muestra cómo la IA se está integrando en la gestión pública, ofreciendo a los servidores una herramienta para optimizar procesos y mejorar la atención ciudadana.",
-      "context": "OpenAI ha lanzado previamente la iniciativa OneGov 2.0 para ampliar el uso de sus modelos en administraciones públicas. La empresa ya colabora con gobiernos de varios estados de EE. UU.",
-      "watch": "Seguir la adopción de ChatGPT Enterprise en agencias californianas y la evolución de los términos de uso y precios.",
-      "explain": {
-        "principiante": "OpenAI ha puesto a disposición de los empleados del gobierno de California una herramienta de IA que les ayuda a hacer su trabajo más rápido, como un asistente digital que escribe y revisa documentos.",
-        "intermedio": "ChatGPT Enterprise, un modelo de lenguaje grande ([[llm|LLM]]) de OpenAI, se ofrece sin cuota mensual y con descuento en el consumo, permitiendo a los servidores públicos automatizar tareas administrativas y analizar datos.",
-        "experto": "El acuerdo estatal incluye acceso a la [[api|API]] de ChatGPT Enterprise bajo condiciones flexibles, sin compromiso de asientos mínimos, lo que facilita la integración de LLMs en flujos de trabajo gubernamentales y potencialmente acelera la adopción de IA en la administración pública."
-      },
-      "concepts": [
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-04T16:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Expanding AI access for California’s public servants",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Expanding AI access for California’s public servants",
-          "link": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r294380d1fa",
-      "schema": 2,
-      "title": "Hugging Face lanza Ash, modelo VLA compacto para robots de borde",
-      "dek": "Ash‑Droid y Ash‑Libero reducen el tamaño del modelo π0.5 en un 60 % y mejoran su rendimiento en benchmarks públicos.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Los datos provienen del comunicado oficial de Hugging Face.",
-      "bullets": [
-        "Ash‑Droid y Ash‑Libero son versiones 60 % más pequeñas que el modelo abierto π0.5.",
-        "En el [[benchmark|benchmark]] MolmoSpaces, Ash‑Droid alcanza un 30.8 % de éxito, superando al π0.5 original (20.5 %).",
-        "Los modelos se ejecutan en JetPack 6.2.1 con [[pytorch|PyTorch]] y TensorRT, reduciendo [[latencia|latencia]] un 40‑50 % y usando la mitad de memoria."
-      ],
-      "body": [
-        "Hugging Face ha presentado Ash, una familia de modelos de visión‑lenguaje‑acción (VLA) diseñados para ejecutarse directamente en el hardware de los robots. Utilizando la tecnología CompactifAI, el equipo redujo el modelo de referencia π0.5, de 3.62 mil millones de parámetros, en un 60 % sin perder capacidad funcional.",
-        "Se lanzan dos variantes: Ash‑Droid, orientada a datos reales de robots de múltiples laboratorios, y Ash‑Libero, especializada en 40 tareas simuladas de mesa. Ambas versiones se ajustan a ordenadores de borde comerciales, algo que el modelo original no lograba por limitaciones de memoria.",
-        "En el benchmark público MolmoSpaces, que evalúa la capacidad de un brazo robótico para manipular objetos en entornos simulados, Ash‑Droid (1.51 B parámetros) obtuvo una media de éxito del 30.8 %, frente al 20.5 % del π0.5 original. La mejora se atribuye principalmente a datos de entrenamiento adicionales más que a la compresión del modelo."
-      ],
-      "why": "Este avance permite que robots autónomos tomen decisiones en tiempo real sin depender de la nube, lo que reduce latencias y riesgos de desconexión. Es relevante para desarrolladores y empresas que buscan desplegar IA en dispositivos con recursos limitados.",
-      "context": "Los modelos VLA son el cerebro de los robots, combinando visión y lenguaje para generar acciones. Hasta ahora, su tamaño impedía su ejecución en hardware de borde, obligando al uso de servidores remotos.",
-      "watch": "Será importante seguir las pruebas de Ash‑Libero y la adopción de Ash en aplicaciones reales para confirmar su rendimiento fuera del laboratorio.",
-      "explain": {
-        "principiante": "Imagina que un robot necesita un cerebro pequeño que pueda caber dentro de su caja y responder rápidamente a lo que ve y a las órdenes que recibe, sin llamar a internet.",
-        "intermedio": "Ash es una versión compacta de un modelo grande de IA para robots, que mantiene la capacidad de interpretar imágenes y texto y generar movimientos, pero con menos parámetros y menor consumo de memoria.",
-        "experto": "Al aplicar CompactifAI a π0.5, Hugging Face logra una reducción de parámetros del 60 % y mejora la latencia en un 40‑50 % usando TensorRT sobre JetPack, manteniendo o superando métricas de éxito en MolmoSpaces, lo que sugiere una mayor eficiencia de inferencia en hardware de borde."
-      },
-      "concepts": [
-        "benchmark",
-        "modelo",
-        "latencia",
-        "pytorch"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-04T15:30:06.000Z",
-      "readMin": 3,
-      "originalTitle": "Ash: a leading Physical AI model built for the edge",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ],
       "fullArticle": true,
@@ -2286,379 +2544,6 @@
           "source": "Hacker News",
           "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb60826091a",
-      "title": "Nvidia retrasa informe trimestral por problemas de \"tone at the top\"",
-      "cat": "empresas",
-      "emoji": "📉",
-      "importance": 2,
-      "hype": 20,
-      "hypeNote": "La causa citada es interna y no implica promesas tecnológicas exageradas",
-      "bullets": [
-        "Nvidia admite que su informe trimestral se retrasará.",
-        "La empresa culpa al \"tone at the top\" como motivo del retraso.",
-        "La declaración se hizo en un filing ante la SEC."
-      ],
-      "why": "Entender cómo la cultura corporativa puede afectar la entrega de resultados financieros es clave para cualquier profesional de IA que trabaje en grandes empresas.",
-      "context": "Las presentaciones trimestrales son obligatorias para compañías cotizadas; retrasos suelen generar preocupación en inversores.",
-      "explain": {
-        "principiante": "Es como cuando un jefe no comunica bien y todo el equipo se retrasa en entregar su parte del proyecto.",
-        "intermedio": "El \"tone at the top\" se refiere al liderazgo y la cultura que marca el comportamiento de toda la empresa; si es negativo, puede retrasar procesos críticos como la elaboración de informes financieros.",
-        "experto": "Un entorno directivo deficiente puede impactar la gobernanza de datos, la calidad de los pipelines de IA y la confianza de los stakeholders, afectando tanto la planificación estratégica como la inversión en proyectos de IA."
-      },
-      "concepts": [
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "¿Cuál es la razón que Nvidia dio para el retraso de su informe trimestral?",
-        "options": [
-          "Problemas técnicos en sus GPUs",
-          "Un problema de \"tone at the top\"",
-          "Falta de datos de ventas"
-        ],
-        "answer": 1,
-        "explain": "Nvidia señaló que el retraso se debe a un problema de \"tone at the top\", es decir, a la cultura y liderazgo interno."
-      },
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-05T01:29:08.000Z",
-      "readMin": 2,
-      "originalTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf85323e6db",
-      "title": "Usuario de Hacker News afirma que su OpenAI Dot descubrió algo sin pedirlo",
-      "cat": "herramientas",
-      "emoji": "🤖",
-      "importance": 1,
-      "hype": 30,
-      "hypeNote": "El anuncio carece de detalles técnicos, pero genera curiosidad sobre capacidades inesperadas.",
-      "bullets": [
-        "Un post en Hacker News relata que un OpenAI Dot realizó un descubrimiento sin que el autor lo solicitara.",
-        "La publicación alcanzó 461 puntos y generó 189 comentarios en la comunidad.",
-        "No se especifica la naturaleza ni la relevancia del descubrimiento."
-      ],
-      "why": "Te muestra cómo experimentos con herramientas de IA pueden producir resultados inesperados, algo útil al aprender a usar modelos.",
-      "context": "OpenAI Dot es una herramienta o dispositivo que permite interactuar con modelos de IA de forma local o en la nube.",
-      "explain": {
-        "principiante": "Imagina que tienes una lámpara que, al encenderse, te muestra una idea nueva sin que la pidas. Así ocurrió con el OpenAI Dot.",
-        "intermedio": "El OpenAI Dot, al ejecutar un modelo de IA, generó una salida que el usuario no había solicitado, lo que sugiere comportamientos emergentes del modelo.",
-        "experto": "El caso sugiere que los modelos pueden producir inferencias no guiadas por [[prompt|prompts]] explícitos, lo que plantea preguntas sobre control de generación y detección de [[alucinacion|alucinaciones]]."
-      },
-      "concepts": [
-        "llm",
-        "alucinacion",
-        "prompt"
-      ],
-      "quiz": {
-        "q": "¿Qué información concreta se dio sobre el descubrimiento del OpenAI Dot?",
-        "options": [
-          "Se describió detalladamente el hallazgo.",
-          "Se indicó que fue un descubrimiento inesperado sin más detalles.",
-          "Se explicó que el descubrimiento fue un error de software."
-        ],
-        "answer": 1,
-        "explain": "El artículo solo menciona que el OpenAI Dot hizo un descubrimiento sin que el autor lo pidiera, sin describirlo."
-      },
-      "sensitive": false,
-      "link": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-05T00:32:42.000Z",
-      "readMin": 2,
-      "originalTitle": "My OpenAI Dot made a discovery without me asking",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "link": "https://echo.ls/dots-cwc/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rdde2fffd59",
-      "title": "Los ingresos anualizados de OpenAI rondan los 50.000 millones de dólares",
-      "cat": "dinero",
-      "emoji": "💰",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Cifras basadas en estimaciones de fuentes periodísticas",
-      "bullets": [
-        "OpenAI reporta ingresos anualizados de unos 50 000 millones de dólares.",
-        "Los ingresos del último trimestre se mantuvieron estancados.",
-        "La empresa tuvo un problema de facturación con sus dos nuevos modelos frontier y el ingreso publicitario parece mejorar."
-      ],
-      "why": "Entender el nivel de financiación de OpenAI ayuda a valorar el ritmo de desarrollo de la IA y sus oportunidades de empleo.",
-      "context": "OpenAI es uno de los principales proveedores de modelos de IA generativa a nivel mundial.",
-      "explain": {
-        "principiante": "Imagina que OpenAI es una tienda que vende suscripciones a herramientas de IA; este trimestre la venta no creció, pero sigue facturando alrededor de 50 mil millones al año.",
-        "intermedio": "Los ingresos anualizados estimados son 50 B USD, aunque el último trimestre estuvo plano y hubo un error de facturación con dos nuevos modelos, mientras la publicidad parece subir.",
-        "experto": "Con ingresos de 50 B USD, OpenAI mantiene su posición de capital intensivo; la facturación problemática de los modelos frontier indica retos operativos, y el repunte de ingresos publicitarios sugiere diversificación de flujos."
-      },
-      "concepts": [
-        "llm",
-        "api"
-      ],
-      "quiz": {
-        "q": "Según la noticia, ¿qué situación tuvo OpenAI con sus dos nuevos modelos frontier?",
-        "options": [
-          "Un aumento de ingresos inesperado",
-          "Un problema de facturación",
-          "Un lanzamiento sin publicidad"
-        ],
-        "answer": 1,
-        "explain": "La fuente indica que OpenAI tuvo un problema de facturación con sus dos nuevos modelos frontier."
-      },
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-05T00:14:47.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r0e8759300a",
-      "title": "TSMC invierte 100 000 millones en su fábrica de Arizona",
-      "cat": "empresas",
-      "emoji": "🏭",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "La cifra es alta pero la noticia solo confirma la inversión anunciada.",
-      "bullets": [
-        "TSMC anunció una inversión adicional de 100 000 millones de dólares.",
-        "La inversión se destina a su nueva fábrica de [[gpu|chips]] en Arizona.",
-        "Busca ampliar la capacidad de producción ante la alta demanda de chips."
-      ],
-      "why": "Los chips son la base del hardware que ejecuta los modelos de IA que estudias.",
-      "context": "TSMC es el mayor fabricante de semiconductores y su capacidad afecta al suministro global de hardware para IA.",
-      "explain": {
-        "principiante": "Imagina que una fábrica de galletas decide comprar más máquinas para producir mucho más; TSMC hará lo mismo con sus máquinas de chips.",
-        "intermedio": "TSMC está destinando 100 000 millones de dólares a ampliar su planta en Arizona, aumentando la oferta de siliconas para GPUs y otros procesadores usados en IA.",
-        "experto": "Esta inversión refuerza la cadena de suministro de wafers avanzados, reduciendo cuellos de botella para GPUs de alto rendimiento y acelerando la disponibilidad de hardware para [[entrenamiento|entrenamiento]] e inferencia a gran escala."
-      },
-      "concepts": [
-        "gpu",
-        "entrenamiento",
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "¿Cuánto dinero añadirá TSMC a su fábrica de Arizona?",
-        "options": [
-          "$10 mil millones",
-          "$100 mil millones",
-          "$1 billón"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que TSMC invertirá otros 100 000 millones de dólares en la planta."
-      },
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-04T22:07:35.000Z",
-      "readMin": 2,
-      "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra37aed59ac",
-      "title": "OpenAI limita a evaluadores independientes en su laboratorio",
-      "cat": "empresas",
-      "emoji": "🚧",
-      "importance": 2,
-      "hype": 40,
-      "hypeNote": "Restricciones generan incertidumbre sobre la evaluación externa",
-      "bullets": [
-        "OpenAI lanzó un piloto para que evaluadores externos trabajen en su laboratorio.",
-        "Apollo Research indica que OpenAI está imponiendo restricciones a esos evaluadores.",
-        "Ya se reportan quejas por la limitación de acceso y autonomía."
-      ],
-      "why": "Afecta la transparencia y la validación externa de los modelos, algo clave para quien estudia IA.",
-      "context": "OpenAI había abierto su laboratorio a evaluadores externos, pero ahora controla más el proceso.",
-      "explain": {
-        "principiante": "Es como invitar a críticos a probar tu comida y luego prohibirles usar ciertos utensilios.",
-        "intermedio": "OpenAI permite a investigadores externos evaluar sus modelos, pero impone reglas que limitan qué datos o herramientas pueden usar, reduciendo su independencia.",
-        "experto": "Las restricciones pueden comprometer la reproducibilidad y la confianza en métricas de [[benchmark|benchmark]], dificultando la validación externa y favoreciendo métricas internas."
-      },
-      "concepts": [
-        "benchmark",
-        "api",
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "Según la noticia, ¿qué está haciendo OpenAI con los evaluadores independientes?",
-        "options": [
-          "Ampliando su acceso sin condiciones",
-          "Imponiendo restricciones que generan quejas",
-          "Cancelando el programa"
-        ],
-        "answer": 1,
-        "explain": "La fuente indica que OpenAI está imponiendo restricciones, lo que ha provocado quejas entre los evaluadores."
-      },
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-04T21:02:42.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r30b4464aed",
-      "title": "Comu Action Pro: grabadora de bolsillo con IA para transcribir y resumir",
-      "cat": "herramientas",
-      "emoji": "🎤",
-      "importance": 2,
-      "hype": 30,
-      "hypeNote": "Promete transcripción y resúmenes automáticos, pero depende de la app y la calidad del audio",
-      "bullets": [
-        "La Comu Action Pro es una grabadora del tamaño de una tarjeta que se adhiere al móvil.",
-        "Incluye seis micrófonos MEMS, 16 GB de memoria y IA para transcribir, traducir en 113 idiomas y generar resúmenes.",
-        "Cuesta 179,99 €, con un cupón de 72 € queda a 137,99 € en Amazon."
-      ],
-      "why": "Te permite capturar reuniones y obtener notas estructuradas sin perder tiempo escuchando el audio.",
-      "context": "Los dispositivos de captura de audio tradicionales solo almacenan sonido; esta combina hardware con IA para procesar el contenido automáticamente.",
-      "explain": {
-        "principiante": "Imagina una grabadora que, además de guardar la conversación, escribe por ti un resumen y una lista de tareas, como si tuviera un asistente personal.",
-        "intermedio": "El dispositivo captura el sonido con varios micrófonos, envía el audio a la nube donde un modelo de lenguaje lo transcribe, traduce y genera resúmenes estructurados.",
-        "experto": "Integra captura local y procesamiento en la nube mediante un [[agente|agente]] IA que utiliza modelos de lenguaje para transcripción multilingüe, extracción de entidades y generación de texto, ofreciendo una [[api|API]] para integrar resultados en otras apps."
-      },
-      "concepts": [
-        "agente",
-        "api",
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "¿Qué funciones de IA ofrece la Comu Action Pro además de grabar audio?",
-        "options": [
-          "Solo almacena el audio",
-          "Transcribe, traduce en 113 idiomas y genera resúmenes",
-          "Solo permite hacer llamadas telefónicas"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que la grabadora permite transcripción, traducción en 113 idiomas y generación de resúmenes estructurados."
-      },
-      "sensitive": false,
-      "link": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-04T17:00:27.000Z",
-      "readMin": 2,
-      "originalTitle": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
-          "link": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r28b623dd60",
-      "title": "¿Una IA redescubrió un ataque criptográfico conocido por la NSA?",
-      "cat": "investigacion",
-      "emoji": "🤔",
-      "importance": 2,
-      "hype": 70,
-      "hypeNote": "La pregunta genera expectación aunque no hay confirmación de resultados.",
-      "bullets": [
-        "Una publicación en Hacker News plantea si una IA volvió a encontrar un ataque criptográfico que la NSA supuestamente conocía desde 2015.",
-        "El artículo no confirma que la IA haya descubierto el ataque ni que la NSA lo haya documentado en esa fecha.",
-        "No se ofrecen pruebas, código o evidencia del impacto real del supuesto ataque."
-      ],
-      "why": "Entender los límites y la veracidad de los descubrimientos de IA ayuda a evaluar su papel en la seguridad informática.",
-      "context": "En los últimos años, IA se ha usado para analizar vulnerabilidades criptográficas, pero sus hallazgos deben ser verificados por expertos.",
-      "explain": {
-        "principiante": "Imagínate que alguien dice que una máquina volvió a encontrar una llave que ya se sabía que estaba rota, pero no hay pruebas de que realmente lo haya hecho.",
-        "intermedio": "Se discute si un modelo de IA logró reproducir un ataque criptográfico que, según rumores, la NSA conocía desde 2015, sin evidencia pública.",
-        "experto": "La cuestión implica validar si los algoritmos de IA pueden redescubrir vulnerabilidades previamente catalogadas y qué metodologías se usarían para confirmar tal hallazgo."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "quiz": {
-        "q": "¿Qué afirma la noticia sobre la IA y el ataque criptográfico?",
-        "options": [
-          "Que la IA confirmó el ataque conocido por la NSA",
-          "Que la IA podría haber redescubierto el ataque, pero no se confirma",
-          "Que se publicó código de explotación del ataque"
-        ],
-        "answer": 1,
-        "explain": "La fuente solo plantea la pregunta de si la IA lo redescubrió; no hay confirmación ni código publicado."
-      },
-      "sensitive": false,
-      "link": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-04T16:00:11.000Z",
-      "readMin": 2,
-      "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "link": "https://an.dywa.ng/ecc.html"
         }
       ],
       "ai": {
