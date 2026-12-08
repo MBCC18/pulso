@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:33:19.870Z",
+  "generatedAt": "2026-12-08T19:14:48.885Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,324 @@
     }
   ],
   "items": [
+    {
+      "id": "r2bf5ef28f4",
+      "schema": 2,
+      "title": "Google lanza Nano Banana 3 con edición por capas",
+      "dek": "El nuevo modelo de generación de imágenes permite separar elementos en capas, añadir fondos transparentes y exportar SVG, orientado al mercado profesional de edición.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch y citada por otros medios",
+      "bullets": [
+        "Nano Banana 3 diferencia objetos y permite editarlos mediante toques, bocetos o prompts",
+        "Puede separar imágenes en capas, generar fondos transparentes y exportar archivos SVG",
+        "Disponible en Gemini, Google Search, [[api|API]] y herramientas como Adobe y Figma"
+      ],
+      "body": [
+        "Google ha presentado Nano Banana 3, la tercera versión de su modelo de generación de imágenes, con la capacidad de descomponer fotos en capas independientes. Según el comunicado, el modelo mejora la diferenciación de objetos, lo que permite seleccionar y modificar cualquier elemento mediante toques, bocetos o indicaciones de texto.",
+        "El modelo también soporta fondos transparentes, exportación a SVG y la creación de iconos o stickers a partir de sujetos. Estas funciones están integradas en la aplicación Gemini, Google Search, Google Antigravity y Gemini Notebook, y se ampliarán a Google Pics, Docs, Slides y la herramienta creativa Flow mediante sus planes Ultra y Pro."
+      ],
+      "why": "Esta mejora abre nuevas posibilidades para profesionales del diseño que buscan automatizar tareas de edición complejas. Además, la integración con herramientas de terceros amplía el ecosistema de creación visual basada en IA.",
+      "context": "Google ha ido evolucionando su familia Nano Banana desde su primera versión en 2025, enfocándose en la generación de imágenes realistas y personalizables. La capacidad de trabajar con capas se alinea con tendencias de edición no destructiva en software tradicional.",
+      "watch": "Seguiremos la disponibilidad del editor rediseñado en Gemini y la adopción del modelo a través de la API de Google AI Studio.",
+      "explain": {
+        "principiante": "Imagina que una foto se divide en transparencias como láminas de papel; Nano Banana 3 permite mover cada lámina por separado para cambiar colores o formas sin tocar las demás.",
+        "intermedio": "El modelo segmenta la imagen en capas y genera vectores SVG, lo que facilita la edición puntual de objetos y la creación de fondos transparentes mediante prompts o dibujos.",
+        "experto": "Nano Banana 3 combina segmentación semántica y generación [[multimodal|multimodal]], ofreciendo exportación SVG y capas editables a través de la API Gemini, lo que podría redefinir flujos de trabajo en diseño y automatizar procesos de creación de activos visuales."
+      },
+      "concepts": [
+        "modelo",
+        "api",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "sources": 3,
+      "published": "2026-12-08T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Nano Banana 3",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6beea87121",
+      "schema": 2,
+      "title": "Google Search incorpora el modelo de imágenes Nano Banana 3",
+      "dek": "El nuevo modelo, el más preciso de Google AI, permite crear y editar imágenes directamente en la búsqueda, con mayor control y fondos transparentes.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Google AI publicado en su blog",
+      "bullets": [
+        "Nano Banana 3 llega a Google Search con capacidad de generar y editar imágenes en tiempo real",
+        "Incluye mejoras en seguimiento de instrucciones, consistencia de personajes y conocimiento del mundo real",
+        "Permite crear fondos transparentes y refinar imágenes mediante ediciones iterativas"
+      ],
+      "body": [
+        "A partir de hoy, Google Search incorpora Nano Banana 3, el modelo de generación de imágenes más preciso de la compañía, disponible para usuarios de todo el mundo. El anuncio, realizado por Google AI, destaca que el modelo permite crear imágenes a partir de una consulta y editarlas directamente en la barra de búsqueda o mediante la opción de IA en Google Lens.",
+        "El nuevo modelo mejora la capacidad de seguir instrucciones, mantiene la consistencia de personajes y amplía su conocimiento del mundo real. Además, introduce soporte para fondos transparentes, facilitando la obtención de imágenes listas para usar en distintos contextos. Los usuarios pueden subir una imagen y refinarla mediante el menú plus o la opción Crear en Lens, iterando hasta lograr el resultado deseado."
+      ],
+      "why": "Esta integración lleva la generación de imágenes a un entorno de búsqueda cotidiano, ampliando el acceso a herramientas creativas sin necesidad de software especializado. Resulta relevante para profesionales del diseño, marketing y educación que buscan prototipos rápidos.",
+      "context": "Google ha ido incorporando capacidades generativas en sus productos, como Bard y Google Lens, y ahora extiende esa funcionalidad a la búsqueda web. Los modelos de imágenes han evolucionado para ofrecer mayor precisión y control, respondiendo a la demanda de contenidos visuales personalizados.",
+      "watch": "Será importante observar la evolución de las políticas de uso y posibles limitaciones de contenido, así como la respuesta de la competencia en el ámbito de generación de imágenes integrada.",
+      "explain": {
+        "principiante": "Imagina que puedes pedirle a la barra de búsqueda que dibuje lo que necesitas y luego retocar el dibujo hasta que quede como quieres, todo sin abrir otro programa.",
+        "intermedio": "Nano Banana 3 es un modelo de IA que genera imágenes a partir de texto y permite editarlas mediante instrucciones adicionales, ofreciendo mayor precisión y la opción de fondos transparentes.",
+        "experto": "El modelo mejora la alineación con instrucciones, la consistencia de personajes y la base de conocimientos, lo que sugiere avances en entrenamiento [[multimodal|multimodal]] y potenciales impactos en [[api|APIs]] de generación de contenido visual."
+      },
+      "concepts": [
+        "modelo",
+        "multimodal",
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-08T17:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2539737451",
+      "schema": 2,
+      "title": "Google Analytics lanza Ask Advisor, asistente conversacional con Gemini",
+      "dek": "El nuevo agente, en fase beta, permite consultar datos de 2026 y obtener análisis de tendencias mediante IA",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Lo comunica Google AI en su anuncio oficial",
+      "bullets": [
+        "Ask Advisor usa capacidades de Gemini para responder preguntas sobre métricas y explicar variaciones en los datos",
+        "Disponible en beta para propiedades de Google Analytics en inglés, incluye ejemplos de prompts y guía en el Help Center",
+        "El [[agente|agente]] permite consultas de tipo \"¿Qué funcionó en 2026?\" y seguimientos para profundizar en los insights"
+      ],
+      "body": [
+        "Google AI ha presentado Ask Advisor, una experiencia conversacional integrada en Google Analytics que emplea el modelo Gemini. El agente permite a los usuarios preguntar por métricas específicas, como ingresos mensuales o grupos de edad con mayor conversión, y obtener explicaciones sobre cambios observados, por ejemplo, caídas en la tasa de conversión durante periodos clave.",
+        "La herramienta está en fase beta y solo disponible para propiedades en inglés. Los usuarios pueden seguir pidiendo aclaraciones o profundizar en los resultados, como indagar en los puntos de abandono de los compradores. Google ofrece una serie de consejos de prompting en su centro de ayuda para facilitar el uso del asistente."
+      ],
+      "why": "Facilita a los analistas y responsables de marketing obtener insights rápidos sin necesidad de consultas manuales, acelerando la planificación estratégica para 2027.",
+      "context": "Google Analytics ya incorpora IA para simplificar el análisis de datos; Ask Advisor amplía esa funcionalidad con un agente conversacional basado en Gemini.",
+      "watch": "Se observará la ampliación a más idiomas y la integración con otras herramientas de Google, así como la evolución de sus capacidades de diagnóstico.",
+      "explain": {
+        "principiante": "Ask Advisor es como un asistente de voz que, al preguntarle por tus ventas, te dice qué pasó y por qué, sin que tengas que buscar los datos tú mismo.",
+        "intermedio": "El agente usa el modelo Gemini, un [[llm|LLM]], para interpretar consultas en lenguaje natural, extraer métricas de Analytics y generar explicaciones sobre variaciones observadas.",
+        "experto": "Al combinar un LLM con acceso a los datos de Analytics, Ask Advisor permite diagnóstico automático de tendencias, lo que podría cambiar los flujos de trabajo de análisis y abrir debates sobre la precisión y sesgo de los insights generados."
+      },
+      "concepts": [
+        "agente",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-08T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf86062a39c",
+      "schema": 2,
+      "title": "Perplexity Computer se ejecuta con aceleración NVIDIA y modelos Nemotron",
+      "dek": "La plataforma extiende agentes a máquinas locales usando GPUs RTX y DGX Spark, y el runtime OpenShell para seguridad",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Nvidia sobre Perplexity Computer",
+      "bullets": [
+        "Perplexity Computer lleva [[agente|agentes]] de la nube a equipos locales mediante [[gpu|GPUs]] RTX, RTX Spark y DGX Spark",
+        "Los agentes utilizan [[modelo-abierto|modelos abiertos]] Nemotron para la [[orquestacion|orquestación]] y generación de respuestas",
+        "OpenShell garantiza ejecución aislada y cumplimiento de políticas en Windows"
+      ],
+      "body": [
+        "Nvidia ha anunciado que Perplexity amplía su plataforma de agentes a los equipos de los usuarios con Perplexity Computer, que funciona con la infraestructura de computación acelerada de Nvidia y los modelos abiertos Nemotron. La solución permite ejecutar los agentes tanto en la nube como localmente en PCs con GPUs RTX, RTX Spark y servidores DGX Spark.",
+        "En el evento interno de Nvidia se mostró cómo la plataforma combina generación de respuestas, selección del entorno de ejecución y control de acceso en capas distintas. Además, se presentó OpenShell, un runtime seguro que aísla la ejecución y define políticas de acceso a archivos y red, orientado a entornos empresariales."
+      ],
+      "why": "Importa a profesionales que desarrollan o despliegan agentes IA, pues muestra cómo combinar hardware Nvidia y modelos abiertos para ejecutar flujos de trabajo automatizados tanto en la nube como en el escritorio.",
+      "context": "Nvidia ofrece GPUs de alto rendimiento y modelos de lenguaje abiertos como Nemotron, mientras que Perplexity desarrolla agentes que automatizan tareas multi‑paso.",
+      "watch": "Seguir la disponibilidad de la familia Nemotron 4 y la adopción de OpenShell en entornos empresariales.",
+      "explain": {
+        "principiante": "Imagina una aplicación que, como un asistente virtual, puede trabajar tanto en la nube como en tu ordenador, usando la potencia de la tarjeta gráfica para responder preguntas y ejecutar tareas.",
+        "intermedio": "Perplexity Computer ejecuta agentes IA que combinan generación de texto con decisiones de dónde procesar, usando GPUs Nvidia y modelos Nemotron abiertos, mientras OpenShell asegura que el software opere en un entorno aislado y controlado.",
+        "experto": "La integración de Nemotron como modelo abierto permite orquestación multi‑modelo en tiempo real; la ejecución en GPUs RTX/DGX Spark reduce latencia y aumenta throughput, y OpenShell aporta sandboxing a nivel de sistema para cumplimiento y auditoría en despliegues empresariales."
+      },
+      "concepts": [
+        "gpu",
+        "agente",
+        "modelo-abierto",
+        "orquestacion"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-08T16:12:03.000Z",
+      "readMin": 2,
+      "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcc87b25e86",
+      "schema": 2,
+      "title": "Perplexity lanza plataforma \"Computer\" con GPT‑6 Astra y Sol",
+      "dek": "La empresa presenta un agente de trabajo que combina varios modelos de OpenAI, incluido el nuevo GPT‑6.1 Sol, y utiliza Codex y Daybreak para desarrollo y seguridad.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI y declaraciones de Nate Kupp, VP de Ingeniería de Perplexity.",
+      "bullets": [
+        "Computer coordina los modelos GPT‑6 Astra y Sol para tareas de escritura, programación y generación de documentos.",
+        "Codex se emplea para escribir, probar y revisar código, incluso desde dispositivos móviles y Slack.",
+        "Daybreak analiza la seguridad cruzando datos de varios sistemas y detecta vulnerabilidades ocultas."
+      ],
+      "body": [
+        "Perplexity ha puesto en marcha su plataforma [[agente|agente]], denominada Computer, que permite a los usuarios seleccionar entre los modelos GPT‑6 Astra y GPT‑6 Sol, o delegar la elección al propio sistema según la complejidad de la tarea. La iniciativa, presentada por Nate Kupp, vicepresidente de Ingeniería, busca facilitar trabajos de larga duración que pueden extenderse durante horas o días.",
+        "El equipo de Perplexity utiliza Codex, el modelo de OpenAI especializado en programación, para todo el ciclo de desarrollo de software: generación de código, pruebas, revisión y análisis de implicaciones de seguridad en pull requests. Los ingenieros pueden ejecutar Codex desde teléfonos móviles o directamente desde Slack, automatizando la creación de pull requests.",
+        "Paralelamente, la plataforma de ciberseguridad Daybreak se encarga de correlacionar información de múltiples sistemas, identificando riesgos que no serían evidentes de forma aislada. Perplexity ha probado estos modelos de seguridad en revisiones extensas de su infraestructura y producto.",
+        "Con la reciente incorporación de GPT‑6.1 Sol, Perplexity afirma que mejora el rendimiento y reduce costes, ofreciendo también un modo ultrarrápido orientado a sectores como finanzas y legal, donde la velocidad de respuesta es crítica."
+      ],
+      "why": "Esta noticia muestra cómo una empresa está integrando los últimos modelos de OpenAI para automatizar tareas complejas, lo que interesa a profesionales que buscan herramientas de IA para mejorar su productividad.",
+      "context": "Los grandes modelos de lenguaje ([[llm|LLM]]) como GPT‑6 permiten generar texto y código con alta precisión. Plataformas agente como Computer combinan varios modelos para adaptar la capacidad al requerimiento específico del usuario.",
+      "watch": "Seguirá la adopción de GPT‑6.1 Sol y la evolución de Daybreak en la detección de vulnerabilidades, así como la disponibilidad del modo ultrarrápido para más sectores.",
+      "explain": {
+        "principiante": "Imagina una asistente virtual que, según lo que necesites, elige la herramienta más adecuada para escribir un documento o programar una aplicación, y además revisa que todo sea seguro.",
+        "intermedio": "Computer actúa como un orquestador que combina diferentes modelos de IA, como GPT‑6 Astra y Sol, para tareas de generación de contenido y Codex para programación, mientras Daybreak cruza datos de varios sistemas para detectar vulnerabilidades.",
+        "experto": "La integración de GPT‑6 Astra/Sol y Codex en una arquitectura agente permite automatizar el ciclo completo de desarrollo, reduciendo tiempo y coste. Daybreak aporta análisis de seguridad multivariante, lo que podría establecer un nuevo estándar para la gestión de riesgos en plataformas IA."
+      },
+      "concepts": [
+        "modelo",
+        "agente",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-08T08:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9d8294588b",
+      "schema": 2,
+      "title": "Millennium amplía el acceso a los modelos y la experiencia de OpenAI",
+      "dek": "La firma de inversión firma un acuerdo plurianual para usar ChatGPT, Codex y el soporte de ingenieros de OpenAI en sus procesos internos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista directamente por OpenAI en su comunicado oficial.",
+      "bullets": [
+        "Millennium firma un acuerdo plurianual con OpenAI para ampliar el uso interno de ChatGPT, Codex y la consultoría de ingenieros de IA.",
+        "El convenio busca integrar los modelos GPT‑6 Astra y GPT‑6.2 Sol en flujos de trabajo de investigación, análisis y operaciones de la firma.",
+        "OpenAI ya colabora con otras entidades financieras como JPMorgan Chase, Morgan Stanley y Synchrony Bank, reforzando su presencia en el sector bancario."
+      ],
+      "body": [
+        "Millennium, firma global de inversión alternativa, ha anunciado una ampliación de su colaboración con OpenAI mediante un acuerdo de varios años. El pacto permite a la empresa acceder de forma más amplia a los modelos ChatGPT y Codex, así como al soporte de ingenieros de OpenAI para identificar nuevas aplicaciones dentro de sus equipos de inversión, tecnología y operaciones.",
+        "La iniciativa se produce en un contexto de creciente adopción de los últimos modelos de OpenAI, como GPT‑6 Astra y GPT‑6.2 Sol, por parte de bancos, fondos de cobertura y otras instituciones financieras. Millennium, que adoptó los modelos de OpenAI desde sus inicios, busca ahora profundizar su uso en tareas de investigación y análisis complejas, manteniendo su compromiso de poner herramientas de IA comercial a disposición de sus empleados."
+      ],
+      "why": "Este acuerdo muestra cómo las grandes firmas financieras están institucionalizando la IA generativa para mejorar sus procesos internos. Es relevante para profesionales que siguen la integración de IA en el sector financiero y para quienes estudian casos de uso corporativos de [[llm|modelos de lenguaje]].",
+      "context": "OpenAI ha venido expandiendo su presencia en el sector financiero, ofreciendo acceso a sus modelos a través de [[api|APIs]] y colaboraciones directas. La adopción de GPT‑6 y versiones derivadas está creciendo entre bancos y fondos de inversión.",
+      "watch": "Se observará cómo evoluciona la integración de los modelos GPT‑6 en los flujos de trabajo de Millennium y si el acuerdo genera nuevos productos o servicios para clientes externos.",
+      "explain": {
+        "principiante": "Es como si una empresa contratara a un experto en escritura y programación para que ayude a sus empleados a hacer informes y códigos más rápido, usando una herramienta que siempre está disponible.",
+        "intermedio": "Millennium tendrá acceso continuo a los modelos de lenguaje de OpenAI (ChatGPT, Codex) y a ingenieros que ayudarán a integrar esas capacidades en sus procesos de análisis y operaciones financieras.",
+        "experto": "El acuerdo plurianual refuerza la estrategia de OpenAI de penetrar el sector financiero mediante APIs y soporte técnico, potencialmente incrementando la demanda de sus modelos GPT‑6 y consolidando relaciones con actores clave del mercado de inversión."
+      },
+      "concepts": [
+        "llm",
+        "api",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-08T05:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Millennium expands access to OpenAI models and expertise",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "link": "https://openai.com/index/millennium-expands-openai-access"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r58b934a41f",
       "schema": 2,
@@ -2534,112 +2852,6 @@
           "source": "Hacker News",
           "title": "Anthropic is not living up to its ideals",
           "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9de5b8e687",
-      "schema": 2,
-      "title": "Mistral lanza Vibe, agente de IA para tareas de código prolongadas",
-      "dek": "La herramienta combina chat y agente de programación, permite personalizar modelos y ofrece despliegues con residencia de datos en la nube o on‑premise.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado de Mistral publicado en Hacker News.",
-      "bullets": [
-        "Vibe integra un asistente de chat y un [[agente|agente]] de código para ejecutar tareas largas y complejas.",
-        "Permite personalizar capas, afinar modelos con datos propios y mantener la residencia de datos en cualquier nube o centro de datos.",
-        "Se ofrece versión gratuita, planes de pago y despliegues empresariales on‑premise con conectores a más de 100 herramientas."
-      ],
-      "body": [
-        "Mistral ha presentado Vibe, su nuevo producto que combina un asistente de conversación con un agente especializado en programación. Vibe está pensado para desarrollar, probar y desplegar código a lo largo de proyectos extensos, mientras los desarrolladores se centran en la arquitectura y la lógica de negocio.",
-        "La solución permite afinar modelos con datos internos, garantizar la residencia total de la información en la nube elegida o en instalaciones locales, y conectar con más de cien herramientas mediante su plataforma [[mcp|MCP]]. Además, ofrece una versión gratuita y planes de pago que escalan desde proyectos personales hasta despliegues empresariales.",
-        "Mistral también ha abierto un PR (n.º 481) para corregir una vulnerabilidad SSRF en el servicio de previsualización de documentos, añadiendo filtros que bloquean accesos a la metadata de AWS y a redes internas, con pruebas de regresión incluidas."
-      ],
-      "why": "Para los profesionales de IA y desarrollo, Vibe representa una opción integrada que acelera la escritura y revisión de código, al tiempo que ofrece control sobre la privacidad de los datos y la posibilidad de adaptar el modelo a necesidades específicas.",
-      "context": "Los agentes de IA que combinan chat y ejecución de código están ganando terreno en entornos corporativos, facilitando la automatización de tareas repetitivas y la generación de código bajo supervisión humana.",
-      "watch": "Será relevante seguir la adopción de Vibe en entornos empresariales y la evolución de sus capacidades de fine‑tuning y conectividad con herramientas externas.",
-      "explain": {
-        "principiante": "Imagina un asistente que no solo responde preguntas, sino que también escribe y prueba programas por ti, manteniendo tus datos seguros donde tú decidas.",
-        "intermedio": "Vibe es un agente de IA que combina un modelo de lenguaje con capacidades de ejecución de código, permite afinar el modelo con datos propios y se integra con herramientas mediante su plataforma MCP.",
-        "experto": "El producto ofrece despliegues con residencia de datos, fine‑tuning a nivel empresarial y una arquitectura modular que protege contra vulnerabilidades como SSRF, lo que lo posiciona como una solución competitiva frente a otros agentes de código."
-      },
-      "concepts": [
-        "agente",
-        "agente-codigo",
-        "fine-tuning",
-        "mcp"
-      ],
-      "sensitive": false,
-      "link": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-05T15:38:36.000Z",
-      "readMin": 3,
-      "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "link": "https://mistral.ai/products/vibe/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r84099a80f3",
-      "schema": 2,
-      "title": "Odyssey propone modelos de mundo basados en vídeo para mejorar la robótica",
-      "dek": "El CEO Oliver Cameron critica los enfoques actuales de la robótica y defiende el entrenamiento de modelos de mundo con gran cantidad de datos de vídeo.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de The Verge.",
-      "bullets": [
-        "Oliver Cameron, exejecutivo de coches autónomos, afirma que la robótica actual es demasiado estrecha.",
-        "Odyssey trabaja en \"modelos de mundo\" entrenados con enormes volúmenes de vídeo, similar a los [[llm|LLM]] de texto.",
-        "Según Cameron, estos modelos podrían permitir que un mismo algoritmo controle distintos robots y dispositivos."
-      ],
-      "body": [
-        "En una entrevista en AWS re:Invent, Oliver Cameron, CEO de Odyssey, explicó que la mayoría de los sistemas robóticos actuales se basan en modelos muy específicos, como los de los coches autónomos, y que esa estrategia limita su capacidad de adaptación.",
-        "Cameron propone [[entrenamiento|entrenar]] \"modelos de mundo\" con grandes cantidades de datos de vídeo, de forma análoga a cómo los grandes modelos de lenguaje se entrenan con texto. Estos modelos podrían adquirir una comprensión más general del entorno físico y aplicarse a diferentes tipos de robots.",
-        "El objetivo de Odyssey es crear una inteligencia física general que pueda incorporarse a cualquier forma de robot, desde drones hasta humanoides, y actuar de forma competente sin necesidad de entrenamientos específicos para cada tarea."
-      ],
-      "why": "Esta visión podría acelerar la aparición de robots más versátiles y reducir la dependencia de soluciones a medida, lo que interesa a desarrolladores y empresas que siguen la evolución de la IA física.",
-      "context": "Los modelos de lenguaje grande (LLM) han demostrado que entrenar con datos masivos mejora la flexibilidad. La robótica tradicional, sin embargo, sigue usando modelos estrechos entrenados con datos específicos de cada aplicación.",
-      "watch": "Será clave observar si Odyssey logra demostrar en pruebas reales la capacidad de sus modelos de mundo para controlar diferentes robots.",
-      "explain": {
-        "principiante": "Imagínate un niño que aprende a moverse viendo muchos vídeos de personas diferentes; con esa experiencia puede caminar, correr o subir escaleras sin que le enseñen cada paso por separado.",
-        "intermedio": "Los \"modelos de mundo\" son redes neuronales que aprenden a predecir cómo evoluciona el entorno a partir de secuencias de vídeo, lo que les permite generar acciones adecuadas para distintos dispositivos físicos.",
-        "experto": "Al entrenar con datos de vídeo a gran escala, Odyssey busca crear representaciones latentes que capturen dinámicas físicas y semánticas, facilitando la transferencia de políticas de control entre plataformas robóticas y reduciendo la necesidad de fine‑tuning por dominio."
-      },
-      "concepts": [
-        "modelo",
-        "entrenamiento",
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-05T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
         }
       ],
       "fullArticle": true,
