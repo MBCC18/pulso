@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:31:44.421Z",
+  "generatedAt": "2026-12-08T07:30:45.182Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -214,6 +214,59 @@
       }
     },
     {
+      "id": "r98ba68be63",
+      "schema": 2,
+      "title": "Argentina apuesta por la Patagonia como nuevo polo de IA y centros de datos",
+      "dek": "El gobierno impulsa incentivos fiscales y regula mínimamente la IA para atraer inversiones en infraestructura energética y de cómputo en la región patagónica.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "El presidente Javier Milei promueve incentivos fiscales para que empresas de IA instalen [[centro-datos|centros de datos]] en la Patagonia.",
+        "Se destaca la abundante energía de Vaca Muerta y la baja densidad poblacional como ventajas competitivas.",
+        "El proyecto enfrenta resistencia local por preocupaciones de agua, empleo y impacto ambiental."
+      ],
+      "body": [
+        "El presidente argentino Javier Milei ha anunciado una estrategia para convertir al país en un polo de [[ia|inteligencia artificial]], enfocándose en la Patagonia. La medida incluye incentivos fiscales y una regulación mínima para la IA, con el objetivo de atraer a empresas que necesiten grandes centros de datos para [[entrenamiento|entrenamiento]] y ejecución de modelos.",
+        "Según el artículo de Xataka, la propuesta se apoya en la disponibilidad de energía barata, tanto de gas de Vaca Muerta como de fuentes renovables, y en la escasa densidad poblacional de la zona. Empresas como Unblock Energy ya reportan interés de inversores estadounidenses, mientras que Google y Elon Musk también estudian la viabilidad del proyecto.",
+        "No obstante, la iniciativa enfrenta oposición de comunidades locales que temen el consumo de agua y la escasa generación de empleo. Además, la lejanía de los principales mercados podría limitar ciertos tipos de carga de trabajo, aunque el entrenamiento de modelos de IA, que requiere gran energía pero no proximidad al usuario, podría ser un nicho atractivo."
+      ],
+      "why": "Esta iniciativa muestra cómo países con recursos energéticos buscan posicionarse en la cadena de valor de la IA. Es relevante para quienes siguen la expansión de la infraestructura de cómputo y las políticas de atracción de inversión tecnológica.",
+      "context": "El crecimiento de la IA y el streaming aumenta la demanda de centros de datos, generando debates sobre su ubicación por motivos medioambientales y sociales. Argentina intenta aprovechar su energía abundante y territorio poco poblado como ventaja competitiva.",
+      "watch": "Se observará si los incentivos fiscales se traducen en inversiones concretas y cómo evolucionan las negociaciones con comunidades locales y posibles regulaciones ambientales.",
+      "explain": {
+        "principiante": "Imagínate una gran fábrica de ordenadores que necesita mucha electricidad; Argentina quiere que esa fábrica se construya en la Patagonia, donde hay energía barata y poco ruido para los vecinos.",
+        "intermedio": "La propuesta se basa en instalar centros de datos en zonas con energía abundante y baja densidad poblacional, facilitando el entrenamiento intensivo de modelos de IA sin competir con el consumo local.",
+        "experto": "El plan combina incentivos fiscales y una regulación laxa para atraer inversiones en infraestructura de cómputo, aprovechando la disponibilidad de gas de Vaca Muerta y renovables, aunque enfrenta retos de conectividad, soberanía de datos y aceptación social."
+      },
+      "concepts": [
+        "centro-datos",
+        "entrenamiento",
+        "ia",
+        "nube"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-08T07:00:23.000Z",
+      "readMin": 3,
+      "originalTitle": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
+          "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rb9c85b8a18",
       "schema": 2,
       "title": "DoorDash se asocia con Instinct para pedidos vía agente de IA",
@@ -362,6 +415,59 @@
           "source": "TechCrunch",
           "title": "Suno wants to redefine what counts as AI-generated music with new label",
           "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r40bcf391c4",
+      "schema": 2,
+      "title": "Hugging Face publica adaptadores de harness para mejorar modelos de peso abierto",
+      "dek": "Los adaptadores, basados en LoRA, aumentan la eficiencia de los modelos en entornos como Pi y Hermes Agent, reduciendo tokens y llamadas a herramientas.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Hugging Face con datos de pruebas y métricas públicas.",
+      "bullets": [
+        "Los adaptadores Inkling 2 Mini mejoran la tasa de éxito en Terminal‑Bench 2.1 del 56,2 % al 70,8 % en al menos un intento.",
+        "En Pi, el adaptador usa 38 % menos tokens y 22 % menos llamadas a herramientas que el modelo base bajo límite de una hora.",
+        "El adaptador Hermes Agent resuelve 42 de 50 tareas SWE‑bench Pro frente a 36 del modelo sin adaptador, con 37 % menos tokens."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha publicado una serie de adaptadores de harness entrenados con la técnica [[lora|LoRA]], diseñados para mejorar el rendimiento de modelos de peso abierto en entornos específicos. El artículo describe el proceso de [[entrenamiento|entrenamiento]] de seis adaptadores Inkling 2 Mini, la selección de tareas y la evaluación de resultados en benchmarks como Terminal‑Bench 2.1 y SWE‑bench Pro.",
+        "Los adaptadores añaden un pequeño conjunto de pesos al modelo base, manteniendo este último congelado. Durante la inferencia se cargan junto al modelo y pueden fusionarse para simplificar el despliegue. En pruebas, el adaptador para el harness Pi alcanzó una tasa de éxito del 70,8 % frente al 56,2 % del modelo sin adaptador, y redujo el consumo de tokens y llamadas a herramientas en un 38 % y 22 % respectivamente bajo un límite de una hora.",
+        "El adaptador Hermes Agent mostró mejoras similares en SWE‑bench Pro, resolviendo 42 tareas frente a 36 del modelo base y empleando 37 % menos tokens en los casos donde ambos modelos acertaron. Hugging Face pone a disposición las recetas de entrenamiento y más de 200 ejecuciones publicadas bajo la etiqueta harness‑adapter en el Hub."
+      ],
+      "why": "Esta mejora permite a los desarrolladores obtener modelos más eficientes sin re‑entrenar desde cero, reduciendo costes de cómputo y tiempo de respuesta en aplicaciones que dependen de herramientas externas.",
+      "context": "Los adaptadores LoRA son una forma de ajuste fino que añade pocos parámetros a un modelo grande, facilitando su especialización para tareas concretas sin alterar el modelo base.",
+      "watch": "Seguir la adopción de estos adaptadores en la comunidad y la disponibilidad de nuevas recetas para otros harnesses.",
+      "explain": {
+        "principiante": "Imagina que añades una pequeña extensión a tu coche que le ayuda a usar mejor una carretera específica; con ella el coche llega más rápido y consume menos combustible.",
+        "intermedio": "Los adaptadores LoRA añaden un pequeño conjunto de pesos a un modelo grande, manteniendo el modelo base congelado, lo que permite especializarlo para un harness sin requerir un re‑entrenamiento completo.",
+        "experto": "Al entrenar adaptadores con LoRA y técnicas de RL como AsyncGRPOTrainer, se optimiza la eficiencia de token y llamadas a herramientas, mejorando métricas de benchmark y facilitando el despliegue mediante fusión de pesos."
+      },
+      "concepts": [
+        "entrenamiento",
+        "lora",
+        "hugging-face",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-07T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Harness Adapters for All, Now!",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Harness Adapters for All, Now!",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all"
         }
       ],
       "fullArticle": true,
@@ -2437,113 +2543,6 @@
           "source": "Xataka",
           "title": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
           "link": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r888df71888",
-      "title": "OpenAI quemará 45.000 millones en 2026, 80% más de lo previsto",
-      "cat": "dinero",
-      "emoji": "💸",
-      "importance": 2,
-      "hype": 70,
-      "hypeNote": "Cifras enormes sin detalle de fuentes internas",
-      "bullets": [
-        "OpenAI prevé gastar 45.000 millones de dólares en 2026, un 80 % más de lo planeado.",
-        "El aumento de gasto se debe a más potencia de cálculo, centros de datos y contratación de talento.",
-        "La empresa espera que sus ingresos se tripliquen en 2027, alcanzando unos 105 000 millones de dólares."
-      ],
-      "why": "Entender el nivel de inversión necesario ayuda a valorar la viabilidad y el ritmo de desarrollo de la IA.",
-      "context": "La carrera por modelos más potentes está impulsando un gasto masivo en infraestructura y personal en la industria de IA.",
-      "explain": {
-        "principiante": "Imagina que una empresa compra una flota de ordenadores gigantes para [[entrenamiento|entrenar]] robots; el coste es tan alto que necesita gastar casi 45 mil millones en un año.",
-        "intermedio": "OpenAI está invirtiendo fuertemente en [[gpu|GPU]] y centros de datos para entrenar modelos grandes, lo que eleva sus gastos operativos a niveles históricos.",
-        "experto": "El elevado CAPEX en hardware de entrenamiento y la contratación de talento especializado generan un burn rate que supera los ingresos actuales, aunque se proyecta un crecimiento de ingresos del 200 % para 2027."
-      },
-      "concepts": [
-        "gpu",
-        "entrenamiento",
-        "inferencia"
-      ],
-      "quiz": {
-        "q": "¿Cuál es la principal razón del aumento del gasto de OpenAI en 2026?",
-        "options": [
-          "Mayor inversión en marketing",
-          "Incremento de potencia de cálculo y talento",
-          "Reducción de precios de sus productos"
-        ],
-        "answer": 1,
-        "explain": "La noticia indica que el gasto extra proviene de más potencia de cálculo, centros de datos y contratación de talento para seguir la competencia."
-      },
-      "sensitive": false,
-      "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-05T07:00:25.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
-          "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto"
-        }
-      ],
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "radf0b0fa9e",
-      "title": "OpenAI publica preprint que refuta la conjetura de Poincaré en 4D",
-      "cat": "investigacion",
-      "emoji": "🧩",
-      "importance": 2,
-      "hype": 70,
-      "hypeNote": "El anuncio genera gran expectación porque implica un avance inesperado en matemáticas usando IA.",
-      "bullets": [
-        "OpenAI subió a GitHub un preprint que afirma haber demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa.",
-        "El trabajo forma parte del repositorio Math de OpenAI y está disponible como PDF para la comunidad.",
-        "Hasta el momento la publicación ha recibido 162 votos y 84 comentarios en Hacker News, donde se debate su validez."
-      ],
-      "why": "Si estudias IA, verás cómo los modelos pueden contribuir a problemas matemáticos de alto nivel, ampliando sus aplicaciones más allá del lenguaje.",
-      "context": "OpenAI ha estado explorando usos de sus modelos en matemáticas, publicando varios preprints que intentan resolver conjeturas clásicas.",
-      "explain": {
-        "principiante": "Imagina que una IA es como un estudiante que revisa cientos de libros de matemáticas y, de repente, encuentra una forma de demostrar que una idea que parecía cierta en realidad no lo es.",
-        "intermedio": "El modelo de OpenAI analizó grandes cantidades de literatura matemática y generó una cadena de razonamientos que culmina en una refutación formal de la conjetura de Poincaré suave en 4D.",
-        "experto": "Este preprint sugiere que los LLM pueden producir pruebas formales que desafían resultados establecidos, lo que plantea preguntas sobre la verificación automática y la colaboración humano‑IA en investigación matemática."
-      },
-      "concepts": [
-        "benchmark",
-        "modelo-abierto"
-      ],
-      "quiz": {
-        "q": "¿Qué afirma el preprint publicado por OpenAI?",
-        "options": [
-          "Que la conjetura de Poincaré suave en 4D es verdadera",
-          "Que la conjetura de Poincaré suave en 4D es falsa",
-          "Que la conjetura de Poincaré suave en 4D sigue sin resolverse"
-        ],
-        "answer": 1,
-        "explain": "El documento sostiene que la conjetura de Poincaré suave en cuatro dimensiones ha sido refutada, es decir, que es falsa."
-      },
-      "sensitive": false,
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-05T01:56:13.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
         }
       ],
       "ai": {
