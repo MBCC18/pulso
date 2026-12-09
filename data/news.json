@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:58:49.982Z",
+  "generatedAt": "2026-12-09T13:50:00.302Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -115,53 +115,53 @@
       }
     },
     {
-      "id": "re94cbfe696",
+      "id": "r0c74f7b722",
       "schema": 2,
-      "title": "Anthropic impone restricciones a Claude para investigación de criptografía",
-      "dek": "La empresa actualiza su política de uso para impedir que sus modelos Claude ayuden a descubrir vulnerabilidades en algoritmos criptográficos, incluidos los estándares post‑cuánticos.",
+      "title": "Anthropic prohíbe el uso de Claude para investigar vulnerabilidades criptográficas",
+      "dek": "La empresa impone nuevas guardrails en sus modelos Claude para evitar investigaciones que busquen romper algoritmos de cifrado ampliamente usados.",
       "cat": "empresas",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Según el anuncio oficial de Anthropic sobre la actualización de su política de uso.",
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de artículos de TechCrunch y The Verge.",
       "bullets": [
-        "Claude ya no podrá usarse para buscar formas nuevas o mejoradas de romper criptografía vigente.",
-        "La medida afecta a Claude Opus 5.5, Fable 5.2 y Mythos 5.2.",
-        "Anthropic aclara que la restricción no impide añadir cifrado a aplicaciones ni investigar errores de código."
+        "Claude quedará bloqueado para cualquier investigación que intente vulnerar criptografía estándar, incluidas versiones post‑cuánticas.",
+        "La restricción se aplica a los modelos Mythos 5.2, Opus 5.5 y Fable 5.2 y también a usuarios del Cyber Verification Program.",
+        "Anthropic advierte que la medida podría afectar trabajos matemáticos no vinculados a romper cifrado, aunque trabajará para reducir falsos positivos."
       ],
       "body": [
-        "Anthropic ha anunciado la incorporación de nuevas salvaguardas que impiden a sus modelos Claude participar en investigaciones destinadas a vulnerar criptografía. La política actualizada prohíbe el uso de Claude para explorar \"nuevas formas de romper criptografía ampliamente usada\", incluidos los algoritmos estándar y sus sustitutos post‑cuánticos.",
-        "Las restricciones se aplican a los modelos Claude Opus 5.5, Fable 5.2 y Mythos 5.2. Según la compañía, la medida responde a descubrimientos recientes en los que sus modelos, al igual que los de OpenAI, identificaron debilidades en sistemas criptográficos, aunque sin representar una amenaza inmediata para el público.",
-        "Anthropic puntualiza que la política no limita la incorporación de cifrado en aplicaciones, el desarrollo de algoritmos cuánticos no criptográficos ni la detección de errores en código criptográfico. Sin embargo, reconoce que algunos trabajos de investigación no violatorios, como el diseño de nuevos esquemas criptográficos, podrían verse afectados mientras se afinan las salvaguardas."
+        "Anthropic anunció que, a partir de hoy, sus modelos Claude no podrán usarse para investigar vulnerabilidades en algoritmos de cifrado de uso general. La medida se implementa en las versiones Mythos 5.2, Opus 5.5 y Fable 5.2 y afecta a todos los usuarios, incluido el Cyber Verification Program, un grupo de profesionales de seguridad con acceso ampliado.",
+        "Según la empresa, las nuevas guardrails cubren investigaciones que busquen romper criptografía estándar, sus sustitutos post‑cuánticos o diseñar protocolos de comunicación seguros. Anthropic reconoce que la restricción podría bloquear también trabajos matemáticos que se solapen con la criptografía, pero asegura que trabajará para minimizar estos casos.",
+        "El cambio sigue a advertencias de la NSA sobre la adopción de criptografía post‑cuántica y a una declaración conjunta de Anthropic y OpenAI, que señalaban que investigaciones con sus modelos habían activado alertas en agencias federales. The New York Times informó que ambas compañías habían detectado recientemente una vulnerabilidad en la criptografía de curvas elípticas."
       ],
-      "why": "Esta restricción afecta a investigadores y desarrolladores que utilizan Claude para explorar la seguridad de los sistemas criptográficos, un área clave para la protección de datos y la transición a estándares post‑cuánticos.",
-      "context": "Los modelos de IA han demostrado capacidad para identificar vulnerabilidades en algoritmos criptográficos, lo que ha llevado a varios proveedores a revisar sus políticas de uso. La criptografía es la base de la seguridad en internet, desde mensajería cifrada hasta criptomonedas.",
-      "watch": "Será importante observar cómo evoluciona la política de Anthropic y si otras empresas adoptan medidas similares frente a los riesgos de IA en criptografía.",
+      "why": "Esta política afecta a investigadores de seguridad y a cualquier proyecto que utilice Claude para análisis criptográfico, limitando el acceso a herramientas potentes. Los lectores interesados en IA deben conocer cómo las empresas gestionan los riesgos de uso indebido de sus modelos.",
+      "context": "En los últimos meses, la comunidad de IA ha debatido la posible weaponización de modelos grandes y la necesidad de controles de seguridad. La NSA ha instado a adoptar algoritmos resistentes a la computación cuántica, lo que ha intensificado la atención sobre vulnerabilidades criptográficas.",
+      "watch": "Será importante observar cómo Anthropic afina sus guardrails y si otras compañías adoptan medidas similares para limitar usos potencialmente peligrosos de sus [[llm|LLM]].",
       "explain": {
-        "principiante": "Imagina que Claude es una herramienta que ayuda a encontrar cerraduras débiles; Anthropic ahora le prohíbe buscar nuevas formas de abrir esas cerraduras para evitar que caigan en malas manos.",
-        "intermedio": "Los modelos [[llm|LLM]] pueden analizar patrones matemáticos y sugerir ataques a algoritmos criptográficos. Anthropic ha decidido bloquear esas consultas para evitar que se descubran vulnerabilidades no divulgadas.",
-        "experto": "La restricción limita la capacidad de Claude de generar prompts que exploren vectores de ataque contra algoritmos simétricos, asimétricos y sus contrapartes post‑cuánticas, lo que podría afectar la investigación de criptografía aplicada y la evaluación de riesgos de IA."
+        "principiante": "Imagina que Claude es una herramienta que puede ayudar a abrir cerraduras; Anthropic ha decidido que ya no se podrá usar para intentar abrir cerraduras muy importantes, como las que protegen la información bancaria.",
+        "intermedio": "Los guardrails son restricciones programadas que impiden que los modelos de lenguaje grande (LLM) realicen consultas dirigidas a descubrir fallos en algoritmos de cifrado, incluyendo los diseñados para resistir ataques cuánticos.",
+        "experto": "La restricción de Claude en investigaciones de criptografía refleja una respuesta proactiva a riesgos de seguridad nacional y a la detección de vulnerabilidades en ECC. Implica ajustes en la política de uso de LLM y podría influir en la normativa futura sobre IA y criptografía."
       },
       "concepts": [
-        "llm",
-        "api"
+        "guardrails",
+        "llm"
       ],
       "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "The Verge",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
       "sources": 2,
       "published": "2026-12-08T19:45:07.000Z",
       "readMin": 3,
-      "originalTitle": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
       "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-        },
         {
           "source": "TechCrunch",
           "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
           "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         }
       ],
       "fullArticle": true,
@@ -367,6 +367,55 @@
           "source": "Nvidia",
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
           "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rad80924743",
+      "schema": 2,
+      "title": "Action rebaja la cámara interior LSC Smart Connect a 14,95 €",
+      "dek": "La tienda ofrece la cámara 2K con rotación y microSD por 14,95 €, aunque no es resistente al agua ni tiene detección de movimiento IA.",
+      "cat": "herramientas",
+      "importance": 1,
+      "evidence": "confirmado",
+      "evidenceNote": "Información extraída del artículo de Xataka y de la propia oferta de Action",
+      "bullets": [
+        "La LSC Smart Connect se vende en tiendas Action por 14,95 € frente a 19,95 € habituales.",
+        "Ofrece resolución 2K, rotación, visión nocturna y ranura microSD de hasta 512 GB.",
+        "No dispone de resistencia al agua ni de detección de movimiento basada en IA, por lo que no es apta para exteriores."
+      ],
+      "body": [
+        "Action ha lanzado una oferta limitada para la cámara de vigilancia interior LSC Smart Connect, reduciendo su precio a 14,95 € en sus establecimientos físicos, frente al precio de referencia de 19,95 €. La cámara está pensada para uso en interiores y destaca por su resolución 2K y la posibilidad de rotar para ampliar el campo de visión.",
+        "El dispositivo se controla mediante una aplicación móvil, conecta por Wi‑Fi (2,4 y 5 GHz) y Bluetooth, incluye visión nocturna y permite instalar una tarjeta microSD de hasta 512 GB. No cuenta con resistencia al agua ni con funciones de detección de movimiento basadas en IA, por lo que no es adecuada para exteriores ni para seguimiento automático."
+      ],
+      "why": "Es relevante para usuarios que buscan una solución de videovigilancia económica para el hogar y necesitan conocer sus limitaciones técnicas.",
+      "context": "Las cámaras de interior suelen ofrecer funciones básicas como visión nocturna y almacenamiento local, mientras que los modelos con IA añaden detección de personas o movimientos. La oferta se sitúa en un segmento de bajo coste frente a alternativas más caras con IA, como la Tapo C210 de Amazon.",
+      "watch": "Observar si Action amplía la oferta a otros modelos con IA o si aparecen descuentos similares en otras cadenas de electrónica.",
+      "explain": {
+        "principiante": "Imagina una cámara de seguridad barata que graba en alta definición y puede girar para ver más, pero no reconoce si alguien se mueve, por lo que solo graba todo lo que ve.",
+        "intermedio": "La LSC Smart Connect ofrece resolución 2K, rotación y almacenamiento microSD, pero carece de algoritmos de detección de movimiento IA, limitando su uso a vigilancia pasiva en interiores.",
+        "experto": "Al no incluir detección IA, la cámara compite en precio contra modelos básicos, mientras que la ausencia de certificación IP la excluye de aplicaciones exteriores; su conectividad Wi‑Fi dual‑band y Bluetooth la hacen compatible con ecosistemas domésticos habituales."
+      },
+      "concepts": [
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seleccion/oferta-action-esta-camara-vigilancia-cuesta-14-95-euros-rota-para-cubrir-toda-habitacion-casa",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-09T13:00:59.000Z",
+      "readMin": 2,
+      "originalTitle": "Oferta en Action: esta cámara de vigilancia cuesta 14,95 euros y rota para cubrir toda la habitación de casa",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Oferta en Action: esta cámara de vigilancia cuesta 14,95 euros y rota para cubrir toda la habitación de casa",
+          "link": "https://www.xataka.com/seleccion/oferta-action-esta-camara-vigilancia-cuesta-14-95-euros-rota-para-cubrir-toda-habitacion-casa"
         }
       ],
       "fullArticle": true,
@@ -2383,265 +2432,6 @@
           "source": "Xataka",
           "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
           "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ree15c5b8f7",
-      "schema": 2,
-      "title": "Guía para evitar malos hábitos visuales en interfaces generadas por LLM",
-      "dek": "El artículo advierte sobre diseños UI innecesarios creados por modelos de lenguaje y propone reglas para lograr interfaces más útiles.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Resumen de una publicación de la comunidad de Hacker News.",
-      "bullets": [
-        "Los [[llm|LLM]] tienden a añadir efectos visuales sin aportar valor al usuario.",
-        "Se comparan estos excesos con movimientos de cámara sin motivación en el cine.",
-        "Se propone una auditoría de diseño para eliminar cualquier elemento que no sirva al propósito."
-      ],
-      "body": [
-        "Una publicación en Hacker News alerta de que los modelos de lenguaje generan interfaces con elementos decorativos que no mejoran la experiencia, como parallax sin sentido o filtros de vidrio. El autor equipara estos excesos con tomas de cámara en el cine que no aportan a la narrativa.",
-        "El texto explica que, al igual que la dirección de fotografía, el diseño UI debe servir a la claridad y a la reducción de la fricción cognitiva. Cada pixel debe estar motivado por la necesidad de orientar al usuario, indicar estado o guiar la acción.",
-        "Para evitar estos “olores” visuales, se propone una auditoría previa al lanzamiento: eliminar cualquier detalle que solo demuestre la habilidad del creador y priorizar herramientas que no interfieran con la tarea del usuario."
-      ],
-      "why": "Entender estos problemas ayuda a diseñadores y desarrolladores a crear interfaces más eficientes y evita que los usuarios se distraigan con elementos superfluos.",
-      "context": "Los LLM se usan cada vez más para generar código y diseños UI automáticamente, lo que ha introducido patrones estéticos no controlados. La comunidad busca buenas prácticas para mantener la usabilidad.",
-      "watch": "Observar si los fabricantes de LLM incorporan filtros de calidad de UI en sus pipelines de generación.",
-      "explain": {
-        "principiante": "Es como si un pintor añadiera colores brillantes a un cuadro sin que sirvan para contar la historia; en las apps, esos colores solo confunden al usuario.",
-        "intermedio": "Los modelos de lenguaje pueden producir código de interfaz con efectos visuales que no tienen función práctica, aumentando la carga cognitiva. Una revisión de diseño elimina lo innecesario.",
-        "experto": "La generación automática de UI por LLM introduce ruido visual que afecta la usabilidad; implementar auditorías de UI y restricciones en los prompts puede mitigar la proliferación de patrones no funcionales."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T13:36:11.000Z",
-      "readMin": 2,
-      "originalTitle": "LLM UI Smells and How to Avoid Them",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "LLM UI Smells and How to Avoid Them",
-          "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r858d1ef60a",
-      "schema": 2,
-      "title": "Un agente de IA organiza el amigo invisible a través de WhatsApp",
-      "dek": "El autor de Xataka describe cómo su Dot de ChatGPT gestiona emparejamientos y envía mensajes en un grupo de regalo secreto.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
-      "bullets": [
-        "El [[agente|agente]] Dot de ChatGPT recibe la lista de participantes y genera los emparejamientos del amigo invisible.",
-        "A través de un número secundario de WhatsApp conectado al navegador, el agente envía los mensajes de asignación a cada participante.",
-        "El autor advierte sobre riesgos de [[privacidad|privacidad]] y la necesidad de obtener el consentimiento de los contactos antes de usar la IA."
-      ],
-      "body": [
-        "En un artículo de Xataka, el autor relata cómo ha utilizado su Dot, un agente basado en ChatGPT, para organizar el amigo invisible de su grupo de amigos. Después de cargar la lista de participantes, el agente se encargó de crear los emparejamientos y redactar los mensajes de notificación.",
-        "Para enviar los avisos, el autor conectó un número secundario de WhatsApp al navegador del agente, permitiendo que Dot enviara los mensajes directamente. Señala que, aunque es posible hacerlo sin esa configuración, la solución simplifica la gestión y evita la necesidad de aplicaciones adicionales.",
-        "El texto también subraya los riesgos de privacidad asociados al uso de agentes de IA con contactos personales, recomendando solicitar permiso a los participantes y ser consciente de las políticas de WhatsApp que podrían limitar este tipo de automatización."
-      ],
-      "why": "Esta práctica muestra cómo los agentes de IA pueden automatizar tareas sociales cotidianas, lo que interesa a usuarios que buscan simplificar la organización de eventos grupales.",
-      "context": "Los agentes de IA, como Dot, permiten ejecutar acciones mediante [[prompt|prompts]] y pueden integrarse con aplicaciones de mensajería mediante navegadores o APIs. Su uso está creciendo en entornos personales y profesionales.",
-      "watch": "Será importante observar la evolución de las políticas de WhatsApp y la aceptación de los usuarios respecto al uso de IA para comunicaciones privadas.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente virtual que, con una lista de nombres, decide quién regala a quién y envía los avisos por WhatsApp, ahorrándote el trabajo manual.",
-        "intermedio": "El agente Dot recibe un prompt con la lista de participantes, genera emparejamientos mediante un [[llm|modelo de lenguaje]] y, usando un número de WhatsApp conectado al navegador, envía los mensajes automáticamente.",
-        "experto": "Esta integración combina la generación de texto de un LLM con la automatización de mensajería mediante control de navegador, planteando desafíos de privacidad, cumplimiento de políticas de plataformas y gestión de credenciales."
-      },
-      "concepts": [
-        "agente",
-        "privacidad",
-        "prompt",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T13:02:20.000Z",
-      "readMin": 2,
-      "originalTitle": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
-          "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3020862a51",
-      "schema": 2,
-      "title": "Xiaomi prevé alargar ciclo de sustitución de móviles a cuatro o cinco años",
-      "dek": "Ante la crisis de precios de memorias NAND y DRAM, el presidente de Xiaomi indica que el ciclo de renovación de smartphones podría extenderse hasta cinco años.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en declaraciones de Lu Weibing en la presentación de resultados de Xiaomi y datos de estudios de mercado citados por Xataka.",
-      "bullets": [
-        "Xiaomi anticipa que el ciclo de sustitución pasará de tres a cuatro o cinco años por el encarecimiento de componentes.",
-        "Counterpoint Research y la GSMA ya observan una tendencia al alargamiento de los ciclos, con medias cercanas a los 43 meses.",
-        "Los envíos mundiales de móviles cayeron 21,2 % en el tercer trimestre de 2026, reflejando la presión de la crisis de memorias."
-      ],
-      "body": [
-        "En la conferencia de resultados del tercer trimestre, Lu Weibing, presidente de Xiaomi, señaló que el ciclo de sustitución de smartphones, que antes rondaba los tres años, podría extenderse a cuatro o cinco años. Argumenta que el aumento de los costes de componentes, especialmente la DRAM, obliga a que los nuevos modelos ofrezcan mejoras sustanciales para justificar la compra.",
-        "Estudios de Counterpoint Research indican que el ciclo global alcanzó 43,4 meses en 2023 y se mantuvo en 43 meses en 2024, mientras que la encuesta de la GSMA de 2024 muestra que el 40 % de los usuarios planea conservar su teléfono más allá de los tres años. Otros informes, como el de Assurant, revelan una antigüedad media de los dispositivos entregados en 2026 cercana a los cuatro años.",
-        "Los datos de IDC confirman una caída del 21,2 % en los envíos mundiales de móviles en el tercer trimestre de 2026, con una disminución del 29,2 % para Xiaomi. La empresa atribuye este descenso a la crisis de memorias y al encarecimiento de los componentes, previendo que el precio medio de venta siga subiendo."
-      ],
-      "why": "Este posible alargamiento del ciclo de sustitución afecta a fabricantes, operadores y consumidores, pues modifica la dinámica de ventas y la estrategia de precios en un mercado ya tensionado.",
-      "context": "La escasez y el aumento de precios de memorias NAND y DRAM están presionando a toda la cadena de suministro tecnológica, lo que se traduce en mayores costes de producción de smartphones.",
-      "watch": "Será clave observar si los ciclos de renovación se prolongan efectivamente en los próximos trimestres y cómo reaccionan los precios y la oferta de dispositivos.",
-      "explain": {
-        "principiante": "Imagina que tu coche necesita reparaciones cada tres años; si las piezas se vuelven más caras, decides usarlo más tiempo antes de comprar uno nuevo. Lo mismo ocurre con los móviles.",
-        "intermedio": "El aumento de los precios de componentes críticos, como la DRAM, eleva el coste total de los smartphones, lo que lleva a los usuarios a posponer la compra de un nuevo modelo hasta que la mejora justifique el gasto.",
-        "experto": "La prolongación del ciclo de sustitución implica una presión a la baja en los volúmenes de venta, potencialmente reduciendo los márgenes de los OEM y obligando a una mayor diferenciación de producto para mantener la demanda."
-      },
-      "concepts": [
-        "razonamiento",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T12:30:23.000Z",
-      "readMin": 3,
-      "originalTitle": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
-          "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf8ed5972d4",
-      "schema": 2,
-      "title": "OpenAI enfrenta dificultades financieras y retrasa su salida a bolsa",
-      "dek": "La empresa no logra cerrar una ronda de 20.000 millones y reporta pérdidas de más de 10.000 millones de dólares en el último trimestre.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Datos extraídos del reportaje del Financial Times citado por Xataka.",
-      "bullets": [
-        "OpenAI no ha conseguido cerrar una ronda de financiación de 20.000 millones de dólares, rebajando la [[valoracion|valoración]] prevista.",
-        "Según el FT, la compañía perdió 13.000 millones de dólares en el tercer trimestre, con un margen operativo de -109 %.",
-        "Se estima que el gasto en [[inferencia|inferencia]] alcanzará 14.000 millones de dólares en 2026, mientras solo el 8 % de los 1.200 millones de usuarios semanales paga."
-      ],
-      "body": [
-        "OpenAI sigue sin lograr una ronda de financiación de 20.000 millones de dólares, una cifra que había sido inicialmente de 30.000 millones con una valoración de 1,4 billones. La falta de inversión ha obligado a la empresa a reducir la valoración esperada y a posponer su salida a bolsa, ahora prevista para algún momento de 2027.",
-        "El Financial Times indica que OpenAI registró una pérdida de 13.000 millones de dólares en el tercer trimestre, mientras que el Wall Street Journal reporta una cifra ligeramente menor de 10.900 millones, ambas con un margen operativo negativo del 109 %. Estas pérdidas superan ampliamente las de Anthropic, que en el mismo periodo perdió 567 millones de dólares.",
-        "ChatGPT sigue siendo el chatbot más usado, con 1.200 millones de usuarios semanales, pero solo alrededor del 8 % son suscriptores de pago. La empresa estima que el gasto en inferencia alcanzará los 14.000 millones de dólares en 2026, gran parte del cual corresponde a usuarios gratuitos."
-      ],
-      "why": "Entender la situación financiera de OpenAI es clave para inversores y observadores del sector IA, ya que afecta la viabilidad de sus productos y su capacidad para competir con rivales como Anthropic.",
-      "context": "OpenAI depende de rondas de capital privado y de ingresos por suscripciones para financiar su infraestructura de [[computo|cómputo]], que es intensiva en recursos. La presión del mercado ha llevado a la empresa a considerar una salida a bolsa.",
-      "watch": "Se seguirá de cerca la evolución de la ronda de financiación y la fecha definitiva de la IPO, así como cualquier ajuste en los márgenes operativos.",
-      "explain": {
-        "principiante": "OpenAI gasta mucho dinero en mantener su chatbot funcionando y, al no conseguir suficiente inversión, está en aprietos financieros, como una tienda que vende mucho pero pocos clientes pagan.",
-        "intermedio": "La empresa pierde más de 10 000 millones de dólares trimestrales y necesita capital para cubrir los altos costes de inferencia, que son los cálculos que hacen sus modelos para responder a los usuarios.",
-        "experto": "Las pérdidas reflejan márgenes operativos negativos del -109 % y una dependencia de usuarios gratuitos que diluye la rentabilidad. La revaluación de la ronda y el retraso de la IPO indican incertidumbre en la valoración de mercado frente a competidores regulados como Anthropic."
-      },
-      "concepts": [
-        "valoracion",
-        "inferencia",
-        "centro-datos",
-        "computo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T11:00:23.000Z",
-      "readMin": 3,
-      "originalTitle": "OpenAI tiene mala pinta",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "OpenAI tiene mala pinta",
-          "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r6f63632d11",
-      "schema": 2,
-      "title": "Tiago Forte revisa su método “Second Brain” tras la llegada de ChatGPT",
-      "dek": "El creador del método de productividad admite que la IA ha cambiado la forma de organizar la información personal.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo publicado en Xataka.",
-      "bullets": [
-        "Forte dejó de impartir Building a Second Brain en 2023 tras 6.000 alumnos y la aparición de ChatGPT.",
-        "En 2026 relanza una formación adaptada a la IA, centrada en el concepto de “contexto”.",
-        "El nuevo enfoque reduce la carga de clasificación manual, pero mantiene la responsabilidad del criterio humano."
-      ],
-      "body": [
-        "Tiago Forte, autor del método “Second Brain”, anunció en 2023 que dejaría de ser el instructor principal de Building a Second Brain después de seis años y unos 6.000 alumnos. La decisión estuvo motivada por la aparición de ChatGPT, que según él, hacía obsoletos muchos de los pasos de captura y organización tradicionales.",
-        "Tras tres años de reflexión, Forte volvió a lanzar una formación en 2026, pero con un enfoque diferente. El nuevo programa se basa en la capacidad de los modelos de IA para buscar relaciones y recuperar información sin la necesidad de etiquetar y clasificar exhaustivamente cada documento.",
-        "Aunque la IA aligera la carga de gestión de datos, Forte advierte que el criterio humano sigue siendo esencial. El concepto de “contexto” pasa a ser central: las notas deben estar claras para que la máquina pueda utilizarlas, pero la selección y valoración de la información sigue siendo responsabilidad del usuario."
-      ],
-      "why": "Esta evolución muestra cómo la IA está transformando herramientas de productividad personal, relevante para profesionales y estudiantes que buscan optimizar su gestión del conocimiento.",
-      "context": "El método “Second Brain” se basa en capturar, organizar, destilar y expresar información. La llegada de grandes [[llm|modelos de lenguaje]] ha permitido búsquedas semánticas avanzadas, reduciendo la necesidad de estructuras rígidas.",
-      "watch": "Seguir la adopción de la nueva formación de Forte y observar cómo otras metodologías de productividad incorporan IA para la gestión del conocimiento.",
-      "explain": {
-        "principiante": "Antes guardabas notas en carpetas para que tu yo del futuro las encontrara; ahora la IA busca esas notas por ti, pero sigue siendo tu decisión qué guardar.",
-        "intermedio": "Los modelos de lenguaje como ChatGPT pueden relacionar documentos y responder preguntas sin que los usuarios los etiqueten previamente, aunque el criterio de selección sigue siendo humano.",
-        "experto": "La integración de LLM en flujos de PKM (Personal Knowledge Management) reduce la carga de clasificación manual, pero plantea desafíos de alineación de contexto y control de la calidad de la información almacenada."
-      },
-      "concepts": [
-        "modelo",
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T10:02:23.000Z",
-      "readMin": 2,
-      "originalTitle": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
-          "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo"
         }
       ],
       "fullArticle": true,
