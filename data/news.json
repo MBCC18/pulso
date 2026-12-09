@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:31:56.510Z",
+  "generatedAt": "2026-12-09T07:58:49.982Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -115,53 +115,53 @@
       }
     },
     {
-      "id": "r0c74f7b722",
+      "id": "re94cbfe696",
       "schema": 2,
-      "title": "Anthropic prohíbe el uso de Claude para investigar vulnerabilidades criptográficas",
-      "dek": "La compañía impone nuevas guardrails en sus modelos Claude para evitar investigaciones que busquen romper algoritmos de cifrado ampliamente usados.",
+      "title": "Anthropic impone restricciones a Claude para investigación de criptografía",
+      "dek": "La empresa actualiza su política de uso para impedir que sus modelos Claude ayuden a descubrir vulnerabilidades en algoritmos criptográficos, incluidos los estándares post‑cuánticos.",
       "cat": "empresas",
       "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de artículos de TechCrunch y The Verge que citan el anuncio oficial de Anthropic.",
+      "evidence": "anuncio",
+      "evidenceNote": "Según el anuncio oficial de Anthropic sobre la actualización de su política de uso.",
       "bullets": [
-        "Claude ya no podrá usarse para buscar fallos en algoritmos de cifrado estándar ni en sus versiones post‑cuánticas.",
-        "Las restricciones se aplican a los modelos Mythos 5.2, Opus 5.5 y Fable 5.2, inclusive a usuarios del Cyber Verification Program.",
-        "Anthropic advierte que la medida podría afectar también a investigaciones matemáticas no vinculadas a la ruptura de cifrado."
+        "Claude ya no podrá usarse para buscar formas nuevas o mejoradas de romper criptografía vigente.",
+        "La medida afecta a Claude Opus 5.5, Fable 5.2 y Mythos 5.2.",
+        "Anthropic aclara que la restricción no impide añadir cifrado a aplicaciones ni investigar errores de código."
       ],
       "body": [
-        "Anthropic ha anunciado la incorporación de nuevas guardrails que impiden a los usuarios emplear sus modelos Claude para investigar vulnerabilidades en criptografía de uso general. La medida afecta a las versiones Mythos 5.2, Opus 5.5 y Fable 5.2 y se extiende a todos los usuarios, incluidos los del Cyber Verification Program, un grupo de profesionales de seguridad con acceso ampliado a los modelos.",
-        "Según el comunicado de la empresa, las restricciones cubren investigaciones destinadas a romper algoritmos de cifrado actuales, sus sustitutos post‑cuánticos y el diseño de protocolos de comunicación seguros. Anthropic reconoce que la política podría bloquear también trabajos matemáticos que se solapan con la criptografía, aunque asegura que trabajará para minimizar estos falsos positivos.",
-        "El cambio se produce tras alertas de la NSA sobre la necesidad de adoptar algoritmos post‑cuánticos y tras una declaración conjunta de Anthropic y OpenAI, que señalaba que investigaciones con sus modelos habían activado alarmas en agencias federales. El New York Times informó que ambas compañías habían detectado recientemente una vulnerabilidad en la criptografía de curvas elípticas."
+        "Anthropic ha anunciado la incorporación de nuevas salvaguardas que impiden a sus modelos Claude participar en investigaciones destinadas a vulnerar criptografía. La política actualizada prohíbe el uso de Claude para explorar \"nuevas formas de romper criptografía ampliamente usada\", incluidos los algoritmos estándar y sus sustitutos post‑cuánticos.",
+        "Las restricciones se aplican a los modelos Claude Opus 5.5, Fable 5.2 y Mythos 5.2. Según la compañía, la medida responde a descubrimientos recientes en los que sus modelos, al igual que los de OpenAI, identificaron debilidades en sistemas criptográficos, aunque sin representar una amenaza inmediata para el público.",
+        "Anthropic puntualiza que la política no limita la incorporación de cifrado en aplicaciones, el desarrollo de algoritmos cuánticos no criptográficos ni la detección de errores en código criptográfico. Sin embargo, reconoce que algunos trabajos de investigación no violatorios, como el diseño de nuevos esquemas criptográficos, podrían verse afectados mientras se afinan las salvaguardas."
       ],
-      "why": "Esta restricción muestra cómo los proveedores de IA están gestionando riesgos de seguridad nacional, lo que afecta a investigadores y a la comunidad de ciberseguridad. Entender estas guardrails es clave para quienes desarrollan o dependen de [[llm|modelos de lenguaje]] en entornos críticos.",
-      "context": "En los últimos meses, agencias de seguridad y grandes empresas de IA han intensificado el debate sobre el uso de modelos de lenguaje para descubrir fallos en criptografía. La presión gubernamental ha llevado a varios actores a revisar sus políticas de uso.",
-      "watch": "Será importante seguir si Anthropic ajusta las guardrails para reducir el impacto en la investigación legítima y cómo responderán otras compañías de IA.",
+      "why": "Esta restricción afecta a investigadores y desarrolladores que utilizan Claude para explorar la seguridad de los sistemas criptográficos, un área clave para la protección de datos y la transición a estándares post‑cuánticos.",
+      "context": "Los modelos de IA han demostrado capacidad para identificar vulnerabilidades en algoritmos criptográficos, lo que ha llevado a varios proveedores a revisar sus políticas de uso. La criptografía es la base de la seguridad en internet, desde mensajería cifrada hasta criptomonedas.",
+      "watch": "Será importante observar cómo evoluciona la política de Anthropic y si otras empresas adoptan medidas similares frente a los riesgos de IA en criptografía.",
       "explain": {
-        "principiante": "Imagina que Claude es una herramienta que puede ayudar a encontrar grietas en una cerradura. Anthropic ha decidido que ya no se puede usar para intentar abrir cerraduras muy usadas, para evitar que caigan en manos equivocadas.",
-        "intermedio": "Anthropic ha añadido restricciones a sus modelos de lenguaje (LLM) para bloquear consultas que busquen vulnerabilidades en algoritmos criptográficos, incluyendo los futuros algoritmos post‑cuánticos, con el objetivo de prevenir usos malintencionados.",
-        "experto": "La política introduce guardrails a nivel de modelo (Mythos 5.2, Opus 5.5, Fable 5.2) que filtran prompts relacionados con cripto‑análisis, reflejando una respuesta regulatoria anticipada y una gestión de riesgos operacionales en IA generativa."
+        "principiante": "Imagina que Claude es una herramienta que ayuda a encontrar cerraduras débiles; Anthropic ahora le prohíbe buscar nuevas formas de abrir esas cerraduras para evitar que caigan en malas manos.",
+        "intermedio": "Los modelos [[llm|LLM]] pueden analizar patrones matemáticos y sugerir ataques a algoritmos criptográficos. Anthropic ha decidido bloquear esas consultas para evitar que se descubran vulnerabilidades no divulgadas.",
+        "experto": "La restricción limita la capacidad de Claude de generar prompts que exploren vectores de ataque contra algoritmos simétricos, asimétricos y sus contrapartes post‑cuánticas, lo que podría afectar la investigación de criptografía aplicada y la evaluación de riesgos de IA."
       },
       "concepts": [
-        "guardrails",
-        "llm"
+        "llm",
+        "api"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
       "sources": 2,
       "published": "2026-12-08T19:45:07.000Z",
       "readMin": 3,
-      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "originalTitle": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-        },
         {
           "source": "The Verge",
           "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
         }
       ],
       "fullArticle": true,
@@ -2642,110 +2642,6 @@
           "source": "Xataka",
           "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
           "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb154fd62bb",
-      "schema": 2,
-      "title": "Elon Musk proyecta una valoración de 128 trillones de dólares para SpaceX",
-      "dek": "En un tuit, Musk afirma que si SpaceX logra colonizar y aprovechar una millonésima parte de la energía solar, la empresa podría valer un millón de veces la economía mundial.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La cifra proviene de un tuit del propio Elon Musk y de cálculos publicados por Business Insider.",
-      "bullets": [
-        "Musk indica que SpaceX podría valer 128 trillones de dólares si captura una millonésima parte de la energía del Sol.",
-        "SpaceX reportó ingresos de 14,6 mil millones de dólares en el tercer trimestre de 2026, con un beneficio neto de 4,4 mil millones.",
-        "La compañía está expandiendo su negocio de IA, que ya supera a Starlink en ingresos, aunque enfrenta dudas sobre la viabilidad de [[centro-datos|centros de datos]] orbitales."
-      ],
-      "body": [
-        "El fundador de SpaceX anunció en X que, de concretarse la colonización planetaria y la captura de una fracción mínima de la energía solar, la empresa podría alcanzar una valoración de 128 trillones de dólares, equivalente a un millón de veces la economía global actual.",
-        "En el tercer trimestre de 2026, SpaceX registró ingresos de 14,6 mil millones de dólares, un aumento del 161 % respecto al mismo periodo del año anterior, y un beneficio neto de 4,4 mil millones, impulsados en gran parte por su negocio de [[ia|inteligencia artificial]], que ya supera a Starlink.",
-        "A pesar de este crecimiento, Musk ha moderado sus previsiones sobre la llegada a Marte y la empresa enfrenta incertidumbres sobre la rentabilidad de los centros de datos orbitales que pretenden potenciar la IA."
-      ],
-      "why": "Esta proyección muestra la ambición financiera vinculada a la expansión espacial y la IA, temas clave para inversores y seguidores de la industria aeroespacial. Entender la magnitud de la cifra ayuda a contextualizar los riesgos y oportunidades de SpaceX.",
-      "context": "SpaceX ha diversificado su modelo de negocio, pasando de lanzamientos tradicionales a servicios de IA y conectividad. La valoración propuesta se basa en la hipótesis de una civilización tipo II de Kardashev, que aprovecharía la energía de su estrella.",
-      "watch": "Será relevante seguir la evolución de los proyectos de centros de datos orbitales y cualquier anuncio oficial sobre la viabilidad de la captura de energía solar a gran escala.",
-      "explain": {
-        "principiante": "Musk dice que, si su empresa logra usar una pequeña parte de la energía del Sol y colonizar otros planetas, podría valer muchísimo más que cualquier empresa actual.",
-        "intermedio": "La estimación parte de la idea de que SpaceX capture una millonésima parte de la energía solar y la convierta en ingresos, lo que multiplicaría su valor por un millón respecto al PIB mundial.",
-        "experto": "El cálculo asume una economía basada en la extracción de energía solar a escala orbital y la expansión de infraestructura de IA, lo que implicaría desafíos técnicos, regulatorios y de capitalización de activos espaciales."
-      },
-      "concepts": [
-        "ia",
-        "centro-datos"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/elon-musk-quiere-convertir-sol-negocio-definitivo-tiene-mente-cifra-128-trillones-dolares",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T07:00:24.000Z",
-      "readMin": 3,
-      "originalTitle": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones dólares",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones de dólares",
-          "link": "https://www.xataka.com/magnet/elon-musk-quiere-convertir-sol-negocio-definitivo-tiene-mente-cifra-128-trillones-dolares"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra7a4aabf90",
-      "schema": 2,
-      "title": "MAI Transcribe 2.5 supera a sus rivales en precisión y velocidad",
-      "dek": "El nuevo modelo de reconocimiento de voz procesa una hora de audio en menos de 6 s, cubre 65 idiomas y cuesta 0,10 USD por hora.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado oficial de MAI sobre el lanzamiento de Transcribe 2.5.",
-      "bullets": [
-        "Procesa una hora de audio en menos de 6 segundos, 7‑9 veces más rápido que los principales competidores.",
-        "Alcanza un WER medio del 4,5 % y reduce el WDER un 66 % en reuniones complejas.",
-        "Soporta 65 idiomas, hasta 10 000 palabras clave y está disponible a 0,10 USD por hora de audio."
-      ],
-      "body": [
-        "MAI ha puesto a disposición MAI Transcribe 2.5, una versión mejorada de su anterior modelo de reconocimiento de voz. Según el anuncio, el nuevo sistema es más rápido y preciso, procesando una hora de audio en menos de seis segundos y manteniendo un coste de 0,10 USD por hora.",
-        "En pruebas de referencia, Transcribe 2.5 lidera el [[benchmark|benchmark]] FLEURS en 64 idiomas con un error de palabra medio del 4,5 %, superando a Scribe v3, Gemini 3.5 Transcribe y GPT‑Transcribe. También ocupa el primer puesto en la tabla de clasificación independiente de David AI, que evalúa conversaciones reales en 21 lenguas.",
-        "El avance más destacado es la diarización de hablantes: el modelo reduce el Word Diarization Error Rate en un 66 % frente a la generación anterior, mejorando la atribución de palabras en entornos ruidosos y con acentos diversos."
-      ],
-      "why": "Este lanzamiento es relevante para profesionales que dependen de transcripciones precisas y rápidas, como centros de atención telefónica, podcasters y equipos de reuniones. La mejora en diarización y velocidad abre nuevas posibilidades de análisis en tiempo real.",
-      "context": "Los sistemas de reconocimiento de voz compiten en precisión (WER) y [[latencia|latencia]], y la diarización sigue siendo un reto en entornos ruidosos. Los benchmarks como FLEURS y David AI se usan para comparar el rendimiento real de los modelos.",
-      "watch": "Seguir la adopción de MAI Transcribe 2.5 en plataformas como Microsoft Foundry y OpenRouter, y observar futuras actualizaciones de precios o mejoras de cobertura lingüística.",
-      "explain": {
-        "principiante": "Imagina que tienes una grabación de una reunión y, en pocos segundos, obtienes un texto con lo que dijo cada persona, sin errores ni palabras inventadas.",
-        "intermedio": "MAI Transcribe 2.5 combina un modelo de reconocimiento de voz con técnicas avanzadas de diarización, logrando un bajo Word Error Rate y reduciendo el Word Diarization Error Rate, todo con una latencia mínima.",
-        "experto": "El modelo sitúa su punto en la frontera precisión‑latencia, ofreciendo 7,5‑8,7× mayor velocidad que competidores como Scribe v3 y GPT‑Transcribe, mientras mantiene un WER de 4,5 % y mejora significativamente la diarización, lo que lo hace atractivo para aplicaciones de análisis en tiempo real."
-      },
-      "concepts": [
-        "benchmark",
-        "leaderboard",
-        "latencia",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T04:03:56.000Z",
-      "readMin": 3,
-      "originalTitle": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "link": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ],
       "fullArticle": true,
