@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:50:00.302Z",
+  "generatedAt": "2026-12-09T19:16:20.577Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -92,7 +92,7 @@
       "sensitive": false,
       "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "source": "Google DeepMind",
-      "sources": 2,
+      "sources": 3,
       "published": "2026-12-08T14:20:38.000Z",
       "readMin": 2,
       "originalTitle": "Nano Banana 3 brings precise creative control to your images",
@@ -103,9 +103,393 @@
           "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
         },
         {
+          "source": "Google AI",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
           "source": "Hacker News",
           "title": "Nano Banana 3",
           "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r05cea06771",
+      "schema": 2,
+      "title": "Google despliega el agente Gemini para Google Workspace",
+      "dek": "El nuevo agente IA, basado en Gemini 4 Neon, llega en fase global y permite crear “Minis” especializados para tareas en Docs, Chat y correo.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Google confirmó el lanzamiento mediante su comunicado oficial y la cobertura de The Verge.",
+      "bullets": [
+        "El [[agente|agente]] Gemini se integra con Gmail, Docs, Calendar y Slack, accediendo a datos de trabajo para ejecutar tareas.",
+        "Los usuarios podrán crear “Minis”, agentes con funciones concretas, desde listas de verificación hasta redacción en tiempo real.",
+        "Soporta modelos Gemini, Claude Opus 5.5, Sonnet 5.5 y, próximamente, modelos de OpenAI en vista previa."
+      ],
+      "body": [
+        "Google ha iniciado un despliegue global del agente Gemini, diseñado para operar dentro de Google Workspace y servicios conectados como Slack. El agente, ejecutado en la nube, puede extraer información de correos, documentos y calendarios para completar tareas y mejorar la organización del usuario.",
+        "Además, la compañía introduce los “Minis”, agentes especializados que pueden asignarse a equipos o individuos. Un Mini de equipo, con cuenta propia en Workspace, puede ayudar a redactar listas de verificación en Google Chat o proponer texto en comentarios de Docs en tiempo real.",
+        "Gemini está construido sobre el modelo Gemini 4 Neon, aunque también puede emplear otros modelos Gemini y de terceros. Actualmente soporta Claude Opus 5.5 y Sonnet 5.5, y la compatibilidad con modelos de OpenAI se lanzará en vista previa la próxima semana.",
+        "Los Minis se lanzan inicialmente en modo preview para equipos; los Minis personales y la colaboración multi‑usuario en Chat, Docs y correo estarán disponibles en las próximas semanas."
+      ],
+      "why": "Este lanzamiento amplía el uso de IA generativa en entornos de productividad, ofreciendo a profesionales herramientas automáticas para gestionar información y crear contenido. Es relevante para usuarios de Google Workspace y desarrolladores que integran IA en flujos de trabajo empresariales.",
+      "context": "Google ha venido incorporando IA generativa a sus productos, con modelos Gemini que compiten con otros [[llm|LLM]] de gran escala. La integración de agentes dentro de suites de oficina sigue la tendencia de automatizar tareas rutinarias mediante IA.",
+      "watch": "Seguir la disponibilidad de los Minis personales y la expansión del soporte a modelos de OpenAI, así como la adopción y feedback de los usuarios en la fase global.",
+      "explain": {
+        "principiante": "Imagina un asistente virtual que, al conectarse a tu correo y documentos, puede organizar tu agenda o escribir borradores sin que tengas que hacerlo tú.",
+        "intermedio": "El agente Gemini accede a tus datos de Workspace mediante la nube y, usando un modelo de lenguaje grande, ejecuta instrucciones como redactar textos o crear listas, mientras los Minis son versiones más pequeñas con funciones limitadas.",
+        "experto": "Gemini se basa en el modelo Gemini 4 Neon, permite interoperabilidad con modelos externos (Claude, Sonnet y próximamente OpenAI) y expone su funcionalidad a través de [[api|APIs]], lo que abre posibilidades de integración empresarial y competencia en el mercado de agentes IA."
+      },
+      "concepts": [
+        "agente",
+        "modelo",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge",
+      "sources": 2,
+      "published": "2026-12-09T14:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Google is rolling out its Gemini AI agent for work",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r58b934a41f",
+      "schema": 2,
+      "title": "Hugging Face rotará claves SSH e incluirá claves post‑cuánticas",
+      "dek": "El 9 de diciembre de 2026 se cambiarán las claves de host de hf.co, ssh.hf.space y ssh.hf.jobs, añadiendo una opción post‑cuántica para usuarios y CI.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial",
+      "bullets": [
+        "Se cambiarán las claves de host de hf.co, ssh.hf.space y ssh.hf.jobs el 9‑12‑2026 a las 09:00 UTC.",
+        "Se añaden claves post‑cuánticas, pero su uso es opcional para los usuarios y pipelines CI.",
+        "Se requiere OpenSSH 10.6 o posterior para negociar el intercambio de claves post‑cuántico."
+      ],
+      "body": [
+        "Hugging Face ha anunciado que el 9 de diciembre de 2026 a las 09:00 UTC rotará las claves de host SSH de sus servicios hf.co, ssh.hf.space y ssh.hf.jobs. La rotación incluye un conjunto de claves post‑cuánticas, aunque su uso sigue siendo opcional para los usuarios y entornos de integración continua.",
+        "Los clientes que utilicen versiones de OpenSSH anteriores a la 10.6 no podrán negociar el algoritmo post‑cuántico mlkem768x25519‑sha256 y deberán seguir usando RSA o Ed25519. Hugging Face indica que los usuarios deben actualizar su archivo known_hosts con las nuevas huellas y mantener StrictHostKeyChecking activado.",
+        "Durante el proceso de cambio, ambos conjuntos de claves estarán presentes, de modo que las conexiones que aún apunten a las claves antiguas seguirán funcionando. Se recomienda no usar ssh‑keyscan para rellenar known_hosts, ya que su salida no está autenticada.",
+        "La medida responde a recientes advertencias de Anthropic y OpenAI sobre vulnerabilidades en criptografía actual y a la expectativa de que la computación cuántica pueda romper los algoritmos de curva elíptica en la década de 2030."
+      ],
+      "why": "Es relevante para desarrolladores que usan Git o despliegan modelos en la Hub, ya que afecta la configuración de sus entornos de desarrollo y CI. Mantener la seguridad de las conexiones SSH es esencial para proteger el código y los datos.",
+      "context": "Las claves SSH garantizan la autenticidad del servidor al que se conecta el cliente. La criptografía post‑cuántica busca resistir ataques de futuros ordenadores cuánticos que podrían romper los algoritmos actuales basados en curvas elípticas.",
+      "watch": "Vigilar la adopción de OpenSSH 10.6 o superior y la posible aparición de nuevas vulnerabilidades en los algoritmos de intercambio de claves.",
+      "explain": {
+        "principiante": "Imagina que cambias la cerradura de la puerta de tu casa por una que también funciona contra ladrones del futuro; la nueva cerradura es opcional, pero mejora la seguridad.",
+        "intermedio": "Se actualizan las claves de host SSH, añadiendo un algoritmo de intercambio post‑cuántico (mlkem768x25519‑sha256). Los clientes deben usar OpenSSH 10.6 o más para negociarlo.",
+        "experto": "La rotación introduce claves basadas en ML‑KEM, compatibles con NIST‑PQC, y requiere clientes que soporten la extensión de intercambio de claves post‑cuántico, lo que implica actualizar pipelines CI y revisar políticas de pinning de host keys."
+      },
+      "concepts": [
+        "algoritmo"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "sources": 2,
+      "published": "2026-12-08T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Post-quantum SSH on the Hub",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Post-quantum SSH on the Hub",
+          "link": "https://huggingface.co/blog/ssh-post-quantum"
+        },
+        {
+          "source": "The Verge",
+          "title": "The transition to post-quantum cryptography is urgent but confusing",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rea9365aaf4",
+      "schema": 2,
+      "title": "CUGA permite agentes que se activan sin prompt y notifican en Discord",
+      "dek": "La herramienta de código abierto de IBM, CUGA, puede monitorizar repositorios de GitHub y enviar informes automáticos a Slack, Discord y otras apps de mensajería.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial.",
+      "bullets": [
+        "CUGA, [[agente|agente]] generalista configurable, se activa por cron, webhook o consultas en chat.",
+        "El GitHub Watcher envía informes diarios a Discord sin realizar llamadas al modelo cuando no hay cambios.",
+        "La arquitectura separa una capa de eventos (runtime) de la capa central del agente, facilitando su integración con distintas plataformas."
+      ],
+      "body": [
+        "Hugging Face ha publicado un post que muestra cómo usar CUGA, el agente de [[codigo-abierto|código abierto]] de IBM, para crear automatizaciones que se despiertan sin necesidad de un prompt. El ejemplo presentado es un \"GitHub Watcher\" que, a las 09:00, revisa los repositorios de CUGA y publica un informe diario en un canal de Discord, además de responder a eventos de webhook y consultas directas en el chat.",
+        "CUGA está estructurado en dos capas: una capa de eventos que gestiona disparadores como cron, webhook o consultas, y una capa central que ejecuta el agente propiamente dicho. Esta separación permite que la capa de eventos funcione sin llamar a un [[llm|modelo de lenguaje]], reduciendo el tiempo de respuesta cuando no hay cambios relevantes. Cuando se necesita generar texto, el agente utiliza el modelo abierto gpt-oss-120b en watsonx.ai.",
+        "La solución es totalmente configurable mediante archivos YAML que describen agentes, herramientas y automatizaciones. Cambiar el destino de los informes, por ejemplo de Discord a Slack, solo requiere modificar una línea de YAML. Además, el token de GitHub se mantiene fuera del agente, garantizando seguridad y control de acceso."
+      ],
+      "why": "Esta funcionalidad permite a equipos de desarrollo recibir actualizaciones automáticas sin intervención manual, mejorando la eficiencia y reduciendo la carga de monitorización. Es relevante para quienes gestionan repositorios y buscan integrar IA en sus flujos de trabajo cotidianos.",
+      "context": "Los agentes de IA tradicionales responden únicamente a peticiones explícitas de los usuarios. Recientemente, proyectos como OpenClaw han demostrado el interés por agentes proactivos que actúan de forma autónoma. CUGA amplía este enfoque al entorno empresarial, ofreciendo una arquitectura modular y segura.",
+      "watch": "Seguir la adopción de CUGA en entornos corporativos y la evolución de sus capas de eventos y canales para soportar más plataformas y casos de uso.",
+      "explain": {
+        "principiante": "Imagina un asistente que, sin que le pidas nada, revisa tus correos cada mañana y te dice si hay algo importante. CUGA hace eso con los repositorios de código y te avisa en la app de mensajería que usas.",
+        "intermedio": "CUGA es un agente de IA que se activa mediante programaciones, webhooks o preguntas en chat. Cuando se despierta, ejecuta herramientas y, si hay cambios, genera un mensaje usando un modelo de lenguaje, todo gestionado por una arquitectura de dos capas.",
+        "experto": "La separación de la capa de eventos (runtime) y la capa de agente permite minimizar llamadas al LLM, optimizando latencia y coste. La configuración basada en YAML facilita la integración con múltiples canales y la gestión de credenciales mediante tokens externos, alineándose con buenas prácticas de seguridad y despliegue en entornos empresariales."
+      },
+      "concepts": [
+        "agente",
+        "codigo-abierto",
+        "llm",
+        "arquitectura"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-09T17:04:49.000Z",
+      "readMin": 3,
+      "originalTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3c6f4e3927",
+      "schema": 2,
+      "title": "Google colabora con Sudáfrica en Policy Compass, asistente de IA para políticas",
+      "dek": "Google Research, la Presidencia de Sudáfrica y la Stellenbosch University lanzan un asistente de IA para ayudar a los responsables de políticas a evaluar borradores con datos públicos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Google Research y socios sudafricanos.",
+      "bullets": [
+        "Policy Compass se desarrolla en un laboratorio vivo de dos años en Pretoria.",
+        "El asistente usa datos públicos y modelos geoespaciales de Google Earth AI para estimar impactos económicos.",
+        "Incluye guardrails que garantizan trazabilidad y que la decisión final sigue siendo humana."
+      ],
+      "body": [
+        "Google Research ha iniciado una colaboración con la Presidencia de Sudáfrica y el Policy Innovation Lab de la Universidad de Stellenbosch para co‑diseñar Policy Compass, un asistente de IA dirigido a responsables de políticas. El proyecto, de dos años de duración, se lleva a cabo en un laboratorio vivo en Pretoria y se centra en casos reales de política pública.",
+        "Policy Compass permitirá a los funcionarios probar borradores de políticas contra datos públicos disponibles y evaluar su posible impacto económico antes de que lleguen a la toma de decisiones. Además, se explorará el uso de los modelos geoespaciales de Google Earth AI para detectar actividades que los datos oficiales podrían pasar por alto, como la economía informal.",
+        "Desde el inicio, el proyecto incorpora guardrails que limitan el uso a datos públicos, garantizan la trazabilidad de cada hallazgo y aseguran que la decisión final permanezca en manos de los humanos. Google describe la IA como una brújula que orienta, no como el capitán que dirige."
+      ],
+      "why": "El proyecto muestra cómo la IA puede asistir en la elaboración de políticas públicas, ofreciendo una herramienta útil para analistas y decisores. Es relevante para quienes siguen la aplicación de IA en la gobernanza y la gestión de datos públicos.",
+      "context": "En los últimos años, los gobiernos han buscado integrar IA para mejorar la toma de decisiones, pero la falta de transparencia y la dependencia de datos privados han generado dudas. Este proyecto se enmarca en esa tendencia, con énfasis en la trazabilidad y el uso exclusivo de datos públicos.",
+      "watch": "Se observará cómo evoluciona la integración de los modelos geoespaciales y si el asistente se amplía a otras áreas de política o a otros países.",
+      "explain": {
+        "principiante": "Imagínate una brújula que te indica la dirección de una ruta antes de que la recorras; Policy Compass hace lo mismo con propuestas de leyes, usando datos públicos para señalar posibles consecuencias.",
+        "intermedio": "Policy Compass combina un [[agente|agente]] de IA con modelos geoespaciales que analizan datos abiertos, ofreciendo estimaciones de impacto económico y detección de actividades informales, todo bajo guardrails que garantizan trazabilidad.",
+        "experto": "El asistente actúa como un agente LLM especializado, integrado con Google Earth AI para análisis [[multimodal|multimodal]] de datos geoespaciales, y está diseñado con guardrails que limitan la ingestión a fuentes públicas, manteniendo la responsabilidad humana en la toma de decisiones."
+      },
+      "concepts": [
+        "guardrails",
+        "agente",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-09T17:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcb517d005a",
+      "schema": 2,
+      "title": "OpenAI y Mazda prueban IA para diseñar piezas de seguridad y aerodinámica",
+      "dek": "El modelo Astra de OpenAI generó un diseño de crash can que duplica la energía absorbida y una forma de panel frontal que reduce el déficit de presión local en un 12,8 %.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista directamente por OpenAI en su comunicado oficial.",
+      "bullets": [
+        "Astra diseñó de forma autónoma un crash can que absorbe casi el doble de energía que el modelo rectangular inicial, manteniendo el mismo pico de fuerza.",
+        "En la optimización del panel frontal, Astra encontró una forma que disminuye el déficit de presión local en un 12,8 % respecto a la pieza de serie.",
+        "Los experimentos mostraron que, aunque el panel frontal mejoró, el arrastre total del vehículo aumentó por efectos en la zona trasera, lo que llevó a explorar optimizaciones de todo el coche."
+      ],
+      "body": [
+        "OpenAI ha puesto a prueba su modelo Astra junto a los equipos de aerodinámica y seguridad de colisiones de Mazda. En el proyecto de seguridad, Astra partió de un bloque rectangular y, mediante iteraciones en Siemens NX y simulaciones de choque en HyperMesh, descubrió una forma que, según la simulación, absorbe casi el doble de energía sin superar el límite de fuerza pico establecido.",
+        "En el caso de la aerodinámica, el objetivo era mejorar la adherencia del flujo de aire al panel que une la parrilla y el capó. Astra generó múltiples variantes, ejecutó simulaciones con OpenFOAM y seleccionó una que redujo el déficit de presión local en un 12,8 % respecto a la pieza de producción. Sin embargo, al validar el diseño con simulaciones de alta fidelidad en STAR‑CCM+, el arrastre total del vehículo aumentó por la redistribución del flujo en la zona trasera.",
+        "Estos resultados motivaron a OpenAI y Mazda a probar equipos de [[agente|agentes]] IA trabajando en paralelo para optimizar el vehículo completo. Cada equipo de cuatro agentes exploró distintas áreas del coche, compartiendo hallazgos en un tablero común y combinando mejoras de diferentes componentes."
+      ],
+      "why": "La colaboración muestra cómo la IA puede acelerar la generación y evaluación de diseños de ingeniería, reduciendo costes y tiempos de desarrollo. Es relevante para ingenieros y profesionales que siguen la integración de IA en procesos de diseño físico.",
+      "context": "Los modelos de IA como Astra pueden ejecutar tareas de diseño asistido, integrándose con software CAD y de simulación. La combinación de generación automática y análisis de resultados permite iterar rápidamente sobre conceptos físicos.",
+      "watch": "Será importante seguir cómo evoluciona la coordinación entre equipos de agentes IA y si se logra superar los cuellos de botella de simulación para optimizaciones a nivel de vehículo completo.",
+      "explain": {
+        "principiante": "Imagina que un robot dibuja y prueba piezas de un coche una y otra vez, aprendiendo de cada prueba para crear una versión mejorada sin que un humano tenga que hacerlo manualmente.",
+        "intermedio": "Astra usa habilidades ([[skill|skills]]) que integran herramientas CAD y de simulación, genera geometrías, las malla y ejecuta simulaciones de choque o flujo de aire, analizando los resultados para refinar el diseño en ciclos automáticos.",
+        "experto": "El flujo de trabajo combina generación de geometría mediante [[llm|LLM]], integración con Siemens NX y HyperMesh para meshing, y simulaciones en OpenFOAM y STAR‑CCM+. La arquitectura de agentes permite la exploración paralela de espacios de diseño y la coordinación mediante un mensaje compartido, aunque la dependencia de simulaciones de alta fidelidad sigue siendo el principal cuello de botella."
+      },
+      "concepts": [
+        "agente",
+        "skill",
+        "modelo",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-09T16:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r26005cd2c6",
+      "schema": 2,
+      "title": "Hugging Face lanza recall-eval, benchmark de memoria para agentes de código",
+      "dek": "El nuevo dataset recall-eval permite medir la capacidad de herramientas de memoria para recuperar respuestas en transcripciones de agentes de programación, con 676 preguntas en varios idiomas.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Hugging Face",
+      "bullets": [
+        "Dataset de 676 preguntas en inglés, chino y portugués, extraídas de transcripciones reales de agentes de código.",
+        "Incluye un scorer sin dependencias y una herramienta de memoria de referencia para comparar resultados.",
+        "Proporciona métricas como found@8, hit@1, hit@5 y MRR para evaluar la efectividad de los sistemas de recuerdo."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha publicado huggingface/recall-eval, un conjunto de datos diseñado para evaluar cómo las herramientas de memoria localizan respuestas en transcripciones de agentes de código. El dataset contiene 676 preguntas distribuidas en seis conjuntos, incluyendo transcripciones reales y controles de chat multilingüe.",
+        "El paquete incluye trazas de sesión en formato Parquet, un anotador de nivel de mensaje y un scorer de cero dependencias. Además, se ofrece una herramienta de memoria de referencia, funes 1.14.0, que indexa localmente los diálogos y permite búsquedas híbridas con un reranker.",
+        "Los resultados se presentan mediante métricas como found@8, hit@1, hit@5 y MRR, evitando que los sistemas inflen los resultados simplemente cargando todo el historial. Los autores también proporcionan scripts y ejemplos para que otros desarrolladores evalúen sus propias soluciones."
+      ],
+      "why": "Este [[benchmark|benchmark]] facilita la comparación objetiva de distintas herramientas de memoria para agentes de código, un componente clave para mejorar la continuidad entre sesiones. Es útil tanto para investigadores como para desarrolladores que construyen agentes programadores.",
+      "context": "Los agentes de código suelen perder contexto entre sesiones, lo que dificulta la reutilización de información previa. Hasta ahora, no existía un benchmark específico que midiera la capacidad de recuperación de memoria en este tipo de agentes.",
+      "watch": "Seguir la evolución de los resultados de funes y de otros rerankers abiertos, y la posible incorporación de recall-eval en evaluaciones estándar de agentes de código.",
+      "explain": {
+        "principiante": "Imagina que tu asistente de programación tiene una libreta donde anota cada paso que ha hecho. recall-eval mide qué tan bien esa libreta le ayuda a encontrar respuestas cuando las necesita de nuevo.",
+        "intermedio": "recall-eval es un dataset que contiene preguntas basadas en transcripciones de agentes de código y una herramienta de puntuación que evalúa la capacidad de los sistemas de memoria para recuperar la información correcta dentro de los ocho primeros resultados.",
+        "experto": "El benchmark introduce métricas como found@8 y MRR, y permite comparar enfoques de búsqueda híbrida y rerankers en contextos de agentes de código, ofreciendo una base reproducible para la mejora de sistemas de memoria local."
+      },
+      "concepts": [
+        "agente-codigo",
+        "benchmark",
+        "hugging-face",
+        "codigo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-09T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "link": "https://huggingface.co/blog/recall-eval"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7f54199f24",
+      "schema": 2,
+      "title": "Hugging Face lanza SPECTER3, nuevos embeddings para búsqueda científica y patentes",
+      "dek": "El modelo se presenta en cuatro variantes de 270 M a 4 B parámetros y viene acompañado de SPECTER‑Bench, un conjunto de datos y tareas para evaluar la recuperación de documentos.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Hugging Face.",
+      "bullets": [
+        "SPECTER3 incluye cuatro modelos entre 270 M y 4 B parámetros.",
+        "Los modelos pueden procesar hasta 32 000 tokens, permitiendo indexar documentos completos.",
+        "Se publica SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar la búsqueda científica y de patentes."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha anunciado SPECTER3, una familia de modelos de [[embeddings|embeddings]] diseñada para la búsqueda de artículos científicos y patentes. La familia comprende cuatro versiones de distinto tamaño, desde 270 millones hasta 4 mil millones de parámetros, y se acompaña de SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar sistemas de recuperación.",
+        "En comparación con su predecesor SPECTER2, SPECTER3 amplía la longitud de contexto de 512 a 32 000 tokens, lo que permite procesar documentos completos. Además, el modelo incorpora instrucciones específicas por tarea y se ha entrenado con consultas reales y señales de relevancia extraídas de los registros de Asta, así como con citas y clics, incluyendo datos de patentes añadidos recientemente al corpus de Semantic Scholar.",
+        "Los embeddings generados por SPECTER3 ya están disponibles a través de la API de Hugging Face y se utilizan en aplicaciones internas de Hugging Face, como los asistentes de investigación Asta, que facilitan la localización de evidencia relevante para preguntas complejas. La disponibilidad pública de los modelos y del [[benchmark|benchmark]] pretende impulsar el desarrollo de herramientas de búsqueda más precisas en la comunidad."
+      ],
+      "why": "Para investigadores y desarrolladores que construyen sistemas de búsqueda académica o de patentes, SPECTER3 ofrece embeddings más precisos y capaces de manejar textos extensos, mejorando la relevancia de los resultados.",
+      "context": "Los embeddings convierten textos en vectores numéricos que pueden compararse para medir similitud. Desde 2020, Hugging Face ha evolucionado sus modelos SPECTER, pasando de SciBERT a versiones con adaptadores y ahora a modelos de gran escala.",
+      "watch": "Seguir la adopción de SPECTER3 en plataformas de búsqueda y la evolución de SPECTER‑Bench para nuevas tareas de recuperación.",
+      "explain": {
+        "principiante": "Imagina que cada artículo o patente se convierte en una ficha con una serie de números; SPECTER3 crea esas fichas para que los ordenadores puedan encontrar rápidamente los documentos más parecidos a lo que buscas.",
+        "intermedio": "SPECTER3 genera vectores de alta dimensión a partir de textos completos (hasta 32 000 tokens) y los compara mediante distancia vectorial, usando instrucciones específicas según la tarea de búsqueda.",
+        "experto": "Al escalar a 4 B parámetros y soportar contextos extensos, SPECTER3 mejora la representación semántica de documentos científicos y de patentes, facilitando la indexación y recuperación en entornos de gran escala como Semantic Scholar, mientras que SPECTER‑Bench proporciona un benchmark estandarizado para evaluar estos sistemas."
+      },
+      "concepts": [
+        "embeddings",
+        "modelo",
+        "benchmark",
+        "hugging-face"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-08T20:06:21.000Z",
+      "readMin": 3,
+      "originalTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "link": "https://huggingface.co/blog/allenai/specter3"
         }
       ],
       "fullArticle": true,
@@ -162,59 +546,6 @@
           "source": "The Verge",
           "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7f54199f24",
-      "schema": 2,
-      "title": "Hugging Face lanza SPECTER3, nuevos embeddings para búsqueda científica y patentes",
-      "dek": "El modelo se presenta en cuatro variantes de 270 M a 4 B parámetros y viene acompañado de SPECTER‑Bench, un conjunto de datos y tareas para evaluar la recuperación de documentos.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Hugging Face.",
-      "bullets": [
-        "SPECTER3 incluye cuatro modelos entre 270 M y 4 B parámetros.",
-        "Los modelos pueden procesar hasta 32 000 tokens, permitiendo indexar documentos completos.",
-        "Se publica SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar la búsqueda científica y de patentes."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha anunciado SPECTER3, una familia de modelos de [[embeddings|embeddings]] diseñada para la búsqueda de artículos científicos y patentes. La familia comprende cuatro versiones de distinto tamaño, desde 270 millones hasta 4 mil millones de parámetros, y se acompaña de SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar sistemas de recuperación.",
-        "En comparación con su predecesor SPECTER2, SPECTER3 amplía la longitud de contexto de 512 a 32 000 tokens, lo que permite procesar documentos completos. Además, el modelo incorpora instrucciones específicas por tarea y se ha entrenado con consultas reales y señales de relevancia extraídas de los registros de Asta, así como con citas y clics, incluyendo datos de patentes añadidos recientemente al corpus de Semantic Scholar.",
-        "Los embeddings generados por SPECTER3 ya están disponibles a través de la API de Hugging Face y se utilizan en aplicaciones internas de Hugging Face, como los asistentes de investigación Asta, que facilitan la localización de evidencia relevante para preguntas complejas. La disponibilidad pública de los modelos y del [[benchmark|benchmark]] pretende impulsar el desarrollo de herramientas de búsqueda más precisas en la comunidad."
-      ],
-      "why": "Para investigadores y desarrolladores que construyen sistemas de búsqueda académica o de patentes, SPECTER3 ofrece embeddings más precisos y capaces de manejar textos extensos, mejorando la relevancia de los resultados.",
-      "context": "Los embeddings convierten textos en vectores numéricos que pueden compararse para medir similitud. Desde 2020, Hugging Face ha evolucionado sus modelos SPECTER, pasando de SciBERT a versiones con adaptadores y ahora a modelos de gran escala.",
-      "watch": "Seguir la adopción de SPECTER3 en plataformas de búsqueda y la evolución de SPECTER‑Bench para nuevas tareas de recuperación.",
-      "explain": {
-        "principiante": "Imagina que cada artículo o patente se convierte en una ficha con una serie de números; SPECTER3 crea esas fichas para que los ordenadores puedan encontrar rápidamente los documentos más parecidos a lo que buscas.",
-        "intermedio": "SPECTER3 genera vectores de alta dimensión a partir de textos completos (hasta 32 000 tokens) y los compara mediante distancia vectorial, usando instrucciones específicas según la tarea de búsqueda.",
-        "experto": "Al escalar a 4 B parámetros y soportar contextos extensos, SPECTER3 mejora la representación semántica de documentos científicos y de patentes, facilitando la indexación y recuperación en entornos de gran escala como Semantic Scholar, mientras que SPECTER‑Bench proporciona un benchmark estandarizado para evaluar estos sistemas."
-      },
-      "concepts": [
-        "embeddings",
-        "modelo",
-        "benchmark",
-        "hugging-face"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-08T20:06:21.000Z",
-      "readMin": 3,
-      "originalTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "link": "https://huggingface.co/blog/allenai/specter3"
         }
       ],
       "fullArticle": true,
@@ -520,57 +851,6 @@
           "source": "OpenAI",
           "title": "Millennium expands access to OpenAI models and expertise",
           "link": "https://openai.com/index/millennium-expands-openai-access"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r58b934a41f",
-      "schema": 2,
-      "title": "Hugging Face rotará claves SSH e incluirá claves post‑cuánticas",
-      "dek": "El 9 de diciembre de 2026 se cambiarán las claves de host de hf.co, ssh.hf.space y ssh.hf.jobs, añadiendo una opción post‑cuántica para usuarios y CI.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial",
-      "bullets": [
-        "Se cambiarán las claves de host de hf.co, ssh.hf.space y ssh.hf.jobs el 9‑12‑2026 a las 09:00 UTC.",
-        "Se añaden claves post‑cuánticas, pero su uso es opcional para los usuarios y pipelines CI.",
-        "Se requiere OpenSSH 10.6 o posterior para negociar el intercambio de claves post‑cuántico."
-      ],
-      "body": [
-        "Hugging Face ha anunciado que el 9 de diciembre de 2026 a las 09:00 UTC rotará las claves de host SSH de sus servicios hf.co, ssh.hf.space y ssh.hf.jobs. La rotación incluye un conjunto de claves post‑cuánticas, aunque su uso sigue siendo opcional para los usuarios y entornos de integración continua.",
-        "Los clientes que utilicen versiones de OpenSSH anteriores a la 10.6 no podrán negociar el algoritmo post‑cuántico mlkem768x25519‑sha256 y deberán seguir usando RSA o Ed25519. Hugging Face indica que los usuarios deben actualizar su archivo known_hosts con las nuevas huellas y mantener StrictHostKeyChecking activado.",
-        "Durante el proceso de cambio, ambos conjuntos de claves estarán presentes, de modo que las conexiones que aún apunten a las claves antiguas seguirán funcionando. Se recomienda no usar ssh‑keyscan para rellenar known_hosts, ya que su salida no está autenticada.",
-        "La medida responde a recientes advertencias de Anthropic y OpenAI sobre vulnerabilidades en criptografía actual y a la expectativa de que la computación cuántica pueda romper los algoritmos de curva elíptica en la década de 2030."
-      ],
-      "why": "Es relevante para desarrolladores que usan Git o despliegan modelos en la Hub, ya que afecta la configuración de sus entornos de desarrollo y CI. Mantener la seguridad de las conexiones SSH es esencial para proteger el código y los datos.",
-      "context": "Las claves SSH garantizan la autenticidad del servidor al que se conecta el cliente. La criptografía post‑cuántica busca resistir ataques de futuros ordenadores cuánticos que podrían romper los algoritmos actuales basados en curvas elípticas.",
-      "watch": "Vigilar la adopción de OpenSSH 10.6 o superior y la posible aparición de nuevas vulnerabilidades en los algoritmos de intercambio de claves.",
-      "explain": {
-        "principiante": "Imagina que cambias la cerradura de la puerta de tu casa por una que también funciona contra ladrones del futuro; la nueva cerradura es opcional, pero mejora la seguridad.",
-        "intermedio": "Se actualizan las claves de host SSH, añadiendo un algoritmo de intercambio post‑cuántico (mlkem768x25519‑sha256). Los clientes deben usar OpenSSH 10.6 o más para negociarlo.",
-        "experto": "La rotación introduce claves basadas en ML‑KEM, compatibles con NIST‑PQC, y requiere clientes que soporten la extensión de intercambio de claves post‑cuántico, lo que implica actualizar pipelines CI y revisar políticas de pinning de host keys."
-      },
-      "concepts": [
-        "algoritmo"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-08T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Post-quantum SSH on the Hub",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Post-quantum SSH on the Hub",
-          "link": "https://huggingface.co/blog/ssh-post-quantum"
         }
       ],
       "fullArticle": true,
@@ -2024,414 +2304,6 @@
           "source": "Hacker News",
           "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
           "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rde9e873ad9",
-      "schema": 2,
-      "title": "Apple podría crear una App Store para agentes de IA",
-      "dek": "Según Bloomberg, Apple estudiaría una tienda de aplicaciones dedicada a agentes de IA que se integren con Siri, manteniendo su modelo de distribución tradicional.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por The Verge a partir de fuentes de Bloomberg.",
-      "bullets": [
-        "Apple estudiaría una App Store específica para [[agente|agentes]] de IA que Siri pueda invocar.",
-        "La propuesta permitiría actualizar el modelo de IA sin abandonar la arquitectura de la App Store.",
-        "Mark Gurman califica la estrategia como un enfoque \"legacy\" que podría no ser suficiente para cerrar la brecha con la competencia."
-      ],
-      "body": [
-        "Bloomberg, citado por The Verge, indica que Apple está considerando una tienda de aplicaciones centrada en agentes de inteligencia artificial. La idea sería que cada agente se distribuya como una app, permitiendo a Siri conectar con ellos y ejecutar tareas específicas para el usuario.",
-        "Este modelo mantendría la infraestructura de la App Store, que ha sido clave para el ecosistema de Apple, pero añadiría una capa de agentes autónomos que podrían actuar como gestores domésticos o asistentes proactivos. Gurman señala que, aunque la propuesta es interesante, la califica como un \"enfoque legacy\" que quizá no basta para que Apple recupere terreno frente a competidores más ágiles en IA."
-      ],
-      "why": "Es relevante porque muestra la dirección que Apple podría tomar para integrar IA generativa sin romper su modelo de negocio. Los desarrolladores y usuarios de iOS deberán adaptarse a posibles nuevas normas de distribución de agentes de IA.",
-      "context": "Apple ha estado trabajando para convertir a Siri en un chatbot con capacidades de agente. La integración de extensiones de terceros ha sido objeto de especulación, y ahora se plantea una tienda dedicada a esos agentes.",
-      "watch": "Seguir los anuncios oficiales de Apple sobre la posible App Store de IA y cualquier cambio en las políticas de revisión de apps para agentes autónomos.",
-      "explain": {
-        "principiante": "Imagínate una tienda donde, en vez de comprar juegos, descargas pequeños robots que pueden hacer tareas por ti, como encender la luz o recordarte citas, y que Siri los controla.",
-        "intermedio": "Apple podría crear una sección de la App Store donde cada aplicación sea un agente de IA, es decir, un programa que actúa de forma autónoma y se conecta con Siri mediante una [[api|API]] para ejecutar acciones en nombre del usuario.",
-        "experto": "La propuesta implica distribuir agentes como paquetes de software bajo el modelo de revisión y monetización de la App Store, lo que requeriría definir APIs de interacción, políticas de seguridad y posibles limitaciones de sandboxing para evitar comportamientos no deseados."
-      },
-      "concepts": [
-        "agente",
-        "modelo",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-06T19:11:59.000Z",
-      "readMin": 2,
-      "originalTitle": "Apple could build an App Store for AI agents",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Apple could build an App Store for AI agents",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r62cea85f18",
-      "schema": 2,
-      "title": "Una manada de bisontes europeos se instala en El Recuenco para probar su efecto contra incendios",
-      "dek": "Nueve bisontes, introducidos por Rewilding Spain, pastan en 400 ha de monte vigilado con GPS y análisis para evaluar su capacidad de reducir el combustible vegetal.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka, que cita a Rewilding Spain y a fuentes como Eldiario.es.",
-      "bullets": [
-        "Nueve bisontes europeos llegan a El Recuenco, un pueblo de 80 habitantes en Guadalajara, para pastar en 400 ha de monte público.",
-        "Los animales son monitorizados con GPS y análisis hormonales, de heces y ADN para medir estrés y dieta.",
-        "El proyecto busca comprobar si la presencia de grandes herbívoros disminuye la vegetación combustible y, por tanto, el riesgo de incendios forestales."
-      ],
-      "body": [
-        "Rewilding Spain trasladó a principios de año una manada de cinco hembras y cuatro machos, procedentes de Polonia y Países Bajos, a un cercado de 400 ha en el monte público de El Recuenco. Allí los bisontes pastan en semilibertad bajo vigilancia visual y mediante dispositivos GPS, además de someterse a análisis hormonales, de heces y de ADN para registrar su estado y alimentación.",
-        "El objetivo del experimento es evaluar si la presencia de estos grandes herbívoros reduce la cantidad de vegetación seca, considerada el principal combustible de los incendios. En 2025 España registró 393.079 ha quemadas, la cifra más alta desde 1994, lo que ha impulsado la búsqueda de medidas preventivas basadas en la gestión del ecosistema."
-      ],
-      "why": "El proyecto podría ofrecer una herramienta natural para la prevención de incendios, relevante para gestores forestales y comunidades rurales que enfrentan cada vez más episodios de fuego.",
-      "context": "Los incendios forestales en España han aumentado en los últimos años por factores climáticos y la acumulación de combustible vegetal. La reintroducción de grandes herbívoros se ha propuesto como método para controlar esa biomasa.",
-      "watch": "Se seguirá la evolución de la manada y los datos de consumo vegetal; los resultados determinarán si el modelo se replica en otras áreas vulnerables.",
-      "explain": {
-        "principiante": "Imagínate que los bisontes son como una gran cortadora de hierba que se pasea por el bosque, comiendo la planta seca que alimenta al fuego.",
-        "intermedio": "Los bisontes, al ser herbívoros de gran tamaño, consumen vegetación leñosa y arbustiva, reduciendo la carga de combustible que alimenta los incendios; su comportamiento se monitoriza con GPS y análisis biológicos para validar el efecto.",
-        "experto": "El estudio combina ecología de herbívoros con gestión de riesgo de incendios, usando telemetría y biomarcadores para cuantificar estrés y dieta, lo que permitirá modelar la reducción de combustible y evaluar la viabilidad de rewilding como medida de mitigación a escala regional."
-      },
-      "concepts": [
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T19:00:23.000Z",
-      "readMin": 2,
-      "originalTitle": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
-          "link": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re6b718ed38",
-      "schema": 2,
-      "title": "El CEO de Pangram advierte que su detector de IA no es infalible",
-      "dek": "Max Spero reconoce limitaciones del sistema, sobre todo con textos mixtos, y anuncia mejoras tras críticas y una ronda de 50 millones de dólares.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch, que cita al propio CEO y a fuentes externas.",
-      "bullets": [
-        "Pangram asegura detectar texto 100 % humano cuando no hay IA, pero reconoce fallos con contenido mixto.",
-        "El CEO Max Spero pide a usuarios que informen errores para mejorar el algoritmo.",
-        "La startup acaba de cerrar una [[ronda-financiacion|ronda de financiación]] de 50 millones de dólares liderada por Andreessen Horowitz."
-      ],
-      "body": [
-        "El director ejecutivo de Pangram, Max Spero, ha declarado que su herramienta de detección de IA no debe considerarse infalible. Aunque la empresa confía en que un texto escrito sin ayuda de IA obtendrá una puntuación de 100 % humano, admite que en casos de textos mixtos —combinación de contenido generado por IA y editado por humanos— los resultados pueden ser menos fiables.",
-        "Spero respondió a críticas de Eric S. Raymond, quien calificó a Pangram de \"estafa\" tras un falso positivo en su blog. El CEO explicó que el algoritmo pudo haber sobreestimado la presencia de IA en los puntos de la publicación, un escenario que la compañía está trabajando para corregir.",
-        "En paralelo, Pangram ha anunciado una ronda de financiación de 50 millones de dólares liderada por Andreessen Horowitz, lo que refuerza su posición como herramienta de referencia para plataformas como Substack, que la integró este verano."
-      ],
-      "why": "Entender las limitaciones de los detectores de IA es clave para usuarios y editores que dependen de ellos para validar la originalidad de contenidos. La noticia también muestra cómo la financiación impulsa mejoras técnicas en este tipo de herramientas.",
-      "context": "Los detectores de IA buscan identificar patrones típicos de generación automática, pero la creciente mezcla de texto humano y asistido por IA complica su precisión. La confianza excesiva en estos sistemas puede generar falsos positivos y afectar a autores y plataformas.",
-      "watch": "Seguirán los próximos ajustes del algoritmo de Pangram y la respuesta de la comunidad ante posibles nuevos falsos positivos.",
-      "explain": {
-        "principiante": "Imagina que una máquina intenta adivinar si una carta fue escrita por una persona o por un robot; a veces se equivoca, sobre todo cuando la carta combina ambas voces.",
-        "intermedio": "Los detectores analizan rasgos estadísticos del texto para estimar la probabilidad de generación por IA; sin embargo, cuando el contenido combina fragmentos humanos y generados, el modelo puede confundir esas señales.",
-        "experto": "Pangram reconoce que su modelo de clasificación binaria muestra alta precisión en textos puros, pero su recall disminuye en escenarios de texto mixto, lo que impulsa una nueva fase de entrenamiento con datos etiquetados de forma más granular."
-      },
-      "concepts": [
-        "ronda-financiacion",
-        "modelo",
-        "alucinacion"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-06T16:32:36.000Z",
-      "readMin": 3,
-      "originalTitle": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r59c6f2f7c7",
-      "schema": 2,
-      "title": "YouTube desmonetiza música generada por IA",
-      "dek": "La plataforma excluye los tracks totalmente IA de los pagos por suscripciones y lanza una herramienta para detectar imitaciones de voces.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por The Verge basada en el anuncio de YouTube",
-      "bullets": [
-        "YouTube dejará de pagar royalties por música 100% generada por IA en sus planes de suscripción.",
-        "Se introduce una herramienta de detección de imitaciones de voces para identificar contenidos falsos.",
-        "La medida sigue a decisiones similares de Tidal y Deezer y cuenta con el apoyo de Universal Music Group."
-      ],
-      "body": [
-        "YouTube ha anunciado que excluirá de sus pagos por suscripción cualquier pista musical que sea completamente generada por inteligencia artificial. La decisión se comunica en un blog post de la compañía y se enmarca dentro de una tendencia creciente en el sector del streaming, donde plataformas como Tidal y Deezer ya han restringido el acceso a royalties de música IA.",
-        "Paralelamente, YouTube lanza una herramienta de detección de semejanzas de voces que permite a los artistas marcar imitaciones de sus cantos generadas por IA. La funcionalidad amplía el sistema de detección de similitudes visuales que ya existía para videos, y está pensada para proteger los derechos de los creadores frente a imitaciones no autorizadas."
-      ],
-      "why": "Esta política afecta a creadores y sellos discográficos que dependen de los ingresos por streaming, y marca un precedente en la regulación de contenidos generados por IA en plataformas masivas.",
-      "context": "El uso de IA para crear música ha aumentado, pero ha generado controversia por la falta de compensación a los artistas originales. Plataformas de streaming están empezando a establecer normas para gestionar este tipo de contenido.",
-      "watch": "Seguir la evolución de la herramienta de detección de voces y la posible ampliación de la política a otros tipos de contenido IA.",
-      "explain": {
-        "principiante": "YouTube ha decidido no pagar a los músicos cuando una canción es hecha totalmente por una computadora, y ha creado un programa que reconoce cuando una voz humana es imitada por esa misma tecnología.",
-        "intermedio": "La plataforma elimina de sus pagos por suscripción las pistas creadas íntegramente por modelos de IA y añade un detector que compara patrones de voz para identificar imitaciones no autorizadas.",
-        "experto": "La medida implica un cambio en la gestión de derechos de autor en streaming, obligando a los proveedores de IA a ofrecer mecanismos de detección de likeness y potencialmente afectando los modelos de negocio de generación de música IA."
-      },
-      "concepts": [
-        "streaming",
-        "inferencia"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-06T16:21:15.000Z",
-      "readMin": 2,
-      "originalTitle": "YouTube is demonetizing AI music",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "YouTube is demonetizing AI music",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf2d94beae2",
-      "schema": 2,
-      "title": "Tencent resuelve 65 problemas matemáticos abiertos con modelos de peso abierto",
-      "dek": "La compañía china empleó sus modelos de IA de código abierto para abordar problemas que hasta ahora no tenían solución conocida.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado oficial de Tencent y se ha difundido en Hacker News.",
-      "bullets": [
-        "Se emplearon varios modelos de peso abierto desarrollados por Tencent para atacar 65 problemas matemáticos sin solución previa.",
-        "Los resultados incluyen trazas de razonamiento que permiten verificar cada paso de la solución.",
-        "El trabajo se publica en la página de investigación de Tencent y está disponible para la comunidad."
-      ],
-      "body": [
-        "Tencent ha anunciado que sus modelos de IA de peso abierto han conseguido resolver 65 problemas matemáticos que hasta ahora se consideraban sin solución. La iniciativa se presenta en la sección de investigación de la empresa, donde se describen los algoritmos y los datos empleados.",
-        "Los modelos, entrenados con grandes volúmenes de datos y optimizados para razonamiento simbólico, generaron trazas detalladas que documentan cada paso del proceso de solución. Estas trazas facilitan la verificación independiente por parte de investigadores externos.",
-        "Tencent ha puesto a disposición del público los pesos de los modelos y el código necesario para reproducir los experimentos, fomentando la colaboración abierta en la comunidad de IA y matemáticas."
-      ],
-      "why": "Este avance muestra el potencial de los modelos de IA de código abierto para contribuir a la investigación matemática, un área tradicionalmente reservada a expertos humanos. Es relevante para quienes siguen la evolución de la IA aplicada a problemas científicos.",
-      "context": "En los últimos años, los [[llm|modelos de lenguaje]] grande han empezado a abordar tareas de razonamiento simbólico, pero pocos han demostrado capacidad para resolver problemas matemáticos abiertos. Tencent busca ampliar esa frontera con su enfoque abierto.",
-      "watch": "Será importante seguir la validación externa de las soluciones y la posible extensión a problemas más complejos o de otras disciplinas.",
-      "explain": {
-        "principiante": "Imagina que tienes una calculadora muy avanzada que, además de dar respuestas, te muestra paso a paso cómo llegó a ellas; Tencent ha creado una versión digital de esa herramienta para problemas matemáticos difíciles.",
-        "intermedio": "Tencent entrenó modelos de IA de peso abierto con grandes bases de datos y los dotó de capacidades de razonamiento simbólico, lo que les permite generar soluciones y registrar cada paso del proceso.",
-        "experto": "El uso de modelos de peso abierto permite reproducibilidad y auditoría de los resultados, mientras que las trazas de razonamiento facilitan la verificación formal, abriendo la puerta a aplicaciones en investigación matemática y potenciales colaboraciones comunitarias."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "benchmark",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T16:04:41.000Z",
-      "readMin": 2,
-      "originalTitle": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-          "link": "https://hy.tencent.ai/research/hymath?langVersion=en"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3eb66d6470",
-      "schema": 2,
-      "title": "GPT‑6 Astra reprograma pesos de Qwen3.5‑0.8B y mejora su rendimiento en matemáticas",
-      "dek": "Un estudio del MIT muestra que un modelo de propósito general puede modificar los parámetros de otro modelo, aumentando su puntuación en el test MATH‑500 del 7,9 % al 48,1 %.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de Xataka que resume el paper del CSAIL del MIT.",
-      "bullets": [
-        "GPT‑6 Astra escribe en el espacio de [[parametros|pesos]] de Qwen3.5‑0.8B, desbloqueando una capacidad previamente inactiva.",
-        "El modelo mejorado alcanza el 48,1 % en el [[benchmark|benchmark]] MATH‑500, frente al 7,9 % anterior.",
-        "Richard Socher, CEO de Recursive, explica que el experimento no es automejora recursiva, sino una mejora dirigida entre modelos."
-      ],
-      "body": [
-        "Investigadores del Computer Science & Artificial Intelligence Laboratory (CSAIL) del MIT publicaron un paper en el que GPT‑6 Astra, un modelo de gran escala, modifica los pesos del modelo chino Qwen3.5‑0.8B. La intervención permite que Qwen aproveche una habilidad de [[razonamiento|razonamiento]] que estaba atrapada en un bucle, mejorando notablemente su desempeño.",
-        "Tras la reprogramación, el modelo Qwen obtuvo una puntuación del 48,1 % en el test de matemáticas MATH‑500, frente al 7,9 % que alcanzaba antes. El estudio aclara que la mejora se produce bajo objetivos definidos por los investigadores, sin que la IA actúe de forma autónoma.",
-        "Richard Socher, cofundador y CEO de Recursive, comentó en la Web Summit que este experimento no constituye automejora recursiva, sino una forma limitada de investigación automatizada. Socher destaca que la verdadera automejora requeriría que una IA pueda validar y aplicar sus propias ideas sin intervención humana."
-      ],
-      "why": "El avance muestra que los modelos pueden intervenir en los parámetros de otros sistemas, lo que abre posibilidades para acelerar el desarrollo de IA sin re‑entrenamiento completo. Es relevante para investigadores y empresas que buscan optimizar modelos existentes.",
-      "context": "La automejora recursiva es un objetivo a largo plazo en IA, donde un modelo mejora sus propios pesos y arquitectura. Hasta ahora, la mayoría de los modelos conservan sus parámetros tras el entrenamiento inicial.",
-      "watch": "Se seguirá de cerca si futuros trabajos permiten que una IA mejore sus propios pesos de forma autónoma y cómo se regulan esas capacidades.",
-      "explain": {
-        "principiante": "Imagina que un mecánico arregla el motor de otro coche sin desmontarlo; aquí una IA ha ajustado los “circuitos internos” de otra IA, mejorando su rendimiento.",
-        "intermedio": "GPT‑6 Astra ha escrito directamente en el espacio de pesos de Qwen3.5‑0.8B, modificando sus parámetros para activar una capacidad de razonamiento bloqueada, lo que eleva su puntuación en un benchmark matemático.",
-        "experto": "El experimento demuestra la factibilidad de la manipulación de pesos entre modelos heterogéneos, un paso hacia pipelines de mejora de modelos sin re‑entrenamiento completo, aunque sigue dependiendo de objetivos humanos y no constituye RSI plena."
-      },
-      "concepts": [
-        "modelo",
-        "parametros",
-        "benchmark",
-        "razonamiento"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T15:30:21.000Z",
-      "readMin": 3,
-      "originalTitle": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
-          "link": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r87d1cf356f",
-      "schema": 2,
-      "title": "El CFO de OpenAI aclara que el \"run rate\" publicitado de 3.000 millones proviene de un solo día",
-      "dek": "Según el director financiero, la cifra de ingresos publicitarios anualizada se calculó a partir de los resultados de un día, no de un periodo prolongado.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Declaración del CFO de OpenAI en Twitter, sin verificación externa",
-      "bullets": [
-        "OpenAI anunció un \"run rate\" de 3.000 millones de dólares en publicidad.",
-        "El CFO explicó que la cifra se obtuvo anualizando los ingresos de un solo día.",
-        "La aclaración surgió tras la discusión en Hacker News sobre la metodología usada."
-      ],
-      "body": [
-        "El director financiero de OpenAI declaró en su cuenta de Twitter que la cifra de 3.000 millones de dólares de \"ad run rate\" anunciada por la compañía se basa en la proyección de los ingresos obtenidos en un único día, multiplicados por 365. La información se difundió inicialmente en un hilo de Hacker News que citó el tuit del ejecutivo.",
-        "Esta aclaración indica que la cifra no refleja un flujo continuo de ingresos, sino una extrapolación a partir de un día de datos. La empresa no ha publicado detalles adicionales sobre el origen de esos ingresos ni sobre la sostenibilidad del modelo publicitario a largo plazo."
-      ],
-      "why": "Entender la metodología detrás de los indicadores financieros ayuda a evaluar la solidez de los modelos de negocio de las empresas de IA. Para inversores y analistas, la precisión de los \"run rates\" es clave al comparar valoraciones.",
-      "context": "OpenAI ha diversificado sus fuentes de ingresos, combinando suscripciones a ChatGPT con ofertas publicitarias. En el sector de IA, los \"run rates\" se utilizan a menudo para proyectar ingresos futuros a partir de datos recientes.",
-      "watch": "Será importante seguir los informes financieros oficiales de OpenAI para confirmar si la proyección se mantiene en trimestres posteriores.",
-      "explain": {
-        "principiante": "Imagina que una tienda dice que ganará 3.000 euros al año porque un día vendió esa cantidad; simplemente está multiplicando una venta única por 365 días.",
-        "intermedio": "El CFO tomó los ingresos publicitarios de un solo día y los multiplicó por 365 para obtener un \"run rate\" anual, una práctica que puede inflar la percepción de ingresos sostenidos.",
-        "experto": "La anualización de ingresos a partir de un día puede distorsionar métricas clave como el ARR, afectando valoraciones y decisiones de inversión; la transparencia en la metodología es esencial para análisis financieros rigurosos."
-      },
-      "concepts": [
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T14:46:23.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-          "link": "https://twitter.com/ns123abc/status/2128911006709457268"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r740d288df7",
-      "schema": 2,
-      "title": "OpenAI y Anthropic frenan sus modelos mientras China apuesta por seguir avanzando",
-      "dek": "Los CEOs de OpenAI y Anthropic han detenido el entrenamiento de sus IA más potentes; China, por su parte, defiende que el desarrollo no debe pausarse.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de Xataka que resume declaraciones y acciones de las empresas y de funcionarios chinos.",
-      "bullets": [
-        "OpenAI suspendió en septiembre el [[entrenamiento|entrenamiento]] y evaluación de sus modelos más avanzados, destinando al 25 % de sus ingenieros a seguridad.",
-        "Anthropic pospuso al menos hasta enero el preentrenamiento de su próximo modelo y reasignó a más de 100 empleados a tareas de alineamiento y monitorización.",
-        "En el foro de IA de Hong Kong, autoridades chinas reiteraron que el desarrollo es primordial y proponen regular solo los sistemas que superen su diseño, sin imponer una pausa general."
-      ],
-      "body": [
-        "OpenAI y Anthropic han anunciado que, por precaución, han detenido temporalmente el entrenamiento de sus modelos más potentes. OpenAI suspendió en septiembre la fase de entrenamiento y evaluación, redirigiendo alrededor del 25 % de su personal de producción a labores de seguridad. Anthropic, por su parte, ha aplazado el preentrenamiento de su próximo modelo hasta al menos enero y ha trasladado a más de 100 empleados a proyectos de alineamiento, seguridad y monitorización.",
-        "En contraste, representantes chinos, como Gao Wen del Laboratorio Peng Cheng, han defendido en el Foro Internacional de Cooperación y Gobernanza de la IA en Hong Kong que el desarrollo tecnológico es esencial. Proponen regular la fiabilidad de los sistemas y limitar solo aquellos que puedan superar su diseño o modificar sus objetivos, sin aplicar una pausa general. Otros expertos chinos sugieren un modelo regulatorio similar al de la aviación civil, con seguridad estricta y notificación obligatoria de incidentes."
-      ],
-      "why": "Esta divergencia marca una diferencia estratégica entre EE UU y China en la carrera por la IA. Los lectores que siguen la evolución de la IA necesitan entender cómo las decisiones de pausa o continuidad pueden influir en la competitividad global.",
-      "context": "OpenAI y Anthropic son dos de las principales empresas estadounidenses de IA, mientras que China está impulsando su propia hoja de ruta tecnológica. La discusión se enmarca en la reciente cooperación internacional sobre riesgos y notificación de incidentes de IA.",
-      "watch": "Seguirá la evolución de las políticas de pausa en EE UU y la posible implementación de la legislación china sobre IA, así como cualquier acuerdo internacional sobre regulación de la automejora recursiva.",
-      "explain": {
-        "principiante": "OpenAI y Anthropic han puesto el freno a sus robots más inteligentes por precaución, mientras que China dice que seguir avanzando es más importante que detenerse.",
-        "intermedio": "Los dos gigantes estadounidenses han detenido el entrenamiento de sus modelos más avanzados y han reasignado recursos a la seguridad y alineamiento. China, por su parte, propone regular solo los sistemas que superen su diseño, sin una pausa general.",
-        "experto": "La pausa de OpenAI y Anthropic refleja una estrategia de \"pacing\" para mitigar riesgos de RSI, mientras que China favorece una regulación basada en evidencia y mercado, lo que podría crear una brecha regulatoria y competitiva entre ambas potencias."
-      },
-      "concepts": [
-        "alineamiento",
-        "entrenamiento",
-        "gobernanza",
-        "modelo"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-06T14:30:25.000Z",
-      "readMin": 3,
-      "originalTitle": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
-          "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles"
         }
       ],
       "fullArticle": true,
