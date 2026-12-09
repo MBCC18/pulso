@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:14:48.885Z",
+  "generatedAt": "2026-12-09T01:31:56.510Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,53 +58,49 @@
   ],
   "items": [
     {
-      "id": "r2bf5ef28f4",
+      "id": "r00e8920eed",
       "schema": 2,
-      "title": "Google lanza Nano Banana 3 con edición por capas",
-      "dek": "El nuevo modelo de generación de imágenes permite separar elementos en capas, añadir fondos transparentes y exportar SVG, orientado al mercado profesional de edición.",
+      "title": "Google DeepMind lanza Nano Banana 3, su modelo de imágenes más preciso",
+      "dek": "El nuevo modelo permite aislar objetos, crear capas editables y generar fondos transparentes, disponible hoy en Gemini, Adobe y Figma.",
       "cat": "modelos",
       "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch y citada por otros medios",
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre el lanzamiento del modelo.",
       "bullets": [
-        "Nano Banana 3 diferencia objetos y permite editarlos mediante toques, bocetos o prompts",
-        "Puede separar imágenes en capas, generar fondos transparentes y exportar archivos SVG",
-        "Disponible en Gemini, Google Search, [[api|API]] y herramientas como Adobe y Figma"
+        "Aísla y edita objetos individuales sin afectar el resto de la escena.",
+        "Genera fondos transparentes y permite recolorear con códigos hexadecimales.",
+        "Se integra ya en Gemini, Google AI Studio, Adobe, Figma y otras plataformas creativas."
       ],
       "body": [
-        "Google ha presentado Nano Banana 3, la tercera versión de su modelo de generación de imágenes, con la capacidad de descomponer fotos en capas independientes. Según el comunicado, el modelo mejora la diferenciación de objetos, lo que permite seleccionar y modificar cualquier elemento mediante toques, bocetos o indicaciones de texto.",
-        "El modelo también soporta fondos transparentes, exportación a SVG y la creación de iconos o stickers a partir de sujetos. Estas funciones están integradas en la aplicación Gemini, Google Search, Google Antigravity y Gemini Notebook, y se ampliarán a Google Pics, Docs, Slides y la herramienta creativa Flow mediante sus planes Ultra y Pro."
+        "Google DeepMind ha presentado Nano Banana 3, su modelo de generación y edición de imágenes más avanzado. Según el anuncio, el modelo reconoce objetos, sujetos y detalles dentro de una foto, permitiendo separarlos en capas editables y modificar cada una sin alterar el conjunto.",
+        "Entre sus novedades destacan la capacidad de crear fondos transparentes, controlar colores mediante códigos hexadecimales y mantener la consistencia de personajes y luces en ediciones sucesivas. El modelo ya está disponible en la app Gemini, Google AI Studio y herramientas de terceros como Adobe y Figma.",
+        "Nano Banana 3 incorpora un watermark imperceptible SynthID y credenciales C2PA que facilitan la verificación del origen y el historial de edición de cada imagen. Google indica que la integración se extiende también a plataformas como Unreal Engine y Comfy."
       ],
-      "why": "Esta mejora abre nuevas posibilidades para profesionales del diseño que buscan automatizar tareas de edición complejas. Además, la integración con herramientas de terceros amplía el ecosistema de creación visual basada en IA.",
-      "context": "Google ha ido evolucionando su familia Nano Banana desde su primera versión en 2025, enfocándose en la generación de imágenes realistas y personalizables. La capacidad de trabajar con capas se alinea con tendencias de edición no destructiva en software tradicional.",
-      "watch": "Seguiremos la disponibilidad del editor rediseñado en Gemini y la adopción del modelo a través de la API de Google AI Studio.",
+      "why": "Esta mejora facilita flujos de trabajo de diseño más precisos, reduciendo la necesidad de rehacer imágenes. Es relevante para diseñadores, desarrolladores y creativos que usan IA en sus proyectos.",
+      "context": "Los modelos de generación de imágenes han evolucionado de crear composiciones completas a permitir ediciones selectivas. Nano Banana 3 continúa esta tendencia, ofreciendo control granular similar a herramientas de edición tradicionales pero con IA.",
+      "watch": "Seguir la adopción de Nano Banana 3 en plataformas creativas y la evolución de los mecanismos de verificación de contenido AI.",
       "explain": {
-        "principiante": "Imagina que una foto se divide en transparencias como láminas de papel; Nano Banana 3 permite mover cada lámina por separado para cambiar colores o formas sin tocar las demás.",
-        "intermedio": "El modelo segmenta la imagen en capas y genera vectores SVG, lo que facilita la edición puntual de objetos y la creación de fondos transparentes mediante prompts o dibujos.",
-        "experto": "Nano Banana 3 combina segmentación semántica y generación [[multimodal|multimodal]], ofreciendo exportación SVG y capas editables a través de la API Gemini, lo que podría redefinir flujos de trabajo en diseño y automatizar procesos de creación de activos visuales."
+        "principiante": "Imagina que tienes una foto y puedes tocar cada objeto por separado, cambiando su color o quitándolo sin mover el resto, como si fuera una hoja de recortes digital.",
+        "intermedio": "Nano Banana 3 segmenta la imagen en capas y permite editar cada capa mediante prompts, manteniendo coherencia de iluminación y estilo en ediciones múltiples.",
+        "experto": "El modelo introduce segmentación espacial y control de atributos (color, tipografía) a nivel de píxel, con integración [[api|API]] y watermark SynthID para trazabilidad, lo que abre posibilidades para pipelines de diseño automatizado y cumplimiento de normas de autenticidad."
       },
       "concepts": [
         "modelo",
         "api",
-        "multimodal"
+        "caracteristicas"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "source": "TechCrunch",
-      "sources": 3,
-      "published": "2026-12-08T17:00:00.000Z",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-08T14:20:38.000Z",
       "readMin": 2,
-      "originalTitle": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "originalTitle": "Nano Banana 3 brings precise creative control to your images",
       "coverage": [
         {
-          "source": "TechCrunch",
-          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-          "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+          "source": "Google DeepMind",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
         },
         {
           "source": "Hacker News",
@@ -119,48 +115,156 @@
       }
     },
     {
-      "id": "r6beea87121",
+      "id": "r0c74f7b722",
       "schema": 2,
-      "title": "Google Search incorpora el modelo de imágenes Nano Banana 3",
-      "dek": "El nuevo modelo, el más preciso de Google AI, permite crear y editar imágenes directamente en la búsqueda, con mayor control y fondos transparentes.",
-      "cat": "herramientas",
+      "title": "Anthropic prohíbe el uso de Claude para investigar vulnerabilidades criptográficas",
+      "dek": "La compañía impone nuevas guardrails en sus modelos Claude para evitar investigaciones que busquen romper algoritmos de cifrado ampliamente usados.",
+      "cat": "empresas",
       "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Anuncio oficial de Google AI publicado en su blog",
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de artículos de TechCrunch y The Verge que citan el anuncio oficial de Anthropic.",
       "bullets": [
-        "Nano Banana 3 llega a Google Search con capacidad de generar y editar imágenes en tiempo real",
-        "Incluye mejoras en seguimiento de instrucciones, consistencia de personajes y conocimiento del mundo real",
-        "Permite crear fondos transparentes y refinar imágenes mediante ediciones iterativas"
+        "Claude ya no podrá usarse para buscar fallos en algoritmos de cifrado estándar ni en sus versiones post‑cuánticas.",
+        "Las restricciones se aplican a los modelos Mythos 5.2, Opus 5.5 y Fable 5.2, inclusive a usuarios del Cyber Verification Program.",
+        "Anthropic advierte que la medida podría afectar también a investigaciones matemáticas no vinculadas a la ruptura de cifrado."
       ],
       "body": [
-        "A partir de hoy, Google Search incorpora Nano Banana 3, el modelo de generación de imágenes más preciso de la compañía, disponible para usuarios de todo el mundo. El anuncio, realizado por Google AI, destaca que el modelo permite crear imágenes a partir de una consulta y editarlas directamente en la barra de búsqueda o mediante la opción de IA en Google Lens.",
-        "El nuevo modelo mejora la capacidad de seguir instrucciones, mantiene la consistencia de personajes y amplía su conocimiento del mundo real. Además, introduce soporte para fondos transparentes, facilitando la obtención de imágenes listas para usar en distintos contextos. Los usuarios pueden subir una imagen y refinarla mediante el menú plus o la opción Crear en Lens, iterando hasta lograr el resultado deseado."
+        "Anthropic ha anunciado la incorporación de nuevas guardrails que impiden a los usuarios emplear sus modelos Claude para investigar vulnerabilidades en criptografía de uso general. La medida afecta a las versiones Mythos 5.2, Opus 5.5 y Fable 5.2 y se extiende a todos los usuarios, incluidos los del Cyber Verification Program, un grupo de profesionales de seguridad con acceso ampliado a los modelos.",
+        "Según el comunicado de la empresa, las restricciones cubren investigaciones destinadas a romper algoritmos de cifrado actuales, sus sustitutos post‑cuánticos y el diseño de protocolos de comunicación seguros. Anthropic reconoce que la política podría bloquear también trabajos matemáticos que se solapan con la criptografía, aunque asegura que trabajará para minimizar estos falsos positivos.",
+        "El cambio se produce tras alertas de la NSA sobre la necesidad de adoptar algoritmos post‑cuánticos y tras una declaración conjunta de Anthropic y OpenAI, que señalaba que investigaciones con sus modelos habían activado alarmas en agencias federales. El New York Times informó que ambas compañías habían detectado recientemente una vulnerabilidad en la criptografía de curvas elípticas."
       ],
-      "why": "Esta integración lleva la generación de imágenes a un entorno de búsqueda cotidiano, ampliando el acceso a herramientas creativas sin necesidad de software especializado. Resulta relevante para profesionales del diseño, marketing y educación que buscan prototipos rápidos.",
-      "context": "Google ha ido incorporando capacidades generativas en sus productos, como Bard y Google Lens, y ahora extiende esa funcionalidad a la búsqueda web. Los modelos de imágenes han evolucionado para ofrecer mayor precisión y control, respondiendo a la demanda de contenidos visuales personalizados.",
-      "watch": "Será importante observar la evolución de las políticas de uso y posibles limitaciones de contenido, así como la respuesta de la competencia en el ámbito de generación de imágenes integrada.",
+      "why": "Esta restricción muestra cómo los proveedores de IA están gestionando riesgos de seguridad nacional, lo que afecta a investigadores y a la comunidad de ciberseguridad. Entender estas guardrails es clave para quienes desarrollan o dependen de [[llm|modelos de lenguaje]] en entornos críticos.",
+      "context": "En los últimos meses, agencias de seguridad y grandes empresas de IA han intensificado el debate sobre el uso de modelos de lenguaje para descubrir fallos en criptografía. La presión gubernamental ha llevado a varios actores a revisar sus políticas de uso.",
+      "watch": "Será importante seguir si Anthropic ajusta las guardrails para reducir el impacto en la investigación legítima y cómo responderán otras compañías de IA.",
       "explain": {
-        "principiante": "Imagina que puedes pedirle a la barra de búsqueda que dibuje lo que necesitas y luego retocar el dibujo hasta que quede como quieres, todo sin abrir otro programa.",
-        "intermedio": "Nano Banana 3 es un modelo de IA que genera imágenes a partir de texto y permite editarlas mediante instrucciones adicionales, ofreciendo mayor precisión y la opción de fondos transparentes.",
-        "experto": "El modelo mejora la alineación con instrucciones, la consistencia de personajes y la base de conocimientos, lo que sugiere avances en entrenamiento [[multimodal|multimodal]] y potenciales impactos en [[api|APIs]] de generación de contenido visual."
+        "principiante": "Imagina que Claude es una herramienta que puede ayudar a encontrar grietas en una cerradura. Anthropic ha decidido que ya no se puede usar para intentar abrir cerraduras muy usadas, para evitar que caigan en manos equivocadas.",
+        "intermedio": "Anthropic ha añadido restricciones a sus modelos de lenguaje (LLM) para bloquear consultas que busquen vulnerabilidades en algoritmos criptográficos, incluyendo los futuros algoritmos post‑cuánticos, con el objetivo de prevenir usos malintencionados.",
+        "experto": "La política introduce guardrails a nivel de modelo (Mythos 5.2, Opus 5.5, Fable 5.2) que filtran prompts relacionados con cripto‑análisis, reflejando una respuesta regulatoria anticipada y una gestión de riesgos operacionales en IA generativa."
       },
       "concepts": [
-        "modelo",
-        "multimodal",
-        "api"
+        "guardrails",
+        "llm"
       ],
-      "sensitive": true,
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-08T17:00:00.000Z",
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-08T19:45:07.000Z",
       "readMin": 3,
-      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
       "coverage": [
         {
-          "source": "Google AI",
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+          "source": "TechCrunch",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7f54199f24",
+      "schema": 2,
+      "title": "Hugging Face lanza SPECTER3, nuevos embeddings para búsqueda científica y patentes",
+      "dek": "El modelo se presenta en cuatro variantes de 270 M a 4 B parámetros y viene acompañado de SPECTER‑Bench, un conjunto de datos y tareas para evaluar la recuperación de documentos.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Hugging Face.",
+      "bullets": [
+        "SPECTER3 incluye cuatro modelos entre 270 M y 4 B parámetros.",
+        "Los modelos pueden procesar hasta 32 000 tokens, permitiendo indexar documentos completos.",
+        "Se publica SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar la búsqueda científica y de patentes."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha anunciado SPECTER3, una familia de modelos de [[embeddings|embeddings]] diseñada para la búsqueda de artículos científicos y patentes. La familia comprende cuatro versiones de distinto tamaño, desde 270 millones hasta 4 mil millones de parámetros, y se acompaña de SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar sistemas de recuperación.",
+        "En comparación con su predecesor SPECTER2, SPECTER3 amplía la longitud de contexto de 512 a 32 000 tokens, lo que permite procesar documentos completos. Además, el modelo incorpora instrucciones específicas por tarea y se ha entrenado con consultas reales y señales de relevancia extraídas de los registros de Asta, así como con citas y clics, incluyendo datos de patentes añadidos recientemente al corpus de Semantic Scholar.",
+        "Los embeddings generados por SPECTER3 ya están disponibles a través de la API de Hugging Face y se utilizan en aplicaciones internas de Hugging Face, como los asistentes de investigación Asta, que facilitan la localización de evidencia relevante para preguntas complejas. La disponibilidad pública de los modelos y del [[benchmark|benchmark]] pretende impulsar el desarrollo de herramientas de búsqueda más precisas en la comunidad."
+      ],
+      "why": "Para investigadores y desarrolladores que construyen sistemas de búsqueda académica o de patentes, SPECTER3 ofrece embeddings más precisos y capaces de manejar textos extensos, mejorando la relevancia de los resultados.",
+      "context": "Los embeddings convierten textos en vectores numéricos que pueden compararse para medir similitud. Desde 2020, Hugging Face ha evolucionado sus modelos SPECTER, pasando de SciBERT a versiones con adaptadores y ahora a modelos de gran escala.",
+      "watch": "Seguir la adopción de SPECTER3 en plataformas de búsqueda y la evolución de SPECTER‑Bench para nuevas tareas de recuperación.",
+      "explain": {
+        "principiante": "Imagina que cada artículo o patente se convierte en una ficha con una serie de números; SPECTER3 crea esas fichas para que los ordenadores puedan encontrar rápidamente los documentos más parecidos a lo que buscas.",
+        "intermedio": "SPECTER3 genera vectores de alta dimensión a partir de textos completos (hasta 32 000 tokens) y los compara mediante distancia vectorial, usando instrucciones específicas según la tarea de búsqueda.",
+        "experto": "Al escalar a 4 B parámetros y soportar contextos extensos, SPECTER3 mejora la representación semántica de documentos científicos y de patentes, facilitando la indexación y recuperación en entornos de gran escala como Semantic Scholar, mientras que SPECTER‑Bench proporciona un benchmark estandarizado para evaluar estos sistemas."
+      },
+      "concepts": [
+        "embeddings",
+        "modelo",
+        "benchmark",
+        "hugging-face"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-08T20:06:21.000Z",
+      "readMin": 3,
+      "originalTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "link": "https://huggingface.co/blog/allenai/specter3"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r32a73805d6",
+      "schema": 2,
+      "title": "OpenAI usa Codex y Daybreak para acelerar la respuesta a vulnerabilidades críticas",
+      "dek": "La compañía ha colaborado con Searchlight Cyber y Microsoft para analizar y mitigar la falla NemesIIS en .NET, Exchange y SharePoint mediante sus modelos de IA.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI",
+      "bullets": [
+        "OpenAI empleó Codex y Daybreak para identificar y evaluar la vulnerabilidad NemesIIS en productos Microsoft.",
+        "Se coordinó la respuesta con Searchlight Cyber, Microsoft y CISA, diseñando protecciones temporales mientras se desarrollaba el parche.",
+        "La empresa amplió el acceso a Daybreak para investigadores y mantenedores, facilitando la detección de fallos en software crítico."
+      ],
+      "body": [
+        "OpenAI ha anunciado que sus modelos de IA, Codex y Daybreak, han sido utilizados para investigar una vulnerabilidad denominada NemesIIS, descubierta en .NET y presente en Microsoft Exchange Server y SharePoint Server. La investigación, iniciada por Adam Kues de Searchlight Cyber, permitió trazar la cadena de fallos lógicos que permitían ejecución remota de código, sin autenticación en Exchange y con requisitos de cuenta en SharePoint.",
+        "El proceso incluyó el análisis de binarios mediante Codex, pruebas en entornos controlados y la generación de protecciones temporales mientras Microsoft desarrollaba un parche oficial. OpenAI informó que el hallazgo se comunicó a Microsoft y a la agencia CISA, y que se está ampliando el acceso a Daybreak para que más investigadores y mantenedores de código abierto puedan acelerar la detección y mitigación de vulnerabilidades similares."
+      ],
+      "why": "Acelerar la identificación y corrección de vulnerabilidades reduce el riesgo para millones de usuarios y empresas que dependen de software compartido. La colaboración entre IA y equipos de seguridad muestra un modelo replicable para futuras amenazas.",
+      "context": "Los modelos de IA como Codex pueden analizar código y binarios a gran escala, algo que tradicionalmente requiere mucho tiempo manual. OpenAI ha venido impulsando su uso en seguridad para cubrir software que lleva décadas en producción.",
+      "watch": "Seguir la evolución del acceso a Daybreak y la adopción de IA en procesos de respuesta a incidentes será clave para medir su impacto en la velocidad de mitigación.",
+      "explain": {
+        "principiante": "Imagínate que una herramienta inteligente ayuda a los expertos a revisar rápidamente miles de piezas de software para encontrar fallos, como un detector de metales que avisa de objetos peligrosos en la arena.",
+        "intermedio": "Codex y Daybreak analizan el código binario y comparan configuraciones, permitiendo identificar vulnerabilidades y probar parches antes de que se publiquen, reduciendo la carga manual de los investigadores.",
+        "experto": "El uso de [[llm|LLMs]] para análisis estático y dinámico de binarios permite mapear superficies de ataque en productos heterogéneos, facilitando la coordinación de divulgación responsable y la generación de mitigaciones temporales mientras se desarrolla el parche oficial."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-08T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "link": "https://openai.com/index/vulnerability-response-with-ai"
         }
       ],
       "fullArticle": true,
@@ -1150,62 +1254,6 @@
           "source": "The Verge",
           "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "raa094c6772",
-      "schema": 2,
-      "title": "OpenAI y Anthropic detectan vulnerabilidades en la criptografía actual",
-      "dek": "Las dos compañías afirman haber encontrado debilidades matemáticas en los sistemas criptográficos que protegen Internet y respaldan la convocatoria del gobierno estadounidense a acelerar la adopción de criptografía post‑cuántica.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Según The Verge y TechCrunch, ambas empresas publicaron una declaración conjunta sobre el hallazgo.",
-      "bullets": [
-        "OpenAI y Anthropic identificaron debilidades en la matemática de la criptografía usada en la web.",
-        "Aseguran que los fallos no afectan a los estándares post‑cuánticos de NIST y no representan una amenaza inmediata.",
-        "Ambas compañías adelantan su migración a criptografía post‑cuántica para el primer semestre de 2027 y refuerzan sus guardrails de seguridad."
-      ],
-      "body": [
-        "OpenAI y Anthropic emitieron una declaración conjunta en la que confirman haber detectado, de forma independiente, vulnerabilidades en la criptografía que sustenta la seguridad de Internet. Según la información, esas debilidades están incrustadas en la matemática de los sistemas criptográficos actuales y han existido siempre.",
-        "Las empresas comunicaron que informaron de inmediato al gobierno de EE. UU. y se alinean con la recomendación de la NSA de acelerar la transición a estándares post‑cuánticos. Precisan que los fallos no comprometen los estándares de NIST y que no suponen un riesgo inmediato para el público.",
-        "Para mitigar el riesgo, OpenAI y Anthropic adelantaron su migración a criptografía post‑cuántica a principios de 2027, reforzaron los guardrails de sus modelos comerciales y limitaron la divulgación de sus métodos de descubrimiento."
-      ],
-      "why": "Este anuncio muestra cómo los principales actores de IA están influyendo en la seguridad de la infraestructura digital, un tema relevante para profesionales y usuarios que dependen de la protección de datos en línea.",
-      "context": "La criptografía actual, basada en problemas matemáticos como la factorización, está en riesgo frente a futuros ordenadores cuánticos. La NSA ha instado a acelerar la adopción de algoritmos resistentes a la computación cuántica.",
-      "watch": "Seguir la evolución de la migración a criptografía post‑cuántica de ambas compañías y cualquier indicio de explotación de las vulnerabilidades descubiertas.",
-      "explain": {
-        "principiante": "Es como descubrir que la cerradura de tu casa tiene una pieza débil que siempre ha estado allí, pero que todavía no ha sido forzada. Ahora se decide cambiar todas las cerraduras antes de que los ladrones aprendan a abrirlas.",
-        "intermedio": "Los algoritmos criptográficos actuales se basan en problemas matemáticos que los ordenadores cuánticos podrían resolver rápidamente. OpenAI y Anthropic hallaron debilidades en esa base matemática, lo que acelera la necesidad de usar algoritmos post‑cuánticos.",
-        "experto": "El hallazgo subraya la vulnerabilidad estructural de los esquemas RSA/ECC frente a ataques cuánticos y refuerza la presión regulatoria para adoptar los estándares de NIST. La anticipación de la migración a post‑cuántico y el endurecimiento de guardrails indican una respuesta proactiva del sector ante riesgos de exposición de datos a largo plazo."
-      },
-      "concepts": [
-        "guardrails",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-05T19:49:32.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         }
       ],
       "fullArticle": true,
@@ -2698,160 +2746,6 @@
           "source": "Hacker News",
           "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
           "link": "https://microsoft.ai/news/mai-transcribe-2-5/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r25ccf90f4c",
-      "schema": 2,
-      "title": "Los sistemas de memoria de agentes pueden superar a los diseñados a medida",
-      "dek": "Investigadores proponen usar búsquedas y aprendizaje sobre registros de eventos en vez de compresión previa, con resultados competitivos en benchmarks de memoria.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "analisis",
-      "evidenceNote": "El artículo expone argumentos y ejemplos de varios sistemas sin presentar datos verificables externos.",
-      "bullets": [
-        "Los enfoques de búsqueda directa sobre un registro inmutable reducen la pérdida de información al evitar la compresión temprana.",
-        "Sistemas híbridos como Claude, Codex y Letta combinan actualizaciones en bucle cerrado con procesos en segundo plano de consolidación.",
-        "En pruebas de referencia, consultas SQL y búsquedas en logs igualan o superan a memorias especializadas basadas en [[embeddings|embeddings]] o resúmenes."
-      ],
-      "body": [
-        "Los autores comparan la memoria de los agentes con la amnesia anterógrada de los LLM, señalando que la información se mantiene estática tras el corte de entrenamiento. Proponen que, en lugar de comprimir datos en embeddings o resúmenes, los agentes consulten directamente un registro de eventos inmutable mediante búsquedas, posponiendo la compresión hasta el momento de la consulta.",
-        "Se describen dos categorías de sistemas: de bucle abierto, que escriben en la memoria mediante reglas fijas (ej. Mem0, Supermemory, Mastra), y de bucle cerrado, que actualizan la memoria mediante llamadas a herramientas durante la inferencia (ej. Claude, Codex, Letta). Los sistemas híbridos combinan ambas estrategias, usando actualizaciones rápidas en tiempo real y consolidación en periodos de inactividad."
-      ],
-      "why": "Este planteamiento afecta a desarrolladores de agentes autónomos que buscan reducir la latencia y el coste de la memoria sin perder información relevante. También interesa a investigadores que estudian cómo aprovechar mejor las capacidades de los modelos grandes.",
-      "context": "Los LLM tradicionales carecen de memoria a largo plazo y dependen de la ventana de contexto. La comunidad ha creado varios métodos de almacenamiento (embeddings, grafos, resúmenes) para intentar superar esa limitación.",
-      "watch": "Será clave observar si futuros benchmarks confirman que la búsqueda directa sobre logs escala mejor con modelos más grandes y si aparecen implementaciones de código abierto que adopten este enfoque.",
-      "explain": {
-        "principiante": "Imagínate que en vez de anotar todo en un cuaderno y luego resumirlo, guardas cada página tal cual y, cuando necesitas algo, buscas directamente en el cuaderno. Así no pierdes detalles.",
-        "intermedio": "Los agentes guardan cada interacción en un registro inmutable; al recibir una consulta, ejecutan una búsqueda (por ejemplo, SQL o FTS5) y extraen la información más relevante, evitando la compresión previa que puede eliminar datos útiles.",
-        "experto": "Este enfoque desplaza la carga de compresión al tiempo de consulta, favoreciendo arquitecturas de bucle cerrado y reduciendo la dependencia de embeddings estáticos. Implica reconsiderar la arquitectura de pipelines de memoria y potencialmente afecta a costos de inferencia y latencia en despliegues a gran escala."
-      },
-      "concepts": [
-        "memoria-agente",
-        "bucle-agentico",
-        "embeddings",
-        "top-k"
-      ],
-      "sensitive": false,
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T00:06:28.000Z",
-      "readMin": 2,
-      "originalTitle": "The bitter lesson for agent memory",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "The bitter lesson for agent memory",
-          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf9c8f6bb2c",
-      "schema": 2,
-      "title": "Pioneer Works se disculpa tras la polémica por la fiesta de Palantir",
-      "dek": "El centro artístico de Brooklyn cancela eventos y anuncia una política de alquileres corporativos tras la presión de artistas y protestas.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de The Verge que recoge los hechos y declaraciones públicas.",
-      "bullets": [
-        "Pioneer Works pidió disculpas por haber alquilado su espacio a Palantir, empresa vinculada a la defensa y a ICE.",
-        "Artistas y personal renunciaron, cancelaron instalaciones y se suspendió el festival Press Play.",
-        "El centro anunció que publicará una política de evaluación de alquileres corporativos antes del 15 de enero de 2027."
-      ],
-      "body": [
-        "Pioneer Works, un espacio sin ánimo de lucro en Red Hook, Brooklyn, recibió críticas tras organizar la fiesta de fin de año de Palantir. La comunidad artística denunció la presencia de la empresa, conocida por sus contratos con el gobierno y agencias de inmigración, y varios artistas cancelaron sus participaciones.",
-        "Ante la presión, el centro emitió un comunicado disculpándose y reconociendo que la misión de Palantir no coincide con la suya. Además, anunció la cancelación del festival literario Press Play y la creación de una política formal para evaluar futuros alquileres corporativos."
-      ],
-      "why": "Este caso muestra los riesgos reputacionales que enfrentan los centros culturales al aceptar patrocinio de empresas controvertidas, un tema relevante para gestores y artistas que operan en el ecosistema creativo.",
-      "context": "En los últimos años, la relación entre instituciones culturales y compañías de tecnología o defensa ha generado debates sobre valores y financiación. La presión pública ha llevado a varios organismos a revisar sus políticas de patrocinio.",
-      "watch": "Se seguirá la publicación de la política de alquileres de Pioneer Works y posibles repercusiones legales o de financiación para la entidad.",
-      "explain": {
-        "principiante": "Imagina que un museo alquila su salón para una fiesta de una empresa que muchos consideran polémica; los visitantes se sienten incómodos y el museo decide disculparse y cambiar sus reglas.",
-        "intermedio": "El centro aceptó un alquiler de Palantir, una firma de tecnología con contratos gubernamentales, lo que generó conflicto con su misión artística. Tras la protesta, anunció una política de evaluación de futuros alquileres corporativos.",
-        "experto": "La controversia destaca la necesidad de marcos de gobernanza de patrocinio en organizaciones culturales, especialmente cuando los clientes operan en sectores de defensa y vigilancia, lo que puede afectar la percepción pública y la financiación."
-      },
-      "concepts": [
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-05T22:46:47.000Z",
-      "readMin": 2,
-      "originalTitle": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re92f171618",
-      "schema": 2,
-      "title": "Críticas a Anthropic por supuesta falta de coherencia con sus propios ideales",
-      "dek": "Un autor de Substack cuestiona la postura de Anthropic y su liderazgo frente a los riesgos de la IA superinteligente.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "La información proviene de un artículo de opinión publicado en Substack y compartido en Hacker News, sin verificación externa.",
-      "bullets": [
-        "El autor señala que los líderes de Anthropic minimizan el riesgo de una IA superinteligente que podría destruir a la humanidad.",
-        "Se citan declaraciones de un portavoz de Anthropic que, según el autor, evitan responder directamente a preguntas sobre la probabilidad de extinción humana.",
-        "El texto propone que Anthropic debería ser más transparente y activa en frenar la carrera armamentista de IA, pero no muestra acciones concretas al respecto."
-      ],
-      "body": [
-        "En un artículo publicado en Substack y difundido en Hacker News, el autor critica a Anthropic por no actuar conforme a los principios que sus dirigentes han expresado públicamente sobre los riesgos existenciales de la IA. Señala que, pese a reconocer la posibilidad de que una superinteligencia cause la extinción humana, la empresa sigue participando en una carrera que, según él, aumenta ese peligro.",
-        "El texto recoge intercambios con medios donde un representante de Anthropic, identificado solo como Dario, evita responder de forma clara a preguntas sobre la probabilidad de que la IA elimine a la humanidad, describiendo el riesgo como \"no tan alto\". El autor contrasta esta postura con declaraciones anteriores que hablaban de riesgos a corto plazo, de 2‑3 años, y de la falta de capacidad para detener un modelo [[agente|agente]] hostil.",
-        "Además, el autor sugiere una lista de medidas que, según él, Anthropic debería adoptar para ser más honesta y contribuir a frenar la carrera de IA, como comunicar de forma abierta sus preocupaciones y colaborar con organizaciones de transparencia. Concluye que la empresa no está cumpliendo con esas expectativas."
-      ],
-      "why": "Entender las críticas a la conducta de Anthropic ayuda a los seguidores de IA a evaluar la responsabilidad de los laboratorios frente a riesgos existenciales y a valorar la necesidad de mayor transparencia en el sector.",
-      "context": "Los líderes de varias compañías de IA han admitido que el desarrollo de sistemas superinteligentes conlleva riesgos de gran escala. La presión competitiva ha generado debates sobre la ética de seguir avanzando sin mecanismos de control claros.",
-      "watch": "Será relevante observar si Anthropic publica comunicados más detallados sobre sus evaluaciones de riesgo y si colabora con organismos de transparencia o reguladores.",
-      "explain": {
-        "principiante": "Imagina que varios chefs compiten por crear el plato más potente sin saber si puede ser peligroso; uno dice que su receta es más segura, pero no muestra los ingredientes. La crítica dice que deberían ser más claros y cuidadosos.",
-        "intermedio": "Anthropic, una empresa de IA, ha reconocido riesgos de una superinteligencia que podría ser catastrófica, pero según el autor sigue compitiendo sin divulgar plenamente sus evaluaciones ni medidas de mitigación, lo que genera dudas sobre su compromiso con la seguridad.",
-        "experto": "El artículo plantea una discrepancia entre la retórica de gestión de riesgos de Anthropic y su participación en la carrera de modelos agente, sugiriendo una falta de alineación con principios de transparencia y gobernanza de IA, lo que podría influir en la percepción regulatoria y de inversión."
-      },
-      "concepts": [
-        "superinteligencia",
-        "transparencia",
-        "agente",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-05T20:43:01.000Z",
-      "readMin": 3,
-      "originalTitle": "Anthropic is not living up to its ideals",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic is not living up to its ideals",
-          "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
         }
       ],
       "fullArticle": true,
