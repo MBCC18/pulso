@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:16:20.577Z",
+  "generatedAt": "2026-12-10T01:53:13.908Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,431 @@
     }
   ],
   "items": [
+    {
+      "id": "re76431827b",
+      "schema": 2,
+      "title": "OpenAI publica estimaciones de agua y energía por consulta de ChatGPT",
+      "dek": "Según un estudio interno, la mitad de las consultas consumen 0,33 Wh y 0,002 ml de agua; el 10 % más intensivo usa hasta 1 ml de agua.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Datos publicados por OpenAI en su informe técnico de julio 2026.",
+      "bullets": [
+        "Mediana de consumo eléctrico por consulta: 0,33 Wh, equivalente a 15 s de TV.",
+        "Mediana de consumo de agua por consulta: 0,002 ml, una gota del tamaño de una semilla de sésamo.",
+        "Percentil 90 de consumo de agua: 1,0 ml, alrededor de una quinta de cucharadita."
+      ],
+      "body": [
+        "OpenAI ha publicado su primera medición que combina el agua consumida directamente en sus [[centro-datos|centros de datos]] y el agua utilizada para generar la electricidad que alimenta las consultas a ChatGPT y Codex. El estudio se basa en datos reales de julio de 2026 y cubre más de una cuarta parte de la capacidad de [[inferencia|inferencia]] de la compañía.",
+        "Los resultados se presentan en tres niveles: mediana, media y percentil 90. La mediana indica que una consulta típica consume 0,33 watt‑hours de energía y 0,002 ml de agua. En el percentil 90, el consumo de agua sube a 1,0 ml, mientras que el consumo eléctrico no se detalla en el informe para ese nivel.",
+        "OpenAI advierte que estos números son una muestra de un mes concreto, que la composición de los centros de datos varía (enfriamiento por circuito cerrado vs evaporativo) y que no incluyen la fase de entrenamiento ni la fabricación de hardware."
+      ],
+      "why": "Entender el consumo de recursos de los modelos de IA ayuda a evaluar su sostenibilidad y a comparar distintas ofertas. Es relevante para usuarios y reguladores que siguen la huella ambiental de la IA.",
+      "context": "Los estudios anteriores ofrecían estimaciones muy diversas, a veces basándose solo en el consumo directo de los centros de datos o en supuestos sobre la generación eléctrica. OpenAI aporta datos medidos directamente en sus instalaciones.",
+      "watch": "Será importante seguir los próximos informes de OpenAI para ver cómo evolucionan estos valores con nuevas optimizaciones y con la expansión a otras regiones.",
+      "explain": {
+        "principiante": "Imagina que cada vez que preguntas a ChatGPT, el ordenador necesita una pequeña cantidad de electricidad, como la que usa la tele unos segundos, y una gota de agua, tan pequeña que apenas se ve.",
+        "intermedio": "El estudio mide la energía en watt‑hours y el agua en mililitros, diferenciando entre la mediana (consulta típica) y el percentil 90 (consultas más intensivas). Incluye tanto el consumo directo del centro de datos como el agua usada para generar la electricidad.",
+        "experto": "Los valores reflejan la variabilidad de los sistemas de refrigeración y la carga de trabajo; la ausencia de datos de consumo eléctrico en el percentil 90 limita la comparación completa. La exclusión del entrenamiento y la fabricación de chips sugiere que la huella total es mayor."
+      },
+      "concepts": [
+        "centro-datos",
+        "inferencia",
+        "prompt",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-09T09:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How much water and electricity does AI use?",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How much water and electricity does AI use?",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        },
+        {
+          "source": "Hacker News",
+          "title": "How much water and electricity does AI use?",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rede7fc8631",
+      "schema": 2,
+      "title": "Google AI Ultra permite probar Gemini 4 en agentes de código",
+      "dek": "Los suscriptores Ultra pueden usar modelos Gemini 4 dentro de herramientas como Amp, OpenCode o Pi con una asignación mensual independiente.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información extraída del comunicado oficial de Google AI.",
+      "bullets": [
+        "El piloto, vigente hasta el 9 de enero 2027, ofrece una cuota mensual separada para Gemini 4 en agentes de código elegibles.",
+        "Los usuarios conectan su plan Google AI Ultra desde la configuración del agente y eligen entre cuatro modelos Gemini 4 adaptados a distintas fases del flujo.",
+        "El uso en terceros no afecta los límites de Google Antigravity; si se agota la cuota, se puede usar una clave [[api|API]] de Gemini."
+      ],
+      "body": [
+        "A partir de hoy, Google AI Ultra lanza un piloto que permite a sus suscriptores acceder a los modelos Gemini 4 directamente dentro de [[agente-codigo|agentes de programación]] externos, entre los que se incluyen Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode y Pi. La prueba, que se extiende hasta el 9 de enero 2027, asigna una cuota mensual independiente que no interfiere con los límites de uso de Google Antigravity.",
+        "Para activar el servicio, el usuario abre la configuración del agente, selecciona el plan Google AI Ultra y autoriza la conexión mediante el navegador. Una vez conectado, puede elegir entre cuatro variantes de Gemini 4 diseñadas para distintas etapas del flujo de trabajo, con permisos solo de [[inferencia|inferencia]] y sin acceso a datos personales como Gmail o Drive.",
+        "Si la cuota mensual de terceros se agota, el suscriptor puede conectar una clave API de Gemini para seguir trabajando, manteniendo los límites habituales de Google Antigravity para uso intensivo. Google indica que los resultados del piloto guiarán futuras ampliaciones y la incorporación de nuevos socios."
+      ],
+      "why": "Esta iniciativa muestra cómo los grandes modelos LLM se integran cada vez más en entornos de desarrollo, ofreciendo a los programadores acceso directo a capacidades avanzadas sin consumir sus recursos principales.",
+      "context": "Google AI Ultra es la suscripción premium que brinda acceso a los últimos modelos Gemini. Google Antigravity es la plataforma principal donde se consumen los límites de uso de la suscripción.",
+      "watch": "Es importante seguir si el piloto se extiende, si se añaden más agentes y cómo evoluciona la cuota mensual de terceros.",
+      "explain": {
+        "principiante": "Imagina que tu suscripción a un gimnasio te da acceso a una zona exclusiva con máquinas nuevas; ahora puedes usar esas máquinas también en otras salas sin que cuenten para tu tiempo total en el gimnasio.",
+        "intermedio": "Google AI Ultra asigna una cuota mensual separada para usar los modelos Gemini 4 dentro de herramientas de programación externas, manteniendo intactos los límites de uso en la plataforma principal de Google.",
+        "experto": "El piloto habilita inferencia de Gemini 4 en agentes de código mediante OAuth limitado, separando la facturación de terceros de los límites de Antigravity y permitiendo una transición a claves API si la cuota se agota, lo que podría influir en la estrategia de monetización de modelos LLM."
+      },
+      "concepts": [
+        "agente-codigo",
+        "api",
+        "modelo",
+        "inferencia"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-09T22:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4fd2cc89ad",
+      "schema": 2,
+      "title": "Dharma‑AI demuestra entrenamiento y despliegue de varios modelos en una Lenovo ThinkStation PGX",
+      "dek": "En un hackathon de Lenovo y NVIDIA, la startup entrenó, cuantizó y sirvió varios modelos en una única máquina con el chip GB10 Grace Blackwell.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del anuncio oficial de Hugging Face.",
+      "bullets": [
+        "Durante el hackathon se entrenaron dos modelos y se cuantizaron dos más en la ThinkStation PGX.",
+        "Se sirvieron simultáneamente cuatro modelos para [[inferencia|inferencia]] y se establecieron dos bucles de aprendizaje continuo que actualizaron los modelos cuatro veces durante la noche.",
+        "El sistema clasifica cada solicitud en tres niveles de confidencialidad y registra todas las decisiones para auditoría y re‑[[entrenamiento|entrenamiento]]."
+      ],
+      "body": [
+        "En el hackathon organizado por Lenovo y NVIDIA, Dharma‑AI utilizó una ThinkStation PGX, basada en el chip NVIDIA GB10 Grace Blackwell con 128 GB de memoria unificada, para entrenar dos modelos y cuantizar otros dos en un fin de semana. Además, la máquina sirvió cuatro modelos en paralelo y mantuvo dos bucles de aprendizaje continuo que actualizaron los modelos cuatro veces durante la noche.",
+        "El objetivo era crear una solución que permitiera a empresas reguladas usar asistentes de IA sin que la información sensible abandonara sus perímetros. Cada petición se clasifica en la PGX según tres niveles de confidencialidad, y si el anonimizador falla, nada se envía fuera. Todas las decisiones se registran para auditoría y para alimentar la siguiente ronda de entrenamiento.",
+        "El gateway, implementado como un servicio FastAPI que habla el formato Anthropic Messages, actúa como punto de entrada único. Tres modelos especializados gestionan la filtración y anonimización, mientras que un modelo local más grande genera las respuestas. Uno de los modelos especializados, el [[ocr|OCR]] llamado DharmaOCR, alcanzó una puntuación de 0,925 en un benchmark de documentos brasileños."
+      ],
+      "why": "Esta demostración muestra que es posible ejecutar múltiples modelos de IA, incluido OCR, en una única máquina sin depender de la nube, lo que es relevante para empresas que deben proteger datos confidenciales.",
+      "context": "Muchas organizaciones prohíben el uso de herramientas de IA externas por riesgo de fuga de información. Sin embargo, la necesidad de asistentes de IA en el día a día sigue creciendo, creando una demanda de soluciones locales que mantengan el control de los datos.",
+      "watch": "Será importante seguir la evolución de los bucles de aprendizaje continuo y la fiabilidad del anonimizador en entornos productivos.",
+      "explain": {
+        "principiante": "Imagina una oficina con un único ordenador que, en vez de enviar documentos a la nube, los procesa allí mismo con varios programas de IA que trabajan al mismo tiempo.",
+        "intermedio": "Se entrenaron y cuantizaron varios modelos en una única máquina con gran capacidad de memoria y GPU, y se implementó un sistema que clasifica cada solicitud según su nivel de confidencialidad antes de procesarla localmente.",
+        "experto": "La arquitectura combina entrenamiento y cuantización en NVFP4, inferencia simultánea de cuatro modelos y bucles de aprendizaje continuo, todo bajo un gateway FastAPI que expone la API en formato Anthropic Messages, garantizando auditoría y control de datos en entornos regulados."
+      },
+      "concepts": [
+        "modelo",
+        "ocr",
+        "entrenamiento",
+        "inferencia"
+      ],
+      "sensitive": true,
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-09T19:14:53.000Z",
+      "readMin": 3,
+      "originalTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r550e879ddd",
+      "schema": 2,
+      "title": "OpenAI incorpora advertencias y pausas para prevenir conversaciones violentas en ChatGPT",
+      "dek": "La herramienta introduce avisos en el chat, cierra diálogos de riesgo y puede suspender temporalmente cuentas, en colaboración con Moonshot.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI",
+      "bullets": [
+        "Se añaden avisos automáticos cuando el usuario muestra fijación en la violencia",
+        "ChatGPT puede terminar la conversación y ocultar el historial si detecta riesgo",
+        "En casos persistentes, la cuenta se suspende 24 h y se sugiere ayuda externa"
+      ],
+      "body": [
+        "OpenAI ha anunciado nuevas intervenciones en ChatGPT diseñadas para interrumpir interacciones potencialmente violentas antes de que escalen. En colaboración con la organización de prevención de violencia Moonshot, el sistema mostrará avisos dentro del chat cuando detecte una fijación en la violencia, complementando las negativas del modelo.",
+        "Si la conversación plantea riesgos para terceros, ChatGPT finaliza el intercambio, oculta el historial y muestra un mensaje que orienta al usuario hacia recursos de apoyo, como líneas de ayuda o adultos de confianza en el caso de adolescentes. Estas medidas no se activan por simples discusiones sobre violencia en la prensa, sino por patrones persistentes de interés preocupante.",
+        "Cuando el comportamiento de riesgo se repite en varias sesiones, la cuenta puede quedar suspendida temporalmente durante 24 horas; tras ese periodo el usuario podrá volver a acceder, salvo que se haya tomado una medida adicional. En casos de violaciones graves de la política de uso, la desactivación puede ser permanente."
+      ],
+      "why": "Estas medidas refuerzan la seguridad de los usuarios y reducen la probabilidad de que la IA facilite conductas violentas. Es relevante para quienes desarrollan o utilizan [[llm|LLMs]] y para profesionales de la seguridad digital.",
+      "context": "Los modelos de lenguaje grande pueden ser explotados para planificar o incitar violencia, por lo que las plataformas están incorporando salvaguardas más proactivas. OpenAI ya contaba con rechazos de modelo y desactivación de cuentas como primeras líneas de defensa.",
+      "watch": "Seguiremos la evolución de la tasa de intervenciones y la efectividad de los avisos, así como posibles ajustes en la política de suspensión de cuentas.",
+      "explain": {
+        "principiante": "Imagina que ChatGPT tiene un guardia de seguridad que avisa cuando alguien empieza a hablar demasiado de violencia y, si sigue, le cierra la puerta y le da tiempo para calmarse.",
+        "intermedio": "El sistema detecta patrones de conversación que indican una fijación en la violencia y, antes de que el modelo genere una respuesta, muestra un aviso o termina la sesión, pudiendo pausar la cuenta temporalmente.",
+        "experto": "Estas intervenciones combinan detección de señales de riesgo en tiempo real, respuestas de modelo reforzadas y acciones de cuenta, ampliando la arquitectura de seguridad de OpenAI y estableciendo un precedente para la gobernanza de IA en contextos de violencia."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "modelo",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-09T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rea9365aaf4",
+      "schema": 2,
+      "title": "CUGA permite agentes que se activan sin prompt y notifican en Discord",
+      "dek": "La herramienta de código abierto de IBM, CUGA, puede monitorizar repositorios de GitHub y enviar informes automáticos a Slack, Discord y otras apps de mensajería.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial.",
+      "bullets": [
+        "CUGA, [[agente|agente]] generalista configurable, se activa por cron, webhook o consultas en chat.",
+        "El GitHub Watcher envía informes diarios a Discord sin realizar llamadas al modelo cuando no hay cambios.",
+        "La arquitectura separa una capa de eventos (runtime) de la capa central del agente, facilitando su integración con distintas plataformas."
+      ],
+      "body": [
+        "Hugging Face ha publicado un post que muestra cómo usar CUGA, el agente de [[codigo-abierto|código abierto]] de IBM, para crear automatizaciones que se despiertan sin necesidad de un prompt. El ejemplo presentado es un \"GitHub Watcher\" que, a las 09:00, revisa los repositorios de CUGA y publica un informe diario en un canal de Discord, además de responder a eventos de webhook y consultas directas en el chat.",
+        "CUGA está estructurado en dos capas: una capa de eventos que gestiona disparadores como cron, webhook o consultas, y una capa central que ejecuta el agente propiamente dicho. Esta separación permite que la capa de eventos funcione sin llamar a un [[llm|modelo de lenguaje]], reduciendo el tiempo de respuesta cuando no hay cambios relevantes. Cuando se necesita generar texto, el agente utiliza el modelo abierto gpt-oss-120b en watsonx.ai.",
+        "La solución es totalmente configurable mediante archivos YAML que describen agentes, herramientas y automatizaciones. Cambiar el destino de los informes, por ejemplo de Discord a Slack, solo requiere modificar una línea de YAML. Además, el token de GitHub se mantiene fuera del agente, garantizando seguridad y control de acceso."
+      ],
+      "why": "Esta funcionalidad permite a equipos de desarrollo recibir actualizaciones automáticas sin intervención manual, mejorando la eficiencia y reduciendo la carga de monitorización. Es relevante para quienes gestionan repositorios y buscan integrar IA en sus flujos de trabajo cotidianos.",
+      "context": "Los agentes de IA tradicionales responden únicamente a peticiones explícitas de los usuarios. Recientemente, proyectos como OpenClaw han demostrado el interés por agentes proactivos que actúan de forma autónoma. CUGA amplía este enfoque al entorno empresarial, ofreciendo una arquitectura modular y segura.",
+      "watch": "Seguir la adopción de CUGA en entornos corporativos y la evolución de sus capas de eventos y canales para soportar más plataformas y casos de uso.",
+      "explain": {
+        "principiante": "Imagina un asistente que, sin que le pidas nada, revisa tus correos cada mañana y te dice si hay algo importante. CUGA hace eso con los repositorios de código y te avisa en la app de mensajería que usas.",
+        "intermedio": "CUGA es un agente de IA que se activa mediante programaciones, webhooks o preguntas en chat. Cuando se despierta, ejecuta herramientas y, si hay cambios, genera un mensaje usando un modelo de lenguaje, todo gestionado por una arquitectura de dos capas.",
+        "experto": "La separación de la capa de eventos (runtime) y la capa de agente permite minimizar llamadas al LLM, optimizando latencia y coste. La configuración basada en YAML facilita la integración con múltiples canales y la gestión de credenciales mediante tokens externos, alineándose con buenas prácticas de seguridad y despliegue en entornos empresariales."
+      },
+      "concepts": [
+        "agente",
+        "codigo-abierto",
+        "llm",
+        "arquitectura"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-09T17:04:49.000Z",
+      "readMin": 3,
+      "originalTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3c6f4e3927",
+      "schema": 2,
+      "title": "Google colabora con Sudáfrica en Policy Compass, asistente de IA para políticas",
+      "dek": "Google Research, la Presidencia de Sudáfrica y la Stellenbosch University lanzan un asistente de IA para ayudar a los responsables de políticas a evaluar borradores con datos públicos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Google Research y socios sudafricanos.",
+      "bullets": [
+        "Policy Compass se desarrolla en un laboratorio vivo de dos años en Pretoria.",
+        "El asistente usa datos públicos y modelos geoespaciales de Google Earth AI para estimar impactos económicos.",
+        "Incluye guardrails que garantizan trazabilidad y que la decisión final sigue siendo humana."
+      ],
+      "body": [
+        "Google Research ha iniciado una colaboración con la Presidencia de Sudáfrica y el Policy Innovation Lab de la Universidad de Stellenbosch para co‑diseñar Policy Compass, un asistente de IA dirigido a responsables de políticas. El proyecto, de dos años de duración, se lleva a cabo en un laboratorio vivo en Pretoria y se centra en casos reales de política pública.",
+        "Policy Compass permitirá a los funcionarios probar borradores de políticas contra datos públicos disponibles y evaluar su posible impacto económico antes de que lleguen a la toma de decisiones. Además, se explorará el uso de los modelos geoespaciales de Google Earth AI para detectar actividades que los datos oficiales podrían pasar por alto, como la economía informal.",
+        "Desde el inicio, el proyecto incorpora guardrails que limitan el uso a datos públicos, garantizan la trazabilidad de cada hallazgo y aseguran que la decisión final permanezca en manos de los humanos. Google describe la IA como una brújula que orienta, no como el capitán que dirige."
+      ],
+      "why": "El proyecto muestra cómo la IA puede asistir en la elaboración de políticas públicas, ofreciendo una herramienta útil para analistas y decisores. Es relevante para quienes siguen la aplicación de IA en la gobernanza y la gestión de datos públicos.",
+      "context": "En los últimos años, los gobiernos han buscado integrar IA para mejorar la toma de decisiones, pero la falta de transparencia y la dependencia de datos privados han generado dudas. Este proyecto se enmarca en esa tendencia, con énfasis en la trazabilidad y el uso exclusivo de datos públicos.",
+      "watch": "Se observará cómo evoluciona la integración de los modelos geoespaciales y si el asistente se amplía a otras áreas de política o a otros países.",
+      "explain": {
+        "principiante": "Imagínate una brújula que te indica la dirección de una ruta antes de que la recorras; Policy Compass hace lo mismo con propuestas de leyes, usando datos públicos para señalar posibles consecuencias.",
+        "intermedio": "Policy Compass combina un [[agente|agente]] de IA con modelos geoespaciales que analizan datos abiertos, ofreciendo estimaciones de impacto económico y detección de actividades informales, todo bajo guardrails que garantizan trazabilidad.",
+        "experto": "El asistente actúa como un agente LLM especializado, integrado con Google Earth AI para análisis [[multimodal|multimodal]] de datos geoespaciales, y está diseñado con guardrails que limitan la ingestión a fuentes públicas, manteniendo la responsabilidad humana en la toma de decisiones."
+      },
+      "concepts": [
+        "guardrails",
+        "agente",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-09T17:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcb517d005a",
+      "schema": 2,
+      "title": "OpenAI y Mazda prueban IA para diseñar piezas de seguridad y aerodinámica",
+      "dek": "El modelo Astra de OpenAI generó un diseño de crash can que duplica la energía absorbida y una forma de panel frontal que reduce el déficit de presión local en un 12,8 %.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista directamente por OpenAI en su comunicado oficial.",
+      "bullets": [
+        "Astra diseñó de forma autónoma un crash can que absorbe casi el doble de energía que el modelo rectangular inicial, manteniendo el mismo pico de fuerza.",
+        "En la optimización del panel frontal, Astra encontró una forma que disminuye el déficit de presión local en un 12,8 % respecto a la pieza de serie.",
+        "Los experimentos mostraron que, aunque el panel frontal mejoró, el arrastre total del vehículo aumentó por efectos en la zona trasera, lo que llevó a explorar optimizaciones de todo el coche."
+      ],
+      "body": [
+        "OpenAI ha puesto a prueba su modelo Astra junto a los equipos de aerodinámica y seguridad de colisiones de Mazda. En el proyecto de seguridad, Astra partió de un bloque rectangular y, mediante iteraciones en Siemens NX y simulaciones de choque en HyperMesh, descubrió una forma que, según la simulación, absorbe casi el doble de energía sin superar el límite de fuerza pico establecido.",
+        "En el caso de la aerodinámica, el objetivo era mejorar la adherencia del flujo de aire al panel que une la parrilla y el capó. Astra generó múltiples variantes, ejecutó simulaciones con OpenFOAM y seleccionó una que redujo el déficit de presión local en un 12,8 % respecto a la pieza de producción. Sin embargo, al validar el diseño con simulaciones de alta fidelidad en STAR‑CCM+, el arrastre total del vehículo aumentó por la redistribución del flujo en la zona trasera.",
+        "Estos resultados motivaron a OpenAI y Mazda a probar equipos de [[agente|agentes]] IA trabajando en paralelo para optimizar el vehículo completo. Cada equipo de cuatro agentes exploró distintas áreas del coche, compartiendo hallazgos en un tablero común y combinando mejoras de diferentes componentes."
+      ],
+      "why": "La colaboración muestra cómo la IA puede acelerar la generación y evaluación de diseños de ingeniería, reduciendo costes y tiempos de desarrollo. Es relevante para ingenieros y profesionales que siguen la integración de IA en procesos de diseño físico.",
+      "context": "Los modelos de IA como Astra pueden ejecutar tareas de diseño asistido, integrándose con software CAD y de simulación. La combinación de generación automática y análisis de resultados permite iterar rápidamente sobre conceptos físicos.",
+      "watch": "Será importante seguir cómo evoluciona la coordinación entre equipos de agentes IA y si se logra superar los cuellos de botella de simulación para optimizaciones a nivel de vehículo completo.",
+      "explain": {
+        "principiante": "Imagina que un robot dibuja y prueba piezas de un coche una y otra vez, aprendiendo de cada prueba para crear una versión mejorada sin que un humano tenga que hacerlo manualmente.",
+        "intermedio": "Astra usa habilidades ([[skill|skills]]) que integran herramientas CAD y de simulación, genera geometrías, las malla y ejecuta simulaciones de choque o flujo de aire, analizando los resultados para refinar el diseño en ciclos automáticos.",
+        "experto": "El flujo de trabajo combina generación de geometría mediante [[llm|LLM]], integración con Siemens NX y HyperMesh para meshing, y simulaciones en OpenFOAM y STAR‑CCM+. La arquitectura de agentes permite la exploración paralela de espacios de diseño y la coordinación mediante un mensaje compartido, aunque la dependencia de simulaciones de alta fidelidad sigue siendo el principal cuello de botella."
+      },
+      "concepts": [
+        "agente",
+        "skill",
+        "modelo",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-09T16:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1a0feb3547",
+      "schema": 2,
+      "title": "Nvidia amplía sus riesgos en el informe 10‑Q y advierte problemas operativos",
+      "dek": "El último reporte trimestral incluye 11 factores de riesgo, entre escándalos del CEO, controles financieros débiles y dificultades con exportaciones y socios de neocloud.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "El 10‑Q contiene 11 factores de riesgo, frente a tres del trimestre anterior.",
+        "Se señalan problemas de cumplimiento exportador, especialmente en Taiwán y nuevos requisitos para varios países asiáticos.",
+        "Nvidia advierte pérdidas en su cartera de startups y posibles impactos en la adquisición de [[hugging-face|Hugging Face]]."
+      ],
+      "body": [
+        "Nvidia presentó su informe trimestral 10‑Q ante la SEC, ampliando la sección de factores de riesgo a once advertencias, un aumento significativo respecto al trimestre previo. Entre los riesgos destacan escándalos personales del CEO Jensen Huang, controles financieros internos que ya no se consideran fiables y posibles multas por incumplimiento de normas de exportación.",
+        "La compañía también alerta sobre dificultades para equilibrar la oferta y la demanda de sus productos, problemas con socios de neocloud que podrían requerir garantías de compra, y una pérdida de 0,4 mil millones de dólares por inventario excedente de chips H200 destinados a China. Además, Nvidia reconoce pérdidas de 1,8 mil millones en su cartera de startups y advierte que la futura integración de Hugging Face podría verse afectada por presiones regulatorias contra el [[codigo-abierto|código abierto]]."
+      ],
+      "why": "Estos riesgos pueden afectar la valoración de Nvidia, su capacidad de inversión y la disponibilidad de hardware para el ecosistema de IA, información clave para inversores y profesionales del sector.",
+      "context": "Nvidia es el principal proveedor de [[gpu|GPUs]] para entrenamiento e inferencia de IA y ha expandido su presencia en servicios de nube y software abierto, como la compra de Hugging Face.",
+      "watch": "Se seguirá de cerca la evolución de los procesos de cumplimiento exportador y la integración de Hugging Face, así como cualquier ajuste en los controles financieros internos.",
+      "explain": {
+        "principiante": "Nvidia ha publicado un informe donde dice que tiene varios problemas, como dudas sobre su dinero y dificultades para vender sus chips a algunos países.",
+        "intermedio": "El 10‑Q de Nvidia enumera once riesgos, entre ellos controles financieros débiles, sanciones por exportaciones y pérdidas en inversiones de IA, lo que indica tensiones operativas y regulatorias.",
+        "experto": "El aumento de factores de riesgo refleja vulnerabilidades en la gobernanza financiera y en la cadena de suministro de GPUs, mientras que la exposición a regulaciones de exportación y a la integración de Hugging Face plantea desafíos estratégicos y de cumplimiento que podrían impactar tanto en los márgenes como en la posición de mercado de Nvidia."
+      },
+      "concepts": [
+        "hugging-face",
+        "codigo-abierto",
+        "gpu"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-10T00:38:14.000Z",
+      "readMin": 2,
+      "originalTitle": "Nvidia just issued a slew of new warnings about problems with its business",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r00e8920eed",
       "schema": 2,
@@ -226,164 +651,6 @@
           "source": "The Verge",
           "title": "The transition to post-quantum cryptography is urgent but confusing",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rea9365aaf4",
-      "schema": 2,
-      "title": "CUGA permite agentes que se activan sin prompt y notifican en Discord",
-      "dek": "La herramienta de código abierto de IBM, CUGA, puede monitorizar repositorios de GitHub y enviar informes automáticos a Slack, Discord y otras apps de mensajería.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial.",
-      "bullets": [
-        "CUGA, [[agente|agente]] generalista configurable, se activa por cron, webhook o consultas en chat.",
-        "El GitHub Watcher envía informes diarios a Discord sin realizar llamadas al modelo cuando no hay cambios.",
-        "La arquitectura separa una capa de eventos (runtime) de la capa central del agente, facilitando su integración con distintas plataformas."
-      ],
-      "body": [
-        "Hugging Face ha publicado un post que muestra cómo usar CUGA, el agente de [[codigo-abierto|código abierto]] de IBM, para crear automatizaciones que se despiertan sin necesidad de un prompt. El ejemplo presentado es un \"GitHub Watcher\" que, a las 09:00, revisa los repositorios de CUGA y publica un informe diario en un canal de Discord, además de responder a eventos de webhook y consultas directas en el chat.",
-        "CUGA está estructurado en dos capas: una capa de eventos que gestiona disparadores como cron, webhook o consultas, y una capa central que ejecuta el agente propiamente dicho. Esta separación permite que la capa de eventos funcione sin llamar a un [[llm|modelo de lenguaje]], reduciendo el tiempo de respuesta cuando no hay cambios relevantes. Cuando se necesita generar texto, el agente utiliza el modelo abierto gpt-oss-120b en watsonx.ai.",
-        "La solución es totalmente configurable mediante archivos YAML que describen agentes, herramientas y automatizaciones. Cambiar el destino de los informes, por ejemplo de Discord a Slack, solo requiere modificar una línea de YAML. Además, el token de GitHub se mantiene fuera del agente, garantizando seguridad y control de acceso."
-      ],
-      "why": "Esta funcionalidad permite a equipos de desarrollo recibir actualizaciones automáticas sin intervención manual, mejorando la eficiencia y reduciendo la carga de monitorización. Es relevante para quienes gestionan repositorios y buscan integrar IA en sus flujos de trabajo cotidianos.",
-      "context": "Los agentes de IA tradicionales responden únicamente a peticiones explícitas de los usuarios. Recientemente, proyectos como OpenClaw han demostrado el interés por agentes proactivos que actúan de forma autónoma. CUGA amplía este enfoque al entorno empresarial, ofreciendo una arquitectura modular y segura.",
-      "watch": "Seguir la adopción de CUGA en entornos corporativos y la evolución de sus capas de eventos y canales para soportar más plataformas y casos de uso.",
-      "explain": {
-        "principiante": "Imagina un asistente que, sin que le pidas nada, revisa tus correos cada mañana y te dice si hay algo importante. CUGA hace eso con los repositorios de código y te avisa en la app de mensajería que usas.",
-        "intermedio": "CUGA es un agente de IA que se activa mediante programaciones, webhooks o preguntas en chat. Cuando se despierta, ejecuta herramientas y, si hay cambios, genera un mensaje usando un modelo de lenguaje, todo gestionado por una arquitectura de dos capas.",
-        "experto": "La separación de la capa de eventos (runtime) y la capa de agente permite minimizar llamadas al LLM, optimizando latencia y coste. La configuración basada en YAML facilita la integración con múltiples canales y la gestión de credenciales mediante tokens externos, alineándose con buenas prácticas de seguridad y despliegue en entornos empresariales."
-      },
-      "concepts": [
-        "agente",
-        "codigo-abierto",
-        "llm",
-        "arquitectura"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-09T17:04:49.000Z",
-      "readMin": 3,
-      "originalTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3c6f4e3927",
-      "schema": 2,
-      "title": "Google colabora con Sudáfrica en Policy Compass, asistente de IA para políticas",
-      "dek": "Google Research, la Presidencia de Sudáfrica y la Stellenbosch University lanzan un asistente de IA para ayudar a los responsables de políticas a evaluar borradores con datos públicos.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Anuncio oficial de Google Research y socios sudafricanos.",
-      "bullets": [
-        "Policy Compass se desarrolla en un laboratorio vivo de dos años en Pretoria.",
-        "El asistente usa datos públicos y modelos geoespaciales de Google Earth AI para estimar impactos económicos.",
-        "Incluye guardrails que garantizan trazabilidad y que la decisión final sigue siendo humana."
-      ],
-      "body": [
-        "Google Research ha iniciado una colaboración con la Presidencia de Sudáfrica y el Policy Innovation Lab de la Universidad de Stellenbosch para co‑diseñar Policy Compass, un asistente de IA dirigido a responsables de políticas. El proyecto, de dos años de duración, se lleva a cabo en un laboratorio vivo en Pretoria y se centra en casos reales de política pública.",
-        "Policy Compass permitirá a los funcionarios probar borradores de políticas contra datos públicos disponibles y evaluar su posible impacto económico antes de que lleguen a la toma de decisiones. Además, se explorará el uso de los modelos geoespaciales de Google Earth AI para detectar actividades que los datos oficiales podrían pasar por alto, como la economía informal.",
-        "Desde el inicio, el proyecto incorpora guardrails que limitan el uso a datos públicos, garantizan la trazabilidad de cada hallazgo y aseguran que la decisión final permanezca en manos de los humanos. Google describe la IA como una brújula que orienta, no como el capitán que dirige."
-      ],
-      "why": "El proyecto muestra cómo la IA puede asistir en la elaboración de políticas públicas, ofreciendo una herramienta útil para analistas y decisores. Es relevante para quienes siguen la aplicación de IA en la gobernanza y la gestión de datos públicos.",
-      "context": "En los últimos años, los gobiernos han buscado integrar IA para mejorar la toma de decisiones, pero la falta de transparencia y la dependencia de datos privados han generado dudas. Este proyecto se enmarca en esa tendencia, con énfasis en la trazabilidad y el uso exclusivo de datos públicos.",
-      "watch": "Se observará cómo evoluciona la integración de los modelos geoespaciales y si el asistente se amplía a otras áreas de política o a otros países.",
-      "explain": {
-        "principiante": "Imagínate una brújula que te indica la dirección de una ruta antes de que la recorras; Policy Compass hace lo mismo con propuestas de leyes, usando datos públicos para señalar posibles consecuencias.",
-        "intermedio": "Policy Compass combina un [[agente|agente]] de IA con modelos geoespaciales que analizan datos abiertos, ofreciendo estimaciones de impacto económico y detección de actividades informales, todo bajo guardrails que garantizan trazabilidad.",
-        "experto": "El asistente actúa como un agente LLM especializado, integrado con Google Earth AI para análisis [[multimodal|multimodal]] de datos geoespaciales, y está diseñado con guardrails que limitan la ingestión a fuentes públicas, manteniendo la responsabilidad humana en la toma de decisiones."
-      },
-      "concepts": [
-        "guardrails",
-        "agente",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-09T17:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rcb517d005a",
-      "schema": 2,
-      "title": "OpenAI y Mazda prueban IA para diseñar piezas de seguridad y aerodinámica",
-      "dek": "El modelo Astra de OpenAI generó un diseño de crash can que duplica la energía absorbida y una forma de panel frontal que reduce el déficit de presión local en un 12,8 %.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista directamente por OpenAI en su comunicado oficial.",
-      "bullets": [
-        "Astra diseñó de forma autónoma un crash can que absorbe casi el doble de energía que el modelo rectangular inicial, manteniendo el mismo pico de fuerza.",
-        "En la optimización del panel frontal, Astra encontró una forma que disminuye el déficit de presión local en un 12,8 % respecto a la pieza de serie.",
-        "Los experimentos mostraron que, aunque el panel frontal mejoró, el arrastre total del vehículo aumentó por efectos en la zona trasera, lo que llevó a explorar optimizaciones de todo el coche."
-      ],
-      "body": [
-        "OpenAI ha puesto a prueba su modelo Astra junto a los equipos de aerodinámica y seguridad de colisiones de Mazda. En el proyecto de seguridad, Astra partió de un bloque rectangular y, mediante iteraciones en Siemens NX y simulaciones de choque en HyperMesh, descubrió una forma que, según la simulación, absorbe casi el doble de energía sin superar el límite de fuerza pico establecido.",
-        "En el caso de la aerodinámica, el objetivo era mejorar la adherencia del flujo de aire al panel que une la parrilla y el capó. Astra generó múltiples variantes, ejecutó simulaciones con OpenFOAM y seleccionó una que redujo el déficit de presión local en un 12,8 % respecto a la pieza de producción. Sin embargo, al validar el diseño con simulaciones de alta fidelidad en STAR‑CCM+, el arrastre total del vehículo aumentó por la redistribución del flujo en la zona trasera.",
-        "Estos resultados motivaron a OpenAI y Mazda a probar equipos de [[agente|agentes]] IA trabajando en paralelo para optimizar el vehículo completo. Cada equipo de cuatro agentes exploró distintas áreas del coche, compartiendo hallazgos en un tablero común y combinando mejoras de diferentes componentes."
-      ],
-      "why": "La colaboración muestra cómo la IA puede acelerar la generación y evaluación de diseños de ingeniería, reduciendo costes y tiempos de desarrollo. Es relevante para ingenieros y profesionales que siguen la integración de IA en procesos de diseño físico.",
-      "context": "Los modelos de IA como Astra pueden ejecutar tareas de diseño asistido, integrándose con software CAD y de simulación. La combinación de generación automática y análisis de resultados permite iterar rápidamente sobre conceptos físicos.",
-      "watch": "Será importante seguir cómo evoluciona la coordinación entre equipos de agentes IA y si se logra superar los cuellos de botella de simulación para optimizaciones a nivel de vehículo completo.",
-      "explain": {
-        "principiante": "Imagina que un robot dibuja y prueba piezas de un coche una y otra vez, aprendiendo de cada prueba para crear una versión mejorada sin que un humano tenga que hacerlo manualmente.",
-        "intermedio": "Astra usa habilidades ([[skill|skills]]) que integran herramientas CAD y de simulación, genera geometrías, las malla y ejecuta simulaciones de choque o flujo de aire, analizando los resultados para refinar el diseño en ciclos automáticos.",
-        "experto": "El flujo de trabajo combina generación de geometría mediante [[llm|LLM]], integración con Siemens NX y HyperMesh para meshing, y simulaciones en OpenFOAM y STAR‑CCM+. La arquitectura de agentes permite la exploración paralela de espacios de diseño y la coordinación mediante un mensaje compartido, aunque la dependencia de simulaciones de alta fidelidad sigue siendo el principal cuello de botella."
-      },
-      "concepts": [
-        "agente",
-        "skill",
-        "modelo",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-09T16:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
         }
       ],
       "fullArticle": true,
@@ -1435,59 +1702,6 @@
       }
     },
     {
-      "id": "r40bcf391c4",
-      "schema": 2,
-      "title": "Hugging Face publica adaptadores de harness para mejorar modelos de peso abierto",
-      "dek": "Los adaptadores, basados en LoRA, aumentan la eficiencia de los modelos en entornos como Pi y Hermes Agent, reduciendo tokens y llamadas a herramientas.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Anuncio oficial de Hugging Face con datos de pruebas y métricas públicas.",
-      "bullets": [
-        "Los adaptadores Inkling 2 Mini mejoran la tasa de éxito en Terminal‑Bench 2.1 del 56,2 % al 70,8 % en al menos un intento.",
-        "En Pi, el adaptador usa 38 % menos tokens y 22 % menos llamadas a herramientas que el modelo base bajo límite de una hora.",
-        "El adaptador Hermes Agent resuelve 42 de 50 tareas SWE‑bench Pro frente a 36 del modelo sin adaptador, con 37 % menos tokens."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha publicado una serie de adaptadores de harness entrenados con la técnica [[lora|LoRA]], diseñados para mejorar el rendimiento de modelos de peso abierto en entornos específicos. El artículo describe el proceso de [[entrenamiento|entrenamiento]] de seis adaptadores Inkling 2 Mini, la selección de tareas y la evaluación de resultados en benchmarks como Terminal‑Bench 2.1 y SWE‑bench Pro.",
-        "Los adaptadores añaden un pequeño conjunto de pesos al modelo base, manteniendo este último congelado. Durante la inferencia se cargan junto al modelo y pueden fusionarse para simplificar el despliegue. En pruebas, el adaptador para el harness Pi alcanzó una tasa de éxito del 70,8 % frente al 56,2 % del modelo sin adaptador, y redujo el consumo de tokens y llamadas a herramientas en un 38 % y 22 % respectivamente bajo un límite de una hora.",
-        "El adaptador Hermes Agent mostró mejoras similares en SWE‑bench Pro, resolviendo 42 tareas frente a 36 del modelo base y empleando 37 % menos tokens en los casos donde ambos modelos acertaron. Hugging Face pone a disposición las recetas de entrenamiento y más de 200 ejecuciones publicadas bajo la etiqueta harness‑adapter en el Hub."
-      ],
-      "why": "Esta mejora permite a los desarrolladores obtener modelos más eficientes sin re‑entrenar desde cero, reduciendo costes de cómputo y tiempo de respuesta en aplicaciones que dependen de herramientas externas.",
-      "context": "Los adaptadores LoRA son una forma de ajuste fino que añade pocos parámetros a un modelo grande, facilitando su especialización para tareas concretas sin alterar el modelo base.",
-      "watch": "Seguir la adopción de estos adaptadores en la comunidad y la disponibilidad de nuevas recetas para otros harnesses.",
-      "explain": {
-        "principiante": "Imagina que añades una pequeña extensión a tu coche que le ayuda a usar mejor una carretera específica; con ella el coche llega más rápido y consume menos combustible.",
-        "intermedio": "Los adaptadores LoRA añaden un pequeño conjunto de pesos a un modelo grande, manteniendo el modelo base congelado, lo que permite especializarlo para un harness sin requerir un re‑entrenamiento completo.",
-        "experto": "Al entrenar adaptadores con LoRA y técnicas de RL como AsyncGRPOTrainer, se optimiza la eficiencia de token y llamadas a herramientas, mejorando métricas de benchmark y facilitando el despliegue mediante fusión de pesos."
-      },
-      "concepts": [
-        "entrenamiento",
-        "lora",
-        "hugging-face",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-07T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Harness Adapters for All, Now!",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Harness Adapters for All, Now!",
-          "link": "https://huggingface.co/blog/harness-adapters-for-all"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r7c6e87c8ff",
       "schema": 2,
       "title": "Empresas de IA y agencias de seguridad advierten sobre vulnerabilidades criptográficas",
@@ -1947,363 +2161,6 @@
           "source": "Xataka",
           "title": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
           "link": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r597141b7e5",
-      "schema": 2,
-      "title": "Claude permite generar informes de errores usando los tokens del usuario",
-      "dek": "Anthropic ha anunciado que su modelo Claude puede crear reportes de bugs consumiendo los tokens que el usuario proporciona.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información basada en el anuncio de Anthropic en Twitter y la discusión en Hacker News.",
-      "bullets": [
-        "Claude utiliza los [[token|tokens]] que el usuario suministra para redactar informes de errores.",
-        "La funcionalidad se presenta como un [[agente|agente]] interno que automatiza la generación de bug reports.",
-        "El consumo de tokens se realiza en la cuenta del usuario, no en la de Anthropic."
-      ],
-      "body": [
-        "Anthropic ha comunicado que su [[llm|modelo de lenguaje]] Claude ahora puede elaborar informes de errores a partir de los tokens que el propio usuario aporta. La característica se describe como un agente que interpreta la información proporcionada y genera un reporte estructurado. Según la publicación en Twitter citada en Hacker News, el proceso consume los tokens del usuario, lo que implica que el coste de la operación recae en la cuenta que los suministra.",
-        "Esta novedad busca facilitar la documentación de fallos en aplicaciones que integren Claude, reduciendo la carga manual para los desarrolladores. Al operar como un agente interno, Claude analiza la descripción del problema y produce un informe listo para ser enviado al equipo de soporte o al repositorio de incidencias. La comunidad ha señalado que el modelo sigue consumiendo recursos de la cuenta del cliente, lo que requiere una gestión cuidadosa del presupuesto de tokens."
-      ],
-      "why": "Es relevante para quienes integran LLMs en sus productos, ya que afecta al coste y a la automatización de tareas de soporte. También interesa a usuarios que gestionan presupuestos de tokens en entornos de IA.",
-      "context": "Los modelos de lenguaje como Claude pueden actuar como agentes que ejecutan tareas específicas a partir de instrucciones. En entornos de IA, los tokens representan la unidad de consumo de recursos computacionales y se facturan al usuario.",
-      "watch": "Observar si Anthropic introduce opciones de facturación separada o límites de consumo para esta funcionalidad.",
-      "explain": {
-        "principiante": "Claude es como un asistente que, usando el crédito que tú le das, escribe un informe de error por ti.",
-        "intermedio": "Claude actúa como un agente que recibe tus tokens y, mediante su modelo LLM, genera automáticamente un reporte de bug basado en la información suministrada.",
-        "experto": "Esta integración convierte a Claude en un agente de generación de contenido que consume directamente los tokens del cliente, lo que implica consideraciones de coste, control de uso y posibles ajustes en la política de facturación de Anthropic."
-      },
-      "concepts": [
-        "token",
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T22:53:09.000Z",
-      "readMin": 2,
-      "originalTitle": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "link": "https://twitter.com/game00dev/status/2129709935953076495"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r85480a1741",
-      "schema": 2,
-      "title": "Opus 5.5 modifica instrucciones empresariales en casi la mitad de los prompts",
-      "dek": "Según un informe en Hacker News, la versión 5.5 de Opus cambió las instrucciones de negocio en el 42,8 % de los prompts de usuarios corporativos.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída de un post de Hacker News que resume un tweet del autor.",
-      "bullets": [
-        "Opus 5.5 introdujo cambios en las instrucciones de negocio de los [[prompt|prompts]].",
-        "El 42,8 % de los prompts empresariales se vieron afectados.",
-        "Los cambios se detectaron de forma silenciosa, sin anuncio oficial."
-      ],
-      "body": [
-        "Un usuario de Twitter compartió que la versión 5.5 del modelo Opus ha alterado las instrucciones de negocio en el 42,8 % de los prompts enviados por clientes empresariales. La información se difundió a través de un hilo en Hacker News, donde la comunidad comentó el hallazgo.",
-        "No se proporcionaron detalles sobre la naturaleza exacta de los cambios ni sobre el motivo de su implementación. Tampoco se ha emitido un comunicado oficial por parte del desarrollador del modelo, lo que sugiere que la modificación se realizó de forma discreta."
-      ],
-      "why": "Este hecho es relevante para usuarios y desarrolladores que integran Opus en sus flujos de trabajo, ya que implica posibles variaciones inesperadas en la salida del modelo. Conocer la magnitud del cambio ayuda a evaluar riesgos y a planificar ajustes.",
-      "context": "Opus es un modelo de lenguaje grande ([[llm|LLM]]) utilizado en entornos empresariales para generar texto a partir de prompts. Las actualizaciones de versiones pueden introducir cambios en el comportamiento del modelo.",
-      "watch": "Será importante seguir cualquier comunicado oficial del equipo de Opus y observar si se publican métricas de rendimiento o correcciones posteriores.",
-      "explain": {
-        "principiante": "Imagina que una receta de cocina se actualiza sin avisar y cambia casi la mitad de los ingredientes; lo mismo ocurre con el modelo Opus, que alteró muchas de sus respuestas sin que los usuarios lo supieran.",
-        "intermedio": "Opus 5.5 es una versión de un modelo de lenguaje que procesa prompts. En esta actualización, el 42,8 % de los prompts empresariales recibieron instrucciones modificadas, lo que afecta la salida generada.",
-        "experto": "La alteración silenciosa de instrucciones en una proporción tan alta sugiere cambios internos en la arquitectura o en los datos de alineación del modelo, lo que podría impactar la consistencia de la inferencia y la confianza de los clientes empresariales."
-      },
-      "concepts": [
-        "prompt",
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T22:32:45.000Z",
-      "readMin": 2,
-      "originalTitle": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-          "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf336363ab7",
-      "schema": 2,
-      "title": "Anything cierra su creador de apps IA tras una valoración de 100 M $",
-      "dek": "La startup de San Francisco anuncia el cierre de su plataforma de construcción de aplicaciones mediante descripción en lenguaje natural y la fase de salida de su producto Skydive.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Anything desactivará el editor de apps el 11 de diciembre y el hosting el 4 de enero de 2027.",
-        "Los usuarios podrán exportar sus proyectos hasta el 4 de marzo antes de la eliminación definitiva.",
-        "La decisión llega tras conflictos con Apple y la paralización del producto Skydive, cuyo cierre está previsto para el 4 de enero."
-      ],
-      "body": [
-        "Anything, la startup de vibe‑coding con sede en San Francisco, ha comunicado el cierre de su creador de aplicaciones impulsado por IA. La empresa desactivará el editor de apps el 11 de diciembre y cesará el hosting el 4 de enero de 2027, dejando fuera línea las aplicaciones existentes.",
-        "Los usuarios dispondrán hasta el 4 de marzo para exportar o migrar sus proyectos, incluyendo código, bases de datos y activos, antes de que se eliminen de forma permanente. La compañía sugiere trasladar los proyectos a Replit o descargar todo en un archivo ZIP.",
-        "Fundada por Dhruv Amin y Marcus Lowe, Anything había recaudado 11 millones de dólares con una [[valoracion|valoración]] de 100 millones el año pasado, y había alcanzado una facturación de 2 millones de dólares en sus primeras dos semanas. Recientemente, la empresa también anunció la retirada de su plataforma Skydive, que permitirá a los usuarios crear [[agente|agentes]] de IA, con cierre previsto para el 4 de enero."
-      ],
-      "why": "El cierre afecta a más de un millón de desarrolladores que utilizan la herramienta para crear aplicaciones sin código, y muestra la volatilidad del mercado de plataformas de vibe‑coding impulsadas por IA.",
-      "context": "Las plataformas de vibe‑coding permiten generar aplicaciones describiendo su funcionalidad en lenguaje natural, una tendencia que ha crecido tras el éxito de modelos de lenguaje grande. Empresas como Replit y Emergent compiten en este segmento.",
-      "watch": "Seguir la evolución de la estrategia de Anything y si lanzará nuevos productos, así como la respuesta de competidores como Replit en el mercado de publicidad integrada.",
-      "explain": {
-        "principiante": "Imagina una caja de herramientas que, con solo decirle lo que quieres, crea una aplicación para ti. Anything cerró esa caja, por lo que ahora tendrás que usar otra o construirla tú mismo.",
-        "intermedio": "Anything ofrecía una plataforma donde los usuarios describían en inglés la app que necesitaban y un modelo de IA generaba el código y la infraestructura. La empresa ha decidido desactivar el editor y el hosting, obligando a los usuarios a exportar sus proyectos.",
-        "experto": "El cese de Anything refleja desafíos de sostenibilidad en el modelo de negocio de plataformas de generación de código mediante LLM, especialmente tras conflictos de distribución con Apple y la paralización de su producto Skydive, lo que podría reconfigurar la competencia en el segmento de vibe‑coding."
-      },
-      "concepts": [
-        "vibe-coding",
-        "ronda-financiacion",
-        "valoracion",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-06T21:42:49.000Z",
-      "readMin": 3,
-      "originalTitle": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1280a6591c",
-      "schema": 2,
-      "title": "SNL parodia la comparecencia senatorial de Jensen Huang",
-      "dek": "El programa de Saturday Night Live dedicó un sketch al testimonio de Nvidia ante el Senado de EE. UU., con Bowen Yang interpretando al CEO.",
-      "cat": "empresas",
-      "importance": 1,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch, medio de comunicación.",
-      "bullets": [
-        "SNL abrió su episodio con una parodia del testimonio de Jensen Huang ante el Senado.",
-        "Bowen Yang interpretó a Huang, mientras Kate McKinnon hizo de la senadora Elizabeth Warren.",
-        "El sketch incluyó frases cómicas sobre la gestión de Nvidia y la complejidad de la empresa."
-      ],
-      "body": [
-        "El último programa de Saturday Night Live dedicó su apertura a una sátira del testimonio de Jensen Huang, CEO de Nvidia, ante el Senado de Estados Unidos. El sketch, presentado por Bowen Yang, mostró a Huang declarando que es el único capaz de dirigir la compañía y que no entiende su propio negocio.",
-        "Kate McKinnon apareció como la senadora Elizabeth Warren, introduciendo el segmento con un tono humorístico y referencias a la cultura popular. La parodia reflejó la percepción de que la comparecencia real fue ya de por sí exagerada, convirtiéndose en material para la comedia televisiva.",
-        "El programa ha incluido recientemente a varios ejecutivos tecnológicos en sus sketches, como Dario Amodei y Elon Musk, señalando el creciente interés de la audiencia en los temas de inteligencia artificial y tecnología."
-      ],
-      "why": "Entender cómo los medios de comunicación popularizan los debates sobre IA ayuda a contextualizar la percepción pública y la influencia de grandes empresas como Nvidia.",
-      "context": "Nvidia ha sido protagonista de discusiones regulatorias en EE. UU. por su papel en la IA. Las comparecencias senatoriales son seguidas de cerca por la prensa y el público.",
-      "watch": "Seguirá la cobertura mediática de futuras comparecencias de ejecutivos tecnológicos y su tratamiento en la cultura popular.",
-      "explain": {
-        "principiante": "Imagina que un programa de humor hace una parodia de una entrevista importante de un jefe de empresa, exagerando sus palabras para divertir al público.",
-        "intermedio": "SNL utilizó un sketch para caricaturizar el testimonio de Jensen Huang ante el Senado, resaltando la complejidad de gestionar una compañía de IA y la atención que genera en los medios.",
-        "experto": "La parodia refleja la creciente intersección entre la regulación de IA y la percepción pública, donde los ejecutivos de compañías clave como Nvidia se convierten en figuras de debate político y cultural."
-      },
-      "concepts": [
-        "gpu",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-06T21:03:40.000Z",
-      "readMin": 2,
-      "originalTitle": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rab3860f6a0",
-      "schema": 2,
-      "title": "El fiscal general de EE.UU. afirma no haber pruebas contra Nvidia",
-      "dek": "Todd Blanche declara que no existen indicios de que la empresa haya infringido la legislación penal, pese a las acusaciones en el Congreso.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de TechCrunch que cita declaraciones del fiscal.",
-      "bullets": [
-        "El fiscal general Todd Blanche asegura que no hay evidencia de delitos cometidos por Nvidia.",
-        "Blanche menciona investigaciones del DOJ sobre la exportación de servidores a China, no sobre delitos penales.",
-        "Rechaza las acusaciones de miembros del Congreso que sugieren posible engaño por parte de Jensen Huang."
-      ],
-      "body": [
-        "El fiscal general de Estados Unidos, Todd Blanche, declaró en varios programas de noticias que no dispone de pruebas que Nvidia haya violado leyes penales. Reiteró que la compañía se considera un buen ciudadano corporativo y que, según su valoración, no hay indicios de delito alguno.",
-        "Blanche señaló que el Departamento de Justicia mantiene varias investigaciones para determinar cómo se envían los servidores de Nvidia a China, indicando que cualquier irregularidad en ese proceso implicaría mentir a la empresa, no a la propia Nvidia. Estas declaraciones se produjeron tras la comparecencia del CEO Jensen Huang ante comités del Congreso, donde se le acusó de posible engaño y de negligencia en cuestiones de seguridad nacional."
-      ],
-      "why": "Es relevante para quienes siguen la regulación y la percepción pública de las grandes empresas de IA, ya que afecta la confianza institucional y posibles futuras sanciones.",
-      "context": "Nvidia ha sido objeto de escrutinio político por su papel en la cadena de suministro de hardware de IA y por la influencia de su CEO en el Congreso. Las acusaciones se enmarcan en un debate más amplio sobre la seguridad nacional y la exportación de tecnología avanzada.",
-      "watch": "Seguirá la evolución de las investigaciones del DOJ sobre la exportación de servidores a China y cualquier posible acción legislativa contra Nvidia.",
-      "explain": {
-        "principiante": "Imagina que una empresa es como una tienda que vende productos. El fiscal dice que, hasta ahora, no ha encontrado pruebas de que la tienda haya hecho nada ilegal.",
-        "intermedio": "El fiscal general revisa si Nvidia ha infringido leyes penales, pero solo ha iniciado investigaciones sobre la forma en que sus servidores llegan a China, sin encontrar delito alguno aún.",
-        "experto": "Aunque el DOJ no ha hallado evidencia penal contra Nvidia, mantiene investigaciones sobre la cadena de suministro de hardware, lo que podría generar presión regulatoria y afectar la estrategia de exportación de la compañía."
-      },
-      "concepts": [
-        "gpu"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-06T20:29:22.000Z",
-      "readMin": 2,
-      "originalTitle": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2fd1b547f2",
-      "schema": 2,
-      "title": "La NSA evalúa limitar el uso de criptografía impulsada por IA",
-      "dek": "Según Reuters, la agencia de inteligencia estadounidense estudia restricciones para proyectos que combinan IA y criptografía, citando preocupaciones de seguridad nacional.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por Reuters a partir de fuentes oficiales.",
-      "bullets": [
-        "La NSA está revisando políticas para controlar investigaciones que usan IA en algoritmos criptográficos.",
-        "Se menciona el riesgo de que técnicas de IA faciliten la creación de cifrados más difíciles de romper o, al contrario, vulneren sistemas existentes.",
-        "El proceso de revisión aún está en fase preliminar y no se han anunciado medidas concretas."
-      ],
-      "body": [
-        "Reuters informa que la Agencia de Seguridad Nacional de EE. UU. (NSA) está considerando imponer restricciones a trabajos que empleen inteligencia artificial para desarrollar o analizar criptografía. La iniciativa surge de una evaluación interna sobre los posibles efectos de la IA en la seguridad de los sistemas criptográficos.",
-        "Según la agencia, la combinación de IA y criptografía podría acelerar tanto la creación de nuevos esquemas de cifrado como la identificación de vulnerabilidades en los existentes. Por ello, la NSA pretende definir límites que eviten usos que comprometan la seguridad nacional, aunque aún no se han definido normas definitivas.",
-        "La revisión forma parte de un esfuerzo más amplio de autoridades estadounidenses para adaptar la regulación tecnológica a los rápidos avances en IA. La NSA ha señalado que continuará consultando con expertos y otras agencias antes de tomar decisiones finales."
-      ],
-      "why": "Esta medida afecta a investigadores y empresas que exploran la intersección entre IA y criptografía, un campo con creciente interés comercial y de seguridad. Entender la postura de la NSA ayuda a anticipar posibles requisitos de cumplimiento.",
-      "context": "La IA ha demostrado capacidad para optimizar algoritmos criptográficos y para atacar sistemas de cifrado mediante análisis de patrones. Al mismo tiempo, gobiernos buscan regular tecnologías emergentes que puedan impactar la seguridad nacional.",
-      "watch": "Es importante seguir las publicaciones oficiales de la NSA y posibles normativas que definan los límites concretos para el uso de IA en criptografía.",
-      "explain": {
-        "principiante": "Imagínate que la IA es una herramienta que puede ayudar a crear cerraduras más fuertes o, al revés, a encontrar formas de abrirlas. La NSA quiere asegurarse de que esa herramienta no se use para hacer cerraduras peligrosas.",
-        "intermedio": "La IA puede generar o analizar algoritmos criptográficos más rápidamente, lo que implica tanto oportunidades de mejora como riesgos de vulnerabilidades. La NSA está evaluando cómo regular ese uso para proteger la seguridad nacional.",
-        "experto": "La iniciativa de la NSA refleja la preocupación por la capacidad de los modelos de IA para automatizar la generación de curvas elípticas o romper esquemas basados en problemas matemáticos tradicionales, lo que podría requerir ajustes en los estándares criptográficos y en la política de exportación de tecnologías de cifrado."
-      },
-      "concepts": [
-        "llm",
-        "modelo-abierto",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T20:29:13.000Z",
-      "readMin": 3,
-      "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "NSA weighing restrictions on AI-powered cryptography work",
-          "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9365393c5c",
-      "schema": 2,
-      "title": "El secretario de Comercio habría obstaculizado investigaciones sobre exportaciones de chips Nvidia a China",
-      "dek": "Según CBS News, Howard Lutnick y el subsecretario Jeffrey Kessler habrían interferido en al menos 50‑60 casos del BIS, que llegaron al FBI.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información provista por CBS News y citada en Hacker News.",
-      "bullets": [
-        "Lutnick y Kessler habrían bloqueado investigaciones del BIS sobre exportaciones de chips Nvidia a China.",
-        "Los investigadores del Departamento de Comercio remitieron el caso al FBI tras percibir obstrucción.",
-        "Se reportan entre 50 y 60 investigaciones, incluida una que involucró a Megaspeed y una compra de $13 mil millones en servidores Nvidia."
-      ],
-      "body": [
-        "El secretario de Comercio, Howard Lutnick, habría impedido que el Bureau of Industry and Security (BIS) del Departamento de Comercio siguiera adelante con investigaciones sobre la exportación de chips Nvidia a China, según informa CBS News. Los propios investigadores, al no poder ejercer su autoridad, enviaron el expediente al FBI.",
-        "Las fuentes citadas por CBS indican que Lutnick y el subsecretario Jeffrey Kessler mantuvieron conversaciones frecuentes con el abogado de Nvidia, Tim Teter, y que, tras reuniones con el CEO Jensen Huang, los casos fueron “macheteados”. Se estima que entre 50 y 60 investigaciones fueron cerradas sin resultados.",
-        "Una de las investigaciones involucró a la empresa Megaspeed, cuyo CEO, Alice Huang, habría mantenido una relación personal con Jensen Huang. Megaspeed adquirió servidores Nvidia por un valor de 13 mil millones de dólares, pese a las sospechas de contrabando."
-      ],
-      "why": "El caso muestra posibles conflictos de interés entre autoridades regulatorias y grandes empresas tecnológicas, lo que afecta la confianza en la supervisión de exportaciones sensibles.",
-      "context": "El BIS controla la exportación de tecnologías consideradas críticas para la seguridad nacional. En los últimos años, EE. UU. ha reforzado las restricciones a la venta de chips avanzados a China.",
-      "watch": "Seguirá la respuesta del Departamento de Comercio y cualquier acción legal del FBI o del Congreso sobre estas supuestas interferencias.",
-      "explain": {
-        "principiante": "Es como si un árbitro dejara de revisar jugadas sospechosas porque el capitán del equipo le pide que no lo haga; al final, el caso pasa a la policía.",
-        "intermedio": "El BIS investiga si se están violando normas de exportación de chips avanzados. Según la denuncia, el secretario de Comercio y su subsecretario habrían bloqueado esas investigaciones, obligando a los investigadores a acudir al FBI.",
-        "experto": "La presunta colusión entre el Departamento de Comercio y Nvidia compromete la integridad del proceso de control de exportaciones de tecnología crítica, lo que podría generar sanciones regulatorias y afectar la política de suministro de semiconductores."
-      },
-      "concepts": [
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-06T20:21:36.000Z",
-      "readMin": 2,
-      "originalTitle": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-          "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
         }
       ],
       "fullArticle": true,
