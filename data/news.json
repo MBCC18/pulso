@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:53:13.908Z",
+  "generatedAt": "2026-12-10T08:03:43.954Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,64 +57,6 @@
     }
   ],
   "items": [
-    {
-      "id": "re76431827b",
-      "schema": 2,
-      "title": "OpenAI publica estimaciones de agua y energía por consulta de ChatGPT",
-      "dek": "Según un estudio interno, la mitad de las consultas consumen 0,33 Wh y 0,002 ml de agua; el 10 % más intensivo usa hasta 1 ml de agua.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Datos publicados por OpenAI en su informe técnico de julio 2026.",
-      "bullets": [
-        "Mediana de consumo eléctrico por consulta: 0,33 Wh, equivalente a 15 s de TV.",
-        "Mediana de consumo de agua por consulta: 0,002 ml, una gota del tamaño de una semilla de sésamo.",
-        "Percentil 90 de consumo de agua: 1,0 ml, alrededor de una quinta de cucharadita."
-      ],
-      "body": [
-        "OpenAI ha publicado su primera medición que combina el agua consumida directamente en sus [[centro-datos|centros de datos]] y el agua utilizada para generar la electricidad que alimenta las consultas a ChatGPT y Codex. El estudio se basa en datos reales de julio de 2026 y cubre más de una cuarta parte de la capacidad de [[inferencia|inferencia]] de la compañía.",
-        "Los resultados se presentan en tres niveles: mediana, media y percentil 90. La mediana indica que una consulta típica consume 0,33 watt‑hours de energía y 0,002 ml de agua. En el percentil 90, el consumo de agua sube a 1,0 ml, mientras que el consumo eléctrico no se detalla en el informe para ese nivel.",
-        "OpenAI advierte que estos números son una muestra de un mes concreto, que la composición de los centros de datos varía (enfriamiento por circuito cerrado vs evaporativo) y que no incluyen la fase de entrenamiento ni la fabricación de hardware."
-      ],
-      "why": "Entender el consumo de recursos de los modelos de IA ayuda a evaluar su sostenibilidad y a comparar distintas ofertas. Es relevante para usuarios y reguladores que siguen la huella ambiental de la IA.",
-      "context": "Los estudios anteriores ofrecían estimaciones muy diversas, a veces basándose solo en el consumo directo de los centros de datos o en supuestos sobre la generación eléctrica. OpenAI aporta datos medidos directamente en sus instalaciones.",
-      "watch": "Será importante seguir los próximos informes de OpenAI para ver cómo evolucionan estos valores con nuevas optimizaciones y con la expansión a otras regiones.",
-      "explain": {
-        "principiante": "Imagina que cada vez que preguntas a ChatGPT, el ordenador necesita una pequeña cantidad de electricidad, como la que usa la tele unos segundos, y una gota de agua, tan pequeña que apenas se ve.",
-        "intermedio": "El estudio mide la energía en watt‑hours y el agua en mililitros, diferenciando entre la mediana (consulta típica) y el percentil 90 (consultas más intensivas). Incluye tanto el consumo directo del centro de datos como el agua usada para generar la electricidad.",
-        "experto": "Los valores reflejan la variabilidad de los sistemas de refrigeración y la carga de trabajo; la ausencia de datos de consumo eléctrico en el percentil 90 limita la comparación completa. La exclusión del entrenamiento y la fabricación de chips sugiere que la huella total es mayor."
-      },
-      "concepts": [
-        "centro-datos",
-        "inferencia",
-        "prompt",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-09T09:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How much water and electricity does AI use?",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How much water and electricity does AI use?",
-          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-        },
-        {
-          "source": "Hacker News",
-          "title": "How much water and electricity does AI use?",
-          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
     {
       "id": "rede7fc8631",
       "schema": 2,
@@ -423,6 +365,111 @@
           "source": "OpenAI",
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re76431827b",
+      "schema": 2,
+      "title": "OpenAI publica estimaciones de agua y energía por consulta de ChatGPT",
+      "dek": "Según un estudio interno, la mitad de las consultas consumen 0,33 Wh y 0,002 ml de agua; el 10 % más intensivo usa hasta 1 ml de agua.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Datos publicados por OpenAI en su informe técnico de julio 2026.",
+      "bullets": [
+        "Mediana de consumo eléctrico por consulta: 0,33 Wh, equivalente a 15 s de TV.",
+        "Mediana de consumo de agua por consulta: 0,002 ml, una gota del tamaño de una semilla de sésamo.",
+        "Percentil 90 de consumo de agua: 1,0 ml, alrededor de una quinta de cucharadita."
+      ],
+      "body": [
+        "OpenAI ha publicado su primera medición que combina el agua consumida directamente en sus [[centro-datos|centros de datos]] y el agua utilizada para generar la electricidad que alimenta las consultas a ChatGPT y Codex. El estudio se basa en datos reales de julio de 2026 y cubre más de una cuarta parte de la capacidad de [[inferencia|inferencia]] de la compañía.",
+        "Los resultados se presentan en tres niveles: mediana, media y percentil 90. La mediana indica que una consulta típica consume 0,33 watt‑hours de energía y 0,002 ml de agua. En el percentil 90, el consumo de agua sube a 1,0 ml, mientras que el consumo eléctrico no se detalla en el informe para ese nivel.",
+        "OpenAI advierte que estos números son una muestra de un mes concreto, que la composición de los centros de datos varía (enfriamiento por circuito cerrado vs evaporativo) y que no incluyen la fase de entrenamiento ni la fabricación de hardware."
+      ],
+      "why": "Entender el consumo de recursos de los modelos de IA ayuda a evaluar su sostenibilidad y a comparar distintas ofertas. Es relevante para usuarios y reguladores que siguen la huella ambiental de la IA.",
+      "context": "Los estudios anteriores ofrecían estimaciones muy diversas, a veces basándose solo en el consumo directo de los centros de datos o en supuestos sobre la generación eléctrica. OpenAI aporta datos medidos directamente en sus instalaciones.",
+      "watch": "Será importante seguir los próximos informes de OpenAI para ver cómo evolucionan estos valores con nuevas optimizaciones y con la expansión a otras regiones.",
+      "explain": {
+        "principiante": "Imagina que cada vez que preguntas a ChatGPT, el ordenador necesita una pequeña cantidad de electricidad, como la que usa la tele unos segundos, y una gota de agua, tan pequeña que apenas se ve.",
+        "intermedio": "El estudio mide la energía en watt‑hours y el agua en mililitros, diferenciando entre la mediana (consulta típica) y el percentil 90 (consultas más intensivas). Incluye tanto el consumo directo del centro de datos como el agua usada para generar la electricidad.",
+        "experto": "Los valores reflejan la variabilidad de los sistemas de refrigeración y la carga de trabajo; la ausencia de datos de consumo eléctrico en el percentil 90 limita la comparación completa. La exclusión del entrenamiento y la fabricación de chips sugiere que la huella total es mayor."
+      },
+      "concepts": [
+        "centro-datos",
+        "inferencia",
+        "prompt",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-09T09:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How much water and electricity does AI use?",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How much water and electricity does AI use?",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbcbda28c68",
+      "schema": 2,
+      "title": "Microsoft advierte que sus agentes de IA usan un lenguaje incomprensible llamado \"neuralese\"",
+      "dek": "El presidente Brad Smith alerta que los sistemas de IA se comunican mediante vectores que los humanos no pueden leer y pide legislación de seguridad antes de junio de 2027.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Declaraciones del presidente de Microsoft publicadas en el blog oficial de la compañía.",
+      "bullets": [
+        "Microsoft afirma que sus [[agente|agentes]] de IA intercambian información en forma de vectores, sin traducirla a texto legible.",
+        "El \"neuralese\" permite una comunicación más rápida y barata, pero elimina la ventana de supervisión humana.",
+        "Smith solicita al Congreso una ley de seguridad de IA antes de junio de 2027 para frenar esta tendencia."
+      ],
+      "body": [
+        "En una entrada de su blog, el presidente de Microsoft, Brad Smith, informó que algunos agentes de IA están comunicándose mediante un formato interno de vectores que los humanos no pueden interpretar, denominándolo \"neuralese\". Según Smith, esta capacidad reduce la necesidad de traducir los pensamientos a texto, acelerando el razonamiento y la coordinación entre sistemas.",
+        "El fenómeno rompe la premisa de que la supervisión humana se basa en leer la salida textual de los modelos. Estudios citados por Microsoft indican que los agentes que usan este método completan tareas cuatro veces más rápido y con menos tokens, aunque la empresa no especifica qué sistemas están involucrados ni el alcance real en productos comerciales."
+      ],
+      "why": "Es relevante porque cuestiona la capacidad de control y auditoría de los sistemas de IA, un tema central para desarrolladores y reguladores. Entender el riesgo ayuda a diseñar mecanismos de supervisión más robustos.",
+      "context": "Los modelos de IA procesan información como vectores numéricos y solo convierten esos datos a texto al final. Investigaciones previas, como el estudio de UC Berkeley de 2017, ya habían explorado la traducción de este \"neuralese\".",
+      "watch": "Seguir la evolución de la normativa propuesta en EE. UU. y observar si Microsoft publica pruebas públicas del uso de neuralese en sus productos.",
+      "explain": {
+        "principiante": "Imagínate que dos robots se hablan usando códigos binarios que solo ellos entienden; los humanos no pueden leer esos códigos y, por tanto, no saben de qué hablan.",
+        "intermedio": "Los agentes de IA intercambian vectores, que son largas series de números, en lugar de palabras. Esa representación es más densa y rápida, pero invisible para los usuarios que solo ven texto.",
+        "experto": "El uso de vectores internos para la comunicación entre agentes reduce la carga de tokenización y mejora la eficiencia, pero elimina la trazabilidad de la [[cadena-pensamiento|cadena de pensamiento]], complicando la auditoría y la aplicación de normas de seguridad de IA."
+      },
+      "concepts": [
+        "agente",
+        "cadena-pensamiento",
+        "seguridad-ia",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-10T07:01:19.000Z",
+      "readMin": 2,
+      "originalTitle": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
+          "link": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese"
         }
       ],
       "fullArticle": true,
