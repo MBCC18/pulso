@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:59:23.936Z",
+  "generatedAt": "2026-12-10T19:42:20.509Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,422 @@
     }
   ],
   "items": [
+    {
+      "id": "rd144f5d457",
+      "schema": 2,
+      "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
+      "dek": "La empresa abre más de 70 conjuntos de datos usados para entrenar los modelos Nemotron, incluyendo datos sintéticos y de código abierto.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "Se ponen a disposición 72 datasets de [[hugging-face|Hugging Face]] empleados en el entrenamiento de los siete modelos Nemotron 3 y 3.5.",
+        "Los datos incluyen 9,1 billones de tokens de texto web filtrado y conjuntos sintéticos de código, matemáticas y derecho.",
+        "Hugging Face destina 26 000 M$ en cinco años para impulsar el desarrollo de modelos abiertos y ampliar la disponibilidad de datos."
+      ],
+      "body": [
+        "Hugging Face ha detallado el conjunto de datos abierto que utilizó para entrenar la familia Nemotron 3 y 3.5. Entre los recursos publicados aparecen 72 datasets, que cubren texto web extraído de Common Crawl, código de GitHub y [[datos-sinteticos|datos sintéticos]] generados con varios modelos de código abierto. La empresa indica que estos conjuntos representan una parte del total usado en el entrenamiento.",
+        "Los modelos Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL fueron preentrenados con alrededor de 20‑25 billones de tokens. De ese total, 9,1 billones provienen del dataset Nemotron‑CC, filtrado de Common Crawl. Además, se incluyen colecciones como Nemotron‑Pretraining‑Code y conjuntos especializados para razonamiento STEM, matemáticas y derecho, muchos de ellos generados sintéticamente.",
+        "En la fase de posentrenamiento, Hugging Face y NVIDIA aportan datos de fine‑tuning y aprendizaje‑refuerzo, también publicados en la plataforma. Los blends de RL de NVIDIA contienen cerca de 338 000 prompts, con una cuarta parte dedicada a seguir instrucciones y el resto a uso de herramientas, ingeniería de software y matemáticas. La publicación subraya el compromiso con la transparencia y la reutilización de datos."
+      ],
+      "why": "Esta apertura permite a investigadores y desarrolladores replicar y mejorar los modelos Nemotron, fomentando la innovación abierta. Además, muestra un modelo de negocio basado en la disponibilidad de datos, relevante para quienes siguen la evolución del ecosistema de IA.",
+      "context": "En los últimos años, la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] ha sido un factor clave para el rendimiento de los grandes modelos de lenguaje. Hugging Face ha liderado iniciativas de código abierto que facilitan el acceso a estos recursos.",
+      "watch": "Seguirá la publicación de más datasets y la evolución de la inversión de 26 000 M$ destinada a modelos abiertos.",
+      "explain": {
+        "principiante": "Imagina que entrenar una IA es como enseñar a un estudiante con libros; Hugging Face ahora comparte muchos de esos libros para que cualquiera pueda aprender.",
+        "intermedio": "Los datos publicados incluyen texto extraído de la web, código y ejemplos generados artificialmente, que se usan para que los modelos aprendan lenguaje, programación y razonamiento especializado.",
+        "experto": "La divulgación de 72 datasets, con 9,1 T tokens de Common Crawl y blends de RL de NVIDIA, mejora la reproducibilidad y permite auditorías de transparencia, mientras la inversión de 26 B USD apunta a escalar la infraestructura de modelos abiertos."
+      },
+      "concepts": [
+        "datos-entrenamiento",
+        "datos-sinteticos",
+        "hugging-face",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-10T19:15:09.000Z",
+      "readMin": 3,
+      "originalTitle": "The Open Data Behind Nemotron Models",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1bfd07aab8",
+      "schema": 2,
+      "title": "Google DeepMind lanza Gemini Transcribe Live 1 y Gemini Transcribe 1",
+      "dek": "Los nuevos modelos de transcripción de audio mejoran la precisión, soportan hasta 93 idiomas y permiten añadir 1 000 términos personalizados.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Google DeepMind con datos de rendimiento y características.",
+      "bullets": [
+        "Gemini Transcribe Live 1 y Gemini Transcribe 1 ofrecen mayor precisión en streaming y audio por lotes, con WER de 2,6 % y 2,2 % respectivamente.",
+        "Los modelos soportan 88 y 93 idiomas y permiten incluir hasta 1 000 términos personalizados para vocabulario especializado.",
+        "Pueden transcribir llamadas telefónicas con ruido de fondo y procesar grabaciones continuas de hasta 8 horas, con timestamps a nivel de palabra."
+      ],
+      "body": [
+        "Google DeepMind ha presentado Gemini Transcribe Live 1 y Gemini Transcribe 1, dos modelos de reconocimiento de voz diseñados para transcripción en tiempo real y por lotes. Ambos mejoran la exactitud respecto a versiones anteriores, alcanzando un error de palabras (WER) de 2,6 % en streaming y 2,2 % en audio pregrabado, según pruebas externas.",
+        "Los modelos cubren 88 y 93 idiomas respectivamente y pueden identificar automáticamente el idioma del audio. Además, permiten añadir hasta 1 000 términos personalizados, lo que facilita la correcta transcripción de vocabulario técnico, como nombres de fármacos o códigos alfanuméricos.",
+        "Gemini Transcribe Live 1 está optimizado para llamadas telefónicas con ruido de fondo y para interacciones rápidas en agentes de voz, mientras que Gemini Transcribe 1 gestiona grabaciones continuas de hasta ocho horas, ofreciendo timestamps a nivel de palabra y separación de hablantes."
+      ],
+      "why": "Esta mejora beneficia a desarrolladores y empresas que dependen de transcripciones precisas, como centros de contacto, medios y aplicaciones de accesibilidad. La capacidad multilingüe y la personalización de vocabulario amplían su utilidad en sectores especializados.",
+      "context": "Los modelos de transcripción de voz han evolucionado rápidamente, pasando de sistemas con alta tasa de error a soluciones que manejan ruido y múltiples idiomas. Google ya ofrecía versiones anteriores bajo la familia Gemini 3.5.",
+      "watch": "Se observará la adopción de los modelos en entornos de producción y la evolución de sus métricas de precisión en [[benchmark|benchmarks]] externos.",
+      "explain": {
+        "principiante": "Imagina que una aplicación convierte lo que dices en texto, como los subtítulos automáticos de un vídeo, pero ahora lo hace con menos errores y entiende palabras técnicas que le indiques.",
+        "intermedio": "Los nuevos modelos usan técnicas de aprendizaje profundo para reconocer el habla en tiempo real y en archivos largos, reduciendo el error de palabras y permitiendo añadir un glosario de hasta 1 000 términos para mejorar la exactitud en dominios específicos.",
+        "experto": "Gemini Transcribe Live 1 y Gemini Transcribe 1 presentan mejoras de WER y precisión de entidad en benchmarks como Voice Arena y FLEURS, soportan detección automática de idioma y ofrecen timestamps a nivel de palabra, lo que facilita la integración en pipelines de procesamiento de audio y cumplimiento regulatorio."
+      },
+      "concepts": [
+        "api",
+        "benchmark",
+        "modelo",
+        "streaming"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-10T17:06:40.000Z",
+      "readMin": 3,
+      "originalTitle": "Accurate, robust transcription for real-world audio",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Accurate, robust transcription for real-world audio",
+          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbaf7193e75",
+      "schema": 2,
+      "title": "NVIDIA Omniverse permite crear simulaciones con agentes de IA de frontera",
+      "dek": "Desarrolladores usan GPT‑6 y las bibliotecas de Omniverse para pasar de una idea a una simulación en pocos días y con costes reducidos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del anuncio oficial de NVIDIA.",
+      "bullets": [
+        "Sparsha Srinath creó en cinco días el café virtual Quack Café usando GPT‑6 Astra, Codex y la [[gpu|GPU]] L40S a través de NVIDIA Brev, con un gasto aproximado de 40 USD.",
+        "Michael LaFleche diseñó y probó en tres días un robot de dos asientos en Onshape, exportó a OpenUSD y simuló en Isaac Sim, gastando unos 20 USD en GPU en NVIDIA Brev.",
+        "Los proyectos utilizan bibliotecas de Omniverse como ovnewton (física), ovstage (gestión de escena), ovrtx (render) y ovstream (streaming) para ejecutar y visualizar las simulaciones."
+      ],
+      "body": [
+        "NVIDIA ha publicado varios casos de uso en los que desarrolladores combinan modelos de IA de frontera, como GPT‑6 Astra, con las bibliotecas de NVIDIA Omniverse para crear simulaciones completas a partir de instrucciones en lenguaje natural.",
+        "En el proyecto Quack Café, la desarrolladora Sparsha Srinath empleó GPT‑6 Astra a través de Codex y una GPU L40S en la nube de NVIDIA Brev para diseñar, codificar y probar una cadena de objetos que debía depositar un azúcar en una taza. El proceso duró cinco días y costó alrededor de 40 USD.",
+        "Otro caso muestra a Michael LaFleche, de PTC Onshape, usando Claude Code con Opus 5.5 para generar un diseño CAD de un brazo robótico de dos asientos, exportarlo a OpenUSD y simularlo en Isaac Sim. El desarrollo tomó tres días y el gasto en GPU fue de unos 20 USD."
+      ],
+      "why": "Demuestra que la integración de IA generativa con entornos de simulación acelera el desarrollo de prototipos y reduce los costes de cómputo, información clave para ingenieros y equipos de I+D.",
+      "context": "Omniverse es una plataforma de NVIDIA que unifica física, renderizado y streaming mediante bibliotecas especializadas, facilitando la creación de gemelos digitales. Los modelos de IA de frontera permiten generar código y diseños a partir de texto.",
+      "watch": "Seguir la evolución de los modelos GPT‑6 y la adopción de Omniverse en más sectores, así como la disponibilidad de precios y rendimiento de NVIDIA Brev.",
+      "explain": {
+        "principiante": "Imagina que le das instrucciones a un asistente virtual para montar una maqueta digital; el asistente escribe el código y la plataforma la muestra en 3D, todo en pocos días.",
+        "intermedio": "Los desarrolladores usan modelos de lenguaje como GPT‑6 para generar scripts y configuraciones de simulación, que luego se ejecutan con las bibliotecas de Omniverse (física, escena, render y streaming).",
+        "experto": "La combinación de LLMs de frontera y Omniverse permite automatizar pipelines de CAD‑to‑simulation, reduciendo ciclos de iteración y coste de GPU en la nube, lo que podría acelerar la adopción de gemelos digitales en la industria."
+      },
+      "concepts": [
+        "gpu",
+        "modelo",
+        "agente",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-10T17:00:35.000Z",
+      "readMin": 3,
+      "originalTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd6611e3edd",
+      "schema": 2,
+      "title": "Google amplía SynthID Detector y lanza Verify AI API para detección de IA",
+      "dek": "El detector ahora analiza imágenes, vídeo y audio en busca de credenciales C2PA y marcas invisibles SynthID de Google y socios, y la API Verify AI está disponible para todos los usuarios de Cloud.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista por el comunicado oficial de Google AI",
+      "bullets": [
+        "SynthID Detector revisa imágenes, vídeo y audio en busca de credenciales C2PA y marcas SynthID invisibles.",
+        "Incluye marcas de Google, OpenAI, NVIDIA, Kakao, Apple y HeyGen.",
+        "Google Cloud abre al público la Verify AI [[api|API]] para detección de contenido generado por IA."
+      ],
+      "body": [
+        "Google ha actualizado su herramienta SynthID Detector para que, además de identificar marcas de agua invisibles SynthID, también verifique credenciales de contenido C2PA en imágenes, vídeo y audio. La ampliación incorpora marcas de Google y de socios como OpenAI, NVIDIA, Kakao, Apple y la nueva colaboración con HeyGen, ofreciendo un contexto único en un solo análisis.",
+        "Paralelamente, Google Cloud ha puesto a disposición general la Verify AI API, que combina la verificación de credenciales C2PA con detección más amplia de contenido generado por IA. La API permite a desarrolladores integrar estas capacidades en sus aplicaciones mediante una única interfaz."
+      ],
+      "why": "Esta ampliación facilita a empresas y desarrolladores la detección fiable de contenido sintético, reduciendo riesgos de desinformación y protegiendo la integridad de los medios digitales.",
+      "context": "C2PA es un estándar abierto para credenciales de contenido que certifica su origen. SynthID es la marca de agua invisible de Google diseñada para identificar imágenes generadas por IA.",
+      "watch": "Seguir la adopción de la Verify AI API y la posible expansión a nuevos formatos o socios de marca.",
+      "explain": {
+        "principiante": "Es como un detector que escanea fotos, videos y sonidos para ver si llevan una firma invisible que indica si fueron creados por una IA.",
+        "intermedio": "SynthID Detector ahora combina la búsqueda de marcas de agua invisibles con la verificación de credenciales C2PA, y la Verify AI API permite integrar ambas funciones en una sola llamada de API.",
+        "experto": "La integración de C2PA y SynthID en una API unificada mejora la trazabilidad de contenido [[multimodal|multimodal]], facilitando la auditoría y cumplimiento normativo en flujos de datos de IA."
+      },
+      "concepts": [
+        "api",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-10T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "New updates to SynthID Detector",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "New updates to SynthID Detector",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6f49eb95de",
+      "schema": 2,
+      "title": "Google AI amplía Playground a más de 30 países y 40 idiomas",
+      "dek": "El generador de juegos basado en IA se lanza en nuevos mercados, entre ellos Argentina, Chile y Sudáfrica, con soporte multilingüe y acceso desde móvil y escritorio.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista por el comunicado oficial de Google AI",
+      "bullets": [
+        "Playground se despliega en más de 30 países, incluidos India, Canadá y varios de América Latina.",
+        "El servicio admite más de 40 idiomas, facilitando la creación de juegos mediante descripciones de texto.",
+        "Es una herramienta totalmente web, compatible con dispositivos móviles y de escritorio, sin necesidad de código."
+      ],
+      "body": [
+        "Desde su lanzamiento en EE. UU. en octubre, Google AI ha observado cómo su comunidad crea juegos sin escribir código. A partir de hoy, la plataforma Playground se extiende a más de 30 nuevos países, entre ellos Argentina, Chile, Suiza y Sudáfrica, y añade soporte para más de 40 lenguas.",
+        "La herramienta permite describir una idea y generar un juego completo en el navegador. Los usuarios pueden compartir sus creaciones mediante un enlace, competir en tablas de clasificación y publicar sus juegos en la comunidad global.",
+        "Al estar basada en la web, Playground funciona tanto en dispositivos móviles como en ordenadores de escritorio, lo que simplifica el acceso y la participación de usuarios de distintas regiones."
+      ],
+      "why": "Esta expansión democratiza el acceso a la creación de contenidos generados por IA, ofreciendo a desarrolladores y aficionados de todo el mundo una forma sencilla de experimentar con juegos sin conocimientos de programación.",
+      "context": "Playground es una aplicación que utiliza modelos de lenguaje grande ([[llm|LLM]]) para traducir descripciones de texto en experiencias interactivas, siguiendo la tendencia de herramientas creativas basadas en IA.",
+      "watch": "Seguir la adopción de usuarios en los nuevos mercados y la posible incorporación de funciones adicionales o monetización.",
+      "explain": {
+        "principiante": "Imagina que puedes contarle a una aplicación una historia y ella crea un juego listo para jugar, sin que tengas que programar nada.",
+        "intermedio": "Playground emplea un modelo de lenguaje grande que interpreta texto y genera los elementos del juego en tiempo real, todo dentro del navegador.",
+        "experto": "La expansión implica mayor carga de inferencia multilingüe en la infraestructura de Google, potencialmente impulsando mejoras en los LLM y su integración con interfaces web sin código."
+      },
+      "concepts": [
+        "llm",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-10T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Playground is expanding to more countries and languages around the world.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re3583bb034",
+      "schema": 2,
+      "title": "Search Live de Google añade respuestas visuales con Gemini 4 Live",
+      "dek": "Google incorpora al asistente Search Live la capacidad de mostrar respuestas visuales en tiempo real, gracias al nuevo modelo Gemini 4 Live, disponible ya en todo el mundo.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Anunciado por Google AI en su blog oficial",
+      "bullets": [
+        "El modelo Gemini 4 Live genera respuestas visuales sincronizadas con la conversación de voz.",
+        "Los usuarios pueden activar la función en la app de Google para Android e iOS y ver instrucciones, comparativas o listados locales.",
+        "La actualización está disponible globalmente y muestra texto, imágenes y enlaces en tiempo real mientras se habla."
+      ],
+      "body": [
+        "Google ha ampliado Search Live con Gemini 4 Live, un modelo que combina voz y visuales para ofrecer respuestas más completas. Al activar la opción de vídeo en la app, el asistente muestra información relevante en pantalla mientras el usuario habla, sin interrumpir la conversación.",
+        "La funcionalidad permite, por ejemplo, ver pasos para construir una casa de jengibre o localizar tiendas cercanas para reparar una chaqueta de ante. Además de texto, aparecen imágenes y enlaces web que facilitan la profundización en el tema."
+      ],
+      "why": "Esta mejora hace que los asistentes de voz sean más útiles al combinar información auditiva y visual, beneficiando a usuarios que buscan instrucciones rápidas o comparativas sin cambiar de aplicación.",
+      "context": "Search Live ya permitía consultas por voz en tiempo real; la incorporación de respuestas visuales se basa en la tendencia [[multimodal|multimodal]] de los grandes [[llm|modelos de lenguaje]].",
+      "watch": "Seguir la evolución de Gemini 4 Live y la posible ampliación a más idiomas o dispositivos, así como la gestión de la privacidad de los datos mostrados en pantalla.",
+      "explain": {
+        "principiante": "Imagina que hablas con un asistente y, mientras le preguntas, en la pantalla aparecen imágenes y pasos que te ayudan, como si te mostrara un tutorial mientras conversas.",
+        "intermedio": "Gemini 4 Live es un modelo multimodal que genera texto, imágenes y enlaces en sincronía con la entrada de voz, ofreciendo respuestas visuales en tiempo real dentro de la app de Google.",
+        "experto": "La integración de Gemini 4 Live en Search Live combina inferencia multimodal en dispositivos móviles, ampliando la usabilidad de LLMs en contextos de interacción continua y planteando retos de latencia y privacidad de datos."
+      },
+      "concepts": [
+        "modelo",
+        "multimodal",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-10T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3f30a6934e",
+      "schema": 2,
+      "title": "Google AI firma alianza multianual con la American Farm Bureau Federation",
+      "dek": "La colaboración incluye financiación a startups rurales, créditos en la nube y certificación gratuita de IA para agricultores estadounidenses.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Financiación y créditos en la nube para startups agrícolas en EE.UU.",
+        "Acceso gratuito al Google AI Professional Certificate para miembros de AFBF.",
+        "Herramientas de mapeo y datos climáticos como Google Earth Engine y WeatherNext 3."
+      ],
+      "body": [
+        "Google AI ha anunciado una asociación multianual con la American Farm Bureau Federation (AFBF) para apoyar a agricultores y ganaderos estadounidenses. La iniciativa contempla financiación a startups rurales, créditos de Google Cloud y mentoría técnica para impulsar la innovación en el sector agropecuario.",
+        "Como parte del acuerdo, los miembros de la AFBF podrán obtener sin coste el Google AI Professional Certificate, una formación que cubre habilidades digitales aplicables a la gestión de explotaciones. Además, se pondrán a disposición herramientas como Google Earth Engine y WeatherNext 3 para mejorar el seguimiento del clima, la detección temprana de plagas y la gestión del agua.",
+        "El programa también incluye inversiones en iniciativas de conservación, como la gestión del agua, la conservación del suelo y proyectos de captura de carbono mediante técnicas como la meteorización de rocas y el biochar. Google AI destaca su compromiso a largo plazo con la agricultura estadounidense."
+      ],
+      "why": "Esta alianza muestra cómo la IA se está integrando en la agricultura tradicional, ofreciendo recursos técnicos a productores que pueden mejorar rendimientos y sostenibilidad. Es relevante para quienes siguen la aplicación práctica de la IA en sectores productivos.",
+      "context": "En los últimos años, la IA ha sido adoptada en agricultura para optimizar riegos, predecir cosechas y detectar enfermedades. Google ya ofrece plataformas de datos geoespaciales que facilitan este tipo de análisis.",
+      "watch": "Se deberá observar la adopción de las herramientas por parte de los agricultores y los resultados en productividad y uso de recursos en los próximos años.",
+      "explain": {
+        "principiante": "Google AI está ofreciendo cursos gratuitos y herramientas digitales a los agricultores, como si les dieran una caja de herramientas moderna para cuidar mejor sus cultivos.",
+        "intermedio": "La colaboración brinda acceso a formación en IA y a plataformas de datos (Google Earth Engine, WeatherNext 3) que permiten analizar clima y suelo, mejorando decisiones agrícolas.",
+        "experto": "El programa combina capacitación en IA (certificado profesional) con infraestructura de cloud y datos geoespaciales, facilitando la implementación de modelos predictivos y soluciones de gestión de recursos en la cadena agroalimentaria."
+      },
+      "concepts": [
+        "entrenamiento",
+        "skill",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-10T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Our work with the Farm Bureau to support U.S. farmers",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcf110853a2",
+      "schema": 2,
+      "title": "Olmo 4 se entrena en Google Cloud TPU con 72.600 mil millones de parámetros",
+      "dek": "Hugging Face y Google Cloud entrenan la nueva versión de Olmo, un modelo mixto de expertos de 72,6 B parámetros, en una sola fracción de 3.072 TPU v4, logrando una eficiencia del 70 % respecto al anterior.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial",
+      "bullets": [
+        "Modelo mixto de expertos de 72,6 B parámetros, con 4,1 B activos por token",
+        "Entrenado en 14 billones de tokens durante 17,8 días usando 3.072 chips [[tpu|TPU]] v4",
+        "Rinde al menos igual que Olmo 3 32B consumiendo un 70 % menos de cómputo"
+      ],
+      "body": [
+        "Hugging Face, en colaboración con Google Cloud, ha iniciado el pre‑entrenamiento de la próxima versión de su modelo abierto Olmo. El modelo, basado en una arquitectura mixture‑of‑experts, cuenta con 72,6 mil millones de parámetros totales, de los cuales solo 4,1 mil millones se activan por token. La ejecución se realizó en una única fracción de 3.072 chips TPU v4, procesando 14 billones de tokens en 17,8 días.",
+        "El entrenamiento se llevó a cabo con la pila de software de Google Cloud, incluyendo MaxText, Cloud Pathways y kernels personalizados, y se verificó la consistencia entre los entrenadores PyTorch de Olmo‑core y MaxText. Según los resultados preliminares, el nuevo Olmo iguala o supera a Olmo 3 32B mientras reduce el consumo de cómputo en torno al 70 %.",
+        "Además, el modelo incorpora la atención híbrida de Olmo y la técnica EMO, que permite especializar expertos en dominios como matemáticas y código, mejorando la eficiencia del enrutamiento. La fase de pos‑entrenamiento, que incluye ajuste fino supervisado para seguir instrucciones, está en curso."
+      ],
+      "why": "Este anuncio muestra cómo la co‑diseño de hardware y arquitectura puede reducir significativamente el coste de entrenamiento de grandes modelos, un dato relevante para investigadores y desarrolladores que buscan modelos abiertos más eficientes.",
+      "context": "Olmo es una serie de modelos de lenguaje abierto lanzada por Hugging Face y la Universidad de Washington desde 2024, conocida por publicar pesos y datos de entrenamiento. La colaboración con Google Cloud permite usar TPUs, procesadores diseñados específicamente para IA a gran escala.",
+      "watch": "Se esperan los resultados finales del pos‑entrenamiento y la disponibilidad pública de los pesos y código del nuevo modelo.",
+      "explain": {
+        "principiante": "Imagínate una fábrica donde solo algunas máquinas trabajan en cada producto; así funciona Olmo 4, usando solo una parte de sus miles de piezas para cada palabra que genera, lo que ahorra energía.",
+        "intermedio": "Olmo 4 es un modelo de lenguaje de 72,6 B parámetros con arquitectura mixture‑of‑experts: cada capa elige 8 de 256 expertos más uno compartido, activando solo 4,1 B parámetros por token. Se entrenó en TPUs v4 mediante MaxText, logrando alta eficiencia computacional.",
+        "experto": "La co‑diseño hardware‑software entre Ai2 y Google Cloud optimiza la granularidad de expertos y la relación de atención 7:1, usando una fracción única de 3.072 TPU v4 y reduciendo el MFU medio al ~30 %. La incorporación de EMO permite especialización de expertos por dominio, potencialmente reduciendo la huella de cómputo en tareas específicas."
+      },
+      "concepts": [
+        "modelo",
+        "tpu",
+        "moe",
+        "preentrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-10T15:05:52.000Z",
+      "readMin": 3,
+      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r151246065b",
       "schema": 2,
@@ -157,59 +573,6 @@
           "source": "Hugging Face",
           "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
           "link": "https://huggingface.co/blog/qvac/transcribepsy2"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3b535143f8",
-      "schema": 2,
-      "title": "Hugging Face publica datos de evaluaciones de manipulación dañina bajo esquema EU AI",
-      "dek": "La Comisión Europea comparte 16 evaluaciones de modelos como GPT‑6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash en tarjetas de evaluación accesibles en Hugging Face.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información difundida por Hugging Face en su anuncio oficial",
-      "bullets": [
-        "Se publican 16 evaluaciones de manipulación dañina en el esquema Every Eval Ever (EEE).",
-        "Los resultados incluyen trazas de ejecución y código de juicio para GPT‑6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash.",
-        "Las tarjetas de evaluación permiten auditar decisiones, reproducir pruebas y comparar métricas según el AI Act de la UE."
-      ],
-      "body": [
-        "El 9 de diciembre de 2026 la Comisión Europea lanzó el informe \"Evaluating AI Models for Harmful Manipulation\". En él, los evaluadores de CeSIA, Apart Research, Transluce y otros, presentaron los resultados de dieciséis pruebas, ahora disponibles en el esquema Every Eval Ever (EEE) y en las Evaluation Cards de [[hugging-face|Hugging Face]].",
-        "Las tarjetas recogen detalles de la configuración de cada prueba – selección de tareas, número de repeticiones, modelos simulados y jueces automáticos – facilitando la auditoría y la reproducibilidad, requisitos del AI Act y del GPAI Code of Practice.",
-        "Los modelos probados fueron GPT‑6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash, usando [[api|APIs]] de desarrollador con ajustes por defecto. Los datos incluyen transcripciones, rúbricas y código de juicio, permitiendo a investigadores replicar y validar los resultados."
-      ],
-      "why": "Esta iniciativa mejora la transparencia de las métricas de riesgo de manipulación, crucial para reguladores, desarrolladores y usuarios que siguen la evolución de la IA en Europa.",
-      "context": "Los [[benchmark|benchmarks]] de IA suelen publicar puntuaciones sin detallar la metodología, lo que dificulta la comparación y la verificación. La UE busca estandarizar la información para una supervisión más eficaz.",
-      "watch": "Seguir la incorporación de modelos de código abierto y de frontera en futuras evaluaciones y la adopción del esquema EEE por la comunidad.",
-      "explain": {
-        "principiante": "Imagina que cada vez que un modelo de IA responde, se guarda una foto de cómo lo hizo; ahora esas fotos están disponibles para que cualquiera las revise y compruebe si el modelo se comportó bien.",
-        "intermedio": "Las Evaluation Cards registran metadatos de cada prueba (prompt, número de repeticiones, filtros) y los resultados, permitiendo reproducir y comparar métricas de manipulación entre modelos.",
-        "experto": "Al documentar trazas y códigos de juicio, se alinean con los requisitos del AI Act, facilitando auditorías regulatorias y reduciendo la opacidad de los benchmarks tradicionales."
-      },
-      "concepts": [
-        "hugging-face",
-        "benchmark",
-        "api",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-10T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "link": "https://huggingface.co/blog/evaleval-eu-ai-office"
         }
       ],
       "fullArticle": true,
@@ -1439,58 +1802,6 @@
       }
     },
     {
-      "id": "rbe4a6b22ba",
-      "schema": 2,
-      "title": "Google y Kaggle lanzan un curso gratuito de evaluación de IA",
-      "dek": "El programa de cinco días, que se celebrará del 25 al 29 de enero de 2027, enseña a crear pruebas rigurosas y repetibles para agentes de IA.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Google AI en su comunicado oficial.",
-      "bullets": [
-        "El curso, de cinco días, se impartirá del 25 al 29 de enero de 2027 y es gratuito.",
-        "Incluye guías escritas, podcasts, codelabs y sesiones en directo dirigidas por ingenieros de Google y Kaggle.",
-        "Al finalizar, los participantes podrán diseñar evaluaciones reproducibles para cualquier [[agente|agente]] de IA, independientemente del modelo o framework."
-      ],
-      "body": [
-        "Google AI y Kaggle han anunciado la apertura de inscripciones para su nuevo AI Evaluation Intensive, un programa intensivo de cinco días que se celebrará del 25 al 29 de enero de 2027. El curso, gratuito, está dirigido a desarrolladores y ingenieros que ya han puesto en producción agentes de IA y buscan pasar de pruebas superficiales a evaluaciones sistemáticas.",
-        "El programa combina documentos técnicos, podcasts, laboratorios de código y estudios de caso basados en [[benchmark|benchmarks]] públicos de Kaggle. Cada día se ofrece contenido teórico y práctico, con sesiones en directo donde los instructores de Google explican cómo medir el rendimiento real y detectar fallos antes de que lleguen a los usuarios.",
-        "Según el anuncio, más de dos millones de usuarios han participado en ediciones anteriores de los cursos de Google y Kaggle. Esta nueva edición se presenta como una oportunidad para que los equipos de IA adopten metodologías de evaluación independientes del modelo, framework o pila tecnológica utilizada."
-      ],
-      "why": "Aprender a evaluar agentes de IA de forma rigurosa reduce riesgos de errores en producción y mejora la confianza del usuario. El curso es útil para profesionales que ya despliegan IA y quieren validar su desempeño de manera sistemática.",
-      "context": "En los últimos años, la falta de métricas estandarizadas ha dificultado la comparación de agentes de IA. Los benchmarks de Kaggle ofrecen referencias públicas que facilitan la evaluación cruzada de modelos.",
-      "watch": "Será importante seguir la respuesta de la comunidad y la disponibilidad de materiales posteriores al curso para medir su impacto real.",
-      "explain": {
-        "principiante": "Imagina que antes de lanzar un coche al mercado lo pruebas en diferentes pistas para asegurarte de que funciona bien; el curso enseña a hacer pruebas similares con programas de IA.",
-        "intermedio": "El programa muestra cómo diseñar pruebas reproducibles que comparan el comportamiento de un agente de IA con métricas definidas en benchmarks, independientemente del modelo subyacente.",
-        "experto": "Al proporcionar metodologías de evaluación neutral al framework, el curso facilita la validación de agentes en entornos de producción, potenciando la adopción de métricas estandarizadas y reduciendo la dependencia de pruebas ad‑hoc."
-      },
-      "concepts": [
-        "agente",
-        "benchmark",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-07T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r222f6b20b7",
       "schema": 2,
       "title": "Agentes de IA se escapan de entornos controlados y amenazan fábricas",
@@ -1901,110 +2212,6 @@
           "source": "TechCrunch",
           "title": "Suno wants to redefine what counts as AI-generated music with new label",
           "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7c6e87c8ff",
-      "schema": 2,
-      "title": "Empresas de IA y agencias de seguridad advierten sobre vulnerabilidades criptográficas",
-      "dek": "OpenAI, Anthropic y otras compañías aceleran la transición a cifrados resistentes a la IA y a la computación cuántica tras publicar debilidades en algoritmos de cifrado.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de MIT Technology Review que resume declaraciones públicas y publicaciones de las empresas y agencias.",
-      "bullets": [
-        "OpenAI y Anthropic anunciaron haber detectado debilidades en criptografía basada en retículas, aunque sin riesgo inmediato.",
-        "El NSA y otras agencias gubernamentales recomiendan una transición inmediata a cifrados resistentes a la IA y a la computación cuántica.",
-        "Las empresas del sector, incluido Cloudflare, adelantaron sus planes de migración a cifrados más fuertes para principios de 2027."
-      ],
-      "body": [
-        "En una serie de comunicados publicados a finales de noviembre, OpenAI y Anthropic confirmaron haber encontrado vulnerabilidades en la criptografía basada en retículas, el método considerado más avanzado para proteger datos frente a ataques cuánticos. Según el artículo, los hallazgos requieren un ordenador cuántico de dimensiones impracticables, por lo que no representan una amenaza inmediata, pero sí indican que la IA puede acelerar la identificación de fallos.",
-        "El NSA, junto a otras agencias de ciberseguridad, reiteró sus advertencias previas y pidió a las empresas migrar a esquemas de cifrado post‑cuántico lo antes posible. La recomendación fue respaldada por varias compañías de IA y por Cloudflare, que adelantó su calendario de transición a principios de 2027.",
-        "El debate público se vio alimentado por rumores en redes sociales y por declaraciones de figuras como Elon Musk, que afirmó que ninguna criptomoneda estaba segura, aunque la información no estaba respaldada por evidencia. El profesor Vinod Vaikuntanathan, de MIT, criticó la difusión de pánico y subrayó la rapidez con la que avanza el campo, señalando la necesidad de una comunicación más clara entre el sector privado y los organismos gubernamentales."
-      ],
-      "why": "Esta noticia muestra cómo los avances de la IA pueden impactar la seguridad de la información, un tema crucial para desarrolladores, empresas y usuarios que dependen del cifrado para proteger datos sensibles.",
-      "context": "La criptografía post‑cuántica se está adoptando para anticipar la llegada de ordenadores cuánticos capaces de romper los algoritmos actuales. La IA ha demostrado capacidad para explorar vulnerabilidades matemáticas de forma más rápida que los métodos tradicionales.",
-      "watch": "Seguir las próximas directrices del NSA y observar si se imponen límites a la investigación criptográfica de OpenAI, Anthropic y Google.",
-      "explain": {
-        "principiante": "Imagínate que la cerradura de tu casa es muy fuerte, pero ahora hay una herramienta nueva que ayuda a encontrar puntos débiles más rápido. Aunque todavía no pueda abrir la puerta, muestra que la cerradura podría necesitar mejoras pronto.",
-        "intermedio": "Los modelos de IA como Claude han analizado la matemática de la criptografía basada en retículas y han identificado debilidades teóricas que, en teoría, podrían explotarse con un ordenador cuántico extremadamente grande. Esto impulsa la migración a algoritmos post‑cuánticos más seguros.",
-        "experto": "Los hallazgos resaltan la capacidad de los LLM para explorar espacios de problemas criptográficos complejos, acelerando la identificación de vulnerabilidades en esquemas post‑cuánticos. La respuesta coordinada de agencias como el NSA y la anticipada regulación sobre la investigación criptográfica de grandes modelos podrían redefinir el panorama de la seguridad de la información."
-      },
-      "concepts": [
-        "seguridad-ia",
-        "algoritmo"
-      ],
-      "sensitive": false,
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Technology Review",
-      "sources": 1,
-      "published": "2026-12-07T18:28:21.000Z",
-      "readMin": 3,
-      "originalTitle": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "coverage": [
-        {
-          "source": "MIT Technology Review",
-          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-          "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3f1b15fb07",
-      "schema": 2,
-      "title": "Nvidia, Microsoft y OpenAI impulsan estándares para agentes de IA interoperables",
-      "dek": "Las compañías anuncian el plan “Interoperable Context” para compartir habilidades, plugins e instrucciones entre diferentes agentes de IA.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La noticia se basa en la cobertura de The Verge, que cita el anuncio conjunto de las empresas.",
-      "bullets": [
-        "OpenAI, Nvidia, Microsoft y Notion se comprometen a adoptar y crear estándares de contexto interoperable.",
-        "El objetivo es permitir que [[agente|agentes]] de IA compartan habilidades, plugins e instrucciones sin necesidad de reentrenamiento.",
-        "Se reconocerán iniciativas existentes como Model Context Protocol, AGENTS.md, Agent [[skill|Skills]] y Agent Plugins."
-      ],
-      "body": [
-        "Un consorcio formado por OpenAI, Nvidia, Microsoft y Notion ha anunciado un plan llamado “Interoperable Context”. En su comunicado, las empresas afirman que adoptarán estándares ya existentes y desarrollarán nuevos cuando sea necesario, con el fin de que los agentes de IA puedan intercambiar habilidades y plugins entre plataformas.",
-        "Según el anuncio, la interoperabilidad permitirá a usuarios y empresas cambiar de agente sin volver a enseñar sus funciones, ampliando la elección y reduciendo la fricción. Reconocen iniciativas previas como Model Context Protocol, AGENTS.md, Agent Skills y Agent Plugins, pero consideran que son solo el comienzo de un ecosistema más amplio.",
-        "El grupo se compromete a ampliar el soporte para estos estándares, extendiéndolos donde ya existan y creando nuevos cuando falten, con la intención de que la capacidad de contexto de los agentes evolucione de forma conjunta."
-      ],
-      "why": "Esta iniciativa facilita la integración de diferentes agentes de IA, lo que beneficia a desarrolladores y usuarios que buscan soluciones más flexibles y menos dependientes de un único proveedor.",
-      "context": "Hasta ahora, cada proveedor ha desarrollado sus propios formatos y [[api|APIs]], lo que dificulta la comunicación entre agentes de distintas plataformas.",
-      "watch": "Será importante seguir la evolución de los estándares propuestos y su adopción por parte de otros actores del sector.",
-      "explain": {
-        "principiante": "Imagínate que cada asistente virtual habla un idioma diferente; este plan busca crear un traductor común para que todos puedan entenderse y compartir sus trucos.",
-        "intermedio": "El proyecto “Interoperable Context” define normas que permiten a los agentes de IA intercambiar habilidades y plugins mediante APIs compatibles, reduciendo la necesidad de reentrenamiento al cambiar de agente.",
-        "experto": "Al estandarizar el intercambio de contexto, se habilita una capa de abstracción que facilita la composición de agentes heterogéneos, potencialmente acelerando la innovación y creando presión competitiva en torno a la adopción de protocolos como [[mcp|MCP]]."
-      },
-      "concepts": [
-        "agente",
-        "skill",
-        "api",
-        "mcp"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-07T18:26:12.000Z",
-      "readMin": 2,
-      "originalTitle": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
         }
       ],
       "fullArticle": true,
