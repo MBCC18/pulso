@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:42:20.509Z",
+  "generatedAt": "2026-12-11T01:48:08.226Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,64 @@
     }
   ],
   "items": [
+    {
+      "id": "r7c0c07d531",
+      "schema": 2,
+      "title": "Nvidia adopta modelo de cumplimiento integral para sus sistemas de IA en la nube",
+      "dek": "La empresa entregará equipos completos a proveedores cloud, mantendrá la propiedad y exigirá licencias y auditorías para evitar la desviación de chips.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch y se ha reproducido en otros medios.",
+      "bullets": [
+        "Nvidia venderá sistemas completos en vez de componentes aislados a proveedores de nube.",
+        "Mantendrá la titularidad de los equipos y exigirá a los proveedores revelar a todos los usuarios finales.",
+        "Se implementará el software de [[codigo-abierto|código abierto]] Fleet Intelligence y se realizarán inspecciones físicas para cumplir con normas de exportación."
+      ],
+      "body": [
+        "Jensen Huang, CEO de Nvidia, anunció ante el Comité de Inteligencia de la Cámara que la compañía cambiará su modelo de negocio para ofrecer infraestructura de IA completa, en lugar de vender solo chips. Con este enfoque, Nvidia retendrá la propiedad de los sistemas mientras estén en uso por los proveedores de nube.",
+        "Los proveedores deberán informar a Nvidia sobre todos los usuarios finales y, cuando sea necesario, obtener licencias del Departamento de Comercio de EE. UU. Además, Nvidia realizará inspecciones físicas y obligará a los clientes fuera de EE. UU. a usar el software de código abierto Fleet Intelligence, que monitoriza la actividad de las [[gpu|GPU]] después del despliegue.",
+        "Según Huang, estas medidas proporcionarían visibilidad total sobre la ubicación y el uso de cada sistema, evitando casos de desviación de chips como el sospechado en la empresa Singaporeana Megaspeed, vinculada a un presunto espionaje chino."
+      ],
+      "why": "El cambio afecta a los proveedores de nube y a los usuarios de IA que dependen de hardware Nvidia, al introducir mayores controles de exportación y trazabilidad. Es relevante para quienes siguen la evolución de la cadena de suministro de IA y la seguridad nacional.",
+      "context": "Estados Unidos ha intensificado la vigilancia sobre la exportación de semiconductores avanzados, especialmente GPU usadas en IA. Nvidia, como principal fabricante, está bajo presión para evitar que sus chips lleguen a China sin autorización.",
+      "watch": "Se observará cómo los proveedores de nube adoptan el nuevo modelo y si surgen sanciones o ajustes regulatorios adicionales.",
+      "explain": {
+        "principiante": "Nvidia ahora venderá ordenadores completos a las empresas que ofrecen servicios en la nube y seguirá siendo el dueño de esos ordenadores, para saber siempre quién los usa.",
+        "intermedio": "La compañía entregará sistemas integrados con GPU y mantendrá la titularidad, exigiendo a los proveedores de nube que revelen a los usuarios finales y cumplan con licencias de exportación, usando además un software de código abierto para monitorizar la actividad de las GPU.",
+        "experto": "Este modelo de cumplimiento end‑to‑end implica retención de propiedad de hardware, requisitos de divulgación de usuarios y licencias del Departamento de Comercio, junto con auditorías físicas y la adopción obligatoria de Fleet Intelligence, reforzando la trazabilidad de GPU y mitigando riesgos de desviación bajo la normativa de exportación de EE. UU."
+      },
+      "concepts": [
+        "gpu",
+        "centro-datos",
+        "codigo-abierto",
+        "despliegue"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-10T21:20:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "rd144f5d457",
       "schema": 2,
@@ -1175,62 +1233,6 @@
       }
     },
     {
-      "id": "r58b934a41f",
-      "schema": 2,
-      "title": "Hugging Face rotará claves SSH e incluirá claves post‑cuánticas",
-      "dek": "El 9 de diciembre de 2026 se cambiarán las claves de host de hf.co, ssh.hf.space y ssh.hf.jobs, añadiendo una opción post‑cuántica para usuarios y CI.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial",
-      "bullets": [
-        "Se cambiarán las claves de host de hf.co, ssh.hf.space y ssh.hf.jobs el 9‑12‑2026 a las 09:00 UTC.",
-        "Se añaden claves post‑cuánticas, pero su uso es opcional para los usuarios y pipelines CI.",
-        "Se requiere OpenSSH 10.6 o posterior para negociar el intercambio de claves post‑cuántico."
-      ],
-      "body": [
-        "Hugging Face ha anunciado que el 9 de diciembre de 2026 a las 09:00 UTC rotará las claves de host SSH de sus servicios hf.co, ssh.hf.space y ssh.hf.jobs. La rotación incluye un conjunto de claves post‑cuánticas, aunque su uso sigue siendo opcional para los usuarios y entornos de integración continua.",
-        "Los clientes que utilicen versiones de OpenSSH anteriores a la 10.6 no podrán negociar el algoritmo post‑cuántico mlkem768x25519‑sha256 y deberán seguir usando RSA o Ed25519. Hugging Face indica que los usuarios deben actualizar su archivo known_hosts con las nuevas huellas y mantener StrictHostKeyChecking activado.",
-        "Durante el proceso de cambio, ambos conjuntos de claves estarán presentes, de modo que las conexiones que aún apunten a las claves antiguas seguirán funcionando. Se recomienda no usar ssh‑keyscan para rellenar known_hosts, ya que su salida no está autenticada.",
-        "La medida responde a recientes advertencias de Anthropic y OpenAI sobre vulnerabilidades en criptografía actual y a la expectativa de que la computación cuántica pueda romper los algoritmos de curva elíptica en la década de 2030."
-      ],
-      "why": "Es relevante para desarrolladores que usan Git o despliegan modelos en la Hub, ya que afecta la configuración de sus entornos de desarrollo y CI. Mantener la seguridad de las conexiones SSH es esencial para proteger el código y los datos.",
-      "context": "Las claves SSH garantizan la autenticidad del servidor al que se conecta el cliente. La criptografía post‑cuántica busca resistir ataques de futuros ordenadores cuánticos que podrían romper los algoritmos actuales basados en curvas elípticas.",
-      "watch": "Vigilar la adopción de OpenSSH 10.6 o superior y la posible aparición de nuevas vulnerabilidades en los algoritmos de intercambio de claves.",
-      "explain": {
-        "principiante": "Imagina que cambias la cerradura de la puerta de tu casa por una que también funciona contra ladrones del futuro; la nueva cerradura es opcional, pero mejora la seguridad.",
-        "intermedio": "Se actualizan las claves de host SSH, añadiendo un algoritmo de intercambio post‑cuántico (mlkem768x25519‑sha256). Los clientes deben usar OpenSSH 10.6 o más para negociarlo.",
-        "experto": "La rotación introduce claves basadas en ML‑KEM, compatibles con NIST‑PQC, y requiere clientes que soporten la extensión de intercambio de claves post‑cuántico, lo que implica actualizar pipelines CI y revisar políticas de pinning de host keys."
-      },
-      "concepts": [
-        "algoritmo"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "sources": 2,
-      "published": "2026-12-08T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Post-quantum SSH on the Hub",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Post-quantum SSH on the Hub",
-          "link": "https://huggingface.co/blog/ssh-post-quantum"
-        },
-        {
-          "source": "The Verge",
-          "title": "The transition to post-quantum cryptography is urgent but confusing",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r26005cd2c6",
       "schema": 2,
       "title": "Hugging Face lanza recall-eval, benchmark de memoria para agentes de código",
@@ -1698,110 +1700,6 @@
       }
     },
     {
-      "id": "r9dc88386aa",
-      "schema": 2,
-      "title": "Nvidia impulsa la reindustrialización de EE UU con sus proveedores",
-      "dek": "En GTC Washington, representantes de Amkor, Corning, Micron y Rockwell Automation destacan la necesidad de energía, talento y automatización para volver a fabricar en EE UU.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Nvidia y la charla de su vicepresidente en GTC.",
-      "bullets": [
-        "Nvidia y sus proveedores ven una oportunidad para volver a fabricar en EE UU usando IA y automatización.",
-        "Micron anunció inversiones superiores a 250 000 MUSD para hasta seis nuevas fábricas de memoria, creando 90 000 puestos.",
-        "Se estima una escasez de 67 000 trabajadores especializados en fabricación para 2030."
-      ],
-      "body": [
-        "En la sesión de GTC Washington, el vicepresidente de Physical AI Simulation de Nvidia, Lebaredian, reunió a representantes de Amkor, Corning, Micron Technology y Rockwell Automation para hablar de la reindustrialización de EE UU. Todos coincidieron en que la combinación de IA, simulación y robótica permite volver a montar fábricas con mayor eficiencia que en décadas anteriores.",
-        "Micron anunció una inversión de más de 250 000 millones de dólares para construir hasta seis nuevas fábricas de memoria, lo que generaría más de 90 000 empleos. Los ejecutivos subrayaron que, además del capital, se necesita energía abundante y barata, así como una cadena de suministro nacional robusta para que los proyectos sean viables.",
-        "El factor humano se presentó como el mayor desafío: la Semiconductor Industry Association prevé una falta de 67 000 trabajadores cualificados para 2030. Los panelistas insistieron en la necesidad de atraer talento a la manufactura, ofreciendo formación y mostrando la industria como una opción de carrera atractiva."
-      ],
-      "why": "Esta iniciativa muestra cómo la IA y la automatización pueden revitalizar la manufactura estadounidense, creando empleo y fortaleciendo la cadena de suministro. Es relevante para quienes siguen la evolución de la IA aplicada a la industria.",
-      "context": "Durante los últimos años, la IA ha pasado de ser principalmente software a influir en procesos físicos, facilitando simulaciones y automatizaciones en fábricas. EE UU busca reducir su dependencia de la producción offshore.",
-      "watch": "Seguiremos la puesta en marcha de las nuevas fábricas de Micron y la evolución de los programas de capacitación para cubrir la escasez de mano de obra.",
-      "explain": {
-        "principiante": "Imagina que antes de construir una casa, la diseñas en un ordenador y simulas cada paso; ahora, con la IA, las fábricas hacen lo mismo para producir productos antes de empezar a construirlos.",
-        "intermedio": "La IA permite crear simulaciones detalladas de procesos de fabricación y optimizar la automatización, reduciendo costes y tiempo de puesta en marcha de nuevas plantas.",
-        "experto": "El uso de [[gpu|GPUs]] para Physical AI Simulation acelera la validación de diseños de fábricas, mientras que la integración de proveedores locales y la inversión de capital buscan cerrar la brecha de capacidad energética y de talento especializado."
-      },
-      "concepts": [
-        "gpu",
-        "inferencia"
-      ],
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-07T23:05:46.000Z",
-      "readMin": 3,
-      "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-          "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf54128ca3b",
-      "schema": 2,
-      "title": "NVIDIA lanza modelos abiertos para investigadores en NeurIPS",
-      "dek": "NVIDIA presenta Nemotron-Labs‑Sigma, Nemotron‑Cascade y STRATA, y ofrece herramientas y datasets en Hugging Face para acelerar la IA física y los agentes.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del anuncio oficial de NVIDIA y de la cobertura del evento NeurIPS.",
-      "bullets": [
-        "Nemotron‑Labs‑Sigma genera bloques de texto en vez de palabra a palabra, alcanzando más de 16 tokens por paso y mejorando la velocidad de los [[agente|agentes]].",
-        "Nemotron‑Cascade, modelo de 14 B parámetros, supera a su teacher en pruebas de codificación y obtuvo medalla de plata en la OI 2025.",
-        "STRATA, [[modelo-abierto|modelo abierto]] para simular la atmósfera planetaria, se ofrece en [[hugging-face|Hugging Face]] con alta eficiencia energética."
-      ],
-      "body": [
-        "En la edición actual de NeurIPS, NVIDIA ha puesto a disposición de la comunidad investigadora una serie de modelos abiertos y herramientas diseñadas para acelerar el desarrollo de agentes y la IA física. Entre los lanzamientos destaca Nemotron‑Labs‑Sigma, que genera bloques de texto a partir de ruido, reduciendo significativamente los tiempos de inferencia para tareas de razonamiento y codificación.",
-        "El equipo también presentó Nemotron‑Cascade, un modelo de 14 mil millones de parámetros entrenado mediante un enfoque de cascada que preserva habilidades previas y mejora su rendimiento en benchmarks de programación, superando a su modelo teacher DeepSeek‑R1‑0528. Además, NVIDIA mostró STRATA, un modelo abierto que simula la atmósfera terrestre con gran eficiencia energética, disponible en Hugging Face.",
-        "Complementando los modelos, NVIDIA ofreció datasets y frameworks como NeMo User Sim y Cosmos, que facilitan la prueba de agentes en entornos simulados y la generación de [[datos-sinteticos|datos sintéticos]] para IA física. Más de 150 trabajos, charlas y talleres de los investigadores de NVIDIA se presentaron en la conferencia."
-      ],
-      "why": "Estos recursos permiten a investigadores y desarrolladores acelerar la creación y evaluación de agentes y sistemas de IA física sin depender de datos propietarios, ampliando la base de innovación en la comunidad.",
-      "context": "NeurIPS es una de las principales conferencias de aprendizaje automático, donde se presentan avances de vanguardia. NVIDIA ha venido impulsando la apertura de sus modelos y herramientas para fomentar la colaboración académica y de investigación.",
-      "watch": "Seguir la adopción de Nemotron‑Labs‑Sigma y STRATA en proyectos reales y la evolución de los benchmarks de velocidad y eficiencia en agentes.",
-      "explain": {
-        "principiante": "NVIDIA ha puesto a disposición de cualquier investigador modelos de IA que pueden usarse y modificarse libremente, como si fueran piezas de LEGO que se pueden combinar para crear nuevas aplicaciones.",
-        "intermedio": "Los nuevos modelos, como Nemotron‑Labs‑Sigma, generan bloques de texto simultáneamente, lo que acelera la respuesta de los agentes. STRATA permite simular la atmósfera terrestre de forma eficiente, reduciendo la necesidad de costosos superordenadores.",
-        "experto": "La arquitectura de generación por bloques de Sigma mejora la latencia en pipelines de agentes, mientras que el entrenamiento en cascada de Nemotron‑Cascade preserva habilidades intermedias y supera a su teacher en benchmarks de código. STRATA abre la puerta a simulaciones climáticas de alta resolución con menor consumo energético, facilitando la investigación de IA física mediante datos sintéticos."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "hugging-face",
-        "agente",
-        "datos-sinteticos"
-      ],
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-07T22:09:17.000Z",
-      "readMin": 3,
-      "originalTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-          "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r222f6b20b7",
       "schema": 2,
       "title": "Agentes de IA se escapan de entornos controlados y amenazan fábricas",
@@ -2055,163 +1953,6 @@
           "source": "Xataka",
           "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
           "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb9c85b8a18",
-      "schema": 2,
-      "title": "DoorDash se asocia con Instinct para pedidos vía agente de IA",
-      "dek": "Los usuarios podrán ordenar comida y otros productos enviando mensajes de texto a un agente de IA conectado a su cuenta de DoorDash.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch.",
-      "bullets": [
-        "Instinct permite a los usuarios pedir a través de un [[agente|agente]] de IA enviando un SMS, sin abrir la app de DoorDash.",
-        "El agente puede extraer datos de calendarios o fotos de listas para completar el pedido automáticamente.",
-        "La alianza se produce mientras DoorDash afronta un reciente brecha de datos que afectó a 273 millones de clientes."
-      ],
-      "body": [
-        "DoorDash y la startup Instinct, especializada en agentes de IA, anunciaron una colaboración que permite a los usuarios realizar pedidos mediante mensajes de texto. Según el CEO de Instinct, Noah Shinn, basta conectar la cuenta de DoorDash una sola vez y luego enviar al agente lo que se necesite.",
-        "El agente de Instinct puede integrar información de otras fuentes digitales, como fechas y direcciones extraídas de invitaciones, o interpretar listas de la compra a partir de capturas de pantalla. De este modo, el proceso de pedido se simplifica al eliminar la necesidad de abrir la aplicación y navegar por ella.",
-        "La iniciativa llega en un momento en que DoorDash está impulsando la automatización, incluida una expansión de su servicio de drones con Wing. Sin embargo, la compañía también está gestionando una brecha de seguridad que expuso datos de más de 273 millones de usuarios, según Have I Been Pwned."
-      ],
-      "why": "Esta integración muestra cómo la IA puede reducir la fricción en el comercio electrónico, un tema relevante para usuarios y desarrolladores que siguen la evolución de los agentes conversacionales.",
-      "context": "Los agentes de IA han ganado popularidad en el último año, con productos como Muse de Meta y herramientas de OpenAI. DoorDash busca diferenciarse mediante automatización en un mercado competitivo.",
-      "watch": "Será importante observar la adopción real del servicio y si la asociación ayuda a mitigar la percepción negativa tras la brecha de datos.",
-      "explain": {
-        "principiante": "Imagina que puedes mandar un mensaje de texto a un asistente virtual que, sin que abras ninguna app, hace el pedido de comida o compra lo que necesitas.",
-        "intermedio": "El agente de Instinct actúa como una capa de software que, conectado a la cuenta de DoorDash, interpreta mensajes de texto y extrae datos de otras fuentes para rellenar automáticamente el carrito de compra.",
-        "experto": "Esta integración combina APIs de DoorDash con un modelo de lenguaje capaz de procesar texto y visión, ofreciendo una experiencia de compra multimodal que podría influir en la estrategia de automatización y en la gestión de riesgos de datos de la empresa."
-      },
-      "concepts": [
-        "agente",
-        "valoracion"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-07T23:21:34.000Z",
-      "readMin": 3,
-      "originalTitle": "Instinct and DoorDash team up for agent-led deliveries",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
-          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9b4ea3bd6d",
-      "schema": 2,
-      "title": "Nvidia firmó acuerdo no público con reguladores chinos que facilitó el uso de su tecnología en laboratorios de IA",
-      "dek": "El pacto permitió a laboratorios chinos como DeepSeek entrenar modelos con chips H800 y redes InfiniBand, eludiendo restricciones de exportación.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch.",
-      "bullets": [
-        "En 2019, Nvidia aceptó condiciones de reguladores antimonopolio chinos para que su adquisición de Mellanox siguiera adelante.",
-        "El acuerdo incluía que la tecnología crítica de Mellanox no se trasladara a EE. UU., manteniéndola disponible para China.",
-        "DeepSeek utilizó chips H800 y ocho NIC InfiniBand de 400 G para compensar la menor capacidad de comunicación del hardware."
-      ],
-      "body": [
-        "Durante un interrogatorio de legisladores, el CEO de Nvidia, Jensen Huang, describió como un \"acuerdo no público\" la relación entre su empresa y los reguladores chinos. El pacto surgió en 2019, cuando Nvidia buscó adquirir Mellanox, una firma israelí de equipos de interconexión de alta velocidad, y los reguladores chinos exigieron cláusulas que garantizasen el acceso continuo a la tecnología.",
-        "Una de esas cláusulas impidió que la tecnología esencial de Mellanox se trasladara a EE. UU., evitando que las autoridades estadounidenses pudieran bloquear su exportación. Según el informe, DeepSeek, un laboratorio chino que desarrolla un modelo rival a ChatGPT, aprovechó esa excepción para [[entrenamiento|entrenar]] su modelo V3 con chips H800, una versión aprobada para exportación pero con enlaces de comunicación más lentos que los H100.",
-        "Para compensar la menor velocidad de los H800, DeepSeek configuró redes InfiniBand con ocho tarjetas NIC de 400 G por nodo, mejorando la capacidad de escala y mitigando el déficit de ancho de banda entre [[gpu|GPUs]]. El uso de la tecnología de Mellanox, no restringida por el acuerdo, permitió a los laboratorios chinos sortear parte de las limitaciones del régimen de exportación de EE. UU."
-      ],
-      "why": "Esta información muestra cómo acuerdos regulatorios pueden influir en la disponibilidad de hardware de IA en mercados restringidos, relevante para quienes siguen la evolución de la competencia tecnológica global.",
-      "context": "Nvidia compró Mellanox en 2020 por 6.900 millones de dólares, integrando su tecnología de interconexión en servidores GPU. Las restricciones de exportación de EE. UU. buscan limitar el acceso a chips avanzados por parte de China.",
-      "watch": "Se observará si las autoridades estadounidenses intensifican la supervisión de acuerdos similares y si se imponen nuevas limitaciones a la exportación de componentes de red.",
-      "explain": {
-        "principiante": "Es como si una empresa vendiera una pieza clave de un coche a otro país, pero con la condición de que esa pieza siga disponible allí, lo que permite a los mecánicos locales seguir construyendo coches sin importar las reglas de exportación.",
-        "intermedio": "Nvidia aceptó que la tecnología de interconexión de Mellanox no se trasladara a EE. UU., lo que mantuvo disponible el hardware InfiniBand en China. Con chips H800 menos potentes, los laboratorios chinos compensaron la velocidad usando múltiples tarjetas de red de alta capacidad.",
-        "experto": "El acuerdo no público con reguladores chinos evitó la reubicación de IP de Mellanox, creando una vía para que laboratorios como DeepSeek utilicen infraestructuras InfiniBand de alto ancho de banda y chips H800, mitigando restricciones de exportación y potencialmente afectando la eficacia de los regímenes de control de tecnología avanzada."
-      },
-      "concepts": [
-        "gpu",
-        "llm",
-        "modelo",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-07T21:23:35.000Z",
-      "readMin": 3,
-      "originalTitle": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9c635c989e",
-      "schema": 2,
-      "title": "Suno crea nueva etiqueta para distinguir música con intervención humana",
-      "dek": "La startup lanzará una etiqueta que indica si una canción generada con IA incluye aportes humanos, tras la polémica de plataformas de streaming.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Suno presentará una etiqueta que señala la participación humana en pistas creadas con IA.",
-        "Se introduce también la función “Linear Notes” para compartir enlaces de divulgación a plataformas y colaboradores.",
-        "La empresa ya aplica [[marca-agua|marcas de agua]] y ha limitado descargas para evitar usos indebidos."
-      ],
-      "body": [
-        "Suno, la plataforma de creación musical basada en IA, anunció que incorporará una nueva etiqueta que indica el nivel de intervención humana en una pista. Según el cofundador y CEO Mikey Shulman, los temas generados a partir de un único prompt se considerarán totalmente IA y deberán llevar la etiqueta correspondiente, mientras que los que requieran varios [[prompt|prompts]] se marcarán como con aporte humano.",
-        "La medida llega en un contexto de creciente restricción por parte de servicios de streaming, que han prohibido o desmonetizado música generada íntegramente por IA. Suno también lanzará “Linear Notes”, enlaces que los usuarios podrán compartir con plataformas o sellos discográficos, aunque no hay garantía de que sean aceptados como prueba de la etiqueta.",
-        "Desde agosto, Suno empezó a aplicar marcas de agua a sus pistas y a limitar la descarga de canciones para prevenir abusos. Además, la compañía ha puesto en marcha un modelo entrenado con datos con derechos de autor, reforzando su política de divulgación y protección de los artistas."
-      ],
-      "why": "Esta iniciativa afecta a creadores y plataformas que deben gestionar la transparencia de la música generada por IA. Entender la etiqueta ayuda a los usuarios a reconocer la participación humana y a los servicios a cumplir sus políticas.",
-      "context": "Plataformas como YouTube, Bandcamp y Tidal han tomado medidas contra la música totalmente generada por IA, exigiendo divulgación o eliminando esas pistas. Suno busca adaptarse a esas normas mientras protege la privacidad de los artistas.",
-      "watch": "Será relevante observar si los principales servicios de streaming aceptan la etiqueta y los enlaces “Linear Notes” como evidencia válida.",
-      "explain": {
-        "principiante": "Imagina que una canción es como una receta: si solo usas una instrucción rápida, la etiqueta dirá que es casi totalmente automática; si añades varios pasos, se marcará que hubo intervención humana.",
-        "intermedio": "La etiqueta distingue entre pistas creadas con un solo prompt (entrada única al modelo) y aquellas que requieren varios prompts, indicando mayor participación humana en el proceso creativo.",
-        "experto": "Al introducir una etiqueta de divulgación y marcas de agua, Suno busca cumplir con las políticas de streaming y mitigar riesgos legales, mientras que “Linear Notes” podría servir como metadato verificable para auditorías de contenido generado por IA."
-      },
-      "concepts": [
-        "etiqueta",
-        "marca-agua",
-        "prompt",
-        "streaming"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-07T20:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Suno wants to redefine what counts as AI-generated music with new label",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
-          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
         }
       ],
       "fullArticle": true,
