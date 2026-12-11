@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:51:09.840Z",
+  "generatedAt": "2026-12-11T19:36:45.271Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -105,8 +105,8 @@
         },
         {
           "source": "Hacker News",
-          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-          "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "link": "https://openface.co/"
         }
       ],
       "fullArticle": true,
@@ -174,6 +174,59 @@
       }
     },
     {
+      "id": "r34019ad799",
+      "schema": 2,
+      "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
+      "dek": "Los nuevos modelos CANOS‑PST y CANOS‑Switch pueden encontrar ajustes de red en milisegundos, reduciendo sobrecargas y costes de congestión.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre los modelos CANOS‑PST y CANOS‑Switch.",
+      "bullets": [
+        "CANOS‑PST y CANOS‑Switch generan configuraciones de transformadores y conmutadores en milisegundos, mucho más rápido que los optimizadores tradicionales.",
+        "En pruebas con redes sintéticas basadas en EE. UU., CANOS‑PST reduce sobrecargas en un 31 % y CANOS‑Switch en un 21 %, con velocidad 100‑1000 veces mayor.",
+        "Los modelos combinan [[red-neuronal|redes neuronales]] de grafos y un solucionador de flujo de potencia diferenciable, garantizando resultados físicamente válidos."
+      ],
+      "body": [
+        "Google DeepMind ha presentado dos nuevos modelos de [[aprendizaje-automatico|aprendizaje automático]], CANOS‑PST y CANOS‑Switch, diseñados para aliviar la congestión en redes de transmisión eléctrica. Ambos sistemas analizan una instantánea de la red y proponen ajustes de transformadores de fase (PST) o de conmutadores de subestación en milisegundos, superando en velocidad a los métodos tradicionales que requieren minutos u horas.",
+        "En simulaciones basadas en redes de transmisión realistas de EE. UU., CANOS‑PST logró reducir la sobrecarga total de líneas en un 31 %, equiparable a optimizadores clásicos pero 2‑3 órdenes de magnitud más rápido. CANOS‑Switch, probado en una red con 15 conmutadores, disminuyó las sobrecargas en un 21 %, duplicando el rendimiento de un solucionador rápido y alcanzando la precisión de optimizadores más lentos.",
+        "Los modelos emplean una arquitectura de red neuronal de grafos acoplada a un solucionador de flujo de potencia diferenciable, lo que permite predecir configuraciones físicamente coherentes. Aunque todavía requieren validación exhaustiva por expertos antes de su despliegue en salas de control, podrían facilitar la gestión diaria de cuellos de botella y abrir más capacidad para energías renovables."
+      ],
+      "why": "Esta innovación puede reducir costes de congestión que superaron los 17 000 millones de dólares en EE. UU. en 2025, beneficiando tanto a operadores como a consumidores. Además, acelera la evaluación de proyectos renovables, ampliando opciones de energía limpia.",
+      "context": "La congestión eléctrica ocurre cuando las líneas de transmisión alcanzan su límite de carga, obligando a los operadores a recortar generación o a pagar costes elevados. Los métodos actuales son lentos y a menudo requieren ajustes costosos de generación.",
+      "watch": "Se seguirá la fase de pruebas offline y la posible integración de ambos modelos en entornos reales de control de redes.",
+      "explain": {
+        "principiante": "Imagínate que la red eléctrica es como una autopista con varios carriles; los modelos de DeepMind actúan como un GPS que, en milisegundos, indica la mejor ruta para evitar atascos sin cerrar carriles.",
+        "intermedio": "Los modelos usan una red neuronal de grafos para representar la topología de la red y un solucionador de flujo de potencia diferenciable que garantiza que las recomendaciones cumplan con las leyes físicas del electricidad.",
+        "experto": "CANOS‑PST y CANOS‑Switch combinan aprendizaje supervisado con restricciones físicas, ofreciendo optimizaciones de control de PST y conmutadores a escala de miles de nodos en tiempo real, lo que abre la puerta a una coordinación multi‑activa de recursos de red."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "modelo",
+        "red-neuronal",
+        "transformer"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-11T14:59:34.000Z",
+      "readMin": 3,
+      "originalTitle": "Easing power grid congestion",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Easing power grid congestion",
+          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r347d71f1c4",
       "schema": 2,
       "title": "Hugging Face lanza hf‑s3ream para copiar petabytes de S3 a sus Buckets",
@@ -218,6 +271,165 @@
           "source": "Hugging Face",
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "link": "https://huggingface.co/blog/hf-s3ream"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re9e709dd79",
+      "schema": 2,
+      "title": "Mozilla usa GPT‑6 Cyber para detectar 146 fallos en Firefox",
+      "dek": "En tres semanas, el flujo de trabajo basado en GPT‑6 Cyber encontró 146 vulnerabilidades, 17 de ellas críticas, mejorando la seguridad del navegador.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de OpenAI y Mozilla.",
+      "bullets": [
+        "El [[agente|agente]] de GPT‑6 Cyber analizó el código de Firefox y generó pruebas reproducibles.",
+        "Se validaron 146 bugs, de los que 17 fueron de alta gravedad.",
+        "El proceso incluye revisión humana y generación automática de parches sugeridos."
+      ],
+      "body": [
+        "Mozilla ha creado un flujo de trabajo agentico con GPT‑6 Cyber que, en aproximadamente tres semanas, identificó 146 errores en el código de Firefox, incluidos 17 de alta severidad. El agente, ejecutado en máquinas virtuales, inspecciona el código, genera hipótesis de vulnerabilidad y las prueba con las herramientas de fuzzing de la empresa.",
+        "El pipeline combina escaneos de código, análisis de patrones y un wrapper Python sobre el SDK de Codex para orquestar las tareas. Cada hallazgo pasa por dos agentes que verifican su validez antes de que ingenieros de Mozilla revisen el parche propuesto y lo integren en la base de código.",
+        "Los resultados se integran en el proceso de revisión de seguridad de Mozilla, reduciendo falsos positivos y acelerando la corrección de vulnerabilidades. Además, la colaboración con OpenAI permitió anticipar y corregir fallos antes del concurso Pwn2Own 2026, sin que competidores lograran comprometer Firefox."
+      ],
+      "why": "Este avance muestra cómo los [[llm|LLM]] pueden acelerar la detección de vulnerabilidades en software crítico, beneficiando a usuarios y desarrolladores de navegadores. Es relevante para profesionales de seguridad y para quienes siguen la evolución de la IA aplicada a la ciberseguridad.",
+      "context": "Los modelos de lenguaje grande (LLM) se están empleando cada vez más para automatizar tareas de análisis de código. Mozilla ya utilizaba herramientas de fuzzing y ahora integra GPT‑6 Cyber para ampliar su capacidad de detección.",
+      "watch": "Se observará la mejora de los parches generados automáticamente y la expansión del escaneo de commits en código nuevo.",
+      "explain": {
+        "principiante": "Imagínate un robot que revisa el código de un programa como si fuera un detective, encontrando errores y proponiendo cómo arreglarlos, todo en pocos días.",
+        "intermedio": "GPT‑6 Cyber actúa como un agente autónomo que analiza el código fuente, genera casos de prueba que provocan fallos y sugiere parches, bajo supervisión humana.",
+        "experto": "La integración de un agente LLM con [[orquestacion|orquestación]] vía SDK y wrappers Python permite reducir falsos positivos y acelerar la cadena de suministro de seguridad, potencialmente redefiniendo los flujos de trabajo de detección de vulnerabilidades en grandes proyectos de software."
+      },
+      "concepts": [
+        "agente",
+        "orquestacion",
+        "sdk",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-11T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r622c21d527",
+      "schema": 2,
+      "title": "OpenAI lanza GPT‑6.3 Astra, su nuevo modelo frontera multimodal",
+      "dek": "El modelo supera a Gemini 4 Neon y Claude Fable 5.2 en benchmarks y añade percepción directa de audio y vídeo.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "GPT‑6.3 Astra supera a los principales competidores en Terminal‑Bench 4.1 con un coste diez veces menor que Claude Fable 5.2.",
+        "Incorpora percepción directa de sonido y movimiento, procesando audio y vídeo como [[token|tokens]].",
+        "Mejora la eficiencia en un 50 % de tokens y tiempo, y triplica su uso en planes Plus, Pro y Business."
+      ],
+      "body": [
+        "OpenAI ha presentado GPT‑6.3 Astra, su modelo frontera más avanzado, orientado a tareas profesionales de programación, diseño visual e ingeniería. En la prueba Terminal‑Bench 4.1, Astra obtuvo puntuaciones superiores a Gemini 4 Neon y Claude Fable 5.2, manteniendo un coste por tarea una décima parte del de Fable.",
+        "Una novedad clave es la capacidad de percibir audio y movimiento directamente, procesando sonido y vídeo como tokens. Esto permite, por ejemplo, reconstruir la trayectoria de una pelota en un vídeo de tenis usando tanto el sonido del golpe como el movimiento visual, y generar vistas en 3D del mismo evento.",
+        "OpenAI también ha aumentado la disponibilidad del modelo, triplicando su uso para usuarios de ChatGPT Plus, Pro y Business, y mejorando la velocidad de respuesta en modos estándar y rápido en un 25 %. Los primeros evaluadores destacan una mayor claridad comunicativa y una mayor capacidad de colaboración en proyectos complejos."
+      ],
+      "why": "El anuncio muestra un salto en capacidades [[multimodal|multimodales]] que afecta a desarrolladores, diseñadores y equipos de ingeniería que buscan automatizar tareas complejas con menor coste y mayor rapidez.",
+      "context": "Los modelos frontera combinan gran escala y arquitectura avanzada para superar a los LLM tradicionales. La incorporación de audio y vídeo como tokens amplía el rango de aplicaciones más allá del texto.",
+      "watch": "Será relevante seguir la adopción de Astra en entornos de producción y la evolución de su coste por token frente a la competencia.",
+      "explain": {
+        "principiante": "Imagina un asistente que no solo entiende lo que le escribes, sino que también escucha y ve lo que ocurre en un vídeo, ayudándote a describirlo o a extraer información sin que tengas que transcribirlo.",
+        "intermedio": "GPT‑6.3 Astra procesa audio y vídeo como secuencias de tokens, igual que el texto, lo que le permite combinar razonamiento visual y auditivo en una única pasada, reduciendo la necesidad de herramientas externas.",
+        "experto": "Al integrar tokenización multimodal directa, Astra reduce la latencia y el coste de inferencia en tareas de visión‑audio, ofreciendo mejoras de eficiencia del 50 % en tokens y 25 % en velocidad, lo que lo posiciona como un modelo frontera competitivo en [[benchmark|benchmarks]] de código y diseño."
+      },
+      "concepts": [
+        "modelo-frontera",
+        "multimodal",
+        "benchmark",
+        "token"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-11T18:57:48.000Z",
+      "readMin": 3,
+      "originalTitle": "GPT-6.3 Astra",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "GPT-6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb6eb3b962e",
+      "schema": 2,
+      "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
+      "dek": "Solo el 5 % de los equipos usa fábricas de código con agentes, pero el 34 % planea adoptarlas y busca un modelo intermedio que combine automatización y control humano.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de MIT Technology Review, que cita estudios y entrevistas con expertos.",
+      "bullets": [
+        "Los [[agente|agentes]] de código aumentan la producción en más del 2 400 % mientras los lanzamientos solo crecen un 30 %.",
+        "Solo el 5 % de los desarrolladores usa fábricas de software con agentes; 34 % esperan adoptarlas en un año.",
+        "El modelo “dim” mantiene humanos en puntos críticos, con verificaciones deterministas y auditoría de cambios."
+      ],
+      "body": [
+        "Un estudio del NBER muestra que la adopción de agentes autónomos eleva la cantidad de líneas de código generadas en 2 450 %, pero los lanzamientos de software apenas aumentan un 30 %. Ante este desbalance, la práctica tradicional de \"humano en el bucle\" resulta insuficiente, ya que los revisores no pueden leer todo el código generado.",
+        "Según el artículo de MIT Technology Review, solo el 5 % de los desarrolladores emplea fábricas de software basadas en agentes, aunque el 34 % prevé hacerlo dentro de un año. La mayoría de estos equipos optará por lo que el autor denomina una fábrica \"dim\": los humanos intervienen en etapas clave, mientras que la calidad está integrada en el resto del proceso mediante verificaciones automáticas.",
+        "Para que este modelo funcione, se proponen tres pilares: definir claramente los desencadenantes que detienen la línea de producción, usar comprobaciones deterministas fuera del alcance del agente y proporcionar un registro de auditoría que facilite la revisión humana. Así se busca combinar la velocidad de los agentes con la responsabilidad y la confianza requeridas, sobre todo en entornos regulados."
+      ],
+      "why": "El enfoque \"dim\" permite escalar la generación de código con IA sin perder control ni trazabilidad, algo crucial para empresas que deben cumplir normativas y garantizar la calidad del software.",
+      "context": "Los agentes de IA están sustituyendo gran parte de la escritura de código, pero la revisión humana tradicional no escala. La industria busca métodos que mantengan la seguridad y la fiabilidad sin frenar la productividad.",
+      "watch": "Será importante seguir la adopción de fábricas \"dim\" y la evolución de normas que exijan auditorías y verificaciones deterministas en entornos de desarrollo automatizado.",
+      "explain": {
+        "principiante": "Imagínate una fábrica de coches donde, en vez de que un inspector revise cada pieza, solo se detenga la línea cuando detecta un problema grave. Así, los humanos revisan solo los momentos críticos.",
+        "intermedio": "Los agentes generan gran cantidad de código; las verificaciones automáticas y los puntos de parada definidos permiten que los humanos intervengan solo cuando se supera un umbral de riesgo, manteniendo trazabilidad y control.",
+        "experto": "El modelo \"dim\" combina agentes de generación de código con checks deterministas y auditorías fuera del alcance del modelo generador, reduciendo la dependencia de revisiones humanas y alineándose con requisitos regulatorios de trazabilidad y seguridad de IA."
+      },
+      "concepts": [
+        "humano-en-bucle",
+        "seguridad-ia",
+        "agente",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "sources": 1,
+      "published": "2026-12-11T18:23:07.000Z",
+      "readMin": 3,
+      "originalTitle": "Why dim software factories are the way forward",
+      "coverage": [
+        {
+          "source": "MIT Technology Review",
+          "title": "Why dim software factories are the way forward",
+          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
         }
       ],
       "fullArticle": true,
@@ -1170,68 +1382,6 @@
       }
     },
     {
-      "id": "r00e8920eed",
-      "schema": 2,
-      "title": "Google DeepMind lanza Nano Banana 3, su modelo de imágenes más preciso",
-      "dek": "El nuevo modelo permite aislar objetos, crear capas editables y generar fondos transparentes, disponible hoy en Gemini, Adobe y Figma.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre el lanzamiento del modelo.",
-      "bullets": [
-        "Aísla y edita objetos individuales sin afectar el resto de la escena.",
-        "Genera fondos transparentes y permite recolorear con códigos hexadecimales.",
-        "Se integra ya en Gemini, Google AI Studio, Adobe, Figma y otras plataformas creativas."
-      ],
-      "body": [
-        "Google DeepMind ha presentado Nano Banana 3, su modelo de generación y edición de imágenes más avanzado. Según el anuncio, el modelo reconoce objetos, sujetos y detalles dentro de una foto, permitiendo separarlos en capas editables y modificar cada una sin alterar el conjunto.",
-        "Entre sus novedades destacan la capacidad de crear fondos transparentes, controlar colores mediante códigos hexadecimales y mantener la consistencia de personajes y luces en ediciones sucesivas. El modelo ya está disponible en la app Gemini, Google AI Studio y herramientas de terceros como Adobe y Figma.",
-        "Nano Banana 3 incorpora un watermark imperceptible SynthID y credenciales C2PA que facilitan la verificación del origen y el historial de edición de cada imagen. Google indica que la integración se extiende también a plataformas como Unreal Engine y Comfy."
-      ],
-      "why": "Esta mejora facilita flujos de trabajo de diseño más precisos, reduciendo la necesidad de rehacer imágenes. Es relevante para diseñadores, desarrolladores y creativos que usan IA en sus proyectos.",
-      "context": "Los modelos de generación de imágenes han evolucionado de crear composiciones completas a permitir ediciones selectivas. Nano Banana 3 continúa esta tendencia, ofreciendo control granular similar a herramientas de edición tradicionales pero con IA.",
-      "watch": "Seguir la adopción de Nano Banana 3 en plataformas creativas y la evolución de los mecanismos de verificación de contenido AI.",
-      "explain": {
-        "principiante": "Imagina que tienes una foto y puedes tocar cada objeto por separado, cambiando su color o quitándolo sin mover el resto, como si fuera una hoja de recortes digital.",
-        "intermedio": "Nano Banana 3 segmenta la imagen en capas y permite editar cada capa mediante prompts, manteniendo coherencia de iluminación y estilo en ediciones múltiples.",
-        "experto": "El modelo introduce segmentación espacial y control de atributos (color, tipografía) a nivel de píxel, con integración [[api|API]] y watermark SynthID para trazabilidad, lo que abre posibilidades para pipelines de diseño automatizado y cumplimiento de normas de autenticidad."
-      },
-      "concepts": [
-        "modelo",
-        "api",
-        "caracteristicas"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
-      "sources": 3,
-      "published": "2026-12-08T14:20:38.000Z",
-      "readMin": 2,
-      "originalTitle": "Nano Banana 3 brings precise creative control to your images",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-        },
-        {
-          "source": "Google AI",
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Nano Banana 3",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r05cea06771",
       "schema": 2,
       "title": "Google despliega el agente Gemini para Google Workspace",
@@ -1444,158 +1594,6 @@
           "source": "The Verge",
           "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r32a73805d6",
-      "schema": 2,
-      "title": "OpenAI usa Codex y Daybreak para acelerar la respuesta a vulnerabilidades críticas",
-      "dek": "La compañía ha colaborado con Searchlight Cyber y Microsoft para analizar y mitigar la falla NemesIIS en .NET, Exchange y SharePoint mediante sus modelos de IA.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI",
-      "bullets": [
-        "OpenAI empleó Codex y Daybreak para identificar y evaluar la vulnerabilidad NemesIIS en productos Microsoft.",
-        "Se coordinó la respuesta con Searchlight Cyber, Microsoft y CISA, diseñando protecciones temporales mientras se desarrollaba el parche.",
-        "La empresa amplió el acceso a Daybreak para investigadores y mantenedores, facilitando la detección de fallos en software crítico."
-      ],
-      "body": [
-        "OpenAI ha anunciado que sus modelos de IA, Codex y Daybreak, han sido utilizados para investigar una vulnerabilidad denominada NemesIIS, descubierta en .NET y presente en Microsoft Exchange Server y SharePoint Server. La investigación, iniciada por Adam Kues de Searchlight Cyber, permitió trazar la cadena de fallos lógicos que permitían ejecución remota de código, sin autenticación en Exchange y con requisitos de cuenta en SharePoint.",
-        "El proceso incluyó el análisis de binarios mediante Codex, pruebas en entornos controlados y la generación de protecciones temporales mientras Microsoft desarrollaba un parche oficial. OpenAI informó que el hallazgo se comunicó a Microsoft y a la agencia CISA, y que se está ampliando el acceso a Daybreak para que más investigadores y mantenedores de código abierto puedan acelerar la detección y mitigación de vulnerabilidades similares."
-      ],
-      "why": "Acelerar la identificación y corrección de vulnerabilidades reduce el riesgo para millones de usuarios y empresas que dependen de software compartido. La colaboración entre IA y equipos de seguridad muestra un modelo replicable para futuras amenazas.",
-      "context": "Los modelos de IA como Codex pueden analizar código y binarios a gran escala, algo que tradicionalmente requiere mucho tiempo manual. OpenAI ha venido impulsando su uso en seguridad para cubrir software que lleva décadas en producción.",
-      "watch": "Seguir la evolución del acceso a Daybreak y la adopción de IA en procesos de respuesta a incidentes será clave para medir su impacto en la velocidad de mitigación.",
-      "explain": {
-        "principiante": "Imagínate que una herramienta inteligente ayuda a los expertos a revisar rápidamente miles de piezas de software para encontrar fallos, como un detector de metales que avisa de objetos peligrosos en la arena.",
-        "intermedio": "Codex y Daybreak analizan el código binario y comparan configuraciones, permitiendo identificar vulnerabilidades y probar parches antes de que se publiquen, reduciendo la carga manual de los investigadores.",
-        "experto": "El uso de [[llm|LLMs]] para análisis estático y dinámico de binarios permite mapear superficies de ataque en productos heterogéneos, facilitando la coordinación de divulgación responsable y la generación de mitigaciones temporales mientras se desarrolla el parche oficial."
-      },
-      "concepts": [
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-08T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "link": "https://openai.com/index/vulnerability-response-with-ai"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2539737451",
-      "schema": 2,
-      "title": "Google Analytics lanza Ask Advisor, asistente conversacional con Gemini",
-      "dek": "El nuevo agente, en fase beta, permite consultar datos de 2026 y obtener análisis de tendencias mediante IA",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Lo comunica Google AI en su anuncio oficial",
-      "bullets": [
-        "Ask Advisor usa capacidades de Gemini para responder preguntas sobre métricas y explicar variaciones en los datos",
-        "Disponible en beta para propiedades de Google Analytics en inglés, incluye ejemplos de prompts y guía en el Help Center",
-        "El [[agente|agente]] permite consultas de tipo \"¿Qué funcionó en 2026?\" y seguimientos para profundizar en los insights"
-      ],
-      "body": [
-        "Google AI ha presentado Ask Advisor, una experiencia conversacional integrada en Google Analytics que emplea el modelo Gemini. El agente permite a los usuarios preguntar por métricas específicas, como ingresos mensuales o grupos de edad con mayor conversión, y obtener explicaciones sobre cambios observados, por ejemplo, caídas en la tasa de conversión durante periodos clave.",
-        "La herramienta está en fase beta y solo disponible para propiedades en inglés. Los usuarios pueden seguir pidiendo aclaraciones o profundizar en los resultados, como indagar en los puntos de abandono de los compradores. Google ofrece una serie de consejos de prompting en su centro de ayuda para facilitar el uso del asistente."
-      ],
-      "why": "Facilita a los analistas y responsables de marketing obtener insights rápidos sin necesidad de consultas manuales, acelerando la planificación estratégica para 2027.",
-      "context": "Google Analytics ya incorpora IA para simplificar el análisis de datos; Ask Advisor amplía esa funcionalidad con un agente conversacional basado en Gemini.",
-      "watch": "Se observará la ampliación a más idiomas y la integración con otras herramientas de Google, así como la evolución de sus capacidades de diagnóstico.",
-      "explain": {
-        "principiante": "Ask Advisor es como un asistente de voz que, al preguntarle por tus ventas, te dice qué pasó y por qué, sin que tengas que buscar los datos tú mismo.",
-        "intermedio": "El agente usa el modelo Gemini, un [[llm|LLM]], para interpretar consultas en lenguaje natural, extraer métricas de Analytics y generar explicaciones sobre variaciones observadas.",
-        "experto": "Al combinar un LLM con acceso a los datos de Analytics, Ask Advisor permite diagnóstico automático de tendencias, lo que podría cambiar los flujos de trabajo de análisis y abrir debates sobre la precisión y sesgo de los insights generados."
-      },
-      "concepts": [
-        "agente",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-08T17:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf86062a39c",
-      "schema": 2,
-      "title": "Perplexity Computer se ejecuta con aceleración NVIDIA y modelos Nemotron",
-      "dek": "La plataforma extiende agentes a máquinas locales usando GPUs RTX y DGX Spark, y el runtime OpenShell para seguridad",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Nvidia sobre Perplexity Computer",
-      "bullets": [
-        "Perplexity Computer lleva [[agente|agentes]] de la nube a equipos locales mediante [[gpu|GPUs]] RTX, RTX Spark y DGX Spark",
-        "Los agentes utilizan [[modelo-abierto|modelos abiertos]] Nemotron para la [[orquestacion|orquestación]] y generación de respuestas",
-        "OpenShell garantiza ejecución aislada y cumplimiento de políticas en Windows"
-      ],
-      "body": [
-        "Nvidia ha anunciado que Perplexity amplía su plataforma de agentes a los equipos de los usuarios con Perplexity Computer, que funciona con la infraestructura de computación acelerada de Nvidia y los modelos abiertos Nemotron. La solución permite ejecutar los agentes tanto en la nube como localmente en PCs con GPUs RTX, RTX Spark y servidores DGX Spark.",
-        "En el evento interno de Nvidia se mostró cómo la plataforma combina generación de respuestas, selección del entorno de ejecución y control de acceso en capas distintas. Además, se presentó OpenShell, un runtime seguro que aísla la ejecución y define políticas de acceso a archivos y red, orientado a entornos empresariales."
-      ],
-      "why": "Importa a profesionales que desarrollan o despliegan agentes IA, pues muestra cómo combinar hardware Nvidia y modelos abiertos para ejecutar flujos de trabajo automatizados tanto en la nube como en el escritorio.",
-      "context": "Nvidia ofrece GPUs de alto rendimiento y modelos de lenguaje abiertos como Nemotron, mientras que Perplexity desarrolla agentes que automatizan tareas multi‑paso.",
-      "watch": "Seguir la disponibilidad de la familia Nemotron 4 y la adopción de OpenShell en entornos empresariales.",
-      "explain": {
-        "principiante": "Imagina una aplicación que, como un asistente virtual, puede trabajar tanto en la nube como en tu ordenador, usando la potencia de la tarjeta gráfica para responder preguntas y ejecutar tareas.",
-        "intermedio": "Perplexity Computer ejecuta agentes IA que combinan generación de texto con decisiones de dónde procesar, usando GPUs Nvidia y modelos Nemotron abiertos, mientras OpenShell asegura que el software opere en un entorno aislado y controlado.",
-        "experto": "La integración de Nemotron como modelo abierto permite orquestación multi‑modelo en tiempo real; la ejecución en GPUs RTX/DGX Spark reduce latencia y aumenta throughput, y OpenShell aporta sandboxing a nivel de sistema para cumplimiento y auditoría en despliegues empresariales."
-      },
-      "concepts": [
-        "gpu",
-        "agente",
-        "modelo-abierto",
-        "orquestacion"
-      ],
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-08T16:12:03.000Z",
-      "readMin": 2,
-      "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-          "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
         }
       ],
       "fullArticle": true,
