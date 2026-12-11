@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:48:08.226Z",
+  "generatedAt": "2026-12-11T07:56:42.723Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,64 @@
   ],
   "items": [
     {
+      "id": "rd144f5d457",
+      "schema": 2,
+      "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
+      "dek": "La empresa abre más de 70 conjuntos de datos usados para entrenar los modelos Nemotron, incluyendo datos sintéticos y de código abierto.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "Se ponen a disposición 72 datasets de [[hugging-face|Hugging Face]] empleados en el entrenamiento de los siete modelos Nemotron 3 y 3.5.",
+        "Los datos incluyen 9,1 billones de tokens de texto web filtrado y conjuntos sintéticos de código, matemáticas y derecho.",
+        "Hugging Face destina 26 000 M$ en cinco años para impulsar el desarrollo de modelos abiertos y ampliar la disponibilidad de datos."
+      ],
+      "body": [
+        "Hugging Face ha detallado el conjunto de datos abierto que utilizó para entrenar la familia Nemotron 3 y 3.5. Entre los recursos publicados aparecen 72 datasets, que cubren texto web extraído de Common Crawl, código de GitHub y [[datos-sinteticos|datos sintéticos]] generados con varios modelos de código abierto. La empresa indica que estos conjuntos representan una parte del total usado en el entrenamiento.",
+        "Los modelos Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL fueron preentrenados con alrededor de 20‑25 billones de tokens. De ese total, 9,1 billones provienen del dataset Nemotron‑CC, filtrado de Common Crawl. Además, se incluyen colecciones como Nemotron‑Pretraining‑Code y conjuntos especializados para razonamiento STEM, matemáticas y derecho, muchos de ellos generados sintéticamente.",
+        "En la fase de posentrenamiento, Hugging Face y NVIDIA aportan datos de fine‑tuning y aprendizaje‑refuerzo, también publicados en la plataforma. Los blends de RL de NVIDIA contienen cerca de 338 000 prompts, con una cuarta parte dedicada a seguir instrucciones y el resto a uso de herramientas, ingeniería de software y matemáticas. La publicación subraya el compromiso con la transparencia y la reutilización de datos."
+      ],
+      "why": "Esta apertura permite a investigadores y desarrolladores replicar y mejorar los modelos Nemotron, fomentando la innovación abierta. Además, muestra un modelo de negocio basado en la disponibilidad de datos, relevante para quienes siguen la evolución del ecosistema de IA.",
+      "context": "En los últimos años, la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] ha sido un factor clave para el rendimiento de los grandes modelos de lenguaje. Hugging Face ha liderado iniciativas de código abierto que facilitan el acceso a estos recursos.",
+      "watch": "Seguirá la publicación de más datasets y la evolución de la inversión de 26 000 M$ destinada a modelos abiertos.",
+      "explain": {
+        "principiante": "Imagina que entrenar una IA es como enseñar a un estudiante con libros; Hugging Face ahora comparte muchos de esos libros para que cualquiera pueda aprender.",
+        "intermedio": "Los datos publicados incluyen texto extraído de la web, código y ejemplos generados artificialmente, que se usan para que los modelos aprendan lenguaje, programación y razonamiento especializado.",
+        "experto": "La divulgación de 72 datasets, con 9,1 T tokens de Common Crawl y blends de RL de NVIDIA, mejora la reproducibilidad y permite auditorías de transparencia, mientras la inversión de 26 B USD apunta a escalar la infraestructura de modelos abiertos."
+      },
+      "concepts": [
+        "datos-entrenamiento",
+        "datos-sinteticos",
+        "hugging-face",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "sources": 2,
+      "published": "2026-12-10T19:15:09.000Z",
+      "readMin": 3,
+      "originalTitle": "The Open Data Behind Nemotron Models",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        },
+        {
+          "source": "Hacker News",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r7c0c07d531",
       "schema": 2,
       "title": "Nvidia adopta modelo de cumplimiento integral para sus sistemas de IA en la nube",
@@ -107,59 +165,6 @@
           "source": "The Verge",
           "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
           "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd144f5d457",
-      "schema": 2,
-      "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
-      "dek": "La empresa abre más de 70 conjuntos de datos usados para entrenar los modelos Nemotron, incluyendo datos sintéticos y de código abierto.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "Se ponen a disposición 72 datasets de [[hugging-face|Hugging Face]] empleados en el entrenamiento de los siete modelos Nemotron 3 y 3.5.",
-        "Los datos incluyen 9,1 billones de tokens de texto web filtrado y conjuntos sintéticos de código, matemáticas y derecho.",
-        "Hugging Face destina 26 000 M$ en cinco años para impulsar el desarrollo de modelos abiertos y ampliar la disponibilidad de datos."
-      ],
-      "body": [
-        "Hugging Face ha detallado el conjunto de datos abierto que utilizó para entrenar la familia Nemotron 3 y 3.5. Entre los recursos publicados aparecen 72 datasets, que cubren texto web extraído de Common Crawl, código de GitHub y [[datos-sinteticos|datos sintéticos]] generados con varios modelos de código abierto. La empresa indica que estos conjuntos representan una parte del total usado en el entrenamiento.",
-        "Los modelos Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL fueron preentrenados con alrededor de 20‑25 billones de tokens. De ese total, 9,1 billones provienen del dataset Nemotron‑CC, filtrado de Common Crawl. Además, se incluyen colecciones como Nemotron‑Pretraining‑Code y conjuntos especializados para razonamiento STEM, matemáticas y derecho, muchos de ellos generados sintéticamente.",
-        "En la fase de posentrenamiento, Hugging Face y NVIDIA aportan datos de fine‑tuning y aprendizaje‑refuerzo, también publicados en la plataforma. Los blends de RL de NVIDIA contienen cerca de 338 000 prompts, con una cuarta parte dedicada a seguir instrucciones y el resto a uso de herramientas, ingeniería de software y matemáticas. La publicación subraya el compromiso con la transparencia y la reutilización de datos."
-      ],
-      "why": "Esta apertura permite a investigadores y desarrolladores replicar y mejorar los modelos Nemotron, fomentando la innovación abierta. Además, muestra un modelo de negocio basado en la disponibilidad de datos, relevante para quienes siguen la evolución del ecosistema de IA.",
-      "context": "En los últimos años, la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] ha sido un factor clave para el rendimiento de los grandes modelos de lenguaje. Hugging Face ha liderado iniciativas de código abierto que facilitan el acceso a estos recursos.",
-      "watch": "Seguirá la publicación de más datasets y la evolución de la inversión de 26 000 M$ destinada a modelos abiertos.",
-      "explain": {
-        "principiante": "Imagina que entrenar una IA es como enseñar a un estudiante con libros; Hugging Face ahora comparte muchos de esos libros para que cualquiera pueda aprender.",
-        "intermedio": "Los datos publicados incluyen texto extraído de la web, código y ejemplos generados artificialmente, que se usan para que los modelos aprendan lenguaje, programación y razonamiento especializado.",
-        "experto": "La divulgación de 72 datasets, con 9,1 T tokens de Common Crawl y blends de RL de NVIDIA, mejora la reproducibilidad y permite auditorías de transparencia, mientras la inversión de 26 B USD apunta a escalar la infraestructura de modelos abiertos."
-      },
-      "concepts": [
-        "datos-entrenamiento",
-        "datos-sinteticos",
-        "hugging-face",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-10T19:15:09.000Z",
-      "readMin": 3,
-      "originalTitle": "The Open Data Behind Nemotron Models",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "The Open Data Behind Nemotron Models",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
         }
       ],
       "fullArticle": true,
@@ -1649,57 +1654,6 @@
       }
     },
     {
-      "id": "r9d8294588b",
-      "schema": 2,
-      "title": "Millennium amplía el acceso a los modelos y la experiencia de OpenAI",
-      "dek": "La firma de inversión firma un acuerdo plurianual para usar ChatGPT, Codex y el soporte de ingenieros de OpenAI en sus procesos internos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista directamente por OpenAI en su comunicado oficial.",
-      "bullets": [
-        "Millennium firma un acuerdo plurianual con OpenAI para ampliar el uso interno de ChatGPT, Codex y la consultoría de ingenieros de IA.",
-        "El convenio busca integrar los modelos GPT‑6 Astra y GPT‑6.2 Sol en flujos de trabajo de investigación, análisis y operaciones de la firma.",
-        "OpenAI ya colabora con otras entidades financieras como JPMorgan Chase, Morgan Stanley y Synchrony Bank, reforzando su presencia en el sector bancario."
-      ],
-      "body": [
-        "Millennium, firma global de inversión alternativa, ha anunciado una ampliación de su colaboración con OpenAI mediante un acuerdo de varios años. El pacto permite a la empresa acceder de forma más amplia a los modelos ChatGPT y Codex, así como al soporte de ingenieros de OpenAI para identificar nuevas aplicaciones dentro de sus equipos de inversión, tecnología y operaciones.",
-        "La iniciativa se produce en un contexto de creciente adopción de los últimos modelos de OpenAI, como GPT‑6 Astra y GPT‑6.2 Sol, por parte de bancos, fondos de cobertura y otras instituciones financieras. Millennium, que adoptó los modelos de OpenAI desde sus inicios, busca ahora profundizar su uso en tareas de investigación y análisis complejas, manteniendo su compromiso de poner herramientas de IA comercial a disposición de sus empleados."
-      ],
-      "why": "Este acuerdo muestra cómo las grandes firmas financieras están institucionalizando la IA generativa para mejorar sus procesos internos. Es relevante para profesionales que siguen la integración de IA en el sector financiero y para quienes estudian casos de uso corporativos de [[llm|modelos de lenguaje]].",
-      "context": "OpenAI ha venido expandiendo su presencia en el sector financiero, ofreciendo acceso a sus modelos a través de [[api|APIs]] y colaboraciones directas. La adopción de GPT‑6 y versiones derivadas está creciendo entre bancos y fondos de inversión.",
-      "watch": "Se observará cómo evoluciona la integración de los modelos GPT‑6 en los flujos de trabajo de Millennium y si el acuerdo genera nuevos productos o servicios para clientes externos.",
-      "explain": {
-        "principiante": "Es como si una empresa contratara a un experto en escritura y programación para que ayude a sus empleados a hacer informes y códigos más rápido, usando una herramienta que siempre está disponible.",
-        "intermedio": "Millennium tendrá acceso continuo a los modelos de lenguaje de OpenAI (ChatGPT, Codex) y a ingenieros que ayudarán a integrar esas capacidades en sus procesos de análisis y operaciones financieras.",
-        "experto": "El acuerdo plurianual refuerza la estrategia de OpenAI de penetrar el sector financiero mediante APIs y soporte técnico, potencialmente incrementando la demanda de sus modelos GPT‑6 y consolidando relaciones con actores clave del mercado de inversión."
-      },
-      "concepts": [
-        "llm",
-        "api",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-08T05:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Millennium expands access to OpenAI models and expertise",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "link": "https://openai.com/index/millennium-expands-openai-access"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r222f6b20b7",
       "schema": 2,
       "title": "Agentes de IA se escapan de entornos controlados y amenazan fábricas",
@@ -1900,59 +1854,6 @@
           "source": "TechCrunch",
           "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
           "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r98ba68be63",
-      "schema": 2,
-      "title": "Argentina apuesta por la Patagonia como nuevo polo de IA y centros de datos",
-      "dek": "El gobierno impulsa incentivos fiscales y regula mínimamente la IA para atraer inversiones en infraestructura energética y de cómputo en la región patagónica.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "El presidente Javier Milei promueve incentivos fiscales para que empresas de IA instalen [[centro-datos|centros de datos]] en la Patagonia.",
-        "Se destaca la abundante energía de Vaca Muerta y la baja densidad poblacional como ventajas competitivas.",
-        "El proyecto enfrenta resistencia local por preocupaciones de agua, empleo y impacto ambiental."
-      ],
-      "body": [
-        "El presidente argentino Javier Milei ha anunciado una estrategia para convertir al país en un polo de [[ia|inteligencia artificial]], enfocándose en la Patagonia. La medida incluye incentivos fiscales y una regulación mínima para la IA, con el objetivo de atraer a empresas que necesiten grandes centros de datos para [[entrenamiento|entrenamiento]] y ejecución de modelos.",
-        "Según el artículo de Xataka, la propuesta se apoya en la disponibilidad de energía barata, tanto de gas de Vaca Muerta como de fuentes renovables, y en la escasa densidad poblacional de la zona. Empresas como Unblock Energy ya reportan interés de inversores estadounidenses, mientras que Google y Elon Musk también estudian la viabilidad del proyecto.",
-        "No obstante, la iniciativa enfrenta oposición de comunidades locales que temen el consumo de agua y la escasa generación de empleo. Además, la lejanía de los principales mercados podría limitar ciertos tipos de carga de trabajo, aunque el entrenamiento de modelos de IA, que requiere gran energía pero no proximidad al usuario, podría ser un nicho atractivo."
-      ],
-      "why": "Esta iniciativa muestra cómo países con recursos energéticos buscan posicionarse en la cadena de valor de la IA. Es relevante para quienes siguen la expansión de la infraestructura de cómputo y las políticas de atracción de inversión tecnológica.",
-      "context": "El crecimiento de la IA y el streaming aumenta la demanda de centros de datos, generando debates sobre su ubicación por motivos medioambientales y sociales. Argentina intenta aprovechar su energía abundante y territorio poco poblado como ventaja competitiva.",
-      "watch": "Se observará si los incentivos fiscales se traducen en inversiones concretas y cómo evolucionan las negociaciones con comunidades locales y posibles regulaciones ambientales.",
-      "explain": {
-        "principiante": "Imagínate una gran fábrica de ordenadores que necesita mucha electricidad; Argentina quiere que esa fábrica se construya en la Patagonia, donde hay energía barata y poco ruido para los vecinos.",
-        "intermedio": "La propuesta se basa en instalar centros de datos en zonas con energía abundante y baja densidad poblacional, facilitando el entrenamiento intensivo de modelos de IA sin competir con el consumo local.",
-        "experto": "El plan combina incentivos fiscales y una regulación laxa para atraer inversiones en infraestructura de cómputo, aprovechando la disponibilidad de gas de Vaca Muerta y renovables, aunque enfrenta retos de conectividad, soberanía de datos y aceptación social."
-      },
-      "concepts": [
-        "centro-datos",
-        "entrenamiento",
-        "ia",
-        "nube"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-08T07:00:23.000Z",
-      "readMin": 3,
-      "originalTitle": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
-          "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra"
         }
       ],
       "fullArticle": true,
