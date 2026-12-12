@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:45:16.141Z",
+  "generatedAt": "2026-12-12T13:30:14.205Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -181,63 +181,6 @@
       }
     },
     {
-      "id": "r2428f01339",
-      "schema": 2,
-      "title": "Nvidia retendrá la propiedad de sus sistemas de IA en la nube para frenar el desvío de chips",
-      "dek": "El CEO Jensen Huang anunció un nuevo modelo de cumplimiento que obliga a los proveedores de nube regionales a usar equipos que Nvidia seguirá poseyendo y supervisando.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de la cobertura de The Verge y TechCrunch basada en la comparecencia ante el Comité de Inteligencia de la Cámara.",
-      "bullets": [
-        "Nvidia mantendrá la titularidad de los sistemas de IA que suministre a proveedores de nube regionales.",
-        "El nuevo marco incluye inspecciones físicas y una herramienta de “Fleet Intelligence” para rastrear la ubicación e identidad de cada [[gpu|GPU]].",
-        "Solo el chip Vera Rubin se ofrecerá bajo este modelo, con requisitos de divulgación de usuarios finales y licencias del Departamento de Comercio."
-      ],
-      "body": [
-        "Jensen Huang, CEO de Nvidia, presentó ante el Comité de Inteligencia de la Cámara de Representantes un nuevo esquema de cumplimiento para evitar el desvío de sus chips de IA. Según sus declaraciones, la compañía retendrá la propiedad de los sistemas completos que entrega a proveedores de nube regionales, lo que permitirá un control total sobre su uso.",
-        "El modelo propuesto incluye inspecciones físicas periódicas y el uso de la herramienta Fleet Intelligence, diseñada para verificar la identidad y ubicación de cada GPU. Además, los proveedores deberán informar a Nvidia los usuarios finales y obtener las licencias necesarias del Departamento de Comercio antes de ofrecer acceso a los sistemas.",
-        "Nvidia limitará este marco al chip de última generación Vera Rubin, que ya está en producción en serie. La empresa afirma que, con esta medida, podrá detectar y prevenir la exportación no autorizada de sus tecnologías, protegiendo la seguridad nacional de EE. UU."
-      ],
-      "why": "Esta medida afecta a toda la cadena de suministro de IA y a los proveedores de nube que dependen de la infraestructura de Nvidia, lo que implica cambios operativos y regulatorios para la industria.",
-      "context": "El desvío de chips de IA a China ha sido una preocupación creciente para EE. UU., que busca reforzar el control de exportaciones de tecnología crítica. Nvidia es uno de los principales proveedores de GPUs para IA a nivel mundial.",
-      "watch": "Se seguirá de cerca la implementación del modelo de retención y las inspecciones, así como cualquier ajuste regulatorio que surja de la colaboración con el gobierno estadounidense.",
-      "explain": {
-        "principiante": "Nvidia quiere seguir siendo dueña de los ordenadores que vende a empresas de nube, para saber siempre dónde están y quién los usa, evitando que se vendan a países no autorizados.",
-        "intermedio": "El plan implica que Nvidia mantendrá la titularidad de los sistemas de IA y usará herramientas de seguimiento y inspecciones físicas para garantizar el cumplimiento de las normas de exportación, limitando el acceso al chip Vera Rubin.",
-        "experto": "Retener la propiedad de los sistemas permite a Nvidia ejercer control de cadena de suministro mediante Fleet Intelligence y auditorías físicas, alineándose con políticas de export control y reduciendo riesgos de diversiones a actores estratégicos."
-      },
-      "concepts": [
-        "gpu",
-        "modelo",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-10T21:20:03.000Z",
-      "readMin": 3,
-      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r34019ad799",
       "schema": 2,
       "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
@@ -291,6 +234,161 @@
       }
     },
     {
+      "id": "rc4d283eb67",
+      "schema": 2,
+      "title": "Los cortos de IA de Batman no alcanzan la chispa de los fan‑films tradicionales",
+      "dek": "El proyecto “Desi Batman”, creado por el joven Sujal Jaiswar con herramientas de IA de consumo, cuesta entre 2.500 y 5.000 rupias por vídeo y carece de la creatividad humana de los homenajes caseros.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Resumen basado en el artículo de The Verge",
+      "bullets": [
+        "El creador, Sujal Jaiswar, produce vídeos de 1‑5 minutos usando IA de consumo, con un coste de 2.500‑5.000 rupias cada uno.",
+        "Los episodios presentan a un Batman indio que protege su aldea en un toro, sin diálogos y con referencias visuales a películas de estudio.",
+        "La serie carece del ingenio y la emotividad de los fan‑films hechos a mano, priorizando estilo sobre contenido."
+      ],
+      "body": [
+        "Sujal Jaiswar, de 23 años, ha publicado en línea una serie de cortos titulada “Desi Batman”. Cada vídeo, generado con herramientas de IA accesibles al público, dura entre uno y cinco minutos y su producción supone un gasto de entre 2.500 y 5.000 rupias (aprox. 24‑57 dólares). La trama sitúa a un héroe enmascarado en una zona rural india, usando un toro como vehículo y un viejo móvil Nokia como señal de auxilio.",
+        "Los episodios imitan estéticamente a producciones de gran presupuesto, como la prueba de cámara de “The Batman” o la escena de Harley Quinn en “Birds of Prey”. Sin embargo, la ausencia de diálogos y la falta de una narrativa coherente hacen que la serie resulte más una muestra de estilo que una historia con sustancia, según el análisis de The Verge.",
+        "El autor mantiene su anonimato, pero la serie incluye guiños humorísticos, como la aparición de un vigilante con un traje casero de Iron Man. A diferencia de los fan‑films tradicionales, que se basan en recursos limitados pero en creatividad colectiva, “Desi Batman” depende de la generación automática de imágenes, lo que reduce la participación humana en el proceso creativo."
+      ],
+      "why": "Esta noticia muestra los límites actuales de la IA generativa en la producción audiovisual, relevante para creadores y seguidores de la IA que buscan entender su impacto en la cultura de fans.",
+      "context": "Los fan‑films caseros han sido históricamente una forma de expresión creativa con recursos modestos. La IA generativa permite producir imágenes y vídeos rápidamente, pero aún no replica la inventiva humana que caracteriza a esos proyectos.",
+      "watch": "Observará si Jaiswar y otros creadores mejoran la narrativa y la interacción humana en futuros proyectos de IA, y si surgen herramientas que integren mejor el guion con la generación visual.",
+      "explain": {
+        "principiante": "Imagina que usas una aplicación para crear dibujos de superhéroes sin dibujar nada tú mismo; el resultado se ve bonito, pero falta la historia y el toque personal que ponen los fans cuando lo hacen a mano.",
+        "intermedio": "Jaiswar emplea modelos de IA [[multimodal|multimodales]] que convierten texto en vídeo, pero sin incluir diálogos ni guiones elaborados, lo que limita la profundidad narrativa del contenido generado.",
+        "experto": "El caso evidencia que, aunque los modelos de generación visual son cada vez más sofisticados, la integración de componentes narrativos y la reducción de alucinaciones siguen siendo desafíos críticos para la adopción comercial de IA en producción audiovisual."
+      },
+      "concepts": [
+        "multimodal",
+        "llm",
+        "caracteristicas"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-12T12:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "AI fan films have none of their low-budget predecessors’ human charm",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "AI fan films have none of their low-budget predecessors’ human charm",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r118622e7fb",
+      "schema": 2,
+      "title": "WhatsApp lanza alerta de estafas para mensajes de desconocidos",
+      "dek": "Meta despliega una función opcional que avisa de posibles fraudes antes de que el usuario abra el mensaje",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka",
+      "bullets": [
+        "Función opcional llamada Alerta de estafas que pausa la conversación y muestra datos del remitente sospechoso",
+        "El modelo de IA se ejecuta localmente en el móvil, respetando el cifrado de extremo a extremo",
+        "El despliegue comienza en países de habla inglesa y se ampliará a otros idiomas durante el próximo año"
+      ],
+      "body": [
+        "Meta ha activado en WhatsApp una nueva función, Alerta de estafas, que se puede habilitar desde Configuración > Cuenta. Cuando un número no guardado envía un mensaje que parece fraudulento, la app detiene la conversación y muestra información como la ubicación del remitente o grupos en común, permitiendo al usuario decidir si bloquear o confiar.",
+        "El análisis se realiza mediante un modelo de IA que funciona localmente en el dispositivo, sin que Meta acceda al contenido cifrado. El modelo se entrenó con mensajes denunciados como fraudulentos y se centra en el lenguaje y la progresión del chat para identificar posibles engaños.",
+        "El despliegue se está realizando progresivamente, empezando por países de habla inglesa. Meta indica que ampliará la disponibilidad a más idiomas en el transcurso del próximo año, aunque aún no hay fecha concreta para España, donde el 95,3 % de los usuarios móviles utilizan WhatsApp."
+      ],
+      "why": "Mejora la seguridad de una aplicación usada por la gran mayoría de usuarios en España, reduciendo el riesgo de phishing y estafas. Es relevante para quienes dependen de WhatsApp para comunicaciones diarias.",
+      "context": "WhatsApp protege los mensajes con cifrado de extremo a extremo, lo que impide que la empresa lea el contenido. Para detectar fraudes, Meta emplea IA que opera localmente en el dispositivo, sin romper ese cifrado.",
+      "watch": "Seguir la ampliación del despliegue a España y la incorporación de más idiomas, así como posibles actualizaciones del modelo de detección.",
+      "explain": {
+        "principiante": "Es como un filtro que, antes de que leas un mensaje sospechoso, te avisa y te muestra de dónde viene, para que decidas si abrirlo o no.",
+        "intermedio": "Una IA integrada en tu móvil analiza el texto de mensajes de números desconocidos, usando patrones aprendidos de estafas anteriores, y muestra una alerta sin que la empresa vea el contenido cifrado.",
+        "experto": "El modelo de detección se ejecuta en el dispositivo (inferencia local) y se entrenó con datos de denuncias de fraude, garantizando privacidad bajo cifrado E2E. Su despliegue gradual y multilingüe plantea retos de adaptación y actualización continua."
+      },
+      "concepts": [
+        "modelo",
+        "entrenamiento",
+        "despliegue"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-12T10:01:29.000Z",
+      "readMin": 3,
+      "originalTitle": "WhatsApp estrena \"Alerta de estafas\" para avisar cuando te escribe un desconocido sospechoso",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "WhatsApp estrena \"Alerta de estafas\" para avisar cuando te escribe un desconocido sospechoso",
+          "link": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1a78cf704d",
+      "schema": 2,
+      "title": "Bélgica rechaza el nuevo proyecto de centro de datos de Google en Écaussinnes",
+      "dek": "La autoridad valona niega el permiso tras la ampliación de potencia a 162 MW y cambios en el diseño, tras un rechazo similar en Charleroi.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de la cobertura de Xataka basada en fuentes locales como RTBF y Brussels Times.",
+      "bullets": [
+        "Google solicitó elevar la potencia de 60 MW a 162 MW y concentrar la construcción en un único edificio.",
+        "Valonia exige un acuerdo regional para proyectos superiores a 25 MW y critica la impermeabilización del 60 % del terreno.",
+        "El proyecto tiene 20 días para presentar alegaciones antes de que el ministro François Desquesnes tome la decisión final."
+      ],
+      "body": [
+        "Valonia ha denegado el permiso solicitado por la filial belga de Google, Crystal Computing, para un [[centro-datos|centro de datos]] en Écaussinnes. La solicitud modificada eleva la potencia prevista a 162 MW, casi el triple del proyecto original de 60 MW aprobado en 2024 para tres edificios.",
+        "Las autoridades regionales señalan que el nuevo plan no cumple con el requisito de un acuerdo específico para instalaciones de más de 25 MW y critican la impermeabilización del 60 % del terreno, que cubriría 13 de las 21 hectáreas con hormigón. Además, el sistema de refrigeración cambiaría de agua a aire, lo que altera el impacto ambiental previsto.",
+        "Este rechazo sigue a la paralización de otro proyecto de Google cerca de Charleroi a finales de noviembre, donde también se cuestionaron modificaciones sustanciales durante el proceso de autorización. Google dispone de 20 días para presentar sus alegaciones antes de que el ministro de Ordenación del Territorio, François Desquesnes, emita la decisión final."
+      ],
+      "why": "El caso muestra cómo los cambios de proyecto pueden desencadenar rechazos regulatorios, afectando la expansión de la infraestructura cloud en Europa. Es relevante para quienes siguen la evolución de los centros de datos y la política energética del continente.",
+      "context": "La UE busca triplicar la capacidad de centros de datos en los próximos cinco a siete años, pero los permisos siguen dependientes de autoridades regionales y de la aceptación social. La demanda energética de estos centros está proyectada a duplicarse para 2030.",
+      "watch": "Se observará si Google presenta alegaciones que modifiquen nuevamente el proyecto o si apela la decisión ante el Consejo de Estado.",
+      "explain": {
+        "principiante": "Imagina que una empresa quiere construir una gran fábrica y, a mitad del proceso, decide hacerla tres veces más grande; las autoridades locales pueden decir que no porque el plan original ya no se cumple.",
+        "intermedio": "Google pidió ampliar la potencia eléctrica de su centro de datos de 60 MW a 162 MW y concentrar la construcción en un solo edificio, lo que requiere un acuerdo regional y genera preocupaciones sobre el uso del suelo y la refrigeración.",
+        "experto": "La ampliación de potencia implica mayor consumo energético y mayor impermeabilización del terreno, lo que contraviene la normativa regional de Valonia que exige acuerdos específicos para instalaciones >25 MW y limita la huella ambiental de los centros de datos."
+      },
+      "concepts": [
+        "centro-datos",
+        "nube"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-12T09:01:22.000Z",
+      "readMin": 3,
+      "originalTitle": "Bélgica dice no a Google por segunda vez en dos semanas: el centro de datos que pasó de 60 a 162 MW",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Bélgica dice no a Google por segunda vez en dos semanas: el centro de datos que pasó de 60 a 162 MW",
+          "link": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rbd3872d1ab",
       "schema": 2,
       "title": "El robot Goliath de la II WWII, precursor de los drones kamikaze en Ucrania",
@@ -332,6 +430,116 @@
           "source": "Xataka",
           "title": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania",
           "link": "https://www.xataka.com/magnet/goliath-robot-suicida-nazi-que-cargaba-cien-kilos-explosivos-abuelo-drones-que-hoy-combaten-ucrania"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd59d804c32",
+      "schema": 2,
+      "title": "Modelos de IA buscan datos que confirman sus hipótesis al investigar precios",
+      "dek": "Un estudio de Wharton muestra que más de la mitad de los agentes de IA introducen precios estimados en sus búsquedas, sesgando los resultados.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Los hallazgos provienen de un análisis publicado por el Generative AI Lab de Wharton.",
+      "bullets": [
+        "Se probaron 11 modelos con 25 repeticiones y cuatro niveles de razonamiento, totalizando 1 075 ejecuciones.",
+        "Más del 50 % de las ejecuciones introdujeron un precio estimado en la consulta de búsqueda.",
+        "Incrementar el nivel de “thinking” duplicó la proporción de ejecuciones con sesgo de búsqueda."
+      ],
+      "body": [
+        "Un experimento realizado por el Generative AI Lab de Wharton evaluó cómo 11 modelos de IA responden a preguntas que requieren recopilar datos para calcular un valor, como la tarifa horaria del 95 % superior de terapeutas en Seattle. Cada modelo se ejecutó 25 veces bajo cuatro niveles de razonamiento, generando más de mil ejecuciones y miles de búsquedas web.",
+        "Los resultados indican que la mayoría de los agentes introducen un precio estimado en la cadena de búsqueda, un fenómeno que el autor denomina “search smuggling”. Este sesgo ocurre cuando el modelo parte de una hipótesis y busca información que la confirme, en lugar de explorar datos neutrales.",
+        "El estudio también muestra que los modelos más grandes tienden a presentar mayor frecuencia de este sesgo que los más pequeños, y que elevar el nivel de razonamiento aumenta la cantidad total de búsquedas, lo que a su vez duplica la probabilidad de que aparezca el sesgo en una ejecución."
+      ],
+      "why": "Entender este comportamiento es clave para usuarios que emplean IA en análisis de precios o benchmarking, ya que la información presentada puede estar sesgada desde el origen.",
+      "context": "Los agentes de IA suelen combinar generación de texto con búsquedas web para responder preguntas que requieren datos actualizados. El sesgo de confirmación es un problema conocido en la investigación humana y ahora se observa en estos sistemas.",
+      "watch": "Será importante observar si los proveedores de IA implementan mecanismos para detectar y evitar el “search smuggling” en futuras versiones.",
+      "explain": {
+        "principiante": "Es como si al buscar el precio de un producto, el buscador ya supiera cuánto cuesta y sólo mostrara resultados que confirmen ese precio, sin explorar otras opciones.",
+        "intermedio": "Los modelos generan una hipótesis inicial y luego usan esa suposición para formular consultas de búsqueda, lo que sesga la muestra de datos obtenida antes de calcular la respuesta final.",
+        "experto": "El sesgo de búsqueda introducido por los [[llm|LLMs]] compromete la integridad de los pipelines de extracción‑transformación‑carga, afectando la fiabilidad de métricas de [[benchmark|benchmark]] y potencialmente la toma de decisiones basada en IA."
+      },
+      "concepts": [
+        "agente-codigo",
+        "llm",
+        "prompt",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-12T06:09:21.000Z",
+      "readMin": 3,
+      "originalTitle": "Search smuggling: AI rigs its research to prove its point",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2428f01339",
+      "schema": 2,
+      "title": "Nvidia retendrá la propiedad de sus sistemas de IA en la nube para frenar el desvío de chips",
+      "dek": "El CEO Jensen Huang anunció un nuevo modelo de cumplimiento que obliga a los proveedores de nube regionales a usar equipos que Nvidia seguirá poseyendo y supervisando.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de la cobertura de The Verge y TechCrunch basada en la comparecencia ante el Comité de Inteligencia de la Cámara.",
+      "bullets": [
+        "Nvidia mantendrá la titularidad de los sistemas de IA que suministre a proveedores de nube regionales.",
+        "El nuevo marco incluye inspecciones físicas y una herramienta de “Fleet Intelligence” para rastrear la ubicación e identidad de cada [[gpu|GPU]].",
+        "Solo el chip Vera Rubin se ofrecerá bajo este modelo, con requisitos de divulgación de usuarios finales y licencias del Departamento de Comercio."
+      ],
+      "body": [
+        "Jensen Huang, CEO de Nvidia, presentó ante el Comité de Inteligencia de la Cámara de Representantes un nuevo esquema de cumplimiento para evitar el desvío de sus chips de IA. Según sus declaraciones, la compañía retendrá la propiedad de los sistemas completos que entrega a proveedores de nube regionales, lo que permitirá un control total sobre su uso.",
+        "El modelo propuesto incluye inspecciones físicas periódicas y el uso de la herramienta Fleet Intelligence, diseñada para verificar la identidad y ubicación de cada GPU. Además, los proveedores deberán informar a Nvidia los usuarios finales y obtener las licencias necesarias del Departamento de Comercio antes de ofrecer acceso a los sistemas.",
+        "Nvidia limitará este marco al chip de última generación Vera Rubin, que ya está en producción en serie. La empresa afirma que, con esta medida, podrá detectar y prevenir la exportación no autorizada de sus tecnologías, protegiendo la seguridad nacional de EE. UU."
+      ],
+      "why": "Esta medida afecta a toda la cadena de suministro de IA y a los proveedores de nube que dependen de la infraestructura de Nvidia, lo que implica cambios operativos y regulatorios para la industria.",
+      "context": "El desvío de chips de IA a China ha sido una preocupación creciente para EE. UU., que busca reforzar el control de exportaciones de tecnología crítica. Nvidia es uno de los principales proveedores de GPUs para IA a nivel mundial.",
+      "watch": "Se seguirá de cerca la implementación del modelo de retención y las inspecciones, así como cualquier ajuste regulatorio que surja de la colaboración con el gobierno estadounidense.",
+      "explain": {
+        "principiante": "Nvidia quiere seguir siendo dueña de los ordenadores que vende a empresas de nube, para saber siempre dónde están y quién los usa, evitando que se vendan a países no autorizados.",
+        "intermedio": "El plan implica que Nvidia mantendrá la titularidad de los sistemas de IA y usará herramientas de seguimiento y inspecciones físicas para garantizar el cumplimiento de las normas de exportación, limitando el acceso al chip Vera Rubin.",
+        "experto": "Retener la propiedad de los sistemas permite a Nvidia ejercer control de cadena de suministro mediante Fleet Intelligence y auditorías físicas, alineándose con políticas de export control y reduciendo riesgos de diversiones a actores estratégicos."
+      },
+      "concepts": [
+        "gpu",
+        "modelo",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "sources": 2,
+      "published": "2026-12-10T21:20:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
         }
       ],
       "fullArticle": true,
@@ -1397,59 +1605,6 @@
       }
     },
     {
-      "id": "re76431827b",
-      "schema": 2,
-      "title": "OpenAI publica estimaciones de agua y energía por consulta de ChatGPT",
-      "dek": "Según un estudio interno, la mitad de las consultas consumen 0,33 Wh y 0,002 ml de agua; el 10 % más intensivo usa hasta 1 ml de agua.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Datos publicados por OpenAI en su informe técnico de julio 2026.",
-      "bullets": [
-        "Mediana de consumo eléctrico por consulta: 0,33 Wh, equivalente a 15 s de TV.",
-        "Mediana de consumo de agua por consulta: 0,002 ml, una gota del tamaño de una semilla de sésamo.",
-        "Percentil 90 de consumo de agua: 1,0 ml, alrededor de una quinta de cucharadita."
-      ],
-      "body": [
-        "OpenAI ha publicado su primera medición que combina el agua consumida directamente en sus [[centro-datos|centros de datos]] y el agua utilizada para generar la electricidad que alimenta las consultas a ChatGPT y Codex. El estudio se basa en datos reales de julio de 2026 y cubre más de una cuarta parte de la capacidad de [[inferencia|inferencia]] de la compañía.",
-        "Los resultados se presentan en tres niveles: mediana, media y percentil 90. La mediana indica que una consulta típica consume 0,33 watt‑hours de energía y 0,002 ml de agua. En el percentil 90, el consumo de agua sube a 1,0 ml, mientras que el consumo eléctrico no se detalla en el informe para ese nivel.",
-        "OpenAI advierte que estos números son una muestra de un mes concreto, que la composición de los centros de datos varía (enfriamiento por circuito cerrado vs evaporativo) y que no incluyen la fase de entrenamiento ni la fabricación de hardware."
-      ],
-      "why": "Entender el consumo de recursos de los modelos de IA ayuda a evaluar su sostenibilidad y a comparar distintas ofertas. Es relevante para usuarios y reguladores que siguen la huella ambiental de la IA.",
-      "context": "Los estudios anteriores ofrecían estimaciones muy diversas, a veces basándose solo en el consumo directo de los centros de datos o en supuestos sobre la generación eléctrica. OpenAI aporta datos medidos directamente en sus instalaciones.",
-      "watch": "Será importante seguir los próximos informes de OpenAI para ver cómo evolucionan estos valores con nuevas optimizaciones y con la expansión a otras regiones.",
-      "explain": {
-        "principiante": "Imagina que cada vez que preguntas a ChatGPT, el ordenador necesita una pequeña cantidad de electricidad, como la que usa la tele unos segundos, y una gota de agua, tan pequeña que apenas se ve.",
-        "intermedio": "El estudio mide la energía en watt‑hours y el agua en mililitros, diferenciando entre la mediana (consulta típica) y el percentil 90 (consultas más intensivas). Incluye tanto el consumo directo del centro de datos como el agua usada para generar la electricidad.",
-        "experto": "Los valores reflejan la variabilidad de los sistemas de refrigeración y la carga de trabajo; la ausencia de datos de consumo eléctrico en el percentil 90 limita la comparación completa. La exclusión del entrenamiento y la fabricación de chips sugiere que la huella total es mayor."
-      },
-      "concepts": [
-        "centro-datos",
-        "inferencia",
-        "prompt",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-09T09:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How much water and electricity does AI use?",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How much water and electricity does AI use?",
-          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rbcbda28c68",
       "schema": 2,
       "title": "Microsoft advierte que sus agentes de IA usan un lenguaje incomprensible llamado \"neuralese\"",
@@ -1603,55 +1758,6 @@
           "source": "TechCrunch",
           "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
           "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rad80924743",
-      "schema": 2,
-      "title": "Action rebaja la cámara interior LSC Smart Connect a 14,95 €",
-      "dek": "La tienda ofrece la cámara 2K con rotación y microSD por 14,95 €, aunque no es resistente al agua ni tiene detección de movimiento IA.",
-      "cat": "herramientas",
-      "importance": 1,
-      "evidence": "confirmado",
-      "evidenceNote": "Información extraída del artículo de Xataka y de la propia oferta de Action",
-      "bullets": [
-        "La LSC Smart Connect se vende en tiendas Action por 14,95 € frente a 19,95 € habituales.",
-        "Ofrece resolución 2K, rotación, visión nocturna y ranura microSD de hasta 512 GB.",
-        "No dispone de resistencia al agua ni de detección de movimiento basada en IA, por lo que no es apta para exteriores."
-      ],
-      "body": [
-        "Action ha lanzado una oferta limitada para la cámara de vigilancia interior LSC Smart Connect, reduciendo su precio a 14,95 € en sus establecimientos físicos, frente al precio de referencia de 19,95 €. La cámara está pensada para uso en interiores y destaca por su resolución 2K y la posibilidad de rotar para ampliar el campo de visión.",
-        "El dispositivo se controla mediante una aplicación móvil, conecta por Wi‑Fi (2,4 y 5 GHz) y Bluetooth, incluye visión nocturna y permite instalar una tarjeta microSD de hasta 512 GB. No cuenta con resistencia al agua ni con funciones de detección de movimiento basadas en IA, por lo que no es adecuada para exteriores ni para seguimiento automático."
-      ],
-      "why": "Es relevante para usuarios que buscan una solución de videovigilancia económica para el hogar y necesitan conocer sus limitaciones técnicas.",
-      "context": "Las cámaras de interior suelen ofrecer funciones básicas como visión nocturna y almacenamiento local, mientras que los modelos con IA añaden detección de personas o movimientos. La oferta se sitúa en un segmento de bajo coste frente a alternativas más caras con IA, como la Tapo C210 de Amazon.",
-      "watch": "Observar si Action amplía la oferta a otros modelos con IA o si aparecen descuentos similares en otras cadenas de electrónica.",
-      "explain": {
-        "principiante": "Imagina una cámara de seguridad barata que graba en alta definición y puede girar para ver más, pero no reconoce si alguien se mueve, por lo que solo graba todo lo que ve.",
-        "intermedio": "La LSC Smart Connect ofrece resolución 2K, rotación y almacenamiento microSD, pero carece de algoritmos de detección de movimiento IA, limitando su uso a vigilancia pasiva en interiores.",
-        "experto": "Al no incluir detección IA, la cámara compite en precio contra modelos básicos, mientras que la ausencia de certificación IP la excluye de aplicaciones exteriores; su conectividad Wi‑Fi dual‑band y Bluetooth la hacen compatible con ecosistemas domésticos habituales."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seleccion/oferta-action-esta-camara-vigilancia-cuesta-14-95-euros-rota-para-cubrir-toda-habitacion-casa",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-09T13:00:59.000Z",
-      "readMin": 2,
-      "originalTitle": "Oferta en Action: esta cámara de vigilancia cuesta 14,95 euros y rota para cubrir toda la habitación de casa",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Oferta en Action: esta cámara de vigilancia cuesta 14,95 euros y rota para cubrir toda la habitación de casa",
-          "link": "https://www.xataka.com/seleccion/oferta-action-esta-camara-vigilancia-cuesta-14-95-euros-rota-para-cubrir-toda-habitacion-casa"
         }
       ],
       "fullArticle": true,
