@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:46:39.702Z",
+  "generatedAt": "2026-12-12T07:45:16.141Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -126,64 +126,6 @@
       }
     },
     {
-      "id": "rd144f5d457",
-      "schema": 2,
-      "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
-      "dek": "La empresa abre más de 70 conjuntos de datos usados para entrenar los modelos Nemotron, incluyendo datos sintéticos y de código abierto.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "Se ponen a disposición 72 datasets de [[hugging-face|Hugging Face]] empleados en el entrenamiento de los siete modelos Nemotron 3 y 3.5.",
-        "Los datos incluyen 9,1 billones de tokens de texto web filtrado y conjuntos sintéticos de código, matemáticas y derecho.",
-        "Hugging Face destina 26 000 M$ en cinco años para impulsar el desarrollo de modelos abiertos y ampliar la disponibilidad de datos."
-      ],
-      "body": [
-        "Hugging Face ha detallado el conjunto de datos abierto que utilizó para entrenar la familia Nemotron 3 y 3.5. Entre los recursos publicados aparecen 72 datasets, que cubren texto web extraído de Common Crawl, código de GitHub y [[datos-sinteticos|datos sintéticos]] generados con varios modelos de código abierto. La empresa indica que estos conjuntos representan una parte del total usado en el entrenamiento.",
-        "Los modelos Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL fueron preentrenados con alrededor de 20‑25 billones de tokens. De ese total, 9,1 billones provienen del dataset Nemotron‑CC, filtrado de Common Crawl. Además, se incluyen colecciones como Nemotron‑Pretraining‑Code y conjuntos especializados para razonamiento STEM, matemáticas y derecho, muchos de ellos generados sintéticamente.",
-        "En la fase de posentrenamiento, Hugging Face y NVIDIA aportan datos de fine‑tuning y aprendizaje‑refuerzo, también publicados en la plataforma. Los blends de RL de NVIDIA contienen cerca de 338 000 prompts, con una cuarta parte dedicada a seguir instrucciones y el resto a uso de herramientas, ingeniería de software y matemáticas. La publicación subraya el compromiso con la transparencia y la reutilización de datos."
-      ],
-      "why": "Esta apertura permite a investigadores y desarrolladores replicar y mejorar los modelos Nemotron, fomentando la innovación abierta. Además, muestra un modelo de negocio basado en la disponibilidad de datos, relevante para quienes siguen la evolución del ecosistema de IA.",
-      "context": "En los últimos años, la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] ha sido un factor clave para el rendimiento de los grandes modelos de lenguaje. Hugging Face ha liderado iniciativas de código abierto que facilitan el acceso a estos recursos.",
-      "watch": "Seguirá la publicación de más datasets y la evolución de la inversión de 26 000 M$ destinada a modelos abiertos.",
-      "explain": {
-        "principiante": "Imagina que entrenar una IA es como enseñar a un estudiante con libros; Hugging Face ahora comparte muchos de esos libros para que cualquiera pueda aprender.",
-        "intermedio": "Los datos publicados incluyen texto extraído de la web, código y ejemplos generados artificialmente, que se usan para que los modelos aprendan lenguaje, programación y razonamiento especializado.",
-        "experto": "La divulgación de 72 datasets, con 9,1 T tokens de Common Crawl y blends de RL de NVIDIA, mejora la reproducibilidad y permite auditorías de transparencia, mientras la inversión de 26 B USD apunta a escalar la infraestructura de modelos abiertos."
-      },
-      "concepts": [
-        "datos-entrenamiento",
-        "datos-sinteticos",
-        "hugging-face",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "sources": 2,
-      "published": "2026-12-10T19:15:09.000Z",
-      "readMin": 3,
-      "originalTitle": "The Open Data Behind Nemotron Models",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "The Open Data Behind Nemotron Models",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-        },
-        {
-          "source": "Hacker News",
-          "title": "OpenFace – A permanent archive for open-source AI models",
-          "link": "https://openface.co/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rd6611e3edd",
       "schema": 2,
       "title": "Google amplía SynthID Detector y lanza Verify AI API para detección de IA",
@@ -230,6 +172,63 @@
           "source": "The Verge",
           "title": "Google’s SynthID Detector is checking for C2PA metadata now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2428f01339",
+      "schema": 2,
+      "title": "Nvidia retendrá la propiedad de sus sistemas de IA en la nube para frenar el desvío de chips",
+      "dek": "El CEO Jensen Huang anunció un nuevo modelo de cumplimiento que obliga a los proveedores de nube regionales a usar equipos que Nvidia seguirá poseyendo y supervisando.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de la cobertura de The Verge y TechCrunch basada en la comparecencia ante el Comité de Inteligencia de la Cámara.",
+      "bullets": [
+        "Nvidia mantendrá la titularidad de los sistemas de IA que suministre a proveedores de nube regionales.",
+        "El nuevo marco incluye inspecciones físicas y una herramienta de “Fleet Intelligence” para rastrear la ubicación e identidad de cada [[gpu|GPU]].",
+        "Solo el chip Vera Rubin se ofrecerá bajo este modelo, con requisitos de divulgación de usuarios finales y licencias del Departamento de Comercio."
+      ],
+      "body": [
+        "Jensen Huang, CEO de Nvidia, presentó ante el Comité de Inteligencia de la Cámara de Representantes un nuevo esquema de cumplimiento para evitar el desvío de sus chips de IA. Según sus declaraciones, la compañía retendrá la propiedad de los sistemas completos que entrega a proveedores de nube regionales, lo que permitirá un control total sobre su uso.",
+        "El modelo propuesto incluye inspecciones físicas periódicas y el uso de la herramienta Fleet Intelligence, diseñada para verificar la identidad y ubicación de cada GPU. Además, los proveedores deberán informar a Nvidia los usuarios finales y obtener las licencias necesarias del Departamento de Comercio antes de ofrecer acceso a los sistemas.",
+        "Nvidia limitará este marco al chip de última generación Vera Rubin, que ya está en producción en serie. La empresa afirma que, con esta medida, podrá detectar y prevenir la exportación no autorizada de sus tecnologías, protegiendo la seguridad nacional de EE. UU."
+      ],
+      "why": "Esta medida afecta a toda la cadena de suministro de IA y a los proveedores de nube que dependen de la infraestructura de Nvidia, lo que implica cambios operativos y regulatorios para la industria.",
+      "context": "El desvío de chips de IA a China ha sido una preocupación creciente para EE. UU., que busca reforzar el control de exportaciones de tecnología crítica. Nvidia es uno de los principales proveedores de GPUs para IA a nivel mundial.",
+      "watch": "Se seguirá de cerca la implementación del modelo de retención y las inspecciones, así como cualquier ajuste regulatorio que surja de la colaboración con el gobierno estadounidense.",
+      "explain": {
+        "principiante": "Nvidia quiere seguir siendo dueña de los ordenadores que vende a empresas de nube, para saber siempre dónde están y quién los usa, evitando que se vendan a países no autorizados.",
+        "intermedio": "El plan implica que Nvidia mantendrá la titularidad de los sistemas de IA y usará herramientas de seguimiento y inspecciones físicas para garantizar el cumplimiento de las normas de exportación, limitando el acceso al chip Vera Rubin.",
+        "experto": "Retener la propiedad de los sistemas permite a Nvidia ejercer control de cadena de suministro mediante Fleet Intelligence y auditorías físicas, alineándose con políticas de export control y reduciendo riesgos de diversiones a actores estratégicos."
+      },
+      "concepts": [
+        "gpu",
+        "modelo",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "sources": 2,
+      "published": "2026-12-10T21:20:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
         }
       ],
       "fullArticle": true,
@@ -292,55 +291,47 @@
       }
     },
     {
-      "id": "r7c0c07d531",
+      "id": "rbd3872d1ab",
       "schema": 2,
-      "title": "Nvidia adopta modelo de cumplimiento integral para sus sistemas de IA en la nube",
-      "dek": "La empresa entregará equipos completos a proveedores cloud, mantendrá la propiedad y exigirá licencias y auditorías para evitar la desviación de chips.",
-      "cat": "regulacion",
+      "title": "El robot Goliath de la II WWII, precursor de los drones kamikaze en Ucrania",
+      "dek": "El vehículo explosivo controlado por cable de los nazis, conocido como Goliath, sentó las bases de los robots terrestres no tripulados usados hoy en conflictos modernos.",
+      "cat": "herramientas",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch y se ha reproducido en otros medios.",
+      "evidenceNote": "La información proviene del artículo de Xataka, que cita fuentes históricas y datos de uso reciente en Ucrania.",
       "bullets": [
-        "Nvidia venderá sistemas completos en vez de componentes aislados a proveedores de nube.",
-        "Mantendrá la titularidad de los equipos y exigirá a los proveedores revelar a todos los usuarios finales.",
-        "Se implementará el software de [[codigo-abierto|código abierto]] Fleet Intelligence y se realizarán inspecciones físicas para cumplir con normas de exportación."
+        "Goliath era un vehículo oruga de 30 cm de alto que transportaba entre 60 y 100 kg de explosivos y se controlaba mediante un cable de 650 m.",
+        "Se fabricaron unas 7 500 unidades entre 1942 y 1944, pero su alto coste y vulnerabilidad limitaron su efectividad en el campo de batalla.",
+        "El concepto de vehículo explosivo no tripulado se ha retomado en Ucrania, donde robots terrestres kamikaze llevan cientos de kilos de explosivos a objetivos enemigos."
       ],
       "body": [
-        "Jensen Huang, CEO de Nvidia, anunció ante el Comité de Inteligencia de la Cámara que la compañía cambiará su modelo de negocio para ofrecer infraestructura de IA completa, en lugar de vender solo chips. Con este enfoque, Nvidia retendrá la propiedad de los sistemas mientras estén en uso por los proveedores de nube.",
-        "Los proveedores deberán informar a Nvidia sobre todos los usuarios finales y, cuando sea necesario, obtener licencias del Departamento de Comercio de EE. UU. Además, Nvidia realizará inspecciones físicas y obligará a los clientes fuera de EE. UU. a usar el software de código abierto Fleet Intelligence, que monitoriza la actividad de las [[gpu|GPU]] después del despliegue.",
-        "Según Huang, estas medidas proporcionarían visibilidad total sobre la ubicación y el uso de cada sistema, evitando casos de desviación de chips como el sospechado en la empresa Singaporeana Megaspeed, vinculada a un presunto espionaje chino."
+        "El SdKfz 302, apodado Goliath, fue desarrollado por Borgward en 1942 como un aparato suicida controlado a distancia mediante un cable. El modelo inicial utilizaba un motor eléctrico de 2,5 kW, mientras que versiones posteriores emplearon motores de gasolina, aumentando la carga útil a casi 100 kg. Aproximadamente 7 500 unidades fueron producidas y desplegadas en batallas como Kursk, Anzio y Normandía.",
+        "A pesar de su sigilo, Goliath presentaba limitaciones: velocidad máxima de 9,6 km/h, armadura ligera y dependencia del cable, que al ser cortado anulaba la misión. Estas desventajas provocaron su abandono al final de la guerra, aunque sentó precedentes para sistemas de armas no tripulados.",
+        "En la actualidad, el legado de Goliath se refleja en los robots terrestres no tripulados empleados en el conflicto ucraniano. En mayo de 2026, un robot kamikaze cargó 300 kg de explosivos contra una posición rusa, y en noviembre se emplearon 28 robots, ocho de ellos con carga explosiva, aunque fueron interceptados por drones enemigos."
       ],
-      "why": "El cambio afecta a los proveedores de nube y a los usuarios de IA que dependen de hardware Nvidia, al introducir mayores controles de exportación y trazabilidad. Es relevante para quienes siguen la evolución de la cadena de suministro de IA y la seguridad nacional.",
-      "context": "Estados Unidos ha intensificado la vigilancia sobre la exportación de semiconductores avanzados, especialmente GPU usadas en IA. Nvidia, como principal fabricante, está bajo presión para evitar que sus chips lleguen a China sin autorización.",
-      "watch": "Se observará cómo los proveedores de nube adoptan el nuevo modelo y si surgen sanciones o ajustes regulatorios adicionales.",
+      "why": "Entender la evolución de los sistemas de armas no tripulados ayuda a contextualizar el uso de robots kamikaze en conflictos actuales y a anticipar su desarrollo futuro.",
+      "context": "Los Goliath fueron los primeros vehículos explosivos controlados a distancia, una idea que ha evolucionado hacia drones y robots terrestres modernos. Su uso histórico muestra tanto el potencial como las limitaciones de la tecnología de armas remotas.",
+      "watch": "Seguir la adopción y contramedidas de robots kamikaze en Ucrania, así como el desarrollo de sistemas de control sin cable que superen las vulnerabilidades del modelo original.",
       "explain": {
-        "principiante": "Nvidia ahora venderá ordenadores completos a las empresas que ofrecen servicios en la nube y seguirá siendo el dueño de esos ordenadores, para saber siempre quién los usa.",
-        "intermedio": "La compañía entregará sistemas integrados con GPU y mantendrá la titularidad, exigiendo a los proveedores de nube que revelen a los usuarios finales y cumplan con licencias de exportación, usando además un software de código abierto para monitorizar la actividad de las GPU.",
-        "experto": "Este modelo de cumplimiento end‑to‑end implica retención de propiedad de hardware, requisitos de divulgación de usuarios y licencias del Departamento de Comercio, junto con auditorías físicas y la adopción obligatoria de Fleet Intelligence, reforzando la trazabilidad de GPU y mitigando riesgos de desviación bajo la normativa de exportación de EE. UU."
+        "principiante": "Imagina un coche de juguete que lleva una bomba y que puedes mover con una cuerda larga desde lejos; si la cuerda se corta, el coche ya no funciona.",
+        "intermedio": "Goliath era un pequeño vehículo oruga con explosivos, controlado por un cable de 650 m que permitía al operador dirigirlo y detonarlo a distancia, aunque su velocidad y blindaje eran limitados.",
+        "experto": "El Goliath introdujo el concepto de vehículo explosivo teleoperado, cuya arquitectura de control por cable influyó en la evolución de sistemas no tripulados; la actual tendencia hacia robots kamikaze en Ucrania refleja mejoras en autonomía, comunicaciones y carga útil, pero también plantea desafíos de detección y neutralización."
       },
       "concepts": [
-        "gpu",
-        "centro-datos",
-        "codigo-abierto",
-        "despliegue"
+        "agente"
       ],
       "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-10T21:20:03.000Z",
+      "link": "https://www.xataka.com/magnet/goliath-robot-suicida-nazi-que-cargaba-cien-kilos-explosivos-abuelo-drones-que-hoy-combaten-ucrania",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-12T06:31:22.000Z",
       "readMin": 3,
-      "originalTitle": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "originalTitle": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania",
       "coverage": [
         {
-          "source": "TechCrunch",
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          "source": "Xataka",
+          "title": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania",
+          "link": "https://www.xataka.com/magnet/goliath-robot-suicida-nazi-que-cargaba-cien-kilos-explosivos-abuelo-drones-que-hoy-combaten-ucrania"
         }
       ],
       "fullArticle": true,
@@ -452,6 +443,117 @@
       }
     },
     {
+      "id": "re9e709dd79",
+      "schema": 2,
+      "title": "Mozilla usa GPT‑6 Cyber para detectar 146 fallos en Firefox",
+      "dek": "En tres semanas, el flujo de trabajo basado en GPT‑6 Cyber encontró 146 vulnerabilidades, 17 de ellas críticas, mejorando la seguridad del navegador.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de OpenAI y Mozilla.",
+      "bullets": [
+        "El [[agente|agente]] de GPT‑6 Cyber analizó el código de Firefox y generó pruebas reproducibles.",
+        "Se validaron 146 bugs, de los que 17 fueron de alta gravedad.",
+        "El proceso incluye revisión humana y generación automática de parches sugeridos."
+      ],
+      "body": [
+        "Mozilla ha creado un flujo de trabajo agentico con GPT‑6 Cyber que, en aproximadamente tres semanas, identificó 146 errores en el código de Firefox, incluidos 17 de alta severidad. El agente, ejecutado en máquinas virtuales, inspecciona el código, genera hipótesis de vulnerabilidad y las prueba con las herramientas de fuzzing de la empresa.",
+        "El pipeline combina escaneos de código, análisis de patrones y un wrapper Python sobre el SDK de Codex para orquestar las tareas. Cada hallazgo pasa por dos agentes que verifican su validez antes de que ingenieros de Mozilla revisen el parche propuesto y lo integren en la base de código.",
+        "Los resultados se integran en el proceso de revisión de seguridad de Mozilla, reduciendo falsos positivos y acelerando la corrección de vulnerabilidades. Además, la colaboración con OpenAI permitió anticipar y corregir fallos antes del concurso Pwn2Own 2026, sin que competidores lograran comprometer Firefox."
+      ],
+      "why": "Este avance muestra cómo los [[llm|LLM]] pueden acelerar la detección de vulnerabilidades en software crítico, beneficiando a usuarios y desarrolladores de navegadores. Es relevante para profesionales de seguridad y para quienes siguen la evolución de la IA aplicada a la ciberseguridad.",
+      "context": "Los modelos de lenguaje grande (LLM) se están empleando cada vez más para automatizar tareas de análisis de código. Mozilla ya utilizaba herramientas de fuzzing y ahora integra GPT‑6 Cyber para ampliar su capacidad de detección.",
+      "watch": "Se observará la mejora de los parches generados automáticamente y la expansión del escaneo de commits en código nuevo.",
+      "explain": {
+        "principiante": "Imagínate un robot que revisa el código de un programa como si fuera un detective, encontrando errores y proponiendo cómo arreglarlos, todo en pocos días.",
+        "intermedio": "GPT‑6 Cyber actúa como un agente autónomo que analiza el código fuente, genera casos de prueba que provocan fallos y sugiere parches, bajo supervisión humana.",
+        "experto": "La integración de un agente LLM con [[orquestacion|orquestación]] vía SDK y wrappers Python permite reducir falsos positivos y acelerar la cadena de suministro de seguridad, potencialmente redefiniendo los flujos de trabajo de detección de vulnerabilidades en grandes proyectos de software."
+      },
+      "concepts": [
+        "agente",
+        "orquestacion",
+        "sdk",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-11T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd144f5d457",
+      "schema": 2,
+      "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
+      "dek": "La empresa abre más de 70 conjuntos de datos usados para entrenar los modelos Nemotron, incluyendo datos sintéticos y de código abierto.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "Se ponen a disposición 72 datasets de [[hugging-face|Hugging Face]] empleados en el entrenamiento de los siete modelos Nemotron 3 y 3.5.",
+        "Los datos incluyen 9,1 billones de tokens de texto web filtrado y conjuntos sintéticos de código, matemáticas y derecho.",
+        "Hugging Face destina 26 000 M$ en cinco años para impulsar el desarrollo de modelos abiertos y ampliar la disponibilidad de datos."
+      ],
+      "body": [
+        "Hugging Face ha detallado el conjunto de datos abierto que utilizó para entrenar la familia Nemotron 3 y 3.5. Entre los recursos publicados aparecen 72 datasets, que cubren texto web extraído de Common Crawl, código de GitHub y [[datos-sinteticos|datos sintéticos]] generados con varios modelos de código abierto. La empresa indica que estos conjuntos representan una parte del total usado en el entrenamiento.",
+        "Los modelos Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL fueron preentrenados con alrededor de 20‑25 billones de tokens. De ese total, 9,1 billones provienen del dataset Nemotron‑CC, filtrado de Common Crawl. Además, se incluyen colecciones como Nemotron‑Pretraining‑Code y conjuntos especializados para razonamiento STEM, matemáticas y derecho, muchos de ellos generados sintéticamente.",
+        "En la fase de posentrenamiento, Hugging Face y NVIDIA aportan datos de fine‑tuning y aprendizaje‑refuerzo, también publicados en la plataforma. Los blends de RL de NVIDIA contienen cerca de 338 000 prompts, con una cuarta parte dedicada a seguir instrucciones y el resto a uso de herramientas, ingeniería de software y matemáticas. La publicación subraya el compromiso con la transparencia y la reutilización de datos."
+      ],
+      "why": "Esta apertura permite a investigadores y desarrolladores replicar y mejorar los modelos Nemotron, fomentando la innovación abierta. Además, muestra un modelo de negocio basado en la disponibilidad de datos, relevante para quienes siguen la evolución del ecosistema de IA.",
+      "context": "En los últimos años, la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] ha sido un factor clave para el rendimiento de los grandes modelos de lenguaje. Hugging Face ha liderado iniciativas de código abierto que facilitan el acceso a estos recursos.",
+      "watch": "Seguirá la publicación de más datasets y la evolución de la inversión de 26 000 M$ destinada a modelos abiertos.",
+      "explain": {
+        "principiante": "Imagina que entrenar una IA es como enseñar a un estudiante con libros; Hugging Face ahora comparte muchos de esos libros para que cualquiera pueda aprender.",
+        "intermedio": "Los datos publicados incluyen texto extraído de la web, código y ejemplos generados artificialmente, que se usan para que los modelos aprendan lenguaje, programación y razonamiento especializado.",
+        "experto": "La divulgación de 72 datasets, con 9,1 T tokens de Common Crawl y blends de RL de NVIDIA, mejora la reproducibilidad y permite auditorías de transparencia, mientras la inversión de 26 B USD apunta a escalar la infraestructura de modelos abiertos."
+      },
+      "concepts": [
+        "datos-entrenamiento",
+        "datos-sinteticos",
+        "hugging-face",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "sources": 2,
+      "published": "2026-12-10T19:15:09.000Z",
+      "readMin": 3,
+      "originalTitle": "The Open Data Behind Nemotron Models",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        },
+        {
+          "source": "Hacker News",
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "link": "https://openface.co/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rb6eb3b962e",
       "schema": 2,
       "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
@@ -549,59 +651,6 @@
           "source": "Hugging Face",
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "link": "https://huggingface.co/blog/hf-s3ream"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re9e709dd79",
-      "schema": 2,
-      "title": "Mozilla usa GPT‑6 Cyber para detectar 146 fallos en Firefox",
-      "dek": "En tres semanas, el flujo de trabajo basado en GPT‑6 Cyber encontró 146 vulnerabilidades, 17 de ellas críticas, mejorando la seguridad del navegador.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del anuncio oficial de OpenAI y Mozilla.",
-      "bullets": [
-        "El [[agente|agente]] de GPT‑6 Cyber analizó el código de Firefox y generó pruebas reproducibles.",
-        "Se validaron 146 bugs, de los que 17 fueron de alta gravedad.",
-        "El proceso incluye revisión humana y generación automática de parches sugeridos."
-      ],
-      "body": [
-        "Mozilla ha creado un flujo de trabajo agentico con GPT‑6 Cyber que, en aproximadamente tres semanas, identificó 146 errores en el código de Firefox, incluidos 17 de alta severidad. El agente, ejecutado en máquinas virtuales, inspecciona el código, genera hipótesis de vulnerabilidad y las prueba con las herramientas de fuzzing de la empresa.",
-        "El pipeline combina escaneos de código, análisis de patrones y un wrapper Python sobre el SDK de Codex para orquestar las tareas. Cada hallazgo pasa por dos agentes que verifican su validez antes de que ingenieros de Mozilla revisen el parche propuesto y lo integren en la base de código.",
-        "Los resultados se integran en el proceso de revisión de seguridad de Mozilla, reduciendo falsos positivos y acelerando la corrección de vulnerabilidades. Además, la colaboración con OpenAI permitió anticipar y corregir fallos antes del concurso Pwn2Own 2026, sin que competidores lograran comprometer Firefox."
-      ],
-      "why": "Este avance muestra cómo los [[llm|LLM]] pueden acelerar la detección de vulnerabilidades en software crítico, beneficiando a usuarios y desarrolladores de navegadores. Es relevante para profesionales de seguridad y para quienes siguen la evolución de la IA aplicada a la ciberseguridad.",
-      "context": "Los modelos de lenguaje grande (LLM) se están empleando cada vez más para automatizar tareas de análisis de código. Mozilla ya utilizaba herramientas de fuzzing y ahora integra GPT‑6 Cyber para ampliar su capacidad de detección.",
-      "watch": "Se observará la mejora de los parches generados automáticamente y la expansión del escaneo de commits en código nuevo.",
-      "explain": {
-        "principiante": "Imagínate un robot que revisa el código de un programa como si fuera un detective, encontrando errores y proponiendo cómo arreglarlos, todo en pocos días.",
-        "intermedio": "GPT‑6 Cyber actúa como un agente autónomo que analiza el código fuente, genera casos de prueba que provocan fallos y sugiere parches, bajo supervisión humana.",
-        "experto": "La integración de un agente LLM con [[orquestacion|orquestación]] vía SDK y wrappers Python permite reducir falsos positivos y acelerar la cadena de suministro de seguridad, potencialmente redefiniendo los flujos de trabajo de detección de vulnerabilidades en grandes proyectos de software."
-      },
-      "concepts": [
-        "agente",
-        "orquestacion",
-        "sdk",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-11T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
         }
       ],
       "fullArticle": true,
