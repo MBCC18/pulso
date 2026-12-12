@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:36:45.271Z",
+  "generatedAt": "2026-12-12T01:46:39.702Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,74 @@
   ],
   "items": [
     {
+      "id": "ra0beaac744",
+      "schema": 2,
+      "title": "OpenAI lanza GPT‑6.3 Astra, modelo multimodal con visión y audio nativos",
+      "dek": "El nuevo modelo supera a Gemini 4 Neon y Claude Fable 5.2 en benchmarks clave, a una fracción del coste y con capacidad de procesar vídeo y sonido directamente.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "GPT‑6.3 Astra supera a Gemini 4 Neon y Claude Fable 5.2 en Terminal‑Bench 4.1, con un coste diez veces menor que Claude.",
+        "Por primera vez el modelo percibe movimiento y sonido como tokens, permitiendo análisis de vídeo y audio sin transcripción previa.",
+        "En pruebas de diseño web, los resultados de Astra fueron preferidos en casi 80 % de las comparaciones frente a su predecesor."
+      ],
+      "body": [
+        "OpenAI ha presentado GPT‑6.3 Astra, su modelo frontera orientado a tareas profesionales. Según la empresa, el modelo es más rápido, más barato y colabora mejor con los usuarios, ofreciendo respuestas más directas y contextualmente precisas.",
+        "Astra destaca por su capacidad [[multimodal|multimodal]]: procesa vídeo y audio de forma nativa, lo que permite entender la relación entre sonido y movimiento. En pruebas de LVBench, reconstruyó la trayectoria tridimensional de una pelota de tenis a partir de un vídeo de un solo ángulo, combinando información visual y sonora.",
+        "En el ámbito del desarrollo y diseño, Astra obtuvo la mayor puntuación en el [[benchmark|benchmark]] Vals AI Code Migration (89,6 %) y superó a GPT‑6.2 Astra en 855 comparaciones de generación de sitios web, con una preferencia del 78 % por sus diseños."
+      ],
+      "why": "Este anuncio marca un salto en la capacidad multimodal de los LLM, ampliando su uso en ingeniería, creación de contenido y desarrollo de software. Los profesionales que dependen de IA para tareas complejas podrán hacerlo con menos recursos y mayor precisión.",
+      "context": "Los modelos frontera de OpenAI compiten con Gemini de Google y Claude de Anthropic, buscando combinar mayor inteligencia con menores costes operativos. La incorporación de audio y vídeo nativo responde a la demanda de herramientas que comprendan contenido más allá del texto.",
+      "watch": "Se observará la disponibilidad de Astra en la API y su adopción por parte de desarrolladores, así como la evolución de los precios y el rendimiento en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina un asistente que no solo lee textos, sino que también ve vídeos y escucha sonidos, como si pudiera ver y oír al mismo tiempo para responder tus preguntas.",
+        "intermedio": "GPT‑6.3 Astra es un modelo de lenguaje grande que, además de texto, procesa directamente tokens de audio y fotogramas de vídeo, lo que le permite combinar información visual y sonora en sus respuestas.",
+        "experto": "Astra introduce tokenización de audio y compresión de fotogramas, reduciendo el número de tokens necesarios para análisis de vídeo. Su rendimiento superior en benchmarks como Terminal‑Bench 4.1 y Vals AI Code Migration sugiere mejoras en arquitectura y entrenamiento multimodal, con implicaciones para la competitividad de los LLM frontera."
+      },
+      "concepts": [
+        "modelo-frontera",
+        "multimodal",
+        "benchmark",
+        "modelo"
+      ],
+      "sensitive": true,
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "sources": 3,
+      "published": "2026-12-11T18:57:48.000Z",
+      "readMin": 3,
+      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Introducing GPT‑6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "source": "The Verge",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "source": "Hacker News",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        },
+        {
+          "source": "Hacker News",
+          "title": "GPT-6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rd144f5d457",
       "schema": 2,
       "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
@@ -107,6 +175,114 @@
           "source": "Hacker News",
           "title": "OpenFace – A permanent archive for open-source AI models",
           "link": "https://openface.co/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd6611e3edd",
+      "schema": 2,
+      "title": "Google amplía SynthID Detector y lanza Verify AI API para detección de IA",
+      "dek": "El detector ahora analiza imágenes, vídeo y audio en busca de credenciales C2PA y marcas invisibles SynthID de Google y socios, y la API Verify AI está disponible para todos los usuarios de Cloud.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista por el comunicado oficial de Google AI",
+      "bullets": [
+        "SynthID Detector revisa imágenes, vídeo y audio en busca de credenciales C2PA y marcas SynthID invisibles.",
+        "Incluye marcas de Google, OpenAI, NVIDIA, Kakao, Apple y HeyGen.",
+        "Google Cloud abre al público la Verify AI [[api|API]] para detección de contenido generado por IA."
+      ],
+      "body": [
+        "Google ha actualizado su herramienta SynthID Detector para que, además de identificar marcas de agua invisibles SynthID, también verifique credenciales de contenido C2PA en imágenes, vídeo y audio. La ampliación incorpora marcas de Google y de socios como OpenAI, NVIDIA, Kakao, Apple y la nueva colaboración con HeyGen, ofreciendo un contexto único en un solo análisis.",
+        "Paralelamente, Google Cloud ha puesto a disposición general la Verify AI API, que combina la verificación de credenciales C2PA con detección más amplia de contenido generado por IA. La API permite a desarrolladores integrar estas capacidades en sus aplicaciones mediante una única interfaz."
+      ],
+      "why": "Esta ampliación facilita a empresas y desarrolladores la detección fiable de contenido sintético, reduciendo riesgos de desinformación y protegiendo la integridad de los medios digitales.",
+      "context": "C2PA es un estándar abierto para credenciales de contenido que certifica su origen. SynthID es la marca de agua invisible de Google diseñada para identificar imágenes generadas por IA.",
+      "watch": "Seguir la adopción de la Verify AI API y la posible expansión a nuevos formatos o socios de marca.",
+      "explain": {
+        "principiante": "Es como un detector que escanea fotos, videos y sonidos para ver si llevan una firma invisible que indica si fueron creados por una IA.",
+        "intermedio": "SynthID Detector ahora combina la búsqueda de marcas de agua invisibles con la verificación de credenciales C2PA, y la Verify AI API permite integrar ambas funciones en una sola llamada de API.",
+        "experto": "La integración de C2PA y SynthID en una API unificada mejora la trazabilidad de contenido [[multimodal|multimodal]], facilitando la auditoría y cumplimiento normativo en flujos de datos de IA."
+      },
+      "concepts": [
+        "api",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "sources": 2,
+      "published": "2026-12-10T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "New updates to SynthID Detector",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "New updates to SynthID Detector",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r34019ad799",
+      "schema": 2,
+      "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
+      "dek": "Los nuevos modelos CANOS‑PST y CANOS‑Switch pueden encontrar ajustes de red en milisegundos, reduciendo sobrecargas y costes de congestión.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre los modelos CANOS‑PST y CANOS‑Switch.",
+      "bullets": [
+        "CANOS‑PST y CANOS‑Switch generan configuraciones de transformadores y conmutadores en milisegundos, mucho más rápido que los optimizadores tradicionales.",
+        "En pruebas con redes sintéticas basadas en EE. UU., CANOS‑PST reduce sobrecargas en un 31 % y CANOS‑Switch en un 21 %, con velocidad 100‑1000 veces mayor.",
+        "Los modelos combinan [[red-neuronal|redes neuronales]] de grafos y un solucionador de flujo de potencia diferenciable, garantizando resultados físicamente válidos."
+      ],
+      "body": [
+        "Google DeepMind ha presentado dos nuevos modelos de [[aprendizaje-automatico|aprendizaje automático]], CANOS‑PST y CANOS‑Switch, diseñados para aliviar la congestión en redes de transmisión eléctrica. Ambos sistemas analizan una instantánea de la red y proponen ajustes de transformadores de fase (PST) o de conmutadores de subestación en milisegundos, superando en velocidad a los métodos tradicionales que requieren minutos u horas.",
+        "En simulaciones basadas en redes de transmisión realistas de EE. UU., CANOS‑PST logró reducir la sobrecarga total de líneas en un 31 %, equiparable a optimizadores clásicos pero 2‑3 órdenes de magnitud más rápido. CANOS‑Switch, probado en una red con 15 conmutadores, disminuyó las sobrecargas en un 21 %, duplicando el rendimiento de un solucionador rápido y alcanzando la precisión de optimizadores más lentos.",
+        "Los modelos emplean una arquitectura de red neuronal de grafos acoplada a un solucionador de flujo de potencia diferenciable, lo que permite predecir configuraciones físicamente coherentes. Aunque todavía requieren validación exhaustiva por expertos antes de su despliegue en salas de control, podrían facilitar la gestión diaria de cuellos de botella y abrir más capacidad para energías renovables."
+      ],
+      "why": "Esta innovación puede reducir costes de congestión que superaron los 17 000 millones de dólares en EE. UU. en 2025, beneficiando tanto a operadores como a consumidores. Además, acelera la evaluación de proyectos renovables, ampliando opciones de energía limpia.",
+      "context": "La congestión eléctrica ocurre cuando las líneas de transmisión alcanzan su límite de carga, obligando a los operadores a recortar generación o a pagar costes elevados. Los métodos actuales son lentos y a menudo requieren ajustes costosos de generación.",
+      "watch": "Se seguirá la fase de pruebas offline y la posible integración de ambos modelos en entornos reales de control de redes.",
+      "explain": {
+        "principiante": "Imagínate que la red eléctrica es como una autopista con varios carriles; los modelos de DeepMind actúan como un GPS que, en milisegundos, indica la mejor ruta para evitar atascos sin cerrar carriles.",
+        "intermedio": "Los modelos usan una red neuronal de grafos para representar la topología de la red y un solucionador de flujo de potencia diferenciable que garantiza que las recomendaciones cumplan con las leyes físicas del electricidad.",
+        "experto": "CANOS‑PST y CANOS‑Switch combinan aprendizaje supervisado con restricciones físicas, ofreciendo optimizaciones de control de PST y conmutadores a escala de miles de nodos en tiempo real, lo que abre la puerta a una coordinación multi‑activa de recursos de red."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "modelo",
+        "red-neuronal",
+        "transformer"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-11T14:59:34.000Z",
+      "readMin": 3,
+      "originalTitle": "Easing power grid congestion",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Easing power grid congestion",
+          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
         }
       ],
       "fullArticle": true,
@@ -174,50 +350,152 @@
       }
     },
     {
-      "id": "r34019ad799",
+      "id": "rcc07113791",
       "schema": 2,
-      "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
-      "dek": "Los nuevos modelos CANOS‑PST y CANOS‑Switch pueden encontrar ajustes de red en milisegundos, reduciendo sobrecargas y costes de congestión.",
-      "cat": "herramientas",
+      "title": "Hyprlabs presenta Roobot, robot de reparto sin tarifa de entrega",
+      "dek": "El nuevo robot de Tim Kentley‑Klay, exco‑fundador de Zoox, promete entregar comida sin coste para el cliente y operar en calles, aceras e interiores.",
+      "cat": "empresas",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre los modelos CANOS‑PST y CANOS‑Switch.",
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch.",
       "bullets": [
-        "CANOS‑PST y CANOS‑Switch generan configuraciones de transformadores y conmutadores en milisegundos, mucho más rápido que los optimizadores tradicionales.",
-        "En pruebas con redes sintéticas basadas en EE. UU., CANOS‑PST reduce sobrecargas en un 31 % y CANOS‑Switch en un 21 %, con velocidad 100‑1000 veces mayor.",
-        "Los modelos combinan [[red-neuronal|redes neuronales]] de grafos y un solucionador de flujo de potencia diferenciable, garantizando resultados físicamente válidos."
+        "Roobot cobra a los restaurantes un 10 % de comisión y no impone tarifa al cliente.",
+        "Puede circular a 25 mph, subir bordillos, entrar en edificios y transformar su forma para almacenaje.",
+        "Hyprlabs fabricará 40 unidades en su planta de Colonia para un piloto en EE. UU. el próximo año."
       ],
       "body": [
-        "Google DeepMind ha presentado dos nuevos modelos de [[aprendizaje-automatico|aprendizaje automático]], CANOS‑PST y CANOS‑Switch, diseñados para aliviar la congestión en redes de transmisión eléctrica. Ambos sistemas analizan una instantánea de la red y proponen ajustes de transformadores de fase (PST) o de conmutadores de subestación en milisegundos, superando en velocidad a los métodos tradicionales que requieren minutos u horas.",
-        "En simulaciones basadas en redes de transmisión realistas de EE. UU., CANOS‑PST logró reducir la sobrecarga total de líneas en un 31 %, equiparable a optimizadores clásicos pero 2‑3 órdenes de magnitud más rápido. CANOS‑Switch, probado en una red con 15 conmutadores, disminuyó las sobrecargas en un 21 %, duplicando el rendimiento de un solucionador rápido y alcanzando la precisión de optimizadores más lentos.",
-        "Los modelos emplean una arquitectura de red neuronal de grafos acoplada a un solucionador de flujo de potencia diferenciable, lo que permite predecir configuraciones físicamente coherentes. Aunque todavía requieren validación exhaustiva por expertos antes de su despliegue en salas de control, podrían facilitar la gestión diaria de cuellos de botella y abrir más capacidad para energías renovables."
+        "Hyprlabs, la startup fundada por el exco‑fundador de Zoox Tim Kentley‑Klay, ha mostrado su robot de reparto Roobot en un evento en San Francisco. El robot entregó una ensalada a una comensal, demostrando su capacidad para operar en entornos urbanos y en interiores.",
+        "La propuesta comercial se basa en que los clientes no paguen ninguna tarifa de entrega; los restaurantes abonarán un 10 % de comisión a la plataforma y los propinas irán al personal del restaurante. Según la empresa, cada entrega cuesta alrededor de 20 céntimos, lo que permite mantener el modelo sin cargos al consumidor.",
+        "Roobot está diseñado para desplazarse a 25 mph, subir bordillos, entrar en edificios y transformarse de posición vertical a modo compacto para facilitar su almacenamiento. La compañía producirá 40 unidades en su fábrica de Colonia, Alemania, y planea lanzar un programa piloto en una ciudad estadounidense el próximo año."
       ],
-      "why": "Esta innovación puede reducir costes de congestión que superaron los 17 000 millones de dólares en EE. UU. en 2025, beneficiando tanto a operadores como a consumidores. Además, acelera la evaluación de proyectos renovables, ampliando opciones de energía limpia.",
-      "context": "La congestión eléctrica ocurre cuando las líneas de transmisión alcanzan su límite de carga, obligando a los operadores a recortar generación o a pagar costes elevados. Los métodos actuales son lentos y a menudo requieren ajustes costosos de generación.",
-      "watch": "Se seguirá la fase de pruebas offline y la posible integración de ambos modelos en entornos reales de control de redes.",
+      "why": "El modelo sin tarifa de entrega y la capacidad multiterreno podrían cambiar la logística de última milla, afectando a restaurantes y plataformas de delivery. Es relevante para quienes siguen la evolución de la automatización urbana.",
+      "context": "Los robots de reparto están creciendo en EE. UU., con competidores como Serve Robotics, Starship y DoorDash. Hyprlabs busca diferenciarse mediante un modelo de negocio sin coste para el cliente y una mayor versatilidad de movimiento.",
+      "watch": "Se deberá seguir la puesta en marcha del piloto, la respuesta de los restaurantes y la posible expansión a otras ciudades.",
       "explain": {
-        "principiante": "Imagínate que la red eléctrica es como una autopista con varios carriles; los modelos de DeepMind actúan como un GPS que, en milisegundos, indica la mejor ruta para evitar atascos sin cerrar carriles.",
-        "intermedio": "Los modelos usan una red neuronal de grafos para representar la topología de la red y un solucionador de flujo de potencia diferenciable que garantiza que las recomendaciones cumplan con las leyes físicas del electricidad.",
-        "experto": "CANOS‑PST y CANOS‑Switch combinan aprendizaje supervisado con restricciones físicas, ofreciendo optimizaciones de control de PST y conmutadores a escala de miles de nodos en tiempo real, lo que abre la puerta a una coordinación multi‑activa de recursos de red."
+        "principiante": "Imagina un carrito de supermercado que, sin que pagues nada, lleva la comida desde el restaurante hasta tu mesa, y que puede pasar por la calle, subir al borde de la acera y entrar al edificio por sí solo.",
+        "intermedio": "Roobot combina movilidad de vehículo y agilidad peatonal, con ruedas grandes y la capacidad de transformarse para ocupar menos espacio. Su modelo de negocio se basa en una comisión fija al restaurante, eliminando la tarifa al consumidor.",
+        "experto": "El robot incorpora una arquitectura modular que permite operar en diferentes superficies y modos, reduciendo costes operativos a 0,20 USD por entrega. Su estrategia de precios y la producción en serie apuntan a escalar rápidamente en el mercado de entregas automatizadas."
       },
       "concepts": [
-        "aprendizaje-automatico",
-        "modelo",
-        "red-neuronal",
-        "transformer"
+        "transformer",
+        "arquitectura",
+        "caracteristicas"
       ],
       "sensitive": false,
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch",
       "sources": 1,
-      "published": "2026-12-11T14:59:34.000Z",
+      "published": "2026-12-12T00:11:21.000Z",
       "readMin": 3,
-      "originalTitle": "Easing power grid congestion",
+      "originalTitle": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "coverage": [
         {
-          "source": "Google DeepMind",
-          "title": "Easing power grid congestion",
-          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+          "source": "TechCrunch",
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r258b5fbced",
+      "schema": 2,
+      "title": "SpaceX construirá un muro de 64 pies alrededor de su centro de datos en Mississippi",
+      "dek": "La empresa erige una barrera de seis pisos para mitigar las quejas de ruido de los vecinos del complejo Colossus.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información provista por TechCrunch a partir de declaraciones del alcalde de Southaven y fuentes locales.",
+      "bullets": [
+        "SpaceX iniciará la construcción de un muro de 64 pies de altura alrededor del [[centro-datos|centro de datos]] Colossus en Southaven, Mississippi.",
+        "El objetivo declarado es reducir el ruido percibido por los residentes, que han presentado denuncias y una demanda contra la compañía.",
+        "El muro, previsto para estar operativo a finales de enero, no abordará las emisiones de óxidos de nitrógeno del sitio."
+      ],
+      "body": [
+        "SpaceX ha anunciado la construcción de una pared de seis pisos, de 64 pies de altura, que rodeará el centro de datos Colossus y la planta eléctrica adyacente en Southaven, Mississippi. Según el alcalde Darren Musselwhite, la barrera busca atenuar el ruido que los vecinos han denunciado durante más de un año.",
+        "Los residentes han presentado una demanda alegando ruido constante, y la empresa se apoya en una disposición del ordenamiento municipal que obliga a la policía a hacer cumplir la normativa, no a los particulares. SpaceX ya cuenta con una pared más baja en parte del perímetro, pero esta no supera la altura de las chimeneas de los turbinas de gas.",
+        "Aunque la nueva estructura podría disminuir la molestia acústica, no mitigará la contaminación atmosférica. Un estudio del MIT indica que las emisiones de óxido de nitrógeno del centro de datos Colossus 2 alcanzan 870 kg por hora, mucho más que los turbinas con controles estándar."
+      ],
+      "why": "Entender cómo las infraestructuras de IA gestionan su impacto ambiental y social es clave para quienes siguen el desarrollo de centros de datos y su relación con las comunidades locales.",
+      "context": "Los centros de datos de gran escala, como los de SpaceX, generan ruido y emisiones que pueden afectar a los entornos urbanos. La presión de los vecinos ha llevado a medidas de mitigación en varios casos.",
+      "watch": "Se deberá observar si el muro cumple con los objetivos de reducción de ruido y si se adoptan medidas adicionales para controlar la contaminación del aire.",
+      "explain": {
+        "principiante": "SpaceX está poniendo una cerca muy alta alrededor de su edificio de servidores para que el ruido que hacen no moleste a la gente que vive cerca.",
+        "intermedio": "La empresa erige una pared de 64 pies para amortiguar el sonido generado por la planta y los equipos del centro de datos, respondiendo a quejas vecinales y a una demanda por ruido constante.",
+        "experto": "La barrera física de seis pisos pretende cumplir con la normativa local de ruido, aunque no aborda las emisiones de NOx del sitio, lo que plantea un desafío regulatorio y de sostenibilidad para la operación del centro de datos."
+      },
+      "concepts": [
+        "centro-datos"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-11T20:57:05.000Z",
+      "readMin": 3,
+      "originalTitle": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb6eb3b962e",
+      "schema": 2,
+      "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
+      "dek": "Solo el 5 % de los equipos usa fábricas de código con agentes, pero el 34 % planea adoptarlas y busca un modelo intermedio que combine automatización y control humano.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de MIT Technology Review, que cita estudios y entrevistas con expertos.",
+      "bullets": [
+        "Los [[agente|agentes]] de código aumentan la producción en más del 2 400 % mientras los lanzamientos solo crecen un 30 %.",
+        "Solo el 5 % de los desarrolladores usa fábricas de software con agentes; 34 % esperan adoptarlas en un año.",
+        "El modelo “dim” mantiene humanos en puntos críticos, con verificaciones deterministas y auditoría de cambios."
+      ],
+      "body": [
+        "Un estudio del NBER muestra que la adopción de agentes autónomos eleva la cantidad de líneas de código generadas en 2 450 %, pero los lanzamientos de software apenas aumentan un 30 %. Ante este desbalance, la práctica tradicional de \"humano en el bucle\" resulta insuficiente, ya que los revisores no pueden leer todo el código generado.",
+        "Según el artículo de MIT Technology Review, solo el 5 % de los desarrolladores emplea fábricas de software basadas en agentes, aunque el 34 % prevé hacerlo dentro de un año. La mayoría de estos equipos optará por lo que el autor denomina una fábrica \"dim\": los humanos intervienen en etapas clave, mientras que la calidad está integrada en el resto del proceso mediante verificaciones automáticas.",
+        "Para que este modelo funcione, se proponen tres pilares: definir claramente los desencadenantes que detienen la línea de producción, usar comprobaciones deterministas fuera del alcance del agente y proporcionar un registro de auditoría que facilite la revisión humana. Así se busca combinar la velocidad de los agentes con la responsabilidad y la confianza requeridas, sobre todo en entornos regulados."
+      ],
+      "why": "El enfoque \"dim\" permite escalar la generación de código con IA sin perder control ni trazabilidad, algo crucial para empresas que deben cumplir normativas y garantizar la calidad del software.",
+      "context": "Los agentes de IA están sustituyendo gran parte de la escritura de código, pero la revisión humana tradicional no escala. La industria busca métodos que mantengan la seguridad y la fiabilidad sin frenar la productividad.",
+      "watch": "Será importante seguir la adopción de fábricas \"dim\" y la evolución de normas que exijan auditorías y verificaciones deterministas en entornos de desarrollo automatizado.",
+      "explain": {
+        "principiante": "Imagínate una fábrica de coches donde, en vez de que un inspector revise cada pieza, solo se detenga la línea cuando detecta un problema grave. Así, los humanos revisan solo los momentos críticos.",
+        "intermedio": "Los agentes generan gran cantidad de código; las verificaciones automáticas y los puntos de parada definidos permiten que los humanos intervengan solo cuando se supera un umbral de riesgo, manteniendo trazabilidad y control.",
+        "experto": "El modelo \"dim\" combina agentes de generación de código con checks deterministas y auditorías fuera del alcance del modelo generador, reduciendo la dependencia de revisiones humanas y alineándose con requisitos regulatorios de trazabilidad y seguridad de IA."
+      },
+      "concepts": [
+        "humano-en-bucle",
+        "seguridad-ia",
+        "agente",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "sources": 1,
+      "published": "2026-12-11T18:23:07.000Z",
+      "readMin": 3,
+      "originalTitle": "Why dim software factories are the way forward",
+      "coverage": [
+        {
+          "source": "MIT Technology Review",
+          "title": "Why dim software factories are the way forward",
+          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
         }
       ],
       "fullArticle": true,
@@ -333,112 +611,6 @@
       }
     },
     {
-      "id": "r622c21d527",
-      "schema": 2,
-      "title": "OpenAI lanza GPT‑6.3 Astra, su nuevo modelo frontera multimodal",
-      "dek": "El modelo supera a Gemini 4 Neon y Claude Fable 5.2 en benchmarks y añade percepción directa de audio y vídeo.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "GPT‑6.3 Astra supera a los principales competidores en Terminal‑Bench 4.1 con un coste diez veces menor que Claude Fable 5.2.",
-        "Incorpora percepción directa de sonido y movimiento, procesando audio y vídeo como [[token|tokens]].",
-        "Mejora la eficiencia en un 50 % de tokens y tiempo, y triplica su uso en planes Plus, Pro y Business."
-      ],
-      "body": [
-        "OpenAI ha presentado GPT‑6.3 Astra, su modelo frontera más avanzado, orientado a tareas profesionales de programación, diseño visual e ingeniería. En la prueba Terminal‑Bench 4.1, Astra obtuvo puntuaciones superiores a Gemini 4 Neon y Claude Fable 5.2, manteniendo un coste por tarea una décima parte del de Fable.",
-        "Una novedad clave es la capacidad de percibir audio y movimiento directamente, procesando sonido y vídeo como tokens. Esto permite, por ejemplo, reconstruir la trayectoria de una pelota en un vídeo de tenis usando tanto el sonido del golpe como el movimiento visual, y generar vistas en 3D del mismo evento.",
-        "OpenAI también ha aumentado la disponibilidad del modelo, triplicando su uso para usuarios de ChatGPT Plus, Pro y Business, y mejorando la velocidad de respuesta en modos estándar y rápido en un 25 %. Los primeros evaluadores destacan una mayor claridad comunicativa y una mayor capacidad de colaboración en proyectos complejos."
-      ],
-      "why": "El anuncio muestra un salto en capacidades [[multimodal|multimodales]] que afecta a desarrolladores, diseñadores y equipos de ingeniería que buscan automatizar tareas complejas con menor coste y mayor rapidez.",
-      "context": "Los modelos frontera combinan gran escala y arquitectura avanzada para superar a los LLM tradicionales. La incorporación de audio y vídeo como tokens amplía el rango de aplicaciones más allá del texto.",
-      "watch": "Será relevante seguir la adopción de Astra en entornos de producción y la evolución de su coste por token frente a la competencia.",
-      "explain": {
-        "principiante": "Imagina un asistente que no solo entiende lo que le escribes, sino que también escucha y ve lo que ocurre en un vídeo, ayudándote a describirlo o a extraer información sin que tengas que transcribirlo.",
-        "intermedio": "GPT‑6.3 Astra procesa audio y vídeo como secuencias de tokens, igual que el texto, lo que le permite combinar razonamiento visual y auditivo en una única pasada, reduciendo la necesidad de herramientas externas.",
-        "experto": "Al integrar tokenización multimodal directa, Astra reduce la latencia y el coste de inferencia en tareas de visión‑audio, ofreciendo mejoras de eficiencia del 50 % en tokens y 25 % en velocidad, lo que lo posiciona como un modelo frontera competitivo en [[benchmark|benchmarks]] de código y diseño."
-      },
-      "concepts": [
-        "modelo-frontera",
-        "multimodal",
-        "benchmark",
-        "token"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-11T18:57:48.000Z",
-      "readMin": 3,
-      "originalTitle": "GPT-6.3 Astra",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "GPT-6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb6eb3b962e",
-      "schema": 2,
-      "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
-      "dek": "Solo el 5 % de los equipos usa fábricas de código con agentes, pero el 34 % planea adoptarlas y busca un modelo intermedio que combine automatización y control humano.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de MIT Technology Review, que cita estudios y entrevistas con expertos.",
-      "bullets": [
-        "Los [[agente|agentes]] de código aumentan la producción en más del 2 400 % mientras los lanzamientos solo crecen un 30 %.",
-        "Solo el 5 % de los desarrolladores usa fábricas de software con agentes; 34 % esperan adoptarlas en un año.",
-        "El modelo “dim” mantiene humanos en puntos críticos, con verificaciones deterministas y auditoría de cambios."
-      ],
-      "body": [
-        "Un estudio del NBER muestra que la adopción de agentes autónomos eleva la cantidad de líneas de código generadas en 2 450 %, pero los lanzamientos de software apenas aumentan un 30 %. Ante este desbalance, la práctica tradicional de \"humano en el bucle\" resulta insuficiente, ya que los revisores no pueden leer todo el código generado.",
-        "Según el artículo de MIT Technology Review, solo el 5 % de los desarrolladores emplea fábricas de software basadas en agentes, aunque el 34 % prevé hacerlo dentro de un año. La mayoría de estos equipos optará por lo que el autor denomina una fábrica \"dim\": los humanos intervienen en etapas clave, mientras que la calidad está integrada en el resto del proceso mediante verificaciones automáticas.",
-        "Para que este modelo funcione, se proponen tres pilares: definir claramente los desencadenantes que detienen la línea de producción, usar comprobaciones deterministas fuera del alcance del agente y proporcionar un registro de auditoría que facilite la revisión humana. Así se busca combinar la velocidad de los agentes con la responsabilidad y la confianza requeridas, sobre todo en entornos regulados."
-      ],
-      "why": "El enfoque \"dim\" permite escalar la generación de código con IA sin perder control ni trazabilidad, algo crucial para empresas que deben cumplir normativas y garantizar la calidad del software.",
-      "context": "Los agentes de IA están sustituyendo gran parte de la escritura de código, pero la revisión humana tradicional no escala. La industria busca métodos que mantengan la seguridad y la fiabilidad sin frenar la productividad.",
-      "watch": "Será importante seguir la adopción de fábricas \"dim\" y la evolución de normas que exijan auditorías y verificaciones deterministas en entornos de desarrollo automatizado.",
-      "explain": {
-        "principiante": "Imagínate una fábrica de coches donde, en vez de que un inspector revise cada pieza, solo se detenga la línea cuando detecta un problema grave. Así, los humanos revisan solo los momentos críticos.",
-        "intermedio": "Los agentes generan gran cantidad de código; las verificaciones automáticas y los puntos de parada definidos permiten que los humanos intervengan solo cuando se supera un umbral de riesgo, manteniendo trazabilidad y control.",
-        "experto": "El modelo \"dim\" combina agentes de generación de código con checks deterministas y auditorías fuera del alcance del modelo generador, reduciendo la dependencia de revisiones humanas y alineándose con requisitos regulatorios de trazabilidad y seguridad de IA."
-      },
-      "concepts": [
-        "humano-en-bucle",
-        "seguridad-ia",
-        "agente",
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review",
-      "sources": 1,
-      "published": "2026-12-11T18:23:07.000Z",
-      "readMin": 3,
-      "originalTitle": "Why dim software factories are the way forward",
-      "coverage": [
-        {
-          "source": "MIT Technology Review",
-          "title": "Why dim software factories are the way forward",
-          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r1bfd07aab8",
       "schema": 2,
       "title": "Google DeepMind lanza Gemini Transcribe Live 1 y Gemini Transcribe 1",
@@ -536,56 +708,6 @@
           "source": "Nvidia",
           "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
           "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd6611e3edd",
-      "schema": 2,
-      "title": "Google amplía SynthID Detector y lanza Verify AI API para detección de IA",
-      "dek": "El detector ahora analiza imágenes, vídeo y audio en busca de credenciales C2PA y marcas invisibles SynthID de Google y socios, y la API Verify AI está disponible para todos los usuarios de Cloud.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista por el comunicado oficial de Google AI",
-      "bullets": [
-        "SynthID Detector revisa imágenes, vídeo y audio en busca de credenciales C2PA y marcas SynthID invisibles.",
-        "Incluye marcas de Google, OpenAI, NVIDIA, Kakao, Apple y HeyGen.",
-        "Google Cloud abre al público la Verify AI [[api|API]] para detección de contenido generado por IA."
-      ],
-      "body": [
-        "Google ha actualizado su herramienta SynthID Detector para que, además de identificar marcas de agua invisibles SynthID, también verifique credenciales de contenido C2PA en imágenes, vídeo y audio. La ampliación incorpora marcas de Google y de socios como OpenAI, NVIDIA, Kakao, Apple y la nueva colaboración con HeyGen, ofreciendo un contexto único en un solo análisis.",
-        "Paralelamente, Google Cloud ha puesto a disposición general la Verify AI API, que combina la verificación de credenciales C2PA con detección más amplia de contenido generado por IA. La API permite a desarrolladores integrar estas capacidades en sus aplicaciones mediante una única interfaz."
-      ],
-      "why": "Esta ampliación facilita a empresas y desarrolladores la detección fiable de contenido sintético, reduciendo riesgos de desinformación y protegiendo la integridad de los medios digitales.",
-      "context": "C2PA es un estándar abierto para credenciales de contenido que certifica su origen. SynthID es la marca de agua invisible de Google diseñada para identificar imágenes generadas por IA.",
-      "watch": "Seguir la adopción de la Verify AI API y la posible expansión a nuevos formatos o socios de marca.",
-      "explain": {
-        "principiante": "Es como un detector que escanea fotos, videos y sonidos para ver si llevan una firma invisible que indica si fueron creados por una IA.",
-        "intermedio": "SynthID Detector ahora combina la búsqueda de marcas de agua invisibles con la verificación de credenciales C2PA, y la Verify AI API permite integrar ambas funciones en una sola llamada de API.",
-        "experto": "La integración de C2PA y SynthID en una API unificada mejora la trazabilidad de contenido [[multimodal|multimodal]], facilitando la auditoría y cumplimiento normativo en flujos de datos de IA."
-      },
-      "concepts": [
-        "api",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-10T17:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "New updates to SynthID Detector",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "New updates to SynthID Detector",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
         }
       ],
       "fullArticle": true,
@@ -1432,168 +1554,6 @@
           "source": "TechCrunch",
           "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
           "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r26005cd2c6",
-      "schema": 2,
-      "title": "Hugging Face lanza recall-eval, benchmark de memoria para agentes de código",
-      "dek": "El nuevo dataset recall-eval permite medir la capacidad de herramientas de memoria para recuperar respuestas en transcripciones de agentes de programación, con 676 preguntas en varios idiomas.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Anuncio oficial de Hugging Face",
-      "bullets": [
-        "Dataset de 676 preguntas en inglés, chino y portugués, extraídas de transcripciones reales de agentes de código.",
-        "Incluye un scorer sin dependencias y una herramienta de memoria de referencia para comparar resultados.",
-        "Proporciona métricas como found@8, hit@1, hit@5 y MRR para evaluar la efectividad de los sistemas de recuerdo."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha publicado huggingface/recall-eval, un conjunto de datos diseñado para evaluar cómo las herramientas de memoria localizan respuestas en transcripciones de agentes de código. El dataset contiene 676 preguntas distribuidas en seis conjuntos, incluyendo transcripciones reales y controles de chat multilingüe.",
-        "El paquete incluye trazas de sesión en formato Parquet, un anotador de nivel de mensaje y un scorer de cero dependencias. Además, se ofrece una herramienta de memoria de referencia, funes 1.14.0, que indexa localmente los diálogos y permite búsquedas híbridas con un reranker.",
-        "Los resultados se presentan mediante métricas como found@8, hit@1, hit@5 y MRR, evitando que los sistemas inflen los resultados simplemente cargando todo el historial. Los autores también proporcionan scripts y ejemplos para que otros desarrolladores evalúen sus propias soluciones."
-      ],
-      "why": "Este [[benchmark|benchmark]] facilita la comparación objetiva de distintas herramientas de memoria para agentes de código, un componente clave para mejorar la continuidad entre sesiones. Es útil tanto para investigadores como para desarrolladores que construyen agentes programadores.",
-      "context": "Los agentes de código suelen perder contexto entre sesiones, lo que dificulta la reutilización de información previa. Hasta ahora, no existía un benchmark específico que midiera la capacidad de recuperación de memoria en este tipo de agentes.",
-      "watch": "Seguir la evolución de los resultados de funes y de otros rerankers abiertos, y la posible incorporación de recall-eval en evaluaciones estándar de agentes de código.",
-      "explain": {
-        "principiante": "Imagina que tu asistente de programación tiene una libreta donde anota cada paso que ha hecho. recall-eval mide qué tan bien esa libreta le ayuda a encontrar respuestas cuando las necesita de nuevo.",
-        "intermedio": "recall-eval es un dataset que contiene preguntas basadas en transcripciones de agentes de código y una herramienta de puntuación que evalúa la capacidad de los sistemas de memoria para recuperar la información correcta dentro de los ocho primeros resultados.",
-        "experto": "El benchmark introduce métricas como found@8 y MRR, y permite comparar enfoques de búsqueda híbrida y rerankers en contextos de agentes de código, ofreciendo una base reproducible para la mejora de sistemas de memoria local."
-      },
-      "concepts": [
-        "agente-codigo",
-        "benchmark",
-        "hugging-face",
-        "codigo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-09T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "link": "https://huggingface.co/blog/recall-eval"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7f54199f24",
-      "schema": 2,
-      "title": "Hugging Face lanza SPECTER3, nuevos embeddings para búsqueda científica y patentes",
-      "dek": "El modelo se presenta en cuatro variantes de 270 M a 4 B parámetros y viene acompañado de SPECTER‑Bench, un conjunto de datos y tareas para evaluar la recuperación de documentos.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Hugging Face.",
-      "bullets": [
-        "SPECTER3 incluye cuatro modelos entre 270 M y 4 B parámetros.",
-        "Los modelos pueden procesar hasta 32 000 tokens, permitiendo indexar documentos completos.",
-        "Se publica SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar la búsqueda científica y de patentes."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha anunciado SPECTER3, una familia de modelos de [[embeddings|embeddings]] diseñada para la búsqueda de artículos científicos y patentes. La familia comprende cuatro versiones de distinto tamaño, desde 270 millones hasta 4 mil millones de parámetros, y se acompaña de SPECTER‑Bench, un conjunto de datos y tareas para entrenar y evaluar sistemas de recuperación.",
-        "En comparación con su predecesor SPECTER2, SPECTER3 amplía la longitud de contexto de 512 a 32 000 tokens, lo que permite procesar documentos completos. Además, el modelo incorpora instrucciones específicas por tarea y se ha entrenado con consultas reales y señales de relevancia extraídas de los registros de Asta, así como con citas y clics, incluyendo datos de patentes añadidos recientemente al corpus de Semantic Scholar.",
-        "Los embeddings generados por SPECTER3 ya están disponibles a través de la API de Hugging Face y se utilizan en aplicaciones internas de Hugging Face, como los asistentes de investigación Asta, que facilitan la localización de evidencia relevante para preguntas complejas. La disponibilidad pública de los modelos y del [[benchmark|benchmark]] pretende impulsar el desarrollo de herramientas de búsqueda más precisas en la comunidad."
-      ],
-      "why": "Para investigadores y desarrolladores que construyen sistemas de búsqueda académica o de patentes, SPECTER3 ofrece embeddings más precisos y capaces de manejar textos extensos, mejorando la relevancia de los resultados.",
-      "context": "Los embeddings convierten textos en vectores numéricos que pueden compararse para medir similitud. Desde 2020, Hugging Face ha evolucionado sus modelos SPECTER, pasando de SciBERT a versiones con adaptadores y ahora a modelos de gran escala.",
-      "watch": "Seguir la adopción de SPECTER3 en plataformas de búsqueda y la evolución de SPECTER‑Bench para nuevas tareas de recuperación.",
-      "explain": {
-        "principiante": "Imagina que cada artículo o patente se convierte en una ficha con una serie de números; SPECTER3 crea esas fichas para que los ordenadores puedan encontrar rápidamente los documentos más parecidos a lo que buscas.",
-        "intermedio": "SPECTER3 genera vectores de alta dimensión a partir de textos completos (hasta 32 000 tokens) y los compara mediante distancia vectorial, usando instrucciones específicas según la tarea de búsqueda.",
-        "experto": "Al escalar a 4 B parámetros y soportar contextos extensos, SPECTER3 mejora la representación semántica de documentos científicos y de patentes, facilitando la indexación y recuperación en entornos de gran escala como Semantic Scholar, mientras que SPECTER‑Bench proporciona un benchmark estandarizado para evaluar estos sistemas."
-      },
-      "concepts": [
-        "embeddings",
-        "modelo",
-        "benchmark",
-        "hugging-face"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-08T20:06:21.000Z",
-      "readMin": 3,
-      "originalTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "link": "https://huggingface.co/blog/allenai/specter3"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r0c74f7b722",
-      "schema": 2,
-      "title": "Anthropic prohíbe el uso de Claude para investigar vulnerabilidades criptográficas",
-      "dek": "La empresa impone nuevas guardrails en sus modelos Claude para evitar investigaciones que busquen romper algoritmos de cifrado ampliamente usados.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de artículos de TechCrunch y The Verge.",
-      "bullets": [
-        "Claude quedará bloqueado para cualquier investigación que intente vulnerar criptografía estándar, incluidas versiones post‑cuánticas.",
-        "La restricción se aplica a los modelos Mythos 5.2, Opus 5.5 y Fable 5.2 y también a usuarios del Cyber Verification Program.",
-        "Anthropic advierte que la medida podría afectar trabajos matemáticos no vinculados a romper cifrado, aunque trabajará para reducir falsos positivos."
-      ],
-      "body": [
-        "Anthropic anunció que, a partir de hoy, sus modelos Claude no podrán usarse para investigar vulnerabilidades en algoritmos de cifrado de uso general. La medida se implementa en las versiones Mythos 5.2, Opus 5.5 y Fable 5.2 y afecta a todos los usuarios, incluido el Cyber Verification Program, un grupo de profesionales de seguridad con acceso ampliado.",
-        "Según la empresa, las nuevas guardrails cubren investigaciones que busquen romper criptografía estándar, sus sustitutos post‑cuánticos o diseñar protocolos de comunicación seguros. Anthropic reconoce que la restricción podría bloquear también trabajos matemáticos que se solapen con la criptografía, pero asegura que trabajará para minimizar estos casos.",
-        "El cambio sigue a advertencias de la NSA sobre la adopción de criptografía post‑cuántica y a una declaración conjunta de Anthropic y OpenAI, que señalaban que investigaciones con sus modelos habían activado alertas en agencias federales. The New York Times informó que ambas compañías habían detectado recientemente una vulnerabilidad en la criptografía de curvas elípticas."
-      ],
-      "why": "Esta política afecta a investigadores de seguridad y a cualquier proyecto que utilice Claude para análisis criptográfico, limitando el acceso a herramientas potentes. Los lectores interesados en IA deben conocer cómo las empresas gestionan los riesgos de uso indebido de sus modelos.",
-      "context": "En los últimos meses, la comunidad de IA ha debatido la posible weaponización de modelos grandes y la necesidad de controles de seguridad. La NSA ha instado a adoptar algoritmos resistentes a la computación cuántica, lo que ha intensificado la atención sobre vulnerabilidades criptográficas.",
-      "watch": "Será importante observar cómo Anthropic afina sus guardrails y si otras compañías adoptan medidas similares para limitar usos potencialmente peligrosos de sus [[llm|LLM]].",
-      "explain": {
-        "principiante": "Imagina que Claude es una herramienta que puede ayudar a abrir cerraduras; Anthropic ha decidido que ya no se podrá usar para intentar abrir cerraduras muy importantes, como las que protegen la información bancaria.",
-        "intermedio": "Los guardrails son restricciones programadas que impiden que los modelos de lenguaje grande (LLM) realicen consultas dirigidas a descubrir fallos en algoritmos de cifrado, incluyendo los diseñados para resistir ataques cuánticos.",
-        "experto": "La restricción de Claude en investigaciones de criptografía refleja una respuesta proactiva a riesgos de seguridad nacional y a la detección de vulnerabilidades en ECC. Implica ajustes en la política de uso de LLM y podría influir en la normativa futura sobre IA y criptografía."
-      },
-      "concepts": [
-        "guardrails",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-08T19:45:07.000Z",
-      "readMin": 3,
-      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         }
       ],
       "fullArticle": true,
