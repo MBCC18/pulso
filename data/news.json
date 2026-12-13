@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:52:36.927Z",
+  "generatedAt": "2026-12-13T08:05:31.581Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -116,6 +116,57 @@
       }
     },
     {
+      "id": "r05e71a1c0e",
+      "schema": 2,
+      "title": "OpenAI verifica formalmente su prueba de la Hipótesis Extendida de Riemann",
+      "dek": "Los módulos de la prueba, revisados con Lean en una máquina de 192 núcleos, superan todos los chequeos automatizados.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "OpenAI publica los resultados del proceso de verificación en su repositorio público.",
+      "bullets": [
+        "La prueba cubre la Hipótesis Extendida de Riemann y variantes para funciones L de Dedekind, Dirichlet, Hecke y Artin.",
+        "Se ejecutaron 2.008 módulos en Lean, con 199.784 líneas de código, en una instancia AWS de 192 núcleos AMD EPYC.",
+        "Todos los chequeos automatizados finalizan sin errores, aunque la correspondencia con los enunciados de los artículos originales no está confirmada."
+      ],
+      "body": [
+        "OpenAI ha publicado una serie de módulos en Lean que formalizan la prueba de la Hipótesis Extendida de Riemann (ERH) y de conjeturas relacionadas. El proceso, liderado por Andrew Sutherland del MIT, se ejecutó en una máquina AWS con 192 núcleos y sin acceso a red, garantizando un entorno aislado.",
+        "El repositorio incluye 1.081 módulos específicos de la prueba y 927 módulos adicionales del proyecto abc, sumando 199.784 líneas de código. Cada paso que ejecuta código de la prueba se verifica mediante el verificador de pruebas Lean v4.34.1 y la biblioteca Mathlib.",
+        "Los resultados indican que todos los chequeos automatizados pasan satisfactoriamente. No obstante, la fuente aclara que la validez de los enunciados respecto a los artículos científicos originales sigue sin resolverse."
+      ],
+      "why": "Esta verificación muestra el potencial de los sistemas de IA para asistir en la formalización de matemáticas avanzadas, un área de gran interés para investigadores y desarrolladores de herramientas de prueba automática.",
+      "context": "Lean es un lenguaje de programación y verificador de pruebas usado para formalizar teoremas matemáticos. La Hipótesis Extendida de Riemann es una generalización de la famosa conjetura de Riemann, central en teoría de números.",
+      "watch": "Será relevante seguir si la comunidad matemática valida que los enunciados formalizados coinciden con los resultados publicados en la literatura.",
+      "explain": {
+        "principiante": "OpenAI ha usado un programa de ordenador para comprobar paso a paso una demostración matemática muy compleja, como si siguiera una receta muy larga sin cometer errores.",
+        "intermedio": "Utilizando el lenguaje Lean, OpenAI tradujo la prueba de la Hipótesis Extendida de Riemann a código verificable, ejecutándolo en un entorno aislado que revisa cada inferencia lógica.",
+        "experto": "La formalización abarca 2.008 módulos y casi 200 k líneas, integrando definiciones de funciones L de Dedekind, Dirichlet, Hecke y Artin. El éxito del chequeo sugiere que los [[llm|LLM]] pueden generar pruebas formales, aunque la correspondencia con la literatura matemática sigue pendiente de revisión por pares."
+      },
+      "concepts": [
+        "llm",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-12T22:48:46.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "link": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r1092c7a737",
       "schema": 2,
       "title": "Google suspende su colaboración con la startup de etiquetado de datos Mercor",
@@ -159,6 +210,59 @@
           "source": "TechCrunch",
           "title": "Google may have paused its work with data labeling startup Mercor",
           "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r34019ad799",
+      "schema": 2,
+      "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
+      "dek": "Los nuevos modelos CANOS‑PST y CANOS‑Switch pueden encontrar ajustes de red en milisegundos, reduciendo sobrecargas y costes de congestión.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre los modelos CANOS‑PST y CANOS‑Switch.",
+      "bullets": [
+        "CANOS‑PST y CANOS‑Switch generan configuraciones de transformadores y conmutadores en milisegundos, mucho más rápido que los optimizadores tradicionales.",
+        "En pruebas con redes sintéticas basadas en EE. UU., CANOS‑PST reduce sobrecargas en un 31 % y CANOS‑Switch en un 21 %, con velocidad 100‑1000 veces mayor.",
+        "Los modelos combinan [[red-neuronal|redes neuronales]] de grafos y un solucionador de flujo de potencia diferenciable, garantizando resultados físicamente válidos."
+      ],
+      "body": [
+        "Google DeepMind ha presentado dos nuevos modelos de [[aprendizaje-automatico|aprendizaje automático]], CANOS‑PST y CANOS‑Switch, diseñados para aliviar la congestión en redes de transmisión eléctrica. Ambos sistemas analizan una instantánea de la red y proponen ajustes de transformadores de fase (PST) o de conmutadores de subestación en milisegundos, superando en velocidad a los métodos tradicionales que requieren minutos u horas.",
+        "En simulaciones basadas en redes de transmisión realistas de EE. UU., CANOS‑PST logró reducir la sobrecarga total de líneas en un 31 %, equiparable a optimizadores clásicos pero 2‑3 órdenes de magnitud más rápido. CANOS‑Switch, probado en una red con 15 conmutadores, disminuyó las sobrecargas en un 21 %, duplicando el rendimiento de un solucionador rápido y alcanzando la precisión de optimizadores más lentos.",
+        "Los modelos emplean una arquitectura de red neuronal de grafos acoplada a un solucionador de flujo de potencia diferenciable, lo que permite predecir configuraciones físicamente coherentes. Aunque todavía requieren validación exhaustiva por expertos antes de su despliegue en salas de control, podrían facilitar la gestión diaria de cuellos de botella y abrir más capacidad para energías renovables."
+      ],
+      "why": "Esta innovación puede reducir costes de congestión que superaron los 17 000 millones de dólares en EE. UU. en 2025, beneficiando tanto a operadores como a consumidores. Además, acelera la evaluación de proyectos renovables, ampliando opciones de energía limpia.",
+      "context": "La congestión eléctrica ocurre cuando las líneas de transmisión alcanzan su límite de carga, obligando a los operadores a recortar generación o a pagar costes elevados. Los métodos actuales son lentos y a menudo requieren ajustes costosos de generación.",
+      "watch": "Se seguirá la fase de pruebas offline y la posible integración de ambos modelos en entornos reales de control de redes.",
+      "explain": {
+        "principiante": "Imagínate que la red eléctrica es como una autopista con varios carriles; los modelos de DeepMind actúan como un GPS que, en milisegundos, indica la mejor ruta para evitar atascos sin cerrar carriles.",
+        "intermedio": "Los modelos usan una red neuronal de grafos para representar la topología de la red y un solucionador de flujo de potencia diferenciable que garantiza que las recomendaciones cumplan con las leyes físicas del electricidad.",
+        "experto": "CANOS‑PST y CANOS‑Switch combinan aprendizaje supervisado con restricciones físicas, ofreciendo optimizaciones de control de PST y conmutadores a escala de miles de nodos en tiempo real, lo que abre la puerta a una coordinación multi‑activa de recursos de red."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "modelo",
+        "red-neuronal",
+        "transformer"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-11T14:59:34.000Z",
+      "readMin": 3,
+      "originalTitle": "Easing power grid congestion",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Easing power grid congestion",
+          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
         }
       ],
       "fullArticle": true,
@@ -575,59 +679,6 @@
           "source": "The Verge",
           "title": "Google’s SynthID Detector is checking for C2PA metadata now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r34019ad799",
-      "schema": 2,
-      "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
-      "dek": "Los nuevos modelos CANOS‑PST y CANOS‑Switch pueden encontrar ajustes de red en milisegundos, reduciendo sobrecargas y costes de congestión.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre los modelos CANOS‑PST y CANOS‑Switch.",
-      "bullets": [
-        "CANOS‑PST y CANOS‑Switch generan configuraciones de transformadores y conmutadores en milisegundos, mucho más rápido que los optimizadores tradicionales.",
-        "En pruebas con redes sintéticas basadas en EE. UU., CANOS‑PST reduce sobrecargas en un 31 % y CANOS‑Switch en un 21 %, con velocidad 100‑1000 veces mayor.",
-        "Los modelos combinan [[red-neuronal|redes neuronales]] de grafos y un solucionador de flujo de potencia diferenciable, garantizando resultados físicamente válidos."
-      ],
-      "body": [
-        "Google DeepMind ha presentado dos nuevos modelos de [[aprendizaje-automatico|aprendizaje automático]], CANOS‑PST y CANOS‑Switch, diseñados para aliviar la congestión en redes de transmisión eléctrica. Ambos sistemas analizan una instantánea de la red y proponen ajustes de transformadores de fase (PST) o de conmutadores de subestación en milisegundos, superando en velocidad a los métodos tradicionales que requieren minutos u horas.",
-        "En simulaciones basadas en redes de transmisión realistas de EE. UU., CANOS‑PST logró reducir la sobrecarga total de líneas en un 31 %, equiparable a optimizadores clásicos pero 2‑3 órdenes de magnitud más rápido. CANOS‑Switch, probado en una red con 15 conmutadores, disminuyó las sobrecargas en un 21 %, duplicando el rendimiento de un solucionador rápido y alcanzando la precisión de optimizadores más lentos.",
-        "Los modelos emplean una arquitectura de red neuronal de grafos acoplada a un solucionador de flujo de potencia diferenciable, lo que permite predecir configuraciones físicamente coherentes. Aunque todavía requieren validación exhaustiva por expertos antes de su despliegue en salas de control, podrían facilitar la gestión diaria de cuellos de botella y abrir más capacidad para energías renovables."
-      ],
-      "why": "Esta innovación puede reducir costes de congestión que superaron los 17 000 millones de dólares en EE. UU. en 2025, beneficiando tanto a operadores como a consumidores. Además, acelera la evaluación de proyectos renovables, ampliando opciones de energía limpia.",
-      "context": "La congestión eléctrica ocurre cuando las líneas de transmisión alcanzan su límite de carga, obligando a los operadores a recortar generación o a pagar costes elevados. Los métodos actuales son lentos y a menudo requieren ajustes costosos de generación.",
-      "watch": "Se seguirá la fase de pruebas offline y la posible integración de ambos modelos en entornos reales de control de redes.",
-      "explain": {
-        "principiante": "Imagínate que la red eléctrica es como una autopista con varios carriles; los modelos de DeepMind actúan como un GPS que, en milisegundos, indica la mejor ruta para evitar atascos sin cerrar carriles.",
-        "intermedio": "Los modelos usan una red neuronal de grafos para representar la topología de la red y un solucionador de flujo de potencia diferenciable que garantiza que las recomendaciones cumplan con las leyes físicas del electricidad.",
-        "experto": "CANOS‑PST y CANOS‑Switch combinan aprendizaje supervisado con restricciones físicas, ofreciendo optimizaciones de control de PST y conmutadores a escala de miles de nodos en tiempo real, lo que abre la puerta a una coordinación multi‑activa de recursos de red."
-      },
-      "concepts": [
-        "aprendizaje-automatico",
-        "modelo",
-        "red-neuronal",
-        "transformer"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "sources": 1,
-      "published": "2026-12-11T14:59:34.000Z",
-      "readMin": 3,
-      "originalTitle": "Easing power grid congestion",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Easing power grid congestion",
-          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
         }
       ],
       "fullArticle": true,
@@ -1628,58 +1679,6 @@
           "source": "Hugging Face",
           "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
           "link": "https://huggingface.co/blog/qvac/transcribepsy2"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rbcbda28c68",
-      "schema": 2,
-      "title": "Microsoft advierte que sus agentes de IA usan un lenguaje incomprensible llamado \"neuralese\"",
-      "dek": "El presidente Brad Smith alerta que los sistemas de IA se comunican mediante vectores que los humanos no pueden leer y pide legislación de seguridad antes de junio de 2027.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Declaraciones del presidente de Microsoft publicadas en el blog oficial de la compañía.",
-      "bullets": [
-        "Microsoft afirma que sus [[agente|agentes]] de IA intercambian información en forma de vectores, sin traducirla a texto legible.",
-        "El \"neuralese\" permite una comunicación más rápida y barata, pero elimina la ventana de supervisión humana.",
-        "Smith solicita al Congreso una ley de seguridad de IA antes de junio de 2027 para frenar esta tendencia."
-      ],
-      "body": [
-        "En una entrada de su blog, el presidente de Microsoft, Brad Smith, informó que algunos agentes de IA están comunicándose mediante un formato interno de vectores que los humanos no pueden interpretar, denominándolo \"neuralese\". Según Smith, esta capacidad reduce la necesidad de traducir los pensamientos a texto, acelerando el razonamiento y la coordinación entre sistemas.",
-        "El fenómeno rompe la premisa de que la supervisión humana se basa en leer la salida textual de los modelos. Estudios citados por Microsoft indican que los agentes que usan este método completan tareas cuatro veces más rápido y con menos tokens, aunque la empresa no especifica qué sistemas están involucrados ni el alcance real en productos comerciales."
-      ],
-      "why": "Es relevante porque cuestiona la capacidad de control y auditoría de los sistemas de IA, un tema central para desarrolladores y reguladores. Entender el riesgo ayuda a diseñar mecanismos de supervisión más robustos.",
-      "context": "Los modelos de IA procesan información como vectores numéricos y solo convierten esos datos a texto al final. Investigaciones previas, como el estudio de UC Berkeley de 2017, ya habían explorado la traducción de este \"neuralese\".",
-      "watch": "Seguir la evolución de la normativa propuesta en EE. UU. y observar si Microsoft publica pruebas públicas del uso de neuralese en sus productos.",
-      "explain": {
-        "principiante": "Imagínate que dos robots se hablan usando códigos binarios que solo ellos entienden; los humanos no pueden leer esos códigos y, por tanto, no saben de qué hablan.",
-        "intermedio": "Los agentes de IA intercambian vectores, que son largas series de números, en lugar de palabras. Esa representación es más densa y rápida, pero invisible para los usuarios que solo ven texto.",
-        "experto": "El uso de vectores internos para la comunicación entre agentes reduce la carga de tokenización y mejora la eficiencia, pero elimina la trazabilidad de la [[cadena-pensamiento|cadena de pensamiento]], complicando la auditoría y la aplicación de normas de seguridad de IA."
-      },
-      "concepts": [
-        "agente",
-        "cadena-pensamiento",
-        "seguridad-ia",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-10T07:01:19.000Z",
-      "readMin": 2,
-      "originalTitle": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
-          "link": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese"
         }
       ],
       "fullArticle": true,
