@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:05:31.581Z",
+  "generatedAt": "2026-12-13T13:34:43.275Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -116,48 +116,50 @@
       }
     },
     {
-      "id": "r05e71a1c0e",
+      "id": "r394ca89863",
       "schema": 2,
-      "title": "OpenAI verifica formalmente su prueba de la Hipótesis Extendida de Riemann",
-      "dek": "Los módulos de la prueba, revisados con Lean en una máquina de 192 núcleos, superan todos los chequeos automatizados.",
-      "cat": "investigacion",
+      "title": "Modder duplica la VRAM de una GTX 970 usando plancha y soldadura",
+      "dek": "Un usuario de Reddit reemplazó los chips de memoria de una GeForce GTX 970, alcanzando 8 GB de VRAM sin modificar el firmware.",
+      "cat": "herramientas",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "OpenAI publica los resultados del proceso de verificación en su repositorio público.",
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka que describe el proceso y los resultados del modder.",
       "bullets": [
-        "La prueba cubre la Hipótesis Extendida de Riemann y variantes para funciones L de Dedekind, Dirichlet, Hecke y Artin.",
-        "Se ejecutaron 2.008 módulos en Lean, con 199.784 líneas de código, en una instancia AWS de 192 núcleos AMD EPYC.",
-        "Todos los chequeos automatizados finalizan sin errores, aunque la correspondencia con los enunciados de los artículos originales no está confirmada."
+        "El modder sustituyó ocho chips GDDR5 de 512 MB por módulos de 1 GB, logrando 8 GB de [[vram|VRAM]] total.",
+        "Utilizó una plancha de ropa como superficie calefactora y una estación de aire caliente para retirar los chips originales.",
+        "La VBIOS original ya contenía un perfil de 8 GB, por lo que no fue necesario modificar el firmware."
       ],
       "body": [
-        "OpenAI ha publicado una serie de módulos en Lean que formalizan la prueba de la Hipótesis Extendida de Riemann (ERH) y de conjeturas relacionadas. El proceso, liderado por Andrew Sutherland del MIT, se ejecutó en una máquina AWS con 192 núcleos y sin acceso a red, garantizando un entorno aislado.",
-        "El repositorio incluye 1.081 módulos específicos de la prueba y 927 módulos adicionales del proyecto abc, sumando 199.784 líneas de código. Cada paso que ejecuta código de la prueba se verifica mediante el verificador de pruebas Lean v4.34.1 y la biblioteca Mathlib.",
-        "Los resultados indican que todos los chequeos automatizados pasan satisfactoriamente. No obstante, la fuente aclara que la validez de los enunciados respecto a los artículos científicos originales sigue sin resolverse."
+        "Un usuario de Reddit, bajo el alias Think286, modificó una tarjeta gráfica GeForce GTX 970 de segunda mano, aumentando su memoria de vídeo de 4 GB a 8 GB. El proceso implicó retirar los ocho chips de memoria originales de 512 MB y soldar en su lugar módulos Samsung de 1 GB, usando una plancha de ropa como calefacción y una estación de aire caliente para el reballing.",
+        "La VBIOS de la GTX 970, según indica el modder, ya incluye un perfil de 8 GB que se activa mediante una resistencia de 45 kΩ; él añadió dos resistencias de 22 kΩ en serie para activar dicho perfil. Con la nueva configuración, la tarjeta muestra 7 GB a plena velocidad y 1 GB a velocidad reducida, replicando la distribución original de 3,5 GB y 512 MB.",
+        "En pruebas con Unigine Superposition (preset 8K Optimized) la tarjeta alcanzó 1 429 puntos, frente a los ~800 puntos de la versión original. El coste total del proyecto fue de unos 70 USD, incluyendo los chips de memoria y los materiales de soldadura."
       ],
-      "why": "Esta verificación muestra el potencial de los sistemas de IA para asistir en la formalización de matemáticas avanzadas, un área de gran interés para investigadores y desarrolladores de herramientas de prueba automática.",
-      "context": "Lean es un lenguaje de programación y verificador de pruebas usado para formalizar teoremas matemáticos. La Hipótesis Extendida de Riemann es una generalización de la famosa conjetura de Riemann, central en teoría de números.",
-      "watch": "Será relevante seguir si la comunidad matemática valida que los enunciados formalizados coinciden con los resultados publicados en la literatura.",
+      "why": "Esta hazaña muestra cómo el hardware antiguo puede revitalizarse mediante técnicas de modding, relevante para entusiastas y profesionales que buscan prolongar la vida útil de sus [[gpu|GPUs]].",
+      "context": "La GTX 970 fue objeto de una demanda colectiva en 2016 por su arquitectura de memoria de 3,5 GB a plena velocidad y 512 MB más lenta. La VBIOS contiene perfiles de memoria que pueden ser activados mediante resistencias específicas.",
+      "watch": "Será importante seguir si otros usuarios replican el método y si Nvidia responde con actualizaciones de firmware o advertencias de seguridad.",
       "explain": {
-        "principiante": "OpenAI ha usado un programa de ordenador para comprobar paso a paso una demostración matemática muy compleja, como si siguiera una receta muy larga sin cometer errores.",
-        "intermedio": "Utilizando el lenguaje Lean, OpenAI tradujo la prueba de la Hipótesis Extendida de Riemann a código verificable, ejecutándolo en un entorno aislado que revisa cada inferencia lógica.",
-        "experto": "La formalización abarca 2.008 módulos y casi 200 k líneas, integrando definiciones de funciones L de Dedekind, Dirichlet, Hecke y Artin. El éxito del chequeo sugiere que los [[llm|LLM]] pueden generar pruebas formales, aunque la correspondencia con la literatura matemática sigue pendiente de revisión por pares."
+        "principiante": "Imagina que cambias los ladrillos de una casa por otros más grandes usando una plancha para calentar la pared y pegarlos de nuevo; así aumentas el espacio disponible sin cambiar la estructura principal.",
+        "intermedio": "El modder sustituyó los chips de memoria GDDR5 de 512 MB por módulos de 1 GB, usando reballing y una plancha como fuente de calor, y activó un perfil de 8 GB presente en la VBIOS mediante resistencias específicas.",
+        "experto": "La técnica combina reballing a 360 °C con soldadura sin plomo y la manipulación de la resistencia de configuración (45 kΩ) para activar un perfil de memoria no documentado en la VBIOS, lo que plantea preguntas sobre la seguridad del firmware y la viabilidad de escalar este método a GPUs de mayor gama."
       },
       "concepts": [
-        "llm",
+        "gpu",
+        "vram",
+        "temperatura",
         "benchmark"
       ],
-      "sensitive": false,
-      "link": "https://math.mit.edu/~drew/erh/",
-      "source": "Hacker News",
+      "sensitive": true,
+      "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa",
+      "source": "Xataka",
       "sources": 1,
-      "published": "2026-12-12T22:48:46.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "published": "2026-12-13T12:31:19.000Z",
+      "readMin": 3,
+      "originalTitle": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
       "coverage": [
         {
-          "source": "Hacker News",
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "link": "https://math.mit.edu/~drew/erh/"
+          "source": "Xataka",
+          "title": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
+          "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa"
         }
       ],
       "fullArticle": true,
@@ -167,49 +169,150 @@
       }
     },
     {
-      "id": "r1092c7a737",
+      "id": "r8b2a625c52",
       "schema": 2,
-      "title": "Google suspende su colaboración con la startup de etiquetado de datos Mercor",
-      "dek": "Según informa TechCrunch, Google ha detenido temporalmente los trabajos con Mercor, aunque la empresa asegura que la decisión no está vinculada a sus actividades en China.",
-      "cat": "empresas",
+      "title": "Descubren el primer asentamiento alano en la península ibérica",
+      "dek": "El yacimiento de El Salmoral, en Parla (Madrid), revela una aldea del siglo V con viviendas, producción y necrópolis, confirmando la presencia alana tras su llegada en 409.",
+      "cat": "investigacion",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "La noticia se basa en el artículo de TechCrunch que cita a Forbes y a fuentes cercanas.",
+      "evidenceNote": "La información proviene del artículo publicado por Xataka, basado en el estudio de varias universidades y la consultora Audema.",
       "bullets": [
-        "Google ha pausado su relación con Mercor, uno de sus mayores clientes en etiquetado de datos.",
-        "Mercor niega las acusaciones de facilitar la distilación de modelos estadounidenses para compañías chinas.",
-        "La empresa indica que menos del 1 % de sus ingresos provienen de ventas a China y está cerrando su operación allí."
+        "El yacimiento, llamado El Salmoral, contiene más de 400 estructuras, pozos y ocho tumbas hipogéicas datadas en el primer cuarto del siglo V.",
+        "Los investigadores atribuyen el asentamiento a los alanos que ingresaron a Hispania en 409, ofreciendo datos sobre su vida, producción y costumbres funerarias.",
+        "El hallazgo incluye una pieza de protoporcelana china y sugiere una comunidad ganadera ligada a la trashumancia, con la mayoría de los individuos menores de 25 años."
       ],
       "body": [
-        "TechCrunch informa que Google ha suspendido temporalmente su trabajo con Mercor, una startup especializada en el etiquetado de datos para IA. La medida, confirmada por fuentes cercanas, no estaría relacionada con la actividad de Mercor en China, según la propia empresa.",
-        "Mercor ha rechazado las acusaciones de que permitiría a compañías chinas distilar modelos estadounidenses, afirmando que mantiene una política estricta contra esa práctica. El CEO Brendan Foody ha señalado que las ventas a China representan menos del 1 % de sus ingresos y que otros proveedores manejan volúmenes mayores en ese mercado.",
-        "El debate surgió tras un blog de la competidora Micro1, que alegó que empresas chinas están cerrando la brecha con EE. UU. mediante la compra de datos de posentrenamiento. Aunque la polémica no ha sido confirmada oficialmente, Mercor ha comunicado a The Economist que está reduciendo su presencia en China."
+        "Un equipo de investigación liderado por la Universidad de Salamanca y las universidades Pablo de Olavide y Autónoma de Madrid ha documentado el yacimiento de El Salmoral en Parla, Madrid. El sitio, trabajado desde 2022, muestra más de 400 estructuras, pozos y ocho tumbas hipogéicas, fechadas en el primer cuarto del siglo V, coincidiendo con la llegada de los alanos a la península en 409.",
+        "Los alanos, pastores nómadas de origen irano, se asentaron brevemente en la región de Carthaginensis, hoy parte de la Comunidad de Madrid. El hallazgo incluye viviendas, instalaciones productivas y una necrópolis, así como una pieza de protoporcelana china que indica contactos lejanos. Los análisis antropológicos indican que la mayoría de los individuos enterrados tenían menos de 25 años.",
+        "Este descubrimiento es relevante porque la información sobre los alanos proviene mayormente de crónicas escritas, como la de Hidacio, y carece de evidencia material. El asentamiento permite estudiar su arquitectura, economía y prácticas funerarias, aportando datos concretos sobre su breve presencia en la península."
       ],
-      "why": "Esta pausa puede afectar la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] de alta calidad para los proyectos de IA de Google, un factor clave para la competitividad en el sector. Los profesionales y estudiantes de IA deben seguir la evolución de estas relaciones para entender cómo influyen en el acceso a datos críticos.",
-      "context": "El etiquetado de datos es esencial para entrenar y refinar modelos de IA, especialmente en fases de posentrenamiento. Las tensiones geopolíticas han puesto bajo escrutinio la cadena de suministro de datos entre EE. UU. y China.",
-      "watch": "Será importante observar si Google reanuda la colaboración con Mercor o busca alternativas, y cómo evoluciona la normativa sobre la exportación de datos de entrenamiento.",
+      "why": "El hallazgo amplía el conocimiento sobre un grupo nómada poco documentado en la historia de Hispania. Es de interés para historiadores, arqueólogos y lectores que siguen la evolución de las poblaciones en la península.",
+      "context": "Los alanos entraron en la península ibérica en 409 junto a vándalos y suevos, pero su dominio fue breve, desapareciendo antes de 418. Hasta ahora, su presencia se conocía principalmente a través de fuentes escritas.",
+      "watch": "Se esperan análisis de ADN antiguo y estudios isotópicos para confirmar el origen de los individuos y la posible continuidad de la población alana en la zona.",
       "explain": {
-        "principiante": "Google dejó de trabajar con una empresa que ayuda a enseñar a las máquinas a reconocer cosas, como si un profesor dejara de dar clases a un alumno.",
-        "intermedio": "Mercor proporciona etiquetas a grandes volúmenes de datos, lo que permite a los modelos de IA aprender y mejorar después del entrenamiento inicial, una fase conocida como posentrenamiento.",
-        "experto": "La suspensión refleja riesgos de compliance y de dependencia de proveedores de datos críticos; podría impulsar a Google a internalizar más procesos de etiquetado o diversificar su cadena de suministro de datos de entrenamiento."
+        "principiante": "Imagínate encontrar una aldea antigua en tu barrio que nunca se había visto antes; ahora sabemos que hace casi 1.600 años vivía allí un grupo de pastores llamado alanos.",
+        "intermedio": "El yacimiento muestra viviendas, pozos y tumbas que datan del siglo V, coincidiendo con la llegada de los alanos a Hispania en 409, lo que permite estudiar su modo de vida y su breve presencia en la península.",
+        "experto": "El descubrimiento de El Salmoral aporta evidencia material sobre la colonización alana, complementando fuentes literarias y ofreciendo datos para análisis bioarqueológicos y de comercio transregional, como la protoporcelana china hallada."
       },
       "concepts": [
-        "datos-entrenamiento",
-        "posentrenamiento",
-        "agente"
+        "epoca"
       ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
+      "sensitive": false,
+      "link": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
+      "source": "Xataka",
       "sources": 1,
-      "published": "2026-12-12T20:50:56.000Z",
+      "published": "2026-12-13T12:15:31.000Z",
       "readMin": 3,
-      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+      "originalTitle": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
       "coverage": [
         {
-          "source": "TechCrunch",
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+          "source": "Xataka",
+          "title": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
+          "link": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r964c5019c2",
+      "schema": 2,
+      "title": "Taiwán registra crecimiento del 13,28 % impulsado por la IA",
+      "dek": "El PIB y las exportaciones del país alcanzan niveles récord en 2026, gracias a su papel clave en la cadena de suministro de chips y servidores de IA.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos publicados por Xataka basados en cifras oficiales del DGBAS y otras fuentes gubernamentales.",
+      "bullets": [
+        "El PIB de Taiwán crecerá 13,28 % en 2026, la mayor tasa desde 1978.",
+        "Las exportaciones de IA y semiconductores superarán los 938.640 millones de dólares.",
+        "TSMC y la producción de servidores de IA, que cubren más del 90 % del mercado mundial, impulsan el auge."
+      ],
+      "body": [
+        "Según la Oficina de Estadística de Taiwán (DGBAS), el crecimiento del PIB en 2026 alcanzará el 13,28 %, una cifra no vista desde 1978. Las previsiones iniciales del año, de 3,54 %, fueron revisadas a 7,71 % en febrero y finalmente a más del 13 % en agosto, marcando el quinto trimestre consecutivo con crecimiento de dos dígitos.",
+        "Las exportaciones del país se sitúan en torno a los 938.640 millones de dólares, frente a los 640.000 millones del año anterior, y se espera que en 2027 superen el billón de dólares. El PIB per cápita alcanzará 46.767 USD en 2026 y 50.779 USD en 2027, posicionando a Taiwán en el puesto 29 mundial.",
+        "El motor de este boom es la cadena de suministro de IA: TSMC fabrica la mayor parte de los chips avanzados y la isla suministra más del 90 % de los servidores de IA a nivel global. Sin embargo, la dependencia de un solo sector genera riesgos, como posibles restricciones estadounidenses a la exportación de chips y una regulación más estricta de la IA."
+      ],
+      "why": "Entender el crecimiento de Taiwán muestra cómo la demanda de IA puede transformar economías enteras y revela vulnerabilidades en la cadena de suministro global.",
+      "context": "Taiwán es líder mundial en fabricación de semiconductores y servidores de IA, sectores que han experimentado un fuerte impulso con la expansión de la [[ia|inteligencia artificial]].",
+      "watch": "Seguir las políticas estadounidenses sobre exportación de chips y la evolución de la regulación de IA, que podrían afectar el ritmo de crecimiento de Taiwán.",
+      "explain": {
+        "principiante": "Imagina que la IA es como una fábrica de coches y Taiwán es la ciudad que produce la mayor parte de los motores; si la demanda de coches sube, la ciudad crece rápidamente.",
+        "intermedio": "El crecimiento se debe a que TSMC fabrica la mayoría de los chips avanzados y la isla suministra más del 90 % de los servidores de IA, lo que eleva tanto el PIB como las exportaciones.",
+        "experto": "El fuerte vínculo entre la producción de [[gpu|GPUs]] y ASICs para entrenamiento e inferencia y la economía de Taiwán crea una exposición significativa a restricciones de exportación y a posibles regulaciones de IA, lo que podría reconfigurar la cadena de suministro global."
+      },
+      "concepts": [
+        "ia",
+        "centro-datos",
+        "gpu"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-13T12:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
+          "link": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9c4ec809ad",
+      "schema": 2,
+      "title": "España obliga a atender el 95% de las llamadas en menos de tres minutos",
+      "dek": "La Ley 10/2025 entra en vigor el 28 de diciembre, imponiendo plazos de respuesta y prohibiendo cortes por tiempo de espera en servicios básicos.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "La norma se publicó en el BOE el 27 de diciembre de 2025 y su entrada en vigor está confirmada.",
+      "bullets": [
+        "El 95 % de las llamadas debe atenderse en menos de tres minutos, con un plazo de adaptación que finaliza el 28‑12‑2026.",
+        "La ley prohíbe cortar la comunicación por tiempo de espera y obliga a ofrecer la opción de hablar con un operador humano en cualquier momento.",
+        "Afecta a proveedores de servicios básicos y a empresas con al menos 250 empleados, facturación > 50 M €, o balance > 43 M €, salvo excepciones por cuota de mercado."
+      ],
+      "body": [
+        "La Ley 10/2025, publicada en el Boletín Oficial del Estado el 27 de diciembre de 2025, establece que el 95 % de las llamadas a empresas de servicios básicos deben ser atendidas en menos de tres minutos. El periodo de gracia de un año concluye el 28 de diciembre de 2026, fecha a partir de la cual la norma será de cumplimiento obligatorio.",
+        "Además, el artículo 8 prohíbe cortar la comunicación por tiempos de espera elevados y obliga a que, desde el menú principal, el cliente pueda solicitar la atención de un operador humano en cualquier momento, aunque la empresa pueda seguir utilizando bots o sistemas de IA.",
+        "La obligación se extiende a proveedores de agua, gas, electricidad, transporte de pasajeros, correos, comunicaciones electrónicas y servicios financieros. Las empresas que no pertenezcan a estos sectores deberán cumplir si superan 250 empleados, facturan más de 50 millones de euros o tienen un balance superior a 43 millones de euros, con una excepción para compañías con menos del 5 % de cuota de mercado."
+      ],
+      "why": "Mejorar la atención al cliente reduce la fricción entre consumidores y empresas y aumenta la confianza en los servicios esenciales. La medida también obliga a las compañías a auditar y publicar la calidad de sus call centers.",
+      "context": "En los últimos años, la insatisfacción por largas esperas telefónicas ha sido una queja recurrente entre los usuarios de servicios básicos. La normativa busca establecer un estándar de tiempo de respuesta razonable.",
+      "watch": "Será importante seguir la supervisión de la entidad externa encargada de auditar los call centers y la posible adaptación de los sistemas de IA para cumplir con la obligación de ofrecer un operador humano.",
+      "explain": {
+        "principiante": "Imagina que llamas a la compañía de agua y, en vez de esperar mucho, siempre te contestan en menos de tres minutos y puedes hablar con una persona si lo deseas.",
+        "intermedio": "La ley fija un objetivo del 95 % de llamadas atendidas en menos de tres minutos y prohíbe cortar la llamada por exceso de espera, obligando a ofrecer siempre la opción de un operador humano, aunque se usen bots.",
+        "experto": "El marco regulatorio impone métricas de tiempo de respuesta y auditorías externas, lo que obliga a los proveedores a integrar sistemas de IA que puedan escalar la atención sin sacrificar la disponibilidad de [[agente|agentes]] humanos, afectando tanto a la arquitectura de call centers como a la gestión de datos de cumplimiento."
+      },
+      "concepts": [
+        "atencion",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-13T08:25:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a las empresas a atender por teléfono en menos de 3 minutos",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a las empresas a atender por teléfono en menos de 3 minutos",
+          "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena"
         }
       ],
       "fullArticle": true,
@@ -272,6 +375,58 @@
       }
     },
     {
+      "id": "r1092c7a737",
+      "schema": 2,
+      "title": "Google suspende su colaboración con la startup de etiquetado de datos Mercor",
+      "dek": "Según informa TechCrunch, Google ha detenido temporalmente los trabajos con Mercor, aunque la empresa asegura que la decisión no está vinculada a sus actividades en China.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La noticia se basa en el artículo de TechCrunch que cita a Forbes y a fuentes cercanas.",
+      "bullets": [
+        "Google ha pausado su relación con Mercor, uno de sus mayores clientes en etiquetado de datos.",
+        "Mercor niega las acusaciones de facilitar la distilación de modelos estadounidenses para compañías chinas.",
+        "La empresa indica que menos del 1 % de sus ingresos provienen de ventas a China y está cerrando su operación allí."
+      ],
+      "body": [
+        "TechCrunch informa que Google ha suspendido temporalmente su trabajo con Mercor, una startup especializada en el etiquetado de datos para IA. La medida, confirmada por fuentes cercanas, no estaría relacionada con la actividad de Mercor en China, según la propia empresa.",
+        "Mercor ha rechazado las acusaciones de que permitiría a compañías chinas distilar modelos estadounidenses, afirmando que mantiene una política estricta contra esa práctica. El CEO Brendan Foody ha señalado que las ventas a China representan menos del 1 % de sus ingresos y que otros proveedores manejan volúmenes mayores en ese mercado.",
+        "El debate surgió tras un blog de la competidora Micro1, que alegó que empresas chinas están cerrando la brecha con EE. UU. mediante la compra de datos de posentrenamiento. Aunque la polémica no ha sido confirmada oficialmente, Mercor ha comunicado a The Economist que está reduciendo su presencia en China."
+      ],
+      "why": "Esta pausa puede afectar la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] de alta calidad para los proyectos de IA de Google, un factor clave para la competitividad en el sector. Los profesionales y estudiantes de IA deben seguir la evolución de estas relaciones para entender cómo influyen en el acceso a datos críticos.",
+      "context": "El etiquetado de datos es esencial para entrenar y refinar modelos de IA, especialmente en fases de posentrenamiento. Las tensiones geopolíticas han puesto bajo escrutinio la cadena de suministro de datos entre EE. UU. y China.",
+      "watch": "Será importante observar si Google reanuda la colaboración con Mercor o busca alternativas, y cómo evoluciona la normativa sobre la exportación de datos de entrenamiento.",
+      "explain": {
+        "principiante": "Google dejó de trabajar con una empresa que ayuda a enseñar a las máquinas a reconocer cosas, como si un profesor dejara de dar clases a un alumno.",
+        "intermedio": "Mercor proporciona etiquetas a grandes volúmenes de datos, lo que permite a los modelos de IA aprender y mejorar después del entrenamiento inicial, una fase conocida como posentrenamiento.",
+        "experto": "La suspensión refleja riesgos de compliance y de dependencia de proveedores de datos críticos; podría impulsar a Google a internalizar más procesos de etiquetado o diversificar su cadena de suministro de datos de entrenamiento."
+      },
+      "concepts": [
+        "datos-entrenamiento",
+        "posentrenamiento",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-12T20:50:56.000Z",
+      "readMin": 3,
+      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r1221b6ac42",
       "schema": 2,
       "title": "Juegos de vídeo distraen a agentes de IA en ciberataques",
@@ -314,6 +469,57 @@
           "source": "The Verge",
           "title": "Researchers derailed AI cyberattacks with video games",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r05e71a1c0e",
+      "schema": 2,
+      "title": "OpenAI verifica formalmente su prueba de la Hipótesis Extendida de Riemann",
+      "dek": "Los módulos de la prueba, revisados con Lean en una máquina de 192 núcleos, superan todos los chequeos automatizados.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "OpenAI publica los resultados del proceso de verificación en su repositorio público.",
+      "bullets": [
+        "La prueba cubre la Hipótesis Extendida de Riemann y variantes para funciones L de Dedekind, Dirichlet, Hecke y Artin.",
+        "Se ejecutaron 2.008 módulos en Lean, con 199.784 líneas de código, en una instancia AWS de 192 núcleos AMD EPYC.",
+        "Todos los chequeos automatizados finalizan sin errores, aunque la correspondencia con los enunciados de los artículos originales no está confirmada."
+      ],
+      "body": [
+        "OpenAI ha publicado una serie de módulos en Lean que formalizan la prueba de la Hipótesis Extendida de Riemann (ERH) y de conjeturas relacionadas. El proceso, liderado por Andrew Sutherland del MIT, se ejecutó en una máquina AWS con 192 núcleos y sin acceso a red, garantizando un entorno aislado.",
+        "El repositorio incluye 1.081 módulos específicos de la prueba y 927 módulos adicionales del proyecto abc, sumando 199.784 líneas de código. Cada paso que ejecuta código de la prueba se verifica mediante el verificador de pruebas Lean v4.34.1 y la biblioteca Mathlib.",
+        "Los resultados indican que todos los chequeos automatizados pasan satisfactoriamente. No obstante, la fuente aclara que la validez de los enunciados respecto a los artículos científicos originales sigue sin resolverse."
+      ],
+      "why": "Esta verificación muestra el potencial de los sistemas de IA para asistir en la formalización de matemáticas avanzadas, un área de gran interés para investigadores y desarrolladores de herramientas de prueba automática.",
+      "context": "Lean es un lenguaje de programación y verificador de pruebas usado para formalizar teoremas matemáticos. La Hipótesis Extendida de Riemann es una generalización de la famosa conjetura de Riemann, central en teoría de números.",
+      "watch": "Será relevante seguir si la comunidad matemática valida que los enunciados formalizados coinciden con los resultados publicados en la literatura.",
+      "explain": {
+        "principiante": "OpenAI ha usado un programa de ordenador para comprobar paso a paso una demostración matemática muy compleja, como si siguiera una receta muy larga sin cometer errores.",
+        "intermedio": "Utilizando el lenguaje Lean, OpenAI tradujo la prueba de la Hipótesis Extendida de Riemann a código verificable, ejecutándolo en un entorno aislado que revisa cada inferencia lógica.",
+        "experto": "La formalización abarca 2.008 módulos y casi 200 k líneas, integrando definiciones de funciones L de Dedekind, Dirichlet, Hecke y Artin. El éxito del chequeo sugiere que los [[llm|LLM]] pueden generar pruebas formales, aunque la correspondencia con la literatura matemática sigue pendiente de revisión por pares."
+      },
+      "concepts": [
+        "llm",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-12T22:48:46.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "link": "https://math.mit.edu/~drew/erh/"
         }
       ],
       "fullArticle": true,
@@ -1626,59 +1832,6 @@
           "source": "Hugging Face",
           "title": "Training the next Olmo with Google Cloud TPUs",
           "link": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2a964702e7",
-      "schema": 2,
-      "title": "Tether AI lanza TranscribePsy2, modelo multilingüe de reconocimiento de voz",
-      "dek": "Dos versiones, de 0,6 B y 250 M, superan a Parakeet‑TDT en precisión y funcionan en teléfonos, portátiles y GPUs.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Tether AI Research en Hugging Face.",
-      "bullets": [
-        "TranscribePsy2‑0.6B cubre 25 lenguas europeas y reduce los errores un 19 % en inglés frente a Parakeet‑TDT‑0.6B‑v3.",
-        "TranscribePsy2‑250M‑EU‑sub, de 254 M parámetros, mejora un 27 % los errores en inglés respecto a la primera generación.",
-        "Ambos modelos se ejecutan en CPU mediante GGUF y en [[gpu|GPU]] con PyTorch o TensorRT, ofreciendo alta velocidad de transcripción."
-      ],
-      "body": [
-        "Tether AI Research ha presentado TranscribePsy2, la segunda generación de su familia de reconocimiento de voz abierto. El modelo grande, TranscribePsy2‑0.6B, soporta 25 lenguas europeas y supera a NVIDIA Parakeet‑TDT‑0.6B‑v3 en todos los conjuntos de pruebas del Open ASR Leaderboard, con un 19 % menos de errores en inglés y un 17 % en la pista multilingüe.",
-        "La versión más ligera, TranscribePsy2‑250M‑EU‑sub, cuenta con 254 M de parámetros y cubre ocho idiomas, logrando un 27 % menos de errores en inglés frente a su predecesor del mismo tamaño. Ambos modelos pueden ejecutarse en teléfonos, portátiles y estaciones de trabajo mediante archivos GGUF y el motor qvac‑fabric‑speech.cpp, o en GPUs usando PyTorch o TensorRT a través de fast‑gpu‑asr.",
-        "Los modelos se entrenaron con datos de Common Voice 25.0, Multilingual LibriSpeech, LibriSpeech, AMI, VCTK, entre otros, y se afinan a partir de Parakeet‑TDT‑0.6B‑v3 con etiquetas relabeladas por NVIDIA‑Nemotron‑3.5‑Transcribe‑30B‑A4B y TheStageAI thewhisper‑large‑v3‑turbo. Se incluyen modos de transcripción verbatim y limpio, este último basado en el módulo clean‑mode de Fluid Speech Pro."
-      ],
-      "why": "La mejora de precisión y la disponibilidad en dispositivos de bajo consumo facilitan la adopción de reconocimiento de voz en aplicaciones multilingües, tanto en investigación como en productos comerciales.",
-      "context": "El Open ASR Leaderboard es una referencia estándar para comparar modelos de reconocimiento de voz en precisión y velocidad. NVIDIA Parakeet‑TDT ha sido uno de los modelos de referencia en este ámbito.",
-      "watch": "Seguir la publicación del informe técnico completo y la disponibilidad de los builds TensorRT para validar el rendimiento en distintas GPUs.",
-      "explain": {
-        "principiante": "Imagina una aplicación que convierte lo que dices en texto. TranscribePsy2 es una versión mejorada que entiende mejor varios idiomas y funciona en tu móvil o en un ordenador potente.",
-        "intermedio": "TranscribePsy2 es un modelo de reconocimiento de voz entrenado con grandes bases de datos multilingües y optimizado para ejecutarse tanto en CPU (formato GGUF) como en GPU (PyTorch/TensorRT), ofreciendo menor tasa de error que modelos anteriores.",
-        "experto": "El modelo grande (0.6 B) y el compacto (250 M) se derivan de Parakeet‑TDT‑0.6B‑v3, empleando relabelado con LLMs de NVIDIA y TheStageAI, y presentan mejoras significativas en WER según el Open ASR Leaderboard, manteniendo una arquitectura compatible con exportaciones a fast‑gpu‑asr para alta throughput."
-      },
-      "concepts": [
-        "benchmark",
-        "leaderboard",
-        "gguf",
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-10T09:18:08.000Z",
-      "readMin": 3,
-      "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "link": "https://huggingface.co/blog/qvac/transcribepsy2"
         }
       ],
       "fullArticle": true,
