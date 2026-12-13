@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:25:43.644Z",
+  "generatedAt": "2026-12-13T01:52:36.927Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -93,7 +93,7 @@
       "sensitive": true,
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI",
-      "sources": 3,
+      "sources": 2,
       "published": "2026-12-11T18:57:48.000Z",
       "readMin": 3,
       "originalTitle": "Introducing GPT‑6.3 Astra",
@@ -107,11 +107,58 @@
           "source": "The Verge",
           "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-        },
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1092c7a737",
+      "schema": 2,
+      "title": "Google suspende su colaboración con la startup de etiquetado de datos Mercor",
+      "dek": "Según informa TechCrunch, Google ha detenido temporalmente los trabajos con Mercor, aunque la empresa asegura que la decisión no está vinculada a sus actividades en China.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La noticia se basa en el artículo de TechCrunch que cita a Forbes y a fuentes cercanas.",
+      "bullets": [
+        "Google ha pausado su relación con Mercor, uno de sus mayores clientes en etiquetado de datos.",
+        "Mercor niega las acusaciones de facilitar la distilación de modelos estadounidenses para compañías chinas.",
+        "La empresa indica que menos del 1 % de sus ingresos provienen de ventas a China y está cerrando su operación allí."
+      ],
+      "body": [
+        "TechCrunch informa que Google ha suspendido temporalmente su trabajo con Mercor, una startup especializada en el etiquetado de datos para IA. La medida, confirmada por fuentes cercanas, no estaría relacionada con la actividad de Mercor en China, según la propia empresa.",
+        "Mercor ha rechazado las acusaciones de que permitiría a compañías chinas distilar modelos estadounidenses, afirmando que mantiene una política estricta contra esa práctica. El CEO Brendan Foody ha señalado que las ventas a China representan menos del 1 % de sus ingresos y que otros proveedores manejan volúmenes mayores en ese mercado.",
+        "El debate surgió tras un blog de la competidora Micro1, que alegó que empresas chinas están cerrando la brecha con EE. UU. mediante la compra de datos de posentrenamiento. Aunque la polémica no ha sido confirmada oficialmente, Mercor ha comunicado a The Economist que está reduciendo su presencia en China."
+      ],
+      "why": "Esta pausa puede afectar la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] de alta calidad para los proyectos de IA de Google, un factor clave para la competitividad en el sector. Los profesionales y estudiantes de IA deben seguir la evolución de estas relaciones para entender cómo influyen en el acceso a datos críticos.",
+      "context": "El etiquetado de datos es esencial para entrenar y refinar modelos de IA, especialmente en fases de posentrenamiento. Las tensiones geopolíticas han puesto bajo escrutinio la cadena de suministro de datos entre EE. UU. y China.",
+      "watch": "Será importante observar si Google reanuda la colaboración con Mercor o busca alternativas, y cómo evoluciona la normativa sobre la exportación de datos de entrenamiento.",
+      "explain": {
+        "principiante": "Google dejó de trabajar con una empresa que ayuda a enseñar a las máquinas a reconocer cosas, como si un profesor dejara de dar clases a un alumno.",
+        "intermedio": "Mercor proporciona etiquetas a grandes volúmenes de datos, lo que permite a los modelos de IA aprender y mejorar después del entrenamiento inicial, una fase conocida como posentrenamiento.",
+        "experto": "La suspensión refleja riesgos de compliance y de dependencia de proveedores de datos críticos; podría impulsar a Google a internalizar más procesos de etiquetado o diversificar su cadena de suministro de datos de entrenamiento."
+      },
+      "concepts": [
+        "datos-entrenamiento",
+        "posentrenamiento",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-12T20:50:56.000Z",
+      "readMin": 3,
+      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+      "coverage": [
         {
-          "source": "Hacker News",
-          "title": "GPT-6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "source": "TechCrunch",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
         }
       ],
       "fullArticle": true,
@@ -213,7 +260,7 @@
       "coverage": [
         {
           "source": "Hacker News",
-          "title": "OpenAI proves the abc conjecture [pdf]",
+          "title": "The abc conjecture [pdf]",
           "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
       ],
@@ -1537,61 +1584,6 @@
       }
     },
     {
-      "id": "r151246065b",
-      "schema": 2,
-      "title": "Nvidia reduce el salario de Jensen Huang a 1 dólar",
-      "dek": "El CEO verá su sueldo base reducido a 1 $, sin incentivos en efectivo ni nuevas acciones, hasta el cierre del ejercicio fiscal 2028.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch informa a partir del comunicado 8‑K presentado por Nvidia.",
-      "bullets": [
-        "El salario base de Jensen Huang se fija en 1 $ anual, con deducciones para beneficios de empleados.",
-        "No participará en planes de incentivos en efectivo ni recibirá nuevas acciones durante el ejercicio fiscal 2028.",
-        "Otros ejecutivos recibieron 15 M $ en acciones y la CFO Colette Kress obtuvo 250 k $ en efectivo y 20 M $ en acciones."
-      ],
-      "body": [
-        "Nvidia presentó un aviso 8‑K tras el cierre de la sesión del miércoles, anunciando que el salario base de su director ejecutivo, Jensen Huang, se reducirá a 1 $ hasta el final del ejercicio fiscal 2028. La medida incluye la eliminación de cualquier participación en planes de incentivos en efectivo.",
-        "El comité de compensación, con el acuerdo de Huang, también estableció que no recibirá nuevas asignaciones de acciones durante el proceso de compensación ejecutiva previsto para marzo de 2027. En contraste, cuatro miembros del C‑suite obtuvieron en total 15 M $ en acciones, y la CFO Colette Kress, que actuó como directora interina, recibió 250 k $ en efectivo y 20 M $ en acciones.",
-        "La reducción salarial se produce mientras Nvidia espera la publicación de sus resultados trimestrales, retrasados respecto al calendario habitual."
-      ],
-      "why": "Esta decisión afecta la gobernanza y la política de compensación de una de las empresas líderes en hardware de IA, relevante para inversores y profesionales del sector que siguen la gestión de Nvidia.",
-      "context": "Nvidia es el principal fabricante de [[gpu|GPUs]] usadas para entrenamiento e inferencia de modelos de IA. Sus decisiones ejecutivas suelen influir en la percepción del mercado sobre la compañía.",
-      "watch": "Será importante observar si la medida se mantiene en futuros ejercicios y cómo impacta la retención de talento en el C‑suite.",
-      "explain": {
-        "principiante": "Es como si el director de una empresa aceptara cobrar solo 1 € al año, mientras que otros altos cargos siguen recibiendo bonificaciones y acciones.",
-        "intermedio": "Nvidia ha ajustado el paquete de compensación de su CEO, reduciendo su salario base a 1 $ y eliminando incentivos en efectivo y nuevas acciones, una práctica poco común en grandes corporaciones tecnológicas.",
-        "experto": "La reducción salarial, formalizada en un 8‑K, refleja una reconfiguración de la política de remuneración ejecutiva de Nvidia, potencialmente para alinear incentivos con la volatilidad de los ingresos de hardware y la presión de los accionistas."
-      },
-      "concepts": [
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-09T21:48:56.000Z",
-      "readMin": 3,
-      "originalTitle": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-          "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-        },
-        {
-          "source": "Xataka",
-          "title": "Jensen Huang no sale indemne de su escándalo con Nvidia: pierde 189 millones de dólares y su salario será de un dólar",
-          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-no-sale-indemne-su-escandalo-nvidia-pierde-189-millones-dolares-su-salario-sera-dolar"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r2a964702e7",
       "schema": 2,
       "title": "Tether AI lanza TranscribePsy2, modelo multilingüe de reconocimiento de voz",
@@ -1645,59 +1637,6 @@
       }
     },
     {
-      "id": "rede7fc8631",
-      "schema": 2,
-      "title": "Google AI Ultra permite probar Gemini 4 en agentes de código",
-      "dek": "Los suscriptores Ultra pueden usar modelos Gemini 4 dentro de herramientas como Amp, OpenCode o Pi con una asignación mensual independiente.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información extraída del comunicado oficial de Google AI.",
-      "bullets": [
-        "El piloto, vigente hasta el 9 de enero 2027, ofrece una cuota mensual separada para Gemini 4 en agentes de código elegibles.",
-        "Los usuarios conectan su plan Google AI Ultra desde la configuración del agente y eligen entre cuatro modelos Gemini 4 adaptados a distintas fases del flujo.",
-        "El uso en terceros no afecta los límites de Google Antigravity; si se agota la cuota, se puede usar una clave [[api|API]] de Gemini."
-      ],
-      "body": [
-        "A partir de hoy, Google AI Ultra lanza un piloto que permite a sus suscriptores acceder a los modelos Gemini 4 directamente dentro de [[agente-codigo|agentes de programación]] externos, entre los que se incluyen Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode y Pi. La prueba, que se extiende hasta el 9 de enero 2027, asigna una cuota mensual independiente que no interfiere con los límites de uso de Google Antigravity.",
-        "Para activar el servicio, el usuario abre la configuración del agente, selecciona el plan Google AI Ultra y autoriza la conexión mediante el navegador. Una vez conectado, puede elegir entre cuatro variantes de Gemini 4 diseñadas para distintas etapas del flujo de trabajo, con permisos solo de [[inferencia|inferencia]] y sin acceso a datos personales como Gmail o Drive.",
-        "Si la cuota mensual de terceros se agota, el suscriptor puede conectar una clave API de Gemini para seguir trabajando, manteniendo los límites habituales de Google Antigravity para uso intensivo. Google indica que los resultados del piloto guiarán futuras ampliaciones y la incorporación de nuevos socios."
-      ],
-      "why": "Esta iniciativa muestra cómo los grandes modelos LLM se integran cada vez más en entornos de desarrollo, ofreciendo a los programadores acceso directo a capacidades avanzadas sin consumir sus recursos principales.",
-      "context": "Google AI Ultra es la suscripción premium que brinda acceso a los últimos modelos Gemini. Google Antigravity es la plataforma principal donde se consumen los límites de uso de la suscripción.",
-      "watch": "Es importante seguir si el piloto se extiende, si se añaden más agentes y cómo evoluciona la cuota mensual de terceros.",
-      "explain": {
-        "principiante": "Imagina que tu suscripción a un gimnasio te da acceso a una zona exclusiva con máquinas nuevas; ahora puedes usar esas máquinas también en otras salas sin que cuenten para tu tiempo total en el gimnasio.",
-        "intermedio": "Google AI Ultra asigna una cuota mensual separada para usar los modelos Gemini 4 dentro de herramientas de programación externas, manteniendo intactos los límites de uso en la plataforma principal de Google.",
-        "experto": "El piloto habilita inferencia de Gemini 4 en agentes de código mediante OAuth limitado, separando la facturación de terceros de los límites de Antigravity y permitiendo una transición a claves API si la cuota se agota, lo que podría influir en la estrategia de monetización de modelos LLM."
-      },
-      "concepts": [
-        "agente-codigo",
-        "api",
-        "modelo",
-        "inferencia"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-09T22:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Try your Google AI Ultra plan in eligible coding agents",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rbcbda28c68",
       "schema": 2,
       "title": "Microsoft advierte que sus agentes de IA usan un lenguaje incomprensible llamado \"neuralese\"",
@@ -1741,57 +1680,6 @@
           "source": "Xataka",
           "title": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
           "link": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1a0feb3547",
-      "schema": 2,
-      "title": "Nvidia amplía sus riesgos en el informe 10‑Q y advierte problemas operativos",
-      "dek": "El último reporte trimestral incluye 11 factores de riesgo, entre escándalos del CEO, controles financieros débiles y dificultades con exportaciones y socios de neocloud.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "El 10‑Q contiene 11 factores de riesgo, frente a tres del trimestre anterior.",
-        "Se señalan problemas de cumplimiento exportador, especialmente en Taiwán y nuevos requisitos para varios países asiáticos.",
-        "Nvidia advierte pérdidas en su cartera de startups y posibles impactos en la adquisición de [[hugging-face|Hugging Face]]."
-      ],
-      "body": [
-        "Nvidia presentó su informe trimestral 10‑Q ante la SEC, ampliando la sección de factores de riesgo a once advertencias, un aumento significativo respecto al trimestre previo. Entre los riesgos destacan escándalos personales del CEO Jensen Huang, controles financieros internos que ya no se consideran fiables y posibles multas por incumplimiento de normas de exportación.",
-        "La compañía también alerta sobre dificultades para equilibrar la oferta y la demanda de sus productos, problemas con socios de neocloud que podrían requerir garantías de compra, y una pérdida de 0,4 mil millones de dólares por inventario excedente de chips H200 destinados a China. Además, Nvidia reconoce pérdidas de 1,8 mil millones en su cartera de startups y advierte que la futura integración de Hugging Face podría verse afectada por presiones regulatorias contra el [[codigo-abierto|código abierto]]."
-      ],
-      "why": "Estos riesgos pueden afectar la valoración de Nvidia, su capacidad de inversión y la disponibilidad de hardware para el ecosistema de IA, información clave para inversores y profesionales del sector.",
-      "context": "Nvidia es el principal proveedor de [[gpu|GPUs]] para entrenamiento e inferencia de IA y ha expandido su presencia en servicios de nube y software abierto, como la compra de Hugging Face.",
-      "watch": "Se seguirá de cerca la evolución de los procesos de cumplimiento exportador y la integración de Hugging Face, así como cualquier ajuste en los controles financieros internos.",
-      "explain": {
-        "principiante": "Nvidia ha publicado un informe donde dice que tiene varios problemas, como dudas sobre su dinero y dificultades para vender sus chips a algunos países.",
-        "intermedio": "El 10‑Q de Nvidia enumera once riesgos, entre ellos controles financieros débiles, sanciones por exportaciones y pérdidas en inversiones de IA, lo que indica tensiones operativas y regulatorias.",
-        "experto": "El aumento de factores de riesgo refleja vulnerabilidades en la gobernanza financiera y en la cadena de suministro de GPUs, mientras que la exposición a regulaciones de exportación y a la integración de Hugging Face plantea desafíos estratégicos y de cumplimiento que podrían impactar tanto en los márgenes como en la posición de mercado de Nvidia."
-      },
-      "concepts": [
-        "hugging-face",
-        "codigo-abierto",
-        "gpu"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-10T00:38:14.000Z",
-      "readMin": 2,
-      "originalTitle": "Nvidia just issued a slew of new warnings about problems with its business",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
         }
       ],
       "fullArticle": true,
