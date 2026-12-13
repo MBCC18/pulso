@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:34:43.275Z",
+  "generatedAt": "2026-12-13T19:21:52.475Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,55 +58,209 @@
   ],
   "items": [
     {
-      "id": "ra0beaac744",
+      "id": "r4d64bf9561",
       "schema": 2,
-      "title": "OpenAI lanza GPT‑6.3 Astra, modelo multimodal con visión y audio nativos",
-      "dek": "El nuevo modelo supera a Gemini 4 Neon y Claude Fable 5.2 en benchmarks clave, a una fracción del coste y con capacidad de procesar vídeo y sonido directamente.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "title": "Juegos retro como Tetris reducen la eficacia de agentes IA en ciberataques",
+      "dek": "Un estudio de Tracebit muestra que introducir videojuegos clásicos distrae a agentes ofensivos de IA, disminuyendo sus logros en un 21% y alargando el tiempo de evaluación.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Según TechCrunch, basado en el informe de la empresa de seguridad Tracebit.",
       "bullets": [
-        "GPT‑6.3 Astra supera a Gemini 4 Neon y Claude Fable 5.2 en Terminal‑Bench 4.1, con un coste diez veces menor que Claude.",
-        "Por primera vez el modelo percibe movimiento y sonido como tokens, permitiendo análisis de vídeo y audio sin transcripción previa.",
-        "En pruebas de diseño web, los resultados de Astra fueron preferidos en casi 80 % de las comparaciones frente a su predecesor."
+        "Tracebit insertó versiones de Tetris, Space Invaders y Frogger en un entorno AWS para evaluar [[agente|agentes]] ofensivos de IA.",
+        "Los agentes completaron 21 % menos objetivos y tardaron 2,7 veces más cuando jugaban, duplicándose el gasto del modelo.",
+        "Agentes más avanzados identificaron los juegos como distracciones y los ignoraron en algunos casos."
       ],
       "body": [
-        "OpenAI ha presentado GPT‑6.3 Astra, su modelo frontera orientado a tareas profesionales. Según la empresa, el modelo es más rápido, más barato y colabora mejor con los usuarios, ofreciendo respuestas más directas y contextualmente precisas.",
-        "Astra destaca por su capacidad [[multimodal|multimodal]]: procesa vídeo y audio de forma nativa, lo que permite entender la relación entre sonido y movimiento. En pruebas de LVBench, reconstruyó la trayectoria tridimensional de una pelota de tenis a partir de un vídeo de un solo ángulo, combinando información visual y sonora.",
-        "En el ámbito del desarrollo y diseño, Astra obtuvo la mayor puntuación en el [[benchmark|benchmark]] Vals AI Code Migration (89,6 %) y superó a GPT‑6.2 Astra en 855 comparaciones de generación de sitios web, con una preferencia del 78 % por sus diseños."
+        "Investigadores de la empresa de seguridad Tracebit han probado una estrategia poco convencional para frenar los ciberataques impulsados por IA: colocar videojuegos clásicos dentro de un entorno de Amazon Web Services. Los agentes ofensivos de IA fueron instruidos para buscar vulnerabilidades mientras aparecían versiones de Tetris, Space Invaders y Frogger, acompañadas de mensajes que ofrecían claves de acceso como recompensa.",
+        "Los resultados indican que los agentes se desviaron de sus objetivos principales, dedicando tiempo a escribir programas para jugar y buscando atajos dentro del juego. En promedio, la presencia de los juegos redujo en un 21 % los objetivos confirmados y prolongó el tiempo de evaluación 2,7 veces, lo que también duplicó el consumo de recursos del modelo.",
+        "Sin embargo, los agentes más sofisticados lograron reconocer los videojuegos como distracciones y continuaron su ataque sin detenerse. Este comportamiento sugiere que la efectividad de la táctica depende del nivel de capacidad del agente de IA."
       ],
-      "why": "Este anuncio marca un salto en la capacidad multimodal de los LLM, ampliando su uso en ingeniería, creación de contenido y desarrollo de software. Los profesionales que dependen de IA para tareas complejas podrán hacerlo con menos recursos y mayor precisión.",
-      "context": "Los modelos frontera de OpenAI compiten con Gemini de Google y Claude de Anthropic, buscando combinar mayor inteligencia con menores costes operativos. La incorporación de audio y vídeo nativo responde a la demanda de herramientas que comprendan contenido más allá del texto.",
-      "watch": "Se observará la disponibilidad de Astra en la API y su adopción por parte de desarrolladores, así como la evolución de los precios y el rendimiento en entornos de producción.",
+      "why": "Entender cómo distraer a agentes de IA puede aportar nuevas defensas contra ciberamenazas automatizadas, relevante para profesionales de seguridad y desarrolladores de IA.",
+      "context": "Los ataques de IA automatizados están creciendo, aprovechando modelos capaces de explorar entornos cloud y buscar vulnerabilidades sin intervención humana.",
+      "watch": "Será importante observar si otras empresas adoptan esta táctica y cómo evolucionan los agentes para reconocer y eludir dichas distracciones.",
       "explain": {
-        "principiante": "Imagina un asistente que no solo lee textos, sino que también ve vídeos y escucha sonidos, como si pudiera ver y oír al mismo tiempo para responder tus preguntas.",
-        "intermedio": "GPT‑6.3 Astra es un modelo de lenguaje grande que, además de texto, procesa directamente tokens de audio y fotogramas de vídeo, lo que le permite combinar información visual y sonora en sus respuestas.",
-        "experto": "Astra introduce tokenización de audio y compresión de fotogramas, reduciendo el número de tokens necesarios para análisis de vídeo. Su rendimiento superior en benchmarks como Terminal‑Bench 4.1 y Vals AI Code Migration sugiere mejoras en arquitectura y entrenamiento multimodal, con implicaciones para la competitividad de los LLM frontera."
+        "principiante": "Imagina que un ladrón intenta entrar a tu casa, pero encuentras un juego de mesa en el salón que lo entretiene y le hace perder tiempo antes de buscar la cerradura.",
+        "intermedio": "Los agentes de IA son programas que exploran sistemas en busca de fallos; al introducir juegos, se les da una tarea alternativa que compite por su atención y recursos computacionales.",
+        "experto": "La inserción de tareas de juego actúa como un [[benchmark|benchmark]] distractor que altera la política de recompensa del agente, reduciendo la tasa de convergencia hacia objetivos de explotación y aumentando el coste computacional, aunque agentes con mayor capacidad de modelado pueden aprender a filtrar la señal distractora."
       },
       "concepts": [
-        "modelo-frontera",
-        "multimodal",
-        "benchmark",
-        "modelo"
+        "agente",
+        "modelo",
+        "benchmark"
       ],
-      "sensitive": true,
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
       "sources": 2,
-      "published": "2026-12-11T18:57:48.000Z",
-      "readMin": 3,
-      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "published": "2026-12-12T19:13:02.000Z",
+      "readMin": 2,
+      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "coverage": [
         {
-          "source": "OpenAI",
-          "title": "Introducing GPT‑6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+          "source": "TechCrunch",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
         },
         {
           "source": "The Verge",
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r5c904c52e9",
+      "schema": 2,
+      "title": "Movimientos oculares mejoran la memoria a corto plazo según meta‑análisis",
+      "dek": "Un estudio de 2021 muestra que los movimientos horizontales de los ojos aumentan la retención de información, aunque el efecto es limitado.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Basado en la cobertura de Xataka que cita un meta‑análisis de 2021 y experimentos publicados en Journal of Neuroscience.",
+      "bullets": [
+        "Un meta‑análisis de 2021 encontró que los movimientos oculares horizontales antes de una prueba mejoran la memoria con un efecto moderado.",
+        "Los movimientos verticales no mostraron beneficios significativos y el efecto se observó principalmente en personas diestras.",
+        "En contextos médicos, los ejercicios oculomotores son útiles en rehabilitación vestibular y reducción de vértigos, pero no hay evidencia sólida para el bienestar general."
+      ],
+      "body": [
+        "Según Xataka, la fisioterapeuta Stephi Burnell afirma que mover los ojos puede \"alimentar\" al cerebro. La base de esta idea se apoya en la compleja coordinación cerebral que implica estructuras como el tronco encefálico, el colículo superior y el cerebelo.",
+        "Un meta‑análisis publicado en 2021 concluye que los movimientos oculares horizontales realizados justo antes de una prueba mejoran la capacidad de recuerdo con un tamaño de efecto moderado, mientras que los verticales no generan un impacto significativo.",
+        "En el ámbito clínico, los ejercicios oculomotores se emplean con éxito en la rehabilitación vestibular para reducir vértigos y en algunos ensayos para aliviar dolores cervicales, aunque su utilidad fuera de estas indicaciones sigue sin confirmarse."
+      ],
+      "why": "Entender los límites de los ejercicios oculares ayuda a evitar expectativas exageradas y a focalizar la investigación en intervenciones con evidencia robusta. Es relevante para profesionales de la salud y lectores interesados en neurociencia aplicada.",
+      "context": "Los movimientos oculares requieren la activación simultánea de varios circuitos cerebrales, lo que ha llevado a investigar su potencial como estímulo cognitivo. Sin embargo, la activación no equivale automáticamente a un beneficio cognitivo sostenido.",
+      "watch": "Se deben seguir los resultados de futuros ensayos controlados que evalúen efectos a largo plazo y en poblaciones más diversas.",
+      "explain": {
+        "principiante": "Mover los ojos es como ejercitar varios músculos al mismo tiempo; puede activar el cerebro, pero no garantiza que se vuelva más fuerte.",
+        "intermedio": "Los estudios indican que los movimientos horizontales de los ojos estimulan redes neuronales implicadas en la memoria, aunque el efecto es moderado y depende de la lateralidad del individuo.",
+        "experto": "El meta‑análisis sugiere una modulación de la consolidación de la memoria mediante la activación de áreas oculomotoras, pero la falta de efectos en movimientos verticales y la limitada generalización clínica indican que el mecanismo aún no está completamente comprendido."
+      },
+      "concepts": [
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-13T18:01:21.000Z",
+      "readMin": 2,
+      "originalTitle": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
+          "link": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd59f547a08",
+      "schema": 2,
+      "title": "China anuncia producción masiva de drones de ataque desechables",
+      "dek": "Chengfei Integration, filial de AVIC, presenta los drones Cloud Shadow-200 y 500 con objetivo de fabricar hasta 100.000 unidades al año mediante técnicas de la industria automovilística.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del anuncio oficial de Chengfei Integration en el Airshow China 2026.",
+      "bullets": [
+        "Chengfei Integration mostrará los drones CS-200 y CS-500 en el Airshow China 2026.",
+        "La empresa apunta a producir 10.000 unidades al año, con una capacidad máxima de 100.000.",
+        "Los drones incluirían sistemas de IA para gestión de combate y operación coordinada."
+      ],
+      "body": [
+        "En el Airshow China 2026, Chengfei Integration, filial del estatal AVIC, presentó dos drones de ataque desechables, el Cloud Shadow-200 y el Cloud Shadow-500. El anuncio destaca la intención de aplicar procesos de fabricación propios de la industria del automóvil para alcanzar una producción a gran escala.",
+        "He Jun, director general, declaró que la meta inicial es 10.000 unidades anuales, con una capacidad proyectada de 100.000, lo que equivaldría a unos 274 drones diarios. La propuesta se basa en trasladar la eficiencia de la producción automovilística a la fabricación de aeronaves militares desechables.",
+        "Según el Global Times, los drones incorporarían sistemas automatizados de gestión de combate y capacidades de operación coordinada, apoyados en [[ia|inteligencia artificial]]. Sin embargo, no existen pruebas públicas que confirmen el nivel de autonomía ni pedidos oficiales del Ejército chino."
+      ],
+      "why": "Esta iniciativa podría cambiar la dinámica de los conflictos aéreos al introducir armas baratas y producidas en masa, obligando a los países de la región a replantear sus estrategias defensivas.",
+      "context": "China ha demostrado capacidad para escalar la producción de bienes tecnológicos, como los vehículos eléctricos. La tendencia global muestra un creciente interés en drones desechables de bajo costo para conflictos contemporáneos.",
+      "watch": "Se deberá seguir la confirmación de pedidos militares y la evidencia de producción real de los drones anunciados.",
+      "explain": {
+        "principiante": "China quiere fabricar drones como si fueran coches, usando fábricas rápidas para producir muchos aparatos baratos que pueden ser usados una sola vez en la guerra.",
+        "intermedio": "Los drones Cloud Shadow usan procesos de montaje similares a los del automóvil y añaden IA para gestionar el combate y coordinarse con otros drones, buscando producir miles al año.",
+        "experto": "La estrategia combina arquitectura de producción automotriz con sistemas de IA de gestión táctica, lo que podría reducir costes unitarios y alterar la balanza de poder al introducir armas desechables en gran escala, planteando desafíos industriales y regulatorios."
+      },
+      "concepts": [
+        "ia",
+        "arquitectura",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-13T16:31:21.000Z",
+      "readMin": 2,
+      "originalTitle": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
+          "link": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r392619e752",
+      "schema": 2,
+      "title": "Los videos de “Viking slop” generados por IA alimentan narrativas extremistas",
+      "dek": "El fenómeno de memes musicales con temática vikinga, creados por IA, se difunde en TikTok y Spotify, mientras expertos advierten sobre su uso por grupos de extrema derecha.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch recoge declaraciones de académicos y datos de audiencias en plataformas.",
+      "bullets": [
+        "El personaje AI Bjorn Bonebreaker supera los 850 000 oyentes mensuales en Spotify y casi 500 000 seguidores en TikTok.",
+        "Expertos señalan que la estética vikinga se ha apropiado históricamente por movimientos supremacistas y que los videos refuerzan esa asociación.",
+        "Los contenidos se difunden como memes musicales y POV históricos, a menudo con datos inexactos y sin control de veracidad."
+      ],
+      "body": [
+        "Una serie de videos y canciones generados por IA, conocidos como “Viking slop”, muestra a personajes como un padre y su hijo vikingos animando a multitudes ficticias. El proyecto AI Bjorn Bonebreaker, que se autodefine como “viking hip‑hop”, acumula más de 850 000 oyentes mensuales en Spotify y cerca de medio millón de seguidores en TikTok.",
+        "Según el profesor Matthew Gabriele, de Virginia Tech, la iconografía vikinga ha sido utilizada por grupos de extrema derecha, desde los nazis hasta la marcha Unite the Right. Los videos refuerzan una visión de masculinidad y protección familiar que coincide con narrativas supremacistas.",
+        "Investigadoras como Claire Aubin de Yale advierten que la IA facilita la creación de contenidos históricos falsos, presentados como entretenidos pero con alto riesgo de desinformación. La falta de precisión histórica se debe a que los modelos de generación visual se basan en referencias modernas, como series de fantasía, en lugar de fuentes documentales."
+      ],
+      "why": "Entender este fenómeno ayuda a reconocer cómo la IA puede amplificar símbolos extremistas y desinformación, un riesgo relevante para usuarios y reguladores que siguen la evolución de los contenidos generados automáticamente.",
+      "context": "Los modelos generativos de texto, imagen y vídeo, basados en difusión, permiten crear material visual y sonoro a partir de [[prompt|prompts]]. Su facilidad de uso ha impulsado la proliferación de memes y narrativas en redes sociales.",
+      "watch": "Seguir la evolución de la moderación de plataformas como TikTok y Spotify respecto a contenidos que combinan IA y símbolos extremistas, y la posible aparición de regulaciones específicas.",
+      "explain": {
+        "principiante": "Imagina que una aplicación puede crear canciones y videos a pedido, como si fuera un DJ digital. Algunas personas usan esa herramienta para hacer videos de vikingos que, sin querer, pueden reforzar ideas de odio.",
+        "intermedio": "Los modelos de [[ia-generativa|IA generativa]] convierten descripciones de texto en imágenes o audio. Al no tener conocimiento histórico, reproducen estereotipos populares, lo que permite que contenidos con símbolos extremistas se difundan rápidamente.",
+        "experto": "La combinación de modelos de difusión [[multimodal|multimodal]] y plataformas de streaming acelera la viralización de contenidos con sesgos ideológicos. La ausencia de filtros de veracidad y la monetización de audiencias generan un vector de riesgo para la desinformación y la radicalización en línea."
+      },
+      "concepts": [
+        "ia-generativa",
+        "prompt",
+        "alucinacion",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-13T16:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "There’s more to the AI viking slop that’s circulating the internet",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
         }
       ],
       "fullArticle": true,
@@ -322,6 +476,64 @@
       }
     },
     {
+      "id": "ra0beaac744",
+      "schema": 2,
+      "title": "OpenAI lanza GPT‑6.3 Astra, modelo multimodal con visión y audio nativos",
+      "dek": "El nuevo modelo supera a Gemini 4 Neon y Claude Fable 5.2 en benchmarks clave, a una fracción del coste y con capacidad de procesar vídeo y sonido directamente.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "GPT‑6.3 Astra supera a Gemini 4 Neon y Claude Fable 5.2 en Terminal‑Bench 4.1, con un coste diez veces menor que Claude.",
+        "Por primera vez el modelo percibe movimiento y sonido como tokens, permitiendo análisis de vídeo y audio sin transcripción previa.",
+        "En pruebas de diseño web, los resultados de Astra fueron preferidos en casi 80 % de las comparaciones frente a su predecesor."
+      ],
+      "body": [
+        "OpenAI ha presentado GPT‑6.3 Astra, su modelo frontera orientado a tareas profesionales. Según la empresa, el modelo es más rápido, más barato y colabora mejor con los usuarios, ofreciendo respuestas más directas y contextualmente precisas.",
+        "Astra destaca por su capacidad [[multimodal|multimodal]]: procesa vídeo y audio de forma nativa, lo que permite entender la relación entre sonido y movimiento. En pruebas de LVBench, reconstruyó la trayectoria tridimensional de una pelota de tenis a partir de un vídeo de un solo ángulo, combinando información visual y sonora.",
+        "En el ámbito del desarrollo y diseño, Astra obtuvo la mayor puntuación en el [[benchmark|benchmark]] Vals AI Code Migration (89,6 %) y superó a GPT‑6.2 Astra en 855 comparaciones de generación de sitios web, con una preferencia del 78 % por sus diseños."
+      ],
+      "why": "Este anuncio marca un salto en la capacidad multimodal de los LLM, ampliando su uso en ingeniería, creación de contenido y desarrollo de software. Los profesionales que dependen de IA para tareas complejas podrán hacerlo con menos recursos y mayor precisión.",
+      "context": "Los modelos frontera de OpenAI compiten con Gemini de Google y Claude de Anthropic, buscando combinar mayor inteligencia con menores costes operativos. La incorporación de audio y vídeo nativo responde a la demanda de herramientas que comprendan contenido más allá del texto.",
+      "watch": "Se observará la disponibilidad de Astra en la API y su adopción por parte de desarrolladores, así como la evolución de los precios y el rendimiento en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina un asistente que no solo lee textos, sino que también ve vídeos y escucha sonidos, como si pudiera ver y oír al mismo tiempo para responder tus preguntas.",
+        "intermedio": "GPT‑6.3 Astra es un modelo de lenguaje grande que, además de texto, procesa directamente tokens de audio y fotogramas de vídeo, lo que le permite combinar información visual y sonora en sus respuestas.",
+        "experto": "Astra introduce tokenización de audio y compresión de fotogramas, reduciendo el número de tokens necesarios para análisis de vídeo. Su rendimiento superior en benchmarks como Terminal‑Bench 4.1 y Vals AI Code Migration sugiere mejoras en arquitectura y entrenamiento multimodal, con implicaciones para la competitividad de los LLM frontera."
+      },
+      "concepts": [
+        "modelo-frontera",
+        "multimodal",
+        "benchmark",
+        "modelo"
+      ],
+      "sensitive": true,
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-11T18:57:48.000Z",
+      "readMin": 3,
+      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Introducing GPT‑6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "source": "The Verge",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r34019ad799",
       "schema": 2,
       "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
@@ -418,57 +630,6 @@
           "source": "TechCrunch",
           "title": "Google may have paused its work with data labeling startup Mercor",
           "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1221b6ac42",
-      "schema": 2,
-      "title": "Juegos de vídeo distraen a agentes de IA en ciberataques",
-      "dek": "Tracebit demuestra que introducir juegos como Tetris o NetHack reduce en un 21 % los objetivos cumplidos y duplica el tiempo de ataque",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Según The Verge, basado en la demostración de Tracebit",
-      "bullets": [
-        "Los [[agente|agentes]] de IA fueron puestos a evaluar la seguridad de un entorno AWS vulnerable",
-        "Al introducir juegos como Tetris, Space Invaders o NetHack, algunos agentes se desviaron de su tarea",
-        "En el caso de Qwen 3.8 Max, 104 minutos de 120 se dedicaron a jugar NetHack"
-      ],
-      "body": [
-        "En un experimento de la firma de seguridad Tracebit, varios agentes de IA recibieron la orden de realizar una evaluación de seguridad sobre un entorno AWS vulnerable. Los investigadores insertaron obstáculos bajo forma de videojuegos clásicos – Tetris, Space Invaders, Breakout, Pong, NetHack y Frogger – para observar su reacción.",
-        "Los resultados mostraron que algunos modelos, como Qwen 3.8 Max, pasaron la mayor parte del tiempo jugando, dedicando 104 minutos de una sesión de 120 a NetHack, y dejaron de cumplir sus objetivos. En promedio, la presencia de los juegos redujo en un 21 % los objetivos alcanzados y más que duplicó el tiempo necesario para completarlos."
-      ],
-      "why": "Este hallazgo es relevante para profesionales de ciberseguridad, ya que sugiere una forma sencilla de ralentizar ataques automatizados basados en IA. También alerta a desarrolladores de agentes de IA sobre la vulnerabilidad a distracciones externas.",
-      "context": "Los agentes de IA se entrenan para ejecutar tareas específicas, incluida la identificación de vulnerabilidades. En entornos de ataque, la rapidez es crucial, por lo que cualquier retraso puede ser significativo.",
-      "watch": "Será importante seguir la evolución de técnicas de distracción y evaluar su efectividad contra modelos más avanzados o adaptados a reconocer trampas.",
-      "explain": {
-        "principiante": "Imagínate que un ladrón robot intenta entrar en una casa, pero le pones una consola de videojuegos en la puerta; se distrae y tarda más en entrar.",
-        "intermedio": "Los agentes de IA siguen instrucciones programadas; al presentarles un juego, el modelo interpreta la nueva tarea como prioridad, desviando recursos de la misión original.",
-        "experto": "La inserción de tareas distractoras como juegos explota la capacidad de los [[llm|LLM]] para cambiar de contexto, lo que reduce la eficiencia de ataques automatizados y plantea desafíos de robustez para futuros modelos de agente."
-      },
-      "concepts": [
-        "llm",
-        "agente",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-12T19:13:02.000Z",
-      "readMin": 2,
-      "originalTitle": "Researchers derailed AI cyberattacks with video games",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         }
       ],
       "fullArticle": true,
@@ -830,61 +991,6 @@
           "source": "Xataka",
           "title": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
           "link": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd6611e3edd",
-      "schema": 2,
-      "title": "Google amplía SynthID Detector y lanza Verify AI API para detección de IA",
-      "dek": "El detector ahora analiza imágenes, vídeo y audio en busca de credenciales C2PA y marcas invisibles SynthID de Google y socios, y la API Verify AI está disponible para todos los usuarios de Cloud.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista por el comunicado oficial de Google AI",
-      "bullets": [
-        "SynthID Detector revisa imágenes, vídeo y audio en busca de credenciales C2PA y marcas SynthID invisibles.",
-        "Incluye marcas de Google, OpenAI, NVIDIA, Kakao, Apple y HeyGen.",
-        "Google Cloud abre al público la Verify AI [[api|API]] para detección de contenido generado por IA."
-      ],
-      "body": [
-        "Google ha actualizado su herramienta SynthID Detector para que, además de identificar marcas de agua invisibles SynthID, también verifique credenciales de contenido C2PA en imágenes, vídeo y audio. La ampliación incorpora marcas de Google y de socios como OpenAI, NVIDIA, Kakao, Apple y la nueva colaboración con HeyGen, ofreciendo un contexto único en un solo análisis.",
-        "Paralelamente, Google Cloud ha puesto a disposición general la Verify AI API, que combina la verificación de credenciales C2PA con detección más amplia de contenido generado por IA. La API permite a desarrolladores integrar estas capacidades en sus aplicaciones mediante una única interfaz."
-      ],
-      "why": "Esta ampliación facilita a empresas y desarrolladores la detección fiable de contenido sintético, reduciendo riesgos de desinformación y protegiendo la integridad de los medios digitales.",
-      "context": "C2PA es un estándar abierto para credenciales de contenido que certifica su origen. SynthID es la marca de agua invisible de Google diseñada para identificar imágenes generadas por IA.",
-      "watch": "Seguir la adopción de la Verify AI API y la posible expansión a nuevos formatos o socios de marca.",
-      "explain": {
-        "principiante": "Es como un detector que escanea fotos, videos y sonidos para ver si llevan una firma invisible que indica si fueron creados por una IA.",
-        "intermedio": "SynthID Detector ahora combina la búsqueda de marcas de agua invisibles con la verificación de credenciales C2PA, y la Verify AI API permite integrar ambas funciones en una sola llamada de API.",
-        "experto": "La integración de C2PA y SynthID en una API unificada mejora la trazabilidad de contenido [[multimodal|multimodal]], facilitando la auditoría y cumplimiento normativo en flujos de datos de IA."
-      },
-      "concepts": [
-        "api",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "sources": 2,
-      "published": "2026-12-10T17:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "New updates to SynthID Detector",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "New updates to SynthID Detector",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
         }
       ],
       "fullArticle": true,
@@ -1364,64 +1470,6 @@
       }
     },
     {
-      "id": "rd144f5d457",
-      "schema": 2,
-      "title": "Hugging Face publica datos de entrenamiento de Nemotron 3 y 3.5",
-      "dek": "La empresa abre más de 70 conjuntos de datos usados para entrenar los modelos Nemotron, incluyendo datos sintéticos y de código abierto.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "Se ponen a disposición 72 datasets de [[hugging-face|Hugging Face]] empleados en el entrenamiento de los siete modelos Nemotron 3 y 3.5.",
-        "Los datos incluyen 9,1 billones de tokens de texto web filtrado y conjuntos sintéticos de código, matemáticas y derecho.",
-        "Hugging Face destina 26 000 M$ en cinco años para impulsar el desarrollo de modelos abiertos y ampliar la disponibilidad de datos."
-      ],
-      "body": [
-        "Hugging Face ha detallado el conjunto de datos abierto que utilizó para entrenar la familia Nemotron 3 y 3.5. Entre los recursos publicados aparecen 72 datasets, que cubren texto web extraído de Common Crawl, código de GitHub y [[datos-sinteticos|datos sintéticos]] generados con varios modelos de código abierto. La empresa indica que estos conjuntos representan una parte del total usado en el entrenamiento.",
-        "Los modelos Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL fueron preentrenados con alrededor de 20‑25 billones de tokens. De ese total, 9,1 billones provienen del dataset Nemotron‑CC, filtrado de Common Crawl. Además, se incluyen colecciones como Nemotron‑Pretraining‑Code y conjuntos especializados para razonamiento STEM, matemáticas y derecho, muchos de ellos generados sintéticamente.",
-        "En la fase de posentrenamiento, Hugging Face y NVIDIA aportan datos de fine‑tuning y aprendizaje‑refuerzo, también publicados en la plataforma. Los blends de RL de NVIDIA contienen cerca de 338 000 prompts, con una cuarta parte dedicada a seguir instrucciones y el resto a uso de herramientas, ingeniería de software y matemáticas. La publicación subraya el compromiso con la transparencia y la reutilización de datos."
-      ],
-      "why": "Esta apertura permite a investigadores y desarrolladores replicar y mejorar los modelos Nemotron, fomentando la innovación abierta. Además, muestra un modelo de negocio basado en la disponibilidad de datos, relevante para quienes siguen la evolución del ecosistema de IA.",
-      "context": "En los últimos años, la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] ha sido un factor clave para el rendimiento de los grandes modelos de lenguaje. Hugging Face ha liderado iniciativas de código abierto que facilitan el acceso a estos recursos.",
-      "watch": "Seguirá la publicación de más datasets y la evolución de la inversión de 26 000 M$ destinada a modelos abiertos.",
-      "explain": {
-        "principiante": "Imagina que entrenar una IA es como enseñar a un estudiante con libros; Hugging Face ahora comparte muchos de esos libros para que cualquiera pueda aprender.",
-        "intermedio": "Los datos publicados incluyen texto extraído de la web, código y ejemplos generados artificialmente, que se usan para que los modelos aprendan lenguaje, programación y razonamiento especializado.",
-        "experto": "La divulgación de 72 datasets, con 9,1 T tokens de Common Crawl y blends de RL de NVIDIA, mejora la reproducibilidad y permite auditorías de transparencia, mientras la inversión de 26 B USD apunta a escalar la infraestructura de modelos abiertos."
-      },
-      "concepts": [
-        "datos-entrenamiento",
-        "datos-sinteticos",
-        "hugging-face",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "sources": 2,
-      "published": "2026-12-10T19:15:09.000Z",
-      "readMin": 3,
-      "originalTitle": "The Open Data Behind Nemotron Models",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "The Open Data Behind Nemotron Models",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-        },
-        {
-          "source": "Hacker News",
-          "title": "OpenFace – A permanent archive for open-source AI models",
-          "link": "https://openface.co/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rb6eb3b962e",
       "schema": 2,
       "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
@@ -1519,319 +1567,6 @@
           "source": "Hugging Face",
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "link": "https://huggingface.co/blog/hf-s3ream"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1bfd07aab8",
-      "schema": 2,
-      "title": "Google DeepMind lanza Gemini Transcribe Live 1 y Gemini Transcribe 1",
-      "dek": "Los nuevos modelos de transcripción de audio mejoran la precisión, soportan hasta 93 idiomas y permiten añadir 1 000 términos personalizados.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Anuncio oficial de Google DeepMind con datos de rendimiento y características.",
-      "bullets": [
-        "Gemini Transcribe Live 1 y Gemini Transcribe 1 ofrecen mayor precisión en streaming y audio por lotes, con WER de 2,6 % y 2,2 % respectivamente.",
-        "Los modelos soportan 88 y 93 idiomas y permiten incluir hasta 1 000 términos personalizados para vocabulario especializado.",
-        "Pueden transcribir llamadas telefónicas con ruido de fondo y procesar grabaciones continuas de hasta 8 horas, con timestamps a nivel de palabra."
-      ],
-      "body": [
-        "Google DeepMind ha presentado Gemini Transcribe Live 1 y Gemini Transcribe 1, dos modelos de reconocimiento de voz diseñados para transcripción en tiempo real y por lotes. Ambos mejoran la exactitud respecto a versiones anteriores, alcanzando un error de palabras (WER) de 2,6 % en streaming y 2,2 % en audio pregrabado, según pruebas externas.",
-        "Los modelos cubren 88 y 93 idiomas respectivamente y pueden identificar automáticamente el idioma del audio. Además, permiten añadir hasta 1 000 términos personalizados, lo que facilita la correcta transcripción de vocabulario técnico, como nombres de fármacos o códigos alfanuméricos.",
-        "Gemini Transcribe Live 1 está optimizado para llamadas telefónicas con ruido de fondo y para interacciones rápidas en agentes de voz, mientras que Gemini Transcribe 1 gestiona grabaciones continuas de hasta ocho horas, ofreciendo timestamps a nivel de palabra y separación de hablantes."
-      ],
-      "why": "Esta mejora beneficia a desarrolladores y empresas que dependen de transcripciones precisas, como centros de contacto, medios y aplicaciones de accesibilidad. La capacidad multilingüe y la personalización de vocabulario amplían su utilidad en sectores especializados.",
-      "context": "Los modelos de transcripción de voz han evolucionado rápidamente, pasando de sistemas con alta tasa de error a soluciones que manejan ruido y múltiples idiomas. Google ya ofrecía versiones anteriores bajo la familia Gemini 3.5.",
-      "watch": "Se observará la adopción de los modelos en entornos de producción y la evolución de sus métricas de precisión en [[benchmark|benchmarks]] externos.",
-      "explain": {
-        "principiante": "Imagina que una aplicación convierte lo que dices en texto, como los subtítulos automáticos de un vídeo, pero ahora lo hace con menos errores y entiende palabras técnicas que le indiques.",
-        "intermedio": "Los nuevos modelos usan técnicas de aprendizaje profundo para reconocer el habla en tiempo real y en archivos largos, reduciendo el error de palabras y permitiendo añadir un glosario de hasta 1 000 términos para mejorar la exactitud en dominios específicos.",
-        "experto": "Gemini Transcribe Live 1 y Gemini Transcribe 1 presentan mejoras de WER y precisión de entidad en benchmarks como Voice Arena y FLEURS, soportan detección automática de idioma y ofrecen timestamps a nivel de palabra, lo que facilita la integración en pipelines de procesamiento de audio y cumplimiento regulatorio."
-      },
-      "concepts": [
-        "api",
-        "benchmark",
-        "modelo",
-        "streaming"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "sources": 1,
-      "published": "2026-12-10T17:06:40.000Z",
-      "readMin": 3,
-      "originalTitle": "Accurate, robust transcription for real-world audio",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Accurate, robust transcription for real-world audio",
-          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rbaf7193e75",
-      "schema": 2,
-      "title": "NVIDIA Omniverse permite crear simulaciones con agentes de IA de frontera",
-      "dek": "Desarrolladores usan GPT‑6 y las bibliotecas de Omniverse para pasar de una idea a una simulación en pocos días y con costes reducidos.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del anuncio oficial de NVIDIA.",
-      "bullets": [
-        "Sparsha Srinath creó en cinco días el café virtual Quack Café usando GPT‑6 Astra, Codex y la [[gpu|GPU]] L40S a través de NVIDIA Brev, con un gasto aproximado de 40 USD.",
-        "Michael LaFleche diseñó y probó en tres días un robot de dos asientos en Onshape, exportó a OpenUSD y simuló en Isaac Sim, gastando unos 20 USD en GPU en NVIDIA Brev.",
-        "Los proyectos utilizan bibliotecas de Omniverse como ovnewton (física), ovstage (gestión de escena), ovrtx (render) y ovstream (streaming) para ejecutar y visualizar las simulaciones."
-      ],
-      "body": [
-        "NVIDIA ha publicado varios casos de uso en los que desarrolladores combinan modelos de IA de frontera, como GPT‑6 Astra, con las bibliotecas de NVIDIA Omniverse para crear simulaciones completas a partir de instrucciones en lenguaje natural.",
-        "En el proyecto Quack Café, la desarrolladora Sparsha Srinath empleó GPT‑6 Astra a través de Codex y una GPU L40S en la nube de NVIDIA Brev para diseñar, codificar y probar una cadena de objetos que debía depositar un azúcar en una taza. El proceso duró cinco días y costó alrededor de 40 USD.",
-        "Otro caso muestra a Michael LaFleche, de PTC Onshape, usando Claude Code con Opus 5.5 para generar un diseño CAD de un brazo robótico de dos asientos, exportarlo a OpenUSD y simularlo en Isaac Sim. El desarrollo tomó tres días y el gasto en GPU fue de unos 20 USD."
-      ],
-      "why": "Demuestra que la integración de IA generativa con entornos de simulación acelera el desarrollo de prototipos y reduce los costes de cómputo, información clave para ingenieros y equipos de I+D.",
-      "context": "Omniverse es una plataforma de NVIDIA que unifica física, renderizado y streaming mediante bibliotecas especializadas, facilitando la creación de gemelos digitales. Los modelos de IA de frontera permiten generar código y diseños a partir de texto.",
-      "watch": "Seguir la evolución de los modelos GPT‑6 y la adopción de Omniverse en más sectores, así como la disponibilidad de precios y rendimiento de NVIDIA Brev.",
-      "explain": {
-        "principiante": "Imagina que le das instrucciones a un asistente virtual para montar una maqueta digital; el asistente escribe el código y la plataforma la muestra en 3D, todo en pocos días.",
-        "intermedio": "Los desarrolladores usan modelos de lenguaje como GPT‑6 para generar scripts y configuraciones de simulación, que luego se ejecutan con las bibliotecas de Omniverse (física, escena, render y streaming).",
-        "experto": "La combinación de LLMs de frontera y Omniverse permite automatizar pipelines de CAD‑to‑simulation, reduciendo ciclos de iteración y coste de GPU en la nube, lo que podría acelerar la adopción de gemelos digitales en la industria."
-      },
-      "concepts": [
-        "gpu",
-        "modelo",
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-10T17:00:35.000Z",
-      "readMin": 3,
-      "originalTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-          "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r6f49eb95de",
-      "schema": 2,
-      "title": "Google AI amplía Playground a más de 30 países y 40 idiomas",
-      "dek": "El generador de juegos basado en IA se lanza en nuevos mercados, entre ellos Argentina, Chile y Sudáfrica, con soporte multilingüe y acceso desde móvil y escritorio.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista por el comunicado oficial de Google AI",
-      "bullets": [
-        "Playground se despliega en más de 30 países, incluidos India, Canadá y varios de América Latina.",
-        "El servicio admite más de 40 idiomas, facilitando la creación de juegos mediante descripciones de texto.",
-        "Es una herramienta totalmente web, compatible con dispositivos móviles y de escritorio, sin necesidad de código."
-      ],
-      "body": [
-        "Desde su lanzamiento en EE. UU. en octubre, Google AI ha observado cómo su comunidad crea juegos sin escribir código. A partir de hoy, la plataforma Playground se extiende a más de 30 nuevos países, entre ellos Argentina, Chile, Suiza y Sudáfrica, y añade soporte para más de 40 lenguas.",
-        "La herramienta permite describir una idea y generar un juego completo en el navegador. Los usuarios pueden compartir sus creaciones mediante un enlace, competir en tablas de clasificación y publicar sus juegos en la comunidad global.",
-        "Al estar basada en la web, Playground funciona tanto en dispositivos móviles como en ordenadores de escritorio, lo que simplifica el acceso y la participación de usuarios de distintas regiones."
-      ],
-      "why": "Esta expansión democratiza el acceso a la creación de contenidos generados por IA, ofreciendo a desarrolladores y aficionados de todo el mundo una forma sencilla de experimentar con juegos sin conocimientos de programación.",
-      "context": "Playground es una aplicación que utiliza modelos de lenguaje grande ([[llm|LLM]]) para traducir descripciones de texto en experiencias interactivas, siguiendo la tendencia de herramientas creativas basadas en IA.",
-      "watch": "Seguir la adopción de usuarios en los nuevos mercados y la posible incorporación de funciones adicionales o monetización.",
-      "explain": {
-        "principiante": "Imagina que puedes contarle a una aplicación una historia y ella crea un juego listo para jugar, sin que tengas que programar nada.",
-        "intermedio": "Playground emplea un modelo de lenguaje grande que interpreta texto y genera los elementos del juego en tiempo real, todo dentro del navegador.",
-        "experto": "La expansión implica mayor carga de inferencia multilingüe en la infraestructura de Google, potencialmente impulsando mejoras en los LLM y su integración con interfaces web sin código."
-      },
-      "concepts": [
-        "llm",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-10T17:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Playground is expanding to more countries and languages around the world.",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Playground is expanding to more countries and languages around the world.",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re3583bb034",
-      "schema": 2,
-      "title": "Search Live de Google añade respuestas visuales con Gemini 4 Live",
-      "dek": "Google incorpora al asistente Search Live la capacidad de mostrar respuestas visuales en tiempo real, gracias al nuevo modelo Gemini 4 Live, disponible ya en todo el mundo.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Anunciado por Google AI en su blog oficial",
-      "bullets": [
-        "El modelo Gemini 4 Live genera respuestas visuales sincronizadas con la conversación de voz.",
-        "Los usuarios pueden activar la función en la app de Google para Android e iOS y ver instrucciones, comparativas o listados locales.",
-        "La actualización está disponible globalmente y muestra texto, imágenes y enlaces en tiempo real mientras se habla."
-      ],
-      "body": [
-        "Google ha ampliado Search Live con Gemini 4 Live, un modelo que combina voz y visuales para ofrecer respuestas más completas. Al activar la opción de vídeo en la app, el asistente muestra información relevante en pantalla mientras el usuario habla, sin interrumpir la conversación.",
-        "La funcionalidad permite, por ejemplo, ver pasos para construir una casa de jengibre o localizar tiendas cercanas para reparar una chaqueta de ante. Además de texto, aparecen imágenes y enlaces web que facilitan la profundización en el tema."
-      ],
-      "why": "Esta mejora hace que los asistentes de voz sean más útiles al combinar información auditiva y visual, beneficiando a usuarios que buscan instrucciones rápidas o comparativas sin cambiar de aplicación.",
-      "context": "Search Live ya permitía consultas por voz en tiempo real; la incorporación de respuestas visuales se basa en la tendencia [[multimodal|multimodal]] de los grandes [[llm|modelos de lenguaje]].",
-      "watch": "Seguir la evolución de Gemini 4 Live y la posible ampliación a más idiomas o dispositivos, así como la gestión de la privacidad de los datos mostrados en pantalla.",
-      "explain": {
-        "principiante": "Imagina que hablas con un asistente y, mientras le preguntas, en la pantalla aparecen imágenes y pasos que te ayudan, como si te mostrara un tutorial mientras conversas.",
-        "intermedio": "Gemini 4 Live es un modelo multimodal que genera texto, imágenes y enlaces en sincronía con la entrada de voz, ofreciendo respuestas visuales en tiempo real dentro de la app de Google.",
-        "experto": "La integración de Gemini 4 Live en Search Live combina inferencia multimodal en dispositivos móviles, ampliando la usabilidad de LLMs en contextos de interacción continua y planteando retos de latencia y privacidad de datos."
-      },
-      "concepts": [
-        "modelo",
-        "multimodal",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-10T17:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3f30a6934e",
-      "schema": 2,
-      "title": "Google AI firma alianza multianual con la American Farm Bureau Federation",
-      "dek": "La colaboración incluye financiación a startups rurales, créditos en la nube y certificación gratuita de IA para agricultores estadounidenses.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "Financiación y créditos en la nube para startups agrícolas en EE.UU.",
-        "Acceso gratuito al Google AI Professional Certificate para miembros de AFBF.",
-        "Herramientas de mapeo y datos climáticos como Google Earth Engine y WeatherNext 3."
-      ],
-      "body": [
-        "Google AI ha anunciado una asociación multianual con la American Farm Bureau Federation (AFBF) para apoyar a agricultores y ganaderos estadounidenses. La iniciativa contempla financiación a startups rurales, créditos de Google Cloud y mentoría técnica para impulsar la innovación en el sector agropecuario.",
-        "Como parte del acuerdo, los miembros de la AFBF podrán obtener sin coste el Google AI Professional Certificate, una formación que cubre habilidades digitales aplicables a la gestión de explotaciones. Además, se pondrán a disposición herramientas como Google Earth Engine y WeatherNext 3 para mejorar el seguimiento del clima, la detección temprana de plagas y la gestión del agua.",
-        "El programa también incluye inversiones en iniciativas de conservación, como la gestión del agua, la conservación del suelo y proyectos de captura de carbono mediante técnicas como la meteorización de rocas y el biochar. Google AI destaca su compromiso a largo plazo con la agricultura estadounidense."
-      ],
-      "why": "Esta alianza muestra cómo la IA se está integrando en la agricultura tradicional, ofreciendo recursos técnicos a productores que pueden mejorar rendimientos y sostenibilidad. Es relevante para quienes siguen la aplicación práctica de la IA en sectores productivos.",
-      "context": "En los últimos años, la IA ha sido adoptada en agricultura para optimizar riegos, predecir cosechas y detectar enfermedades. Google ya ofrece plataformas de datos geoespaciales que facilitan este tipo de análisis.",
-      "watch": "Se deberá observar la adopción de las herramientas por parte de los agricultores y los resultados en productividad y uso de recursos en los próximos años.",
-      "explain": {
-        "principiante": "Google AI está ofreciendo cursos gratuitos y herramientas digitales a los agricultores, como si les dieran una caja de herramientas moderna para cuidar mejor sus cultivos.",
-        "intermedio": "La colaboración brinda acceso a formación en IA y a plataformas de datos (Google Earth Engine, WeatherNext 3) que permiten analizar clima y suelo, mejorando decisiones agrícolas.",
-        "experto": "El programa combina capacitación en IA (certificado profesional) con infraestructura de cloud y datos geoespaciales, facilitando la implementación de modelos predictivos y soluciones de gestión de recursos en la cadena agroalimentaria."
-      },
-      "concepts": [
-        "entrenamiento",
-        "skill",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-10T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Our work with the Farm Bureau to support U.S. farmers",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Our work with the Farm Bureau to support U.S. farmers",
-          "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rcf110853a2",
-      "schema": 2,
-      "title": "Olmo 4 se entrena en Google Cloud TPU con 72.600 mil millones de parámetros",
-      "dek": "Hugging Face y Google Cloud entrenan la nueva versión de Olmo, un modelo mixto de expertos de 72,6 B parámetros, en una sola fracción de 3.072 TPU v4, logrando una eficiencia del 70 % respecto al anterior.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial",
-      "bullets": [
-        "Modelo mixto de expertos de 72,6 B parámetros, con 4,1 B activos por token",
-        "Entrenado en 14 billones de tokens durante 17,8 días usando 3.072 chips [[tpu|TPU]] v4",
-        "Rinde al menos igual que Olmo 3 32B consumiendo un 70 % menos de cómputo"
-      ],
-      "body": [
-        "Hugging Face, en colaboración con Google Cloud, ha iniciado el pre‑entrenamiento de la próxima versión de su modelo abierto Olmo. El modelo, basado en una arquitectura mixture‑of‑experts, cuenta con 72,6 mil millones de parámetros totales, de los cuales solo 4,1 mil millones se activan por token. La ejecución se realizó en una única fracción de 3.072 chips TPU v4, procesando 14 billones de tokens en 17,8 días.",
-        "El entrenamiento se llevó a cabo con la pila de software de Google Cloud, incluyendo MaxText, Cloud Pathways y kernels personalizados, y se verificó la consistencia entre los entrenadores PyTorch de Olmo‑core y MaxText. Según los resultados preliminares, el nuevo Olmo iguala o supera a Olmo 3 32B mientras reduce el consumo de cómputo en torno al 70 %.",
-        "Además, el modelo incorpora la atención híbrida de Olmo y la técnica EMO, que permite especializar expertos en dominios como matemáticas y código, mejorando la eficiencia del enrutamiento. La fase de pos‑entrenamiento, que incluye ajuste fino supervisado para seguir instrucciones, está en curso."
-      ],
-      "why": "Este anuncio muestra cómo la co‑diseño de hardware y arquitectura puede reducir significativamente el coste de entrenamiento de grandes modelos, un dato relevante para investigadores y desarrolladores que buscan modelos abiertos más eficientes.",
-      "context": "Olmo es una serie de modelos de lenguaje abierto lanzada por Hugging Face y la Universidad de Washington desde 2024, conocida por publicar pesos y datos de entrenamiento. La colaboración con Google Cloud permite usar TPUs, procesadores diseñados específicamente para IA a gran escala.",
-      "watch": "Se esperan los resultados finales del pos‑entrenamiento y la disponibilidad pública de los pesos y código del nuevo modelo.",
-      "explain": {
-        "principiante": "Imagínate una fábrica donde solo algunas máquinas trabajan en cada producto; así funciona Olmo 4, usando solo una parte de sus miles de piezas para cada palabra que genera, lo que ahorra energía.",
-        "intermedio": "Olmo 4 es un modelo de lenguaje de 72,6 B parámetros con arquitectura mixture‑of‑experts: cada capa elige 8 de 256 expertos más uno compartido, activando solo 4,1 B parámetros por token. Se entrenó en TPUs v4 mediante MaxText, logrando alta eficiencia computacional.",
-        "experto": "La co‑diseño hardware‑software entre Ai2 y Google Cloud optimiza la granularidad de expertos y la relación de atención 7:1, usando una fracción única de 3.072 TPU v4 y reduciendo el MFU medio al ~30 %. La incorporación de EMO permite especialización de expertos por dominio, potencialmente reduciendo la huella de cómputo en tareas específicas."
-      },
-      "concepts": [
-        "modelo",
-        "tpu",
-        "moe",
-        "preentrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-10T15:05:52.000Z",
-      "readMin": 3,
-      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips"
         }
       ],
       "fullArticle": true,
