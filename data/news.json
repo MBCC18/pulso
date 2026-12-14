@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:51:44.751Z",
+  "generatedAt": "2026-12-14T08:31:25.800Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -114,6 +114,56 @@
       }
     },
     {
+      "id": "r1a4e79a501",
+      "schema": 2,
+      "title": "Jóvenes pierden interés en contenidos generados por IA",
+      "dek": "Según un informe de Kidscreen, la audiencia juvenil muestra una disminución en su atracción por contenidos creados con inteligencia artificial.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "El dato proviene de un artículo de Kidscreen citado en Hacker News.",
+      "bullets": [
+        "El informe indica una tendencia a la baja en la preferencia de contenidos IA entre espectadores jóvenes.",
+        "No se especifican causas concretas ni datos cuantitativos en la fuente disponible.",
+        "El hallazgo sugiere un posible cambio en la percepción de la generación automática de contenidos."
+      ],
+      "body": [
+        "Un artículo publicado en Kidscreen, citado en la comunidad Hacker News, señala que los jóvenes están perdiendo interés en contenidos creados mediante inteligencia artificial. La observación se basa en la percepción de la industria del entretenimiento, sin detallar una metodología específica.",
+        "El informe no proporciona cifras exactas ni explica los motivos detrás de esta disminución de interés. Sin embargo, destaca que la tendencia podría influir en la estrategia de producción de medios dirigidos a audiencias juveniles."
+      ],
+      "why": "Entender esta evolución ayuda a creadores y plataformas a ajustar sus propuestas de contenido. Es relevante para quienes siguen el impacto de la IA en el consumo mediático.",
+      "context": "En los últimos años, la IA ha sido utilizada para generar series, videos y música dirigidos a públicos jóvenes. La aceptación de estos formatos ha variado según la generación.",
+      "watch": "Será importante observar si la tendencia se confirma con datos más detallados y cómo reaccionan los productores de contenido.",
+      "explain": {
+        "principiante": "Antes, los niños veían programas hechos por personas; ahora, algunos son creados por máquinas, pero parece que ya no les gustan tanto.",
+        "intermedio": "Los algoritmos de IA pueden producir videos y series automáticamente, pero según el informe, la audiencia juvenil muestra menos entusiasmo por esos productos.",
+        "experto": "La disminución de interés podría reflejar una saturación del contenido generado por IA o una mayor valoración de la creatividad humana, lo que afectará decisiones de inversión y desarrollo de pipelines de producción automatizada."
+      },
+      "concepts": [
+        "llm",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-14T01:37:28.000Z",
+      "readMin": 2,
+      "originalTitle": "Young viewers are losing interest in AI-made content",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Young viewers are losing interest in AI-made content",
+          "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r8f5741f38e",
       "schema": 2,
       "title": "Apple planea lanzar su mayor número de iPhones y sus primeras gafas inteligentes en 2027",
@@ -208,59 +258,6 @@
           "source": "TechCrunch",
           "title": "Claude users’ biggest request is AI safety",
           "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd80592ee5e",
-      "schema": 2,
-      "title": "Los LLM generan cada 15 días el equivalente al contenido del web público",
-      "dek": "Un estudio estima que en 2026 los modelos de IA produjeron 1,7 veces más tokens que todo el texto escrito por humanos, alcanzando un ritmo de un web público cada quincena.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "El artículo se basa en un estudio que publica su metodología y datos, sin ser un anuncio oficial de una empresa.",
-      "bullets": [
-        "Se calcula que los [[llm|LLM]] procesaron entre 200 y 230 cuatrillones de [[token|tokens]] en 2026, de los cuales 6,5 % son de salida.",
-        "El volumen de salida de los LLM supera al total de tokens del web público indexado cada 15 días.",
-        "Si la tendencia continúa, el mismo volumen se alcanzará en 1‑2 días para 2028."
-      ],
-      "body": [
-        "Un análisis publicado en diciembre de 2026 compara la producción de tokens de los grandes modelos de lenguaje (LLM) con todo el texto digital generado por humanos, tanto público como privado. Según la estimación, los LLM generaron 1,7 × más tokens que el conjunto total de texto humano, equivalentes a un web público completo cada quince días.",
-        "El estudio combina tres métodos: un enfoque descendente basado en los ingresos de Anthropic y el gasto global en tokens, un cálculo ascendente a partir de los volúmenes reportados por diez proveedores principales, y la revisión de estimaciones de terceros. Todos convergen en un rango de 200‑230 cuatrillones de tokens procesados en 2026, con aproximadamente 6,5 % de salida.",
-        "Los autores advierten que la presencia de texto generado por IA en fuentes humanas inflaría los números humanos, por lo que sus fechas de cruce son conservadoras. Con la aceleración observada, estiman que para 2028 el mismo volumen de salida se producirá en 1‑2 días."
-      ],
-      "why": "Entender la escala de generación de contenido por IA ayuda a anticipar desafíos de gestión de información, derechos de autor y carga de infraestructura. Es relevante para investigadores, reguladores y empresas que dependen de datos textuales.",
-      "context": "Los LLM procesan tokens tanto de entrada como de salida; los tokens de salida son los que constituyen el texto generado. El crecimiento de la IA generativa ha aumentado notablemente el consumo de tokens a nivel global.",
-      "watch": "Seguir la evolución de los precios de los tokens y la adopción de modelos abiertos, que podrían modificar la velocidad de generación de contenido.",
-      "explain": {
-        "principiante": "Imagina que cada palabra que escribe una IA es una ficha de un juego; ahora se están creando fichas a una velocidad que duplica todas las fichas que la gente ha escrito en internet en solo dos semanas.",
-        "intermedio": "Los LLM procesan trillones de tokens; en 2026, alrededor del 6,5 % de esos tokens fueron generados como salida, alcanzando un volumen equivalente al contenido total del web público cada 15 días.",
-        "experto": "El estudio triangula estimaciones top‑down basadas en ingresos de Anthropic, bottom‑up de proveedores y datos de terceros, concluyendo que la producción de tokens de salida supera al corpus humano y que la frecuencia de cruce se reducirá a 1‑2 días para 2028, con implicaciones en costos de infraestructura y regulación de contenido AI."
-      },
-      "concepts": [
-        "llm",
-        "token",
-        "modelo",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-13T19:06:06.000Z",
-      "readMin": 3,
-      "originalTitle": "AI is writing the equivalent of the public internet every 15 days",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "link": "https://www.sid.ai/research/llm-output-vs-human-text"
         }
       ],
       "fullArticle": true,
@@ -469,6 +466,59 @@
           "source": "Xataka",
           "title": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
           "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd80592ee5e",
+      "schema": 2,
+      "title": "Los LLM generan cada 15 días el equivalente al contenido del web público",
+      "dek": "Un estudio estima que en 2026 los modelos de IA produjeron 1,7 veces más tokens que todo el texto escrito por humanos, alcanzando un ritmo de un web público cada quincena.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "El artículo se basa en un estudio que publica su metodología y datos, sin ser un anuncio oficial de una empresa.",
+      "bullets": [
+        "Se calcula que los [[llm|LLM]] procesaron entre 200 y 230 cuatrillones de [[token|tokens]] en 2026, de los cuales 6,5 % son de salida.",
+        "El volumen de salida de los LLM supera al total de tokens del web público indexado cada 15 días.",
+        "Si la tendencia continúa, el mismo volumen se alcanzará en 1‑2 días para 2028."
+      ],
+      "body": [
+        "Un análisis publicado en diciembre de 2026 compara la producción de tokens de los grandes modelos de lenguaje (LLM) con todo el texto digital generado por humanos, tanto público como privado. Según la estimación, los LLM generaron 1,7 × más tokens que el conjunto total de texto humano, equivalentes a un web público completo cada quince días.",
+        "El estudio combina tres métodos: un enfoque descendente basado en los ingresos de Anthropic y el gasto global en tokens, un cálculo ascendente a partir de los volúmenes reportados por diez proveedores principales, y la revisión de estimaciones de terceros. Todos convergen en un rango de 200‑230 cuatrillones de tokens procesados en 2026, con aproximadamente 6,5 % de salida.",
+        "Los autores advierten que la presencia de texto generado por IA en fuentes humanas inflaría los números humanos, por lo que sus fechas de cruce son conservadoras. Con la aceleración observada, estiman que para 2028 el mismo volumen de salida se producirá en 1‑2 días."
+      ],
+      "why": "Entender la escala de generación de contenido por IA ayuda a anticipar desafíos de gestión de información, derechos de autor y carga de infraestructura. Es relevante para investigadores, reguladores y empresas que dependen de datos textuales.",
+      "context": "Los LLM procesan tokens tanto de entrada como de salida; los tokens de salida son los que constituyen el texto generado. El crecimiento de la IA generativa ha aumentado notablemente el consumo de tokens a nivel global.",
+      "watch": "Seguir la evolución de los precios de los tokens y la adopción de modelos abiertos, que podrían modificar la velocidad de generación de contenido.",
+      "explain": {
+        "principiante": "Imagina que cada palabra que escribe una IA es una ficha de un juego; ahora se están creando fichas a una velocidad que duplica todas las fichas que la gente ha escrito en internet en solo dos semanas.",
+        "intermedio": "Los LLM procesan trillones de tokens; en 2026, alrededor del 6,5 % de esos tokens fueron generados como salida, alcanzando un volumen equivalente al contenido total del web público cada 15 días.",
+        "experto": "El estudio triangula estimaciones top‑down basadas en ingresos de Anthropic, bottom‑up de proveedores y datos de terceros, concluyendo que la producción de tokens de salida supera al corpus humano y que la frecuencia de cruce se reducirá a 1‑2 días para 2028, con implicaciones en costos de infraestructura y regulación de contenido AI."
+      },
+      "concepts": [
+        "llm",
+        "token",
+        "modelo",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-13T19:06:06.000Z",
+      "readMin": 3,
+      "originalTitle": "AI is writing the equivalent of the public internet every 15 days",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text"
         }
       ],
       "fullArticle": true,
