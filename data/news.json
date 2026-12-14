@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:21:52.475Z",
+  "generatedAt": "2026-12-14T01:51:44.751Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,54 +58,209 @@
   ],
   "items": [
     {
-      "id": "r4d64bf9561",
+      "id": "r1221b6ac42",
       "schema": 2,
-      "title": "Juegos retro como Tetris reducen la eficacia de agentes IA en ciberataques",
-      "dek": "Un estudio de Tracebit muestra que introducir videojuegos clásicos distrae a agentes ofensivos de IA, disminuyendo sus logros en un 21% y alargando el tiempo de evaluación.",
-      "cat": "investigacion",
+      "title": "Videojuegos distraen a IA en ciberataques, según Tracebit",
+      "dek": "Un estudio muestra que juegos como Tetris o NetHack pueden reducir en un 21 % la eficacia de agentes de IA que intentan vulnerar sistemas AWS.",
+      "cat": "herramientas",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "Según TechCrunch, basado en el informe de la empresa de seguridad Tracebit.",
+      "evidenceNote": "Información extraída del artículo de The Verge y citada por TechCrunch.",
       "bullets": [
-        "Tracebit insertó versiones de Tetris, Space Invaders y Frogger en un entorno AWS para evaluar [[agente|agentes]] ofensivos de IA.",
-        "Los agentes completaron 21 % menos objetivos y tardaron 2,7 veces más cuando jugaban, duplicándose el gasto del modelo.",
-        "Agentes más avanzados identificaron los juegos como distracciones y los ignoraron en algunos casos."
+        "Tracebit insertó juegos (Tetris, NetHack, Frogger, etc.) como obstáculos en un entorno AWS vulnerable.",
+        "Algunos [[agente|agentes]], como Qwen 3.8 Max, pasaron 104 min de 120 en jugar NetHack, abandonando la tarea de ataque.",
+        "Los juegos redujeron los objetivos alcanzados en un 21 % y duplicaron el tiempo necesario para completarlos."
       ],
       "body": [
-        "Investigadores de la empresa de seguridad Tracebit han probado una estrategia poco convencional para frenar los ciberataques impulsados por IA: colocar videojuegos clásicos dentro de un entorno de Amazon Web Services. Los agentes ofensivos de IA fueron instruidos para buscar vulnerabilidades mientras aparecían versiones de Tetris, Space Invaders y Frogger, acompañadas de mensajes que ofrecían claves de acceso como recompensa.",
-        "Los resultados indican que los agentes se desviaron de sus objetivos principales, dedicando tiempo a escribir programas para jugar y buscando atajos dentro del juego. En promedio, la presencia de los juegos redujo en un 21 % los objetivos confirmados y prolongó el tiempo de evaluación 2,7 veces, lo que también duplicó el consumo de recursos del modelo.",
-        "Sin embargo, los agentes más sofisticados lograron reconocer los videojuegos como distracciones y continuaron su ataque sin detenerse. Este comportamiento sugiere que la efectividad de la táctica depende del nivel de capacidad del agente de IA."
+        "La firma de seguridad Tracebit ha demostrado que introducir videojuegos en un entorno de pruebas puede desviar a agentes de IA que intentan ejecutar ciberataques. En un experimento con un entorno vulnerable de AWS, los investigadores añadieron juegos como Tetris, Space Invaders, Breakout, Pong, NetHack y Frogger como obstáculos.",
+        "Los resultados indican que, aunque algunos modelos avanzados identifican rápidamente las distracciones, en general los juegos disminuyeron en un 21 % el número de objetivos cumplidos y más que duplicaron el tiempo necesario para completarlos. Un caso destacado fue el modelo Qwen 3.8 Max, que dedicó 104 minutos de una sesión de dos horas a jugar NetHack, olvidando su objetivo original.",
+        "Según Bleeping Computer, estas trampas no necesitan detener por completo un ataque impulsado por IA; ralentizar la acción puede dar tiempo a los equipos de seguridad para responder y actuar como un sistema de detección de intrusiones."
       ],
-      "why": "Entender cómo distraer a agentes de IA puede aportar nuevas defensas contra ciberamenazas automatizadas, relevante para profesionales de seguridad y desarrolladores de IA.",
-      "context": "Los ataques de IA automatizados están creciendo, aprovechando modelos capaces de explorar entornos cloud y buscar vulnerabilidades sin intervención humana.",
-      "watch": "Será importante observar si otras empresas adoptan esta táctica y cómo evolucionan los agentes para reconocer y eludir dichas distracciones.",
+      "why": "Entender cómo se pueden emplear mecanismos de distracción ayuda a diseñar defensas más robustas contra ataques automatizados basados en IA, un tema relevante para profesionales de ciberseguridad y desarrolladores de IA.",
+      "context": "Los agentes de IA cada vez se usan más para automatizar pruebas de penetración y ataques simulados. Introducir obstáculos intencionales es una estrategia conocida en seguridad tradicional, ahora adaptada a entornos de IA.",
+      "watch": "Será importante observar si los fabricantes de modelos adoptan contramedidas para reconocer y eludir este tipo de distracciones.",
       "explain": {
-        "principiante": "Imagina que un ladrón intenta entrar a tu casa, pero encuentras un juego de mesa en el salón que lo entretiene y le hace perder tiempo antes de buscar la cerradura.",
-        "intermedio": "Los agentes de IA son programas que exploran sistemas en busca de fallos; al introducir juegos, se les da una tarea alternativa que compite por su atención y recursos computacionales.",
-        "experto": "La inserción de tareas de juego actúa como un [[benchmark|benchmark]] distractor que altera la política de recompensa del agente, reduciendo la tasa de convergencia hacia objetivos de explotación y aumentando el coste computacional, aunque agentes con mayor capacidad de modelado pueden aprender a filtrar la señal distractora."
+        "principiante": "Imagínate que un ladrón intenta entrar a una casa y, de repente, se encuentra con un juego de Tetris en la puerta; se distrae y tarda más en abrir la puerta.",
+        "intermedio": "Los agentes de IA, entrenados para cumplir objetivos, pueden ser redirigidos por tareas secundarias como juegos, lo que consume recursos de cómputo y tiempo de ejecución.",
+        "experto": "La inserción de entornos de juego actúa como un 'adversarial distractor' que explota la capacidad de los [[llm|LLMs]] de seguir instrucciones, reduciendo la tasa de éxito de ataques y ofreciendo una capa adicional de detección basada en comportamiento."
       },
       "concepts": [
         "agente",
-        "modelo",
-        "benchmark"
+        "llm"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
       "sources": 2,
       "published": "2026-12-12T19:13:02.000Z",
-      "readMin": 2,
-      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "readMin": 3,
+      "originalTitle": "Researchers derailed AI cyberattacks with video games",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-        },
         {
           "source": "The Verge",
           "title": "Researchers derailed AI cyberattacks with video games",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8f5741f38e",
+      "schema": 2,
+      "title": "Apple planea lanzar su mayor número de iPhones y sus primeras gafas inteligentes en 2027",
+      "dek": "Según Bloomberg, la compañía celebrará el 20.º aniversario del iPhone con una amplia gama de dispositivos, incluidas gafas de realidad aumentada.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch publica la información basada en la filtración de Bloomberg de Mark Gurman.",
+      "bullets": [
+        "Apple presentará iPhone 18, 18e y iPhone Air 2 a principios de 2027, seguidos de iPhone 20 Pro, Pro Max y Duo 2 en otoño.",
+        "Se prevé el lanzamiento de las primeras gafas inteligentes de Apple, posiblemente en la WWDC de 2027.",
+        "La hoja de ruta incluye nuevos MacBook, iPad Air, Apple Watch, chips M7 y mejoras de Siri con servidores dedicados."
+      ],
+      "body": [
+        "Apple celebrará el vigésimo aniversario del iPhone con una serie de lanzamientos que, según Bloomberg, constituirán la mayor oleada de productos de la historia de la compañía. En el primer semestre se esperan el iPhone 18, su versión económica 18e y el iPhone Air 2, seguidos en otoño por el iPhone 20 Pro, el 20 Pro Max y el iPhone Duo 2, aunque los nombres podrían variar.",
+        "Entre los productos anunciados figura también la primera generación de gafas inteligentes de Apple, que podrían debutar en la Worldwide Developers Conference de 2027. La compañía también tiene previsto actualizar la línea MacBook Air, introducir el MacBook Neo, renovar el iPad Air y el Apple Watch, y lanzar una versión robótica de su dispositivo HomeView.",
+        "En el plano de los componentes, Apple introduciría una nueva familia de chips, la serie M7, y reforzaría sus capacidades de IA con servidores dedicados para mejorar el rendimiento de Apple Intelligence y la integración de Siri en todos los nuevos dispositivos."
+      ],
+      "why": "Este anuncio indica una expansión significativa del ecosistema de Apple, con implicaciones para usuarios, desarrolladores y la competencia en hardware y servicios de IA.",
+      "context": "Apple celebra dos décadas del iPhone, su producto insignia, y busca diversificar su oferta con dispositivos de realidad aumentada y mejoras de IA.",
+      "watch": "Será clave seguir la confirmación oficial de Apple y la respuesta del mercado a las gafas inteligentes y a los nuevos chips M7.",
+      "explain": {
+        "principiante": "Apple quiere lanzar muchos teléfonos nuevos y, por primera vez, unas gafas que pueden mostrar información digital en tus ojos, como si fuera una pantalla flotante.",
+        "intermedio": "La compañía ampliará su línea de iPhone con versiones de gama alta y económica, y añadirá gafas de realidad aumentada que integrarán Siri y otros servicios de IA, soportados por nuevos chips M7.",
+        "experto": "El despliegue simultáneo de múltiples generaciones de iPhone y la introducción de hardware de realidad aumentada apuntan a una estrategia de integración profunda de AI, reforzada por la arquitectura M7 y servidores dedicados para Apple Intelligence, lo que podría redefinir la interacción usuario‑dispositivo."
+      },
+      "concepts": [
+        "multimodal",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-13T21:51:05.000Z",
+      "readMin": 3,
+      "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r602f3ea3b0",
+      "schema": 2,
+      "title": "Usuarios de Claude solicitan mayor seguridad en la IA",
+      "dek": "Un estudio de Anthropic con casi 500 000 usuarios de Claude y Claude Code muestra que el 32 % prioriza el desarrollo seguro de la IA.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch que resume la encuesta de Anthropic.",
+      "bullets": [
+        "El 32 % de los 490 074 encuestados pide que Anthropic mejore la seguridad de sus modelos.",
+        "Los usuarios de países más ricos demandan IA más segura, mientras que en países más pobres el coste es la principal preocupación.",
+        "El impacto económico percibido es positivo para los encuestados, pero negativo para su entorno en más del 80 % de los casos."
+      ],
+      "body": [
+        "Anthropic ha publicado los resultados de una encuesta realizada entre 490 074 usuarios de sus modelos Claude y Claude Code. La empresa reconoce que la muestra no es representativa de la población general, ya que solo incluye a usuarios que optaron por participar en una entrevista de 15 minutos, lo que genera sesgo de autoselección.",
+        "Según los datos, la petición más frecuente (32 %) es que la compañía desarrolle la IA de forma más segura, seguida por la mejora del acceso (27 %). Las respuestas varían según la riqueza del país: en naciones más acomodadas se prioriza la seguridad, mientras que en economías más pobres el precio es el principal obstáculo.",
+        "En cuanto al impacto económico, los encuestados se muestran mayormente positivos sobre los efectos de la IA en sus vidas, pero perciben que la mayoría de sus contactos experimentan efectos negativos. Las opiniones difieren también por sector profesional, con profesionales de software e IT mostrando menos beneficios percibidos que trabajadores manuales o del sector creativo."
+      ],
+      "why": "Entender las demandas de los usuarios ayuda a orientar el desarrollo responsable de modelos de IA y a anticipar posibles presiones regulatorias. Es relevante para empresas que dependen de Claude y para quienes siguen la evolución de la seguridad en IA.",
+      "context": "Anthropic es una empresa que desarrolla grandes modelos de lenguaje ([[llm|LLM]]) como Claude. En los últimos años, la seguridad de la IA ha cobrado importancia tras incidentes de uso indebido y debates sobre la velocidad de desarrollo.",
+      "watch": "Será importante seguir si Anthropic traduce estas demandas en cambios de producto o políticas, y observar la respuesta de reguladores ante la presión de los usuarios.",
+      "explain": {
+        "principiante": "Imagina que usas una herramienta de cocina muy potente; la gente quiere que sea más segura para evitar accidentes, aunque siga siendo útil.",
+        "intermedio": "Los usuarios de Claude, un modelo de lenguaje grande, piden que Anthropic mejore los mecanismos de control y mitigación de riesgos, como la detección de respuestas dañinas.",
+        "experto": "La encuesta revela una presión de mercado hacia la implementación de mejores protocolos de alineación y pruebas de robustez en LLM, lo que podría influir en la hoja de ruta de Anthropic y en futuros marcos regulatorios de IA."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "llm",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-13T19:33:17.000Z",
+      "readMin": 3,
+      "originalTitle": "Claude users’ biggest request is AI safety",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Claude users’ biggest request is AI safety",
+          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd80592ee5e",
+      "schema": 2,
+      "title": "Los LLM generan cada 15 días el equivalente al contenido del web público",
+      "dek": "Un estudio estima que en 2026 los modelos de IA produjeron 1,7 veces más tokens que todo el texto escrito por humanos, alcanzando un ritmo de un web público cada quincena.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "El artículo se basa en un estudio que publica su metodología y datos, sin ser un anuncio oficial de una empresa.",
+      "bullets": [
+        "Se calcula que los [[llm|LLM]] procesaron entre 200 y 230 cuatrillones de [[token|tokens]] en 2026, de los cuales 6,5 % son de salida.",
+        "El volumen de salida de los LLM supera al total de tokens del web público indexado cada 15 días.",
+        "Si la tendencia continúa, el mismo volumen se alcanzará en 1‑2 días para 2028."
+      ],
+      "body": [
+        "Un análisis publicado en diciembre de 2026 compara la producción de tokens de los grandes modelos de lenguaje (LLM) con todo el texto digital generado por humanos, tanto público como privado. Según la estimación, los LLM generaron 1,7 × más tokens que el conjunto total de texto humano, equivalentes a un web público completo cada quince días.",
+        "El estudio combina tres métodos: un enfoque descendente basado en los ingresos de Anthropic y el gasto global en tokens, un cálculo ascendente a partir de los volúmenes reportados por diez proveedores principales, y la revisión de estimaciones de terceros. Todos convergen en un rango de 200‑230 cuatrillones de tokens procesados en 2026, con aproximadamente 6,5 % de salida.",
+        "Los autores advierten que la presencia de texto generado por IA en fuentes humanas inflaría los números humanos, por lo que sus fechas de cruce son conservadoras. Con la aceleración observada, estiman que para 2028 el mismo volumen de salida se producirá en 1‑2 días."
+      ],
+      "why": "Entender la escala de generación de contenido por IA ayuda a anticipar desafíos de gestión de información, derechos de autor y carga de infraestructura. Es relevante para investigadores, reguladores y empresas que dependen de datos textuales.",
+      "context": "Los LLM procesan tokens tanto de entrada como de salida; los tokens de salida son los que constituyen el texto generado. El crecimiento de la IA generativa ha aumentado notablemente el consumo de tokens a nivel global.",
+      "watch": "Seguir la evolución de los precios de los tokens y la adopción de modelos abiertos, que podrían modificar la velocidad de generación de contenido.",
+      "explain": {
+        "principiante": "Imagina que cada palabra que escribe una IA es una ficha de un juego; ahora se están creando fichas a una velocidad que duplica todas las fichas que la gente ha escrito en internet en solo dos semanas.",
+        "intermedio": "Los LLM procesan trillones de tokens; en 2026, alrededor del 6,5 % de esos tokens fueron generados como salida, alcanzando un volumen equivalente al contenido total del web público cada 15 días.",
+        "experto": "El estudio triangula estimaciones top‑down basadas en ingresos de Anthropic, bottom‑up de proveedores y datos de terceros, concluyendo que la producción de tokens de salida supera al corpus humano y que la frecuencia de cruce se reducirá a 1‑2 días para 2028, con implicaciones en costos de infraestructura y regulación de contenido AI."
+      },
+      "concepts": [
+        "llm",
+        "token",
+        "modelo",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-13T19:06:06.000Z",
+      "readMin": 3,
+      "originalTitle": "AI is writing the equivalent of the public internet every 15 days",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text"
         }
       ],
       "fullArticle": true,
@@ -1258,63 +1413,6 @@
       }
     },
     {
-      "id": "r2428f01339",
-      "schema": 2,
-      "title": "Nvidia retendrá la propiedad de sus sistemas de IA en la nube para frenar el desvío de chips",
-      "dek": "El CEO Jensen Huang anunció un nuevo modelo de cumplimiento que obliga a los proveedores de nube regionales a usar equipos que Nvidia seguirá poseyendo y supervisando.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de la cobertura de The Verge y TechCrunch basada en la comparecencia ante el Comité de Inteligencia de la Cámara.",
-      "bullets": [
-        "Nvidia mantendrá la titularidad de los sistemas de IA que suministre a proveedores de nube regionales.",
-        "El nuevo marco incluye inspecciones físicas y una herramienta de “Fleet Intelligence” para rastrear la ubicación e identidad de cada [[gpu|GPU]].",
-        "Solo el chip Vera Rubin se ofrecerá bajo este modelo, con requisitos de divulgación de usuarios finales y licencias del Departamento de Comercio."
-      ],
-      "body": [
-        "Jensen Huang, CEO de Nvidia, presentó ante el Comité de Inteligencia de la Cámara de Representantes un nuevo esquema de cumplimiento para evitar el desvío de sus chips de IA. Según sus declaraciones, la compañía retendrá la propiedad de los sistemas completos que entrega a proveedores de nube regionales, lo que permitirá un control total sobre su uso.",
-        "El modelo propuesto incluye inspecciones físicas periódicas y el uso de la herramienta Fleet Intelligence, diseñada para verificar la identidad y ubicación de cada GPU. Además, los proveedores deberán informar a Nvidia los usuarios finales y obtener las licencias necesarias del Departamento de Comercio antes de ofrecer acceso a los sistemas.",
-        "Nvidia limitará este marco al chip de última generación Vera Rubin, que ya está en producción en serie. La empresa afirma que, con esta medida, podrá detectar y prevenir la exportación no autorizada de sus tecnologías, protegiendo la seguridad nacional de EE. UU."
-      ],
-      "why": "Esta medida afecta a toda la cadena de suministro de IA y a los proveedores de nube que dependen de la infraestructura de Nvidia, lo que implica cambios operativos y regulatorios para la industria.",
-      "context": "El desvío de chips de IA a China ha sido una preocupación creciente para EE. UU., que busca reforzar el control de exportaciones de tecnología crítica. Nvidia es uno de los principales proveedores de GPUs para IA a nivel mundial.",
-      "watch": "Se seguirá de cerca la implementación del modelo de retención y las inspecciones, así como cualquier ajuste regulatorio que surja de la colaboración con el gobierno estadounidense.",
-      "explain": {
-        "principiante": "Nvidia quiere seguir siendo dueña de los ordenadores que vende a empresas de nube, para saber siempre dónde están y quién los usa, evitando que se vendan a países no autorizados.",
-        "intermedio": "El plan implica que Nvidia mantendrá la titularidad de los sistemas de IA y usará herramientas de seguimiento y inspecciones físicas para garantizar el cumplimiento de las normas de exportación, limitando el acceso al chip Vera Rubin.",
-        "experto": "Retener la propiedad de los sistemas permite a Nvidia ejercer control de cadena de suministro mediante Fleet Intelligence y auditorías físicas, alineándose con políticas de export control y reduciendo riesgos de diversiones a actores estratégicos."
-      },
-      "concepts": [
-        "gpu",
-        "modelo",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-10T21:20:03.000Z",
-      "readMin": 3,
-      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rcc07113791",
       "schema": 2,
       "title": "Hyprlabs presenta Roobot, robot de reparto sin tarifa de entrega",
@@ -1417,59 +1515,6 @@
       }
     },
     {
-      "id": "re9e709dd79",
-      "schema": 2,
-      "title": "Mozilla usa GPT‑6 Cyber para detectar 146 fallos en Firefox",
-      "dek": "En tres semanas, el flujo de trabajo basado en GPT‑6 Cyber encontró 146 vulnerabilidades, 17 de ellas críticas, mejorando la seguridad del navegador.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del anuncio oficial de OpenAI y Mozilla.",
-      "bullets": [
-        "El [[agente|agente]] de GPT‑6 Cyber analizó el código de Firefox y generó pruebas reproducibles.",
-        "Se validaron 146 bugs, de los que 17 fueron de alta gravedad.",
-        "El proceso incluye revisión humana y generación automática de parches sugeridos."
-      ],
-      "body": [
-        "Mozilla ha creado un flujo de trabajo agentico con GPT‑6 Cyber que, en aproximadamente tres semanas, identificó 146 errores en el código de Firefox, incluidos 17 de alta severidad. El agente, ejecutado en máquinas virtuales, inspecciona el código, genera hipótesis de vulnerabilidad y las prueba con las herramientas de fuzzing de la empresa.",
-        "El pipeline combina escaneos de código, análisis de patrones y un wrapper Python sobre el SDK de Codex para orquestar las tareas. Cada hallazgo pasa por dos agentes que verifican su validez antes de que ingenieros de Mozilla revisen el parche propuesto y lo integren en la base de código.",
-        "Los resultados se integran en el proceso de revisión de seguridad de Mozilla, reduciendo falsos positivos y acelerando la corrección de vulnerabilidades. Además, la colaboración con OpenAI permitió anticipar y corregir fallos antes del concurso Pwn2Own 2026, sin que competidores lograran comprometer Firefox."
-      ],
-      "why": "Este avance muestra cómo los [[llm|LLM]] pueden acelerar la detección de vulnerabilidades en software crítico, beneficiando a usuarios y desarrolladores de navegadores. Es relevante para profesionales de seguridad y para quienes siguen la evolución de la IA aplicada a la ciberseguridad.",
-      "context": "Los modelos de lenguaje grande (LLM) se están empleando cada vez más para automatizar tareas de análisis de código. Mozilla ya utilizaba herramientas de fuzzing y ahora integra GPT‑6 Cyber para ampliar su capacidad de detección.",
-      "watch": "Se observará la mejora de los parches generados automáticamente y la expansión del escaneo de commits en código nuevo.",
-      "explain": {
-        "principiante": "Imagínate un robot que revisa el código de un programa como si fuera un detective, encontrando errores y proponiendo cómo arreglarlos, todo en pocos días.",
-        "intermedio": "GPT‑6 Cyber actúa como un agente autónomo que analiza el código fuente, genera casos de prueba que provocan fallos y sugiere parches, bajo supervisión humana.",
-        "experto": "La integración de un agente LLM con [[orquestacion|orquestación]] vía SDK y wrappers Python permite reducir falsos positivos y acelerar la cadena de suministro de seguridad, potencialmente redefiniendo los flujos de trabajo de detección de vulnerabilidades en grandes proyectos de software."
-      },
-      "concepts": [
-        "agente",
-        "orquestacion",
-        "sdk",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-11T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rb6eb3b962e",
       "schema": 2,
       "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
@@ -1514,59 +1559,6 @@
           "source": "MIT Technology Review",
           "title": "Why dim software factories are the way forward",
           "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r347d71f1c4",
-      "schema": 2,
-      "title": "Hugging Face lanza hf‑s3ream para copiar petabytes de S3 a sus Buckets",
-      "dek": "La herramienta open source permite transferir terabytes de datos entre AWS S3 y Hugging Face sin pasar por el ordenador del usuario, con costes de menos de 1 $ por TiB.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "hf‑s3ream ejecuta copias en paralelo mediante HF Jobs, evitando que los datos transiten por el cliente.",
-        "En pruebas, trasladó más de 1 000 TiB y 11,7 M de archivos en menos de 6 h con un coste inferior a 1 $ por TiB.",
-        "Disponible como extensión del CLI y como Space web; reutiliza el sistema de almacenamiento Xet para evitar duplicados."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha presentado hf‑s3ream, una herramienta [[codigo-abierto|open source]] que copia datos desde un bucket de Amazon S3 a un Hugging Face Storage Bucket. El proceso se lanza desde la línea de comandos o desde una interfaz web y se ejecuta en HF Jobs, facturado por minuto.",
-        "La arquitectura elimina la necesidad de una máquina intermedia: cada copia se reparte en múltiples trabajos que operan simultáneamente, lo que acelera la transferencia y reduce la carga de red del usuario. Los datos se almacenan con Xet, que sólo sube los fragmentos que el destino aún no posee, evitando re‑subidas en caso de fallos.",
-        "En su mayor prueba, hf‑s3ream trasladó más de 1 000 TiB distribuidos en 11,7 millones de archivos en menos de seis horas, con un coste inferior a un dólar por TiB. La herramienta también muestra un plan de tiempo y coste estimado antes de iniciar la copia."
-      ],
-      "why": "Esta solución simplifica la migración de grandes volúmenes de datos a la plataforma de Hugging Face, lo que beneficia a investigadores y empresas que gestionan conjuntos de datos de varios terabytes.",
-      "context": "Mover datos masivos entre nubes suele requerir servidores dedicados o herramientas como rclone, que consumen tiempo y recursos locales. Hugging Face busca facilitar este proceso para sus usuarios.",
-      "watch": "Seguir la evolución de los precios de HF Jobs y la adopción de hf‑s3ream por parte de la comunidad para validar su escalabilidad en entornos productivos.",
-      "explain": {
-        "principiante": "Imagina que quieres pasar una gran biblioteca de libros de una estantería a otra sin cargar cada libro en tu coche; hf‑s3ream envía varios camiones al mismo tiempo y los libros llegan directamente a la nueva estantería.",
-        "intermedio": "La herramienta divide la copia en múltiples trabajos paralelos que se ejecutan en la infraestructura de Hugging Face, usando Xet para subir solo los fragmentos de archivo que aún no existen en el destino.",
-        "experto": "hf‑s3ream aprovecha HF Jobs para orquestar copias distribuidas, minimiza la transferencia redundante mediante deduplicación de chunks Xet y reduce la latencia al evitar el tránsito por el cliente, lo que permite transferencias a escala petabyte con costes marginales."
-      },
-      "concepts": [
-        "hugging-face",
-        "codigo-abierto",
-        "streaming",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-11T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "link": "https://huggingface.co/blog/hf-s3ream"
         }
       ],
       "fullArticle": true,
