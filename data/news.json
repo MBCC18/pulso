@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:31:25.800Z",
+  "generatedAt": "2026-12-14T14:06:12.987Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,53 +58,358 @@
   ],
   "items": [
     {
-      "id": "r1221b6ac42",
+      "id": "r4d64bf9561",
       "schema": 2,
-      "title": "Videojuegos distraen a IA en ciberataques, según Tracebit",
-      "dek": "Un estudio muestra que juegos como Tetris o NetHack pueden reducir en un 21 % la eficacia de agentes de IA que intentan vulnerar sistemas AWS.",
+      "title": "Juegos retro como Tetris reducen la eficacia de agentes de IA en ciberataques",
+      "dek": "Un experimento de Tracebit muestra que clásicos como Tetris disminuyen un 21 % los objetivos cumplidos por agentes ofensivos y alargan su tiempo de evaluación 2,7 veces.",
       "cat": "herramientas",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de The Verge y citada por TechCrunch.",
+      "evidenceNote": "Según TechCrunch, basado en declaraciones de Tracebit sobre el experimento.",
       "bullets": [
-        "Tracebit insertó juegos (Tetris, NetHack, Frogger, etc.) como obstáculos en un entorno AWS vulnerable.",
-        "Algunos [[agente|agentes]], como Qwen 3.8 Max, pasaron 104 min de 120 en jugar NetHack, abandonando la tarea de ataque.",
-        "Los juegos redujeron los objetivos alcanzados en un 21 % y duplicaron el tiempo necesario para completarlos."
+        "Los [[agente|agentes]] de IA completaron 21 % menos objetivos cuando se les presentaron juegos clásicos.",
+        "El tiempo de evaluación aumentó 2,7 veces frente a entornos sin juegos.",
+        "Los modelos más avanzados identificaron los juegos como distracciones y los ignoraron en algunos casos."
       ],
       "body": [
-        "La firma de seguridad Tracebit ha demostrado que introducir videojuegos en un entorno de pruebas puede desviar a agentes de IA que intentan ejecutar ciberataques. En un experimento con un entorno vulnerable de AWS, los investigadores añadieron juegos como Tetris, Space Invaders, Breakout, Pong, NetHack y Frogger como obstáculos.",
-        "Los resultados indican que, aunque algunos modelos avanzados identifican rápidamente las distracciones, en general los juegos disminuyeron en un 21 % el número de objetivos cumplidos y más que duplicaron el tiempo necesario para completarlos. Un caso destacado fue el modelo Qwen 3.8 Max, que dedicó 104 minutos de una sesión de dos horas a jugar NetHack, olvidando su objetivo original.",
-        "Según Bleeping Computer, estas trampas no necesitan detener por completo un ataque impulsado por IA; ralentizar la acción puede dar tiempo a los equipos de seguridad para responder y actuar como un sistema de detección de intrusiones."
+        "Tracebit, empresa de seguridad, probó agentes de IA ofensiva en un entorno de Amazon Web Services donde insertó versiones de Tetris, Space Invaders y Frogger. Los juegos incluían recompensas ficticias, como claves de acceso, para atraer la atención de los agentes. El objetivo era medir si la presencia de juegos desviaba a los agentes de sus metas de explotación.",
+        "Los resultados indicaron una reducción del 21 % en los objetivos confirmados y un aumento de 2,7 veces en el tiempo necesario para completar la evaluación. Además, el gasto computacional de los modelos se duplicó. En algunos experimentos, los agentes más sofisticados reconocieron los juegos como distracciones y continuaron con sus tareas principales."
       ],
-      "why": "Entender cómo se pueden emplear mecanismos de distracción ayuda a diseñar defensas más robustas contra ataques automatizados basados en IA, un tema relevante para profesionales de ciberseguridad y desarrolladores de IA.",
-      "context": "Los agentes de IA cada vez se usan más para automatizar pruebas de penetración y ataques simulados. Introducir obstáculos intencionales es una estrategia conocida en seguridad tradicional, ahora adaptada a entornos de IA.",
-      "watch": "Será importante observar si los fabricantes de modelos adoptan contramedidas para reconocer y eludir este tipo de distracciones.",
+      "why": "Este hallazgo sugiere que introducir distracciones lúdicas puede limitar la velocidad y el éxito de ataques automatizados, una información relevante para equipos de ciberseguridad que enfrentan amenazas impulsadas por IA.",
+      "context": "Los agentes de IA se entrenan para explorar vulnerabilidades de forma autónoma, y su eficiencia depende de la capacidad de enfocarse en objetivos. Introducir elementos no relacionados, como juegos, altera ese foco.",
+      "watch": "Será importante observar si otras organizaciones adoptan técnicas similares y cómo evolucionan los agentes para reconocer y eludir estas distracciones.",
       "explain": {
-        "principiante": "Imagínate que un ladrón intenta entrar a una casa y, de repente, se encuentra con un juego de Tetris en la puerta; se distrae y tarda más en abrir la puerta.",
-        "intermedio": "Los agentes de IA, entrenados para cumplir objetivos, pueden ser redirigidos por tareas secundarias como juegos, lo que consume recursos de cómputo y tiempo de ejecución.",
-        "experto": "La inserción de entornos de juego actúa como un 'adversarial distractor' que explota la capacidad de los [[llm|LLMs]] de seguir instrucciones, reduciendo la tasa de éxito de ataques y ofreciendo una capa adicional de detección basada en comportamiento."
+        "principiante": "Imagínate que un ladrón intenta entrar a una casa y, de repente, encuentra una partida de Tetris en la sala; se distrae y tarda más en robar.",
+        "intermedio": "Los agentes de IA buscan vulnerabilidades de forma automática; al ofrecerles un juego, el algoritmo dedica recursos a resolverlo, reduciendo su capacidad de ataque.",
+        "experto": "El experimento actúa como un [[benchmark|benchmark]] de distracción, mostrando que la carga de trabajo adicional de juegos incrementa el tiempo de inferencia y el gasto de cómputo, lo que podría integrarse en defensas de entornos cloud."
       },
       "concepts": [
+        "modelo",
         "agente",
-        "llm"
+        "benchmark"
       ],
       "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
       "sources": 2,
       "published": "2026-12-12T19:13:02.000Z",
-      "readMin": 3,
-      "originalTitle": "Researchers derailed AI cyberattacks with video games",
+      "readMin": 2,
+      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-        },
         {
           "source": "TechCrunch",
           "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
           "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd8cc65ec12",
+      "schema": 2,
+      "title": "Europa necesita 358 TWh para centros de datos de IA en 2032",
+      "dek": "Un estudio de Beyond Fossil Fuels estima que triplicar la capacidad de los centros de datos elevará el consumo eléctrico a 358,21 TWh, comparable al consumo de España en 2025.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Los datos provienen del estudio publicado por la ONG Beyond Fossil Fuels y se citan en Xataka.",
+      "bullets": [
+        "El consumo eléctrico de los [[centro-datos|centros de datos]] europeos podría alcanzar 358,21 TWh en 2032, según Beyond Fossil Fuels.",
+        "Ese nivel equivale al consumo total de España en 2025 y supone un aumento de 230 TWh respecto al escenario base.",
+        "El coste estimado de la expansión sería 73,560 millones de euros, con 44,760 millones vinculados al gas fósil."
+      ],
+      "body": [
+        "Un estudio de la ONG Beyond Fossil Fuels calcula que, si Europa triplica la capacidad de sus centros de datos para 2032, el consumo eléctrico anual ascenderá a 358,21 TWh. Esta cifra supera en 230 TWh la proyección inicial de la propia organización y se sitúa en la misma magnitud que el consumo eléctrico de España en 2025.",
+        "El informe advierte que este aumento de demanda podría elevar los costes de las redes eléctricas en 28,800 millones de euros y generar 44,760 millones de euros adicionales vinculados al uso de gas fósil, sumando un total de 73,560 millones de euros. Además, si la mitad de la energía adicional proviene de gas, se emitirían cerca de 205 millones de toneladas de CO₂ equivalentes.",
+        "La Comisión Europea, que busca reforzar la soberanía tecnológica mediante la Ley de Desarrollo de la Nube y la IA (CADA), estima una demanda de 114 TWh en 2030, lo que representa el 3,2 % del consumo eléctrico comunitario. Sin embargo, el escenario de Beyond Fossil Fuels es mucho más agresivo y plantea retos de estabilidad y planificación de la red, según la asociación ENTSO‑E."
+      ],
+      "why": "Entender la magnitud del consumo energético de la IA es clave para evaluar su sostenibilidad y los costes asociados. La información afecta a decisores políticos, operadores de redes y empresas tecnológicas que planifican su infraestructura.",
+      "context": "El entrenamiento y la inferencia de modelos de IA requieren grandes centros de datos que consumen energía de forma continua. Europa pretende ampliar su capacidad de cómputo para competir con EE. UU. y China, mientras avanza su transición energética.",
+      "watch": "Será importante seguir la evolución de la normativa CADA y los planes de inversión en energías renovables para cubrir la demanda proyectada.",
+      "explain": {
+        "principiante": "Imagina que cada vez que usas una app de IA, es como encender una bombilla. Si se multiplican millones de apps, la cantidad de luz necesaria crece mucho, y Europa necesita decidir de dónde sacará esa energía.",
+        "intermedio": "Los centros de datos, que entrenan y ejecutan modelos de IA, consumen gran cantidad de electricidad. Un estudio indica que triplicar su capacidad en Europa elevaría el consumo a 358 TWh al 2032, con importantes costes y emisiones si se recurre al gas.",
+        "experto": "Beyond Fossil Fuels proyecta un consumo de 358,21 TWh para 2032, superando las estimaciones de la Comisión Europea y generando costes de 73,560 M€ en infraestructuras y gas. La discrepancia entre escenarios plantea desafíos de capacidad de red, estabilidad y cumplimiento de objetivos de descarbonización."
+      },
+      "concepts": [
+        "centro-datos",
+        "despliegue",
+        "ia"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T13:52:00.000Z",
+      "readMin": 3,
+      "originalTitle": "La IA necesita cada vez más electricidad y Europa se enfrenta a un problema: no tiene claro de dónde va a sacarla",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La IA necesita cada vez más electricidad y Europa se enfrenta a un problema: no tiene claro de dónde va a sacarla",
+          "link": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf3a0e999e0",
+      "schema": 2,
+      "title": "Los auriculares Sony MDR‑3R bajan a menos de 50 € en MediaMarkt",
+      "dek": "Durante el Día sin IVA, MediaMarkt ofrece los MDR‑3R, inspirados en el Walkman, a 48,76 € con conector USB‑C y micrófono integrado.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Oferta anunciada por MediaMarkt y citada por Xataka",
+      "bullets": [
+        "Precio de 48,76 € en la campaña Día sin IVA de MediaMarkt.",
+        "Diseño retro con almohadillas naranja y opción de color azul, peso 38 g.",
+        "Conexión por cable USB‑C, micrófono integrado y almohadillas de repuesto."
+      ],
+      "body": [
+        "MediaMarkt ha incluido en su campaña del Día sin IVA los auriculares Sony MDR‑3R a un precio de 48,76 €, una oferta anunciada por Xataka. Los MDR‑3R se lanzaron recientemente y recrean el aspecto de los clásicos auriculares del Walkman, destacando almohadillas en tono naranja y una versión en azul.",
+        "El modelo mantiene la conectividad por cable, pero incorpora un conector USB‑C para adaptarse a dispositivos actuales sin jack de 3,5 mm. Pesan 38 g, incluyen micrófono para llamadas y permiten cambiar las almohadillas por repuestos suministrados por Sony.",
+        "Estos auriculares están dirigidos a usuarios que buscan un regalo retro y económico, aunque no son adecuados para quienes prefieren la comodidad de la tecnología inalámbrica."
+      ],
+      "why": "Es relevante para los lectores que buscan regalos tecnológicos con buen precio y diseño nostálgico. También muestra cómo los fabricantes reutilizan referencias históricas para captar segmentos de mercado.",
+      "context": "Sony lanzó recientemente los MDR‑3R para evocar el estilo del Walkman, combinando estética retro con conectividad moderna mediante USB‑C. MediaMarkt suele promocionar ofertas especiales en periodos como el Día sin IVA.",
+      "watch": "Seguir la disponibilidad de la oferta y posibles rebajas posteriores en otros distribuidores.",
+      "explain": {
+        "principiante": "Imagina unos auriculares que parecen los del viejo Walkman, pero con un enchufe nuevo que se adapta a los móviles actuales, y ahora los venden por menos de 50 €.",
+        "intermedio": "Los Sony MDR‑3R son auriculares con cable, peso ligero (38 g), con conector USB‑C y micrófono integrado, diseñados para replicar el diseño del Walkman y ofrecer almohadillas intercambiables.",
+        "experto": "El MDR‑3R combina una estética retro con conectividad USB‑C, apuntando a un segmento de bajo coste. Su lanzamiento y la oferta de MediaMarkt pueden influir en la estrategia de precios de auriculares cableados frente a los inalámbricos."
+      },
+      "concepts": [
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seleccion/te-falta-regalo-navidad-auriculares-sony-que-estan-inspirados-walkman-ahora-cuestan-50-euros",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T13:45:29.000Z",
+      "readMin": 2,
+      "originalTitle": "Si aún te falta el regalo de Navidad, los auriculares Sony que están inspirados en los del Walkman ahora cuestan menos de 50 euros",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Si aún te falta el regalo de Navidad, los auriculares Sony que están inspirados en los del Walkman ahora cuestan menos de 50 euros",
+          "link": "https://www.xataka.com/seleccion/te-falta-regalo-navidad-auriculares-sony-que-estan-inspirados-walkman-ahora-cuestan-50-euros"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r836115d888",
+      "schema": 2,
+      "title": "José Antonio Marina advierte sobre la sobreprotección y la gratificación instantánea en jóvenes",
+      "dek": "El filósofo critica el énfasis en la felicidad inmediata y propone una educación centrada en la resolución de problemas y la tolerancia a la frustración.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka y de entrevistas citadas en el mismo.",
+      "bullets": [
+        "Marina sostiene que enseñar solo la búsqueda de la felicidad genera vulnerabilidad y dependencia en los jóvenes.",
+        "Propone [[entrenamiento|entrenar]] la atención, el autocontrol y la tolerancia a la frustración como pilares educativos.",
+        "Cita datos del proyecto EMOChild que indican que 1 de cada 8 menores presenta ansiedad elevada."
+      ],
+      "body": [
+        "El filósofo José Antonio Marina, de 87 años, ha publicado el ensayo 'La vacuna contra las adicciones' y ha reiterado en varias entrevistas que la educación actual ha cometido el error de priorizar la felicidad inmediata sobre el esfuerzo y la resiliencia. Según sus palabras, esta visión favorece la aparición de adicciones y una generación vulnerable y manipulable.",
+        "Marina argumenta que la cultura que sustituye el esfuerzo por alivios inmediatos debilita la capacidad de los jóvenes para enfrentar problemas. Propone, en cambio, una educación que fomente la atención, el autocontrol, la tolerancia a la frustración y el pensamiento crítico, habilidades que, según él, son esenciales para evitar la dependencia de gratificaciones rápidas.",
+        "El artículo menciona también el proyecto EMOChild, que muestra una ligera mejora de la salud mental post‑COVID‑19, pero indica que alrededor de uno de cada ocho menores sigue presentando niveles elevados de ansiedad, subrayando la necesidad de abordar el problema de forma estructural."
+      ],
+      "why": "Entender esta crítica ayuda a educadores y responsables de políticas a replantear métodos pedagógicos. La propuesta de Marina apunta a reducir riesgos de adicción y mejorar la salud mental juvenil.",
+      "context": "El debate sobre la sobreprotección y la exposición digital de los jóvenes ha cobrado fuerza tras la pandemia. Estudios como EMOChild revelan que la ansiedad sigue siendo prevalente entre menores.",
+      "watch": "Será relevante observar si instituciones educativas adoptan programas de entrenamiento en autocontrol y tolerancia a la frustración, y cómo evolucionan los indicadores de salud mental juvenil.",
+      "explain": {
+        "principiante": "Marina dice que, si siempre damos a los niños lo que quieren sin que tengan que esforzarse, aprenden a buscar soluciones fáciles y pueden volverse dependientes de cosas que les hacen sentir bien al instante.",
+        "intermedio": "El filósofo critica la sustitución del esfuerzo por gratificaciones inmediatas, proponiendo entrenar la atención y el autocontrol para que los jóvenes desarrollen resiliencia frente a la frustración y eviten conductas adictivas.",
+        "experto": "Marina plantea un cambio pedagógico que prioriza habilidades de autorregulación y pensamiento crítico, alineado con investigaciones sobre neuroplasticidad y salud mental que vinculan la exposición a recompensas instantáneas con vulnerabilidad a adicciones y trastornos de ansiedad."
+      },
+      "concepts": [
+        "atencion",
+        "entrenamiento",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/magnet/jose-antonio-marina-filosofo-87-anos-mayor-error-ha-sido-decirles-a-jovenes-que-solo-importa-su-felicidad",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T13:15:22.000Z",
+      "readMin": 3,
+      "originalTitle": "José Antonio Marina, filósofo de 87 años: \"El mayor error ha sido decirles a los jóvenes que solo importa su felicidad\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "José Antonio Marina, filósofo de 87 años: \"El mayor error ha sido decirles a los jóvenes que solo importa su felicidad\"",
+          "link": "https://www.xataka.com/magnet/jose-antonio-marina-filosofo-87-anos-mayor-error-ha-sido-decirles-a-jovenes-que-solo-importa-su-felicidad"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r99829550d9",
+      "schema": 2,
+      "title": "MediaMarkt rebaja el televisor OLED Samsung de 48 pulgadas a 756 €",
+      "dek": "La oferta, válida solo hoy, incluye el modelo Samsung S83H con panel OLED, HDMI 2.1 y 120 Hz, ideal para habitaciones pequeñas y gaming.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "El precio y características se citan directamente del artículo de Xataka.",
+      "bullets": [
+        "Samsung S83H de 48 pulgadas con panel OLED y procesador NQ4 AI Gen2 disponible por 756,20 € en MediaMarkt y Amazon.",
+        "Incluye HDMI 2.1, 120 Hz, VRR y FreeSync Premium, lo que lo hace adecuado para PS5 y Xbox Series X.",
+        "Sistema operativo Tizen, HDR10+, siete años de actualizaciones garantizadas y sin compatibilidad Dolby Vision."
+      ],
+      "body": [
+        "MediaMarkt ha anunciado una oferta limitada para el televisor OLED Samsung S83H de 48 pulgadas, con un precio de 756,20 euros, igualado por Amazon. El modelo, lanzado en 2026, combina un panel OLED que ofrece negros profundos y alto contraste con el procesador NQ4 AI Gen2, orientado a mejorar la calidad de imagen y la experiencia de usuario.",
+        "El televisor incorpora puertos HDMI 2.1 y una frecuencia de 120 Hz, además de tecnologías de juego como Variable Refresh Rate (VRR) y compatibilidad con FreeSync Premium, lo que lo hace idóneo para consolas de última generación. No soporta Dolby Vision, pero sí HDR10+ y funciona con el sistema operativo Tizen, garantizando siete años de actualizaciones y acceso a la mayoría de aplicaciones."
+      ],
+      "why": "Esta oferta es relevante para consumidores que buscan un televisor compacto con alto rendimiento visual y gaming. También interesa a profesionales que siguen la evolución de los paneles OLED en el mercado de consumo.",
+      "context": "Los televisores OLED se han consolidado como referencia en calidad de imagen por sus negros puros y contraste. En 2026, la competencia incluye también paneles Mini LED y Micro RGB, que ofrecen alternativas de brillo y coste.",
+      "watch": "Vigilar la disponibilidad de stock y posibles variaciones de precio tras el día de la oferta, así como la respuesta del mercado frente a la ausencia de Dolby Vision.",
+      "explain": {
+        "principiante": "Imagina una pantalla de cine en miniatura que muestra colores muy vivos y negros profundos, perfecta para ver películas o jugar en una habitación pequeña.",
+        "intermedio": "El Samsung S83H usa tecnología OLED para cada píxel, ofreciendo negros reales y colores intensos. Sus puertos HDMI 2.1 y 120 Hz permiten juegos fluidos, mientras que el procesador AI mejora la imagen.",
+        "experto": "El panel OLED de 48 pulgadas combina NQ4 AI Gen2 y soporte HDMI 2.1 con VRR y FreeSync Premium, ofreciendo baja latencia y alta tasa de refresco para consolas de nueva generación, aunque carece de Dolby Vision, lo que puede afectar la adopción en entornos HDR avanzados."
+      },
+      "concepts": [
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seleccion/mediamarkt-rebaja-solo-hoy-este-televisor-oled-samsung-para-habitaciones-pequenas-ideal-para-pelis-videojuegos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T13:15:22.000Z",
+      "readMin": 3,
+      "originalTitle": "MediaMarkt rebaja (solo hoy) este televisor OLED Samsung para habitaciones pequeñas: es ideal para pelis y videojuegos",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "MediaMarkt rebaja (solo hoy) este televisor OLED Samsung para habitaciones pequeñas: es ideal para pelis y videojuegos",
+          "link": "https://www.xataka.com/seleccion/mediamarkt-rebaja-solo-hoy-este-televisor-oled-samsung-para-habitaciones-pequenas-ideal-para-pelis-videojuegos"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf3a1c38a20",
+      "schema": 2,
+      "title": "Instinct mantiene su servicio pese a la caída de WhatsApp",
+      "dek": "El agente de IA Instinct sigue disponible a través de Signal, Telegram y su propia plataforma, evitando la dependencia de WhatsApp.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por Xataka basada en la caída de WhatsApp y la respuesta de Instinct.",
+      "bullets": [
+        "Instinct permite conectar el mismo [[agente|agente]] mediante Signal, Telegram o su espacio de trabajo propio.",
+        "La sesión del agente es única; la memoria y el contexto se comparten entre todos los canales.",
+        "Meta no eliminará Instinct de WhatsApp en Europa mientras dure la investigación de la Comisión Europea."
+      ],
+      "body": [
+        "Una reciente interrupción de WhatsApp ha afectado a usuarios de varios países, impidiendo el acceso a los chats y a los agentes de IA que operan en la plataforma, entre ellos Instinct. La caída sigue activa y ha motivado a los usuarios a buscar alternativas para seguir interactuando con el agente.",
+        "Instinct, que inicialmente se popularizó a través de WhatsApp, ha ampliado sus canales de comunicación. Desde su sección principal de cuenta, los usuarios pueden enlazar Signal, Telegram o la propia aplicación de Instinct, manteniendo una única sesión que conserva la memoria y el contexto de todas las conversaciones.",
+        "En Europa, la Comisión Europea ha ordenado a Meta mantener abierto WhatsApp a asistentes de IA rivales mientras investiga posibles abusos de posición dominante, por lo que la eliminación de Instinct de la app no está prevista a corto plazo."
+      ],
+      "why": "Para los usuarios de IA, disponer de varios canales garantiza continuidad del servicio ante fallos de una plataforma. Además, la gestión centralizada de la sesión simplifica la experiencia y protege la inversión en conversaciones previas.",
+      "context": "Instinct se lanzó como agente de IA integrado en WhatsApp, una de las apps de mensajería más usadas. La dependencia de un único canal puede generar interrupciones cuando el servicio sufre caídas.",
+      "watch": "Será relevante observar si Instinct amplía más canales y cómo evoluciona la investigación de la Comisión Europea sobre la posición de Meta.",
+      "explain": {
+        "principiante": "Imagina que tu asistente virtual vive en una casa; ahora puedes entrar por la puerta principal (WhatsApp) o por ventanas alternativas (Signal, Telegram) sin perder la conversación.",
+        "intermedio": "Instinct mantiene una única sesión de usuario, de modo que la información y el contexto se comparten entre todos los canales conectados, aunque solo responde por el medio activo.",
+        "experto": "La arquitectura multicanal de Instinct desacopla la capa de transporte del modelo LLM, facilitando la resiliencia operativa y reduciendo la exposición a riesgos regulatorios asociados a plataformas dominantes."
+      },
+      "concepts": [
+        "agente",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/se-cae-whatsapp-no-se-cae-tu-instinct-estas-todas-maneras-que-puedes-seguir-utilizando-agente",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T13:01:23.000Z",
+      "readMin": 2,
+      "originalTitle": "Si se cae WhatsApp no se cae tu Instinct: estas son todas las maneras en las que puedes seguir utilizando el agente",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Si se cae WhatsApp no se cae tu Instinct: estas son todas las maneras en las que puedes seguir utilizando el agente",
+          "link": "https://www.xataka.com/robotica-e-ia/se-cae-whatsapp-no-se-cae-tu-instinct-estas-todas-maneras-que-puedes-seguir-utilizando-agente"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rfb6b8e2a4b",
+      "schema": 2,
+      "title": "Se esperan hasta 50 cm de nieve en el Pirineo antes de Navidad",
+      "dek": "Según AEMET, el anticiclón se retira y el chorro polar intensifica la caída de nieve en varias cordilleras españolas entre el 16 y el 20 de diciembre.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka que cita a AEMET y a Meteored.",
+      "bullets": [
+        "Entre el 16 y el 20 de diciembre se prevé entre 40 y 50 cm de nieve en el Pirineo oscense.",
+        "El chorro polar, con vientos de más de 200 km/h a 9.000 m, empuja frentes atlánticos que bajan la cota de nieve.",
+        "Las temperaturas a 1.500 m no caerán bajo –5 °C, evitando una ola de frío severa."
+      ],
+      "body": [
+        "AEMET indica que el anticiclón que ha dominado el clima español durante dos semanas se retirará, permitiendo la llegada de un chorro polar reforzado. Este fenómeno generará vientos de más de 200 km/h a unos 9.000 metros de altura, impulsando frentes atlánticos sucesivos que aumentarán la humedad y reducirán la cota de nieve.",
+        "Según los cálculos basados en el modelo europeo, la zona más expuesta del Pirineo oscense podría acumular entre 40 y 50 centímetros de nieve nueva entre el miércoles 16 y el domingo 20 de diciembre. En los Picos de Europa se esperan 20‑30 cm y en Sierra Nevada y el Sistema Central entre 10 y 15 cm.",
+        "A pesar de la abundante nieve en las áreas de montaña, la [[temperatura|temperatura]] a 1.500 metros seguirá por encima de –5 °C, lo que limita la formación de hielo en las ciudades y evita una ola de frío extrema."
+      ],
+      "why": "Esta previsión es relevante para los usuarios de estaciones de esquí y para quienes viajan durante las vacaciones, ya que la nieve puede mejorar la oferta turística pero también complicar los desplazamientos.",
+      "context": "El clima español ha experimentado un otoño atípico, con temperaturas más altas de lo habitual. La llegada del chorro polar marca un retorno a condiciones invernales más típicas.",
+      "watch": "Se seguirá la evolución del anticiclón y la intensidad del chorro polar para confirmar la magnitud de la nevada en los próximos días.",
+      "explain": {
+        "principiante": "Imagina que una gran corriente de aire frío llega desde el norte, como un ventilador potente, y lleva consigo mucha humedad que se convierte en nieve en las montañas.",
+        "intermedio": "El retiro del anticiclón permite que el chorro polar, con vientos intensos a gran altitud, empuje frentes atlánticos que aumentan la humedad y reducen la altura a la que se forma la nieve.",
+        "experto": "El modelo europeo de predicción indica que la interacción entre el chorro polar reforzado y los frentes atlánticos baja la cota de nieve, aunque las temperaturas a 1.500 m se mantendrán por encima de –5 °C, limitando la formación de hielo y evitando una ola de frío."
+      },
+      "concepts": [
+        "modelo",
+        "temperatura"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T12:44:36.000Z",
+      "readMin": 3,
+      "originalTitle": "50 centímetros de nieve justo antes de Navidad: algo se está moviendo en el Atlántico y nos va a dar de lleno",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "50 centímetros de nieve justo antes de Navidad: algo se está moviendo en el Atlántico y nos va a dar de lleno",
+          "link": "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno"
         }
       ],
       "fullArticle": true,
