@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:06:12.987Z",
+  "generatedAt": "2026-12-14T19:39:54.144Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,432 @@
     }
   ],
   "items": [
+    {
+      "id": "r91f91bd975",
+      "schema": 2,
+      "title": "Apple pospone Siri Recap y Live Rewind en la actualización 27.3",
+      "dek": "La nueva versión de software incluye mejoras en Siri AI y nuevos idiomas, pero mantiene los dos módulos de audio en beta.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por TechCrunch basada en el anuncio oficial de Apple.",
+      "bullets": [
+        "Siri Recap y Live Rewind siguen solo en versiones beta y no se lanzarán al público con la actualización 27.3.",
+        "La actualización amplía Siri AI a cuatro idiomas nuevos y la integra en más aplicaciones, como el iPad Camera y HomePod mini 2.",
+        "Se añaden funciones de IA en apps propias de Apple, soporte de Dark Mode adaptativo en Safari y mejoras en Health y Fitness+."
+      ],
+      "body": [
+        "Apple ha anunciado que la actualización de software 27.3 no incluirá los módulos de audio Siri Recap y Live Rewind para el público general. Ambos seguirán disponibles en las versiones beta para desarrolladores y usuarios avanzados, mientras la compañía los refina tras recibir comentarios.",
+        "El foco de la actualización es mejorar la capacidad de Siri AI al interactuar con aplicaciones nativas, añadiendo soporte para chino tradicional, noruego, turco y vietnamita, y ampliando su presencia a dispositivos como HomePod mini 2 y la cámara del iPad.",
+        "Entre las novedades, Siri podrá gestionar tareas en apps como Calendario, Mensajes o Salud, y se incorpora una función similar a Circle to Search que permite preguntar sobre elementos señalados con el Apple Pencil. Safari gana modo oscuro adaptativo y pestañas verticales."
+      ],
+      "why": "Esta decisión muestra la prioridad de Apple en pulir la experiencia de IA antes de un despliegue masivo, lo que afecta a usuarios que dependen de Siri para productividad y accesibilidad.",
+      "context": "Siri Recap y Live Rewind son herramientas de inteligencia de audio que transcriben y resumen conversaciones en tiempo real. Apple ha estado integrando cada vez más IA generativa en sus productos.",
+      "watch": "Es necesario seguir si Apple lanza finalmente estos módulos en una próxima actualización y cómo evoluciona la adopción de los nuevos idiomas y funciones de Siri AI.",
+      "explain": {
+        "principiante": "Apple ha retrasado dos funciones que convierten lo que dices en texto y resúmenes, pero sigue mejorando su asistente de voz en más idiomas y aplicaciones.",
+        "intermedio": "Siri Recap y Live Rewind, que usan IA para transcribir y resumir audio, permanecen en beta mientras Apple refina su precisión. La actualización 27.3 amplía la cobertura lingüística y la integración de Siri en apps nativas.",
+        "experto": "El aplazamiento indica que Apple prioriza la robustez del pipeline de procesamiento de audio antes de un despliegue global, mientras fortalece su arquitectura híbrida de IA on‑device y Private Cloud Compute para ampliar funcionalidades en ecosistemas de apps y nuevos idiomas."
+      },
+      "concepts": [
+        "caracteristicas",
+        "computo"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-14T18:16:12.000Z",
+      "readMin": 3,
+      "originalTitle": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        },
+        {
+          "source": "The Verge",
+          "title": "Apple is delaying Siri Recap and Live Rewind",
+          "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r596894ac2d",
+      "schema": 2,
+      "title": "OpenAI y NORAD lanzan actividades navideñas en ChatGPT",
+      "dek": "Tres nuevas experiencias – diseño de elfos, taller de juguetes y creador de historias – están disponibles en la sección Holiday Workshop de NORAD.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "OpenAI y NORAD amplían su colaboración con tres actividades interactivas dentro de ChatGPT.",
+        "Los usuarios pueden diseñar un elfo, personalizar un juguete y crear una historia navideña usando la IA.",
+        "Las actividades se encuentran en el NORAD Holiday Workshop en www.NORADSanta.org."
+      ],
+      "body": [
+        "OpenAI ha anunciado una nueva experiencia dentro de ChatGPT en colaboración con el North American Aerospace Defense Command (NORAD). La iniciativa, que forma parte del tradicional seguimiento de Santa, incluye tres actividades diseñadas para familias durante la época festiva.",
+        "La primera, \"Dress Your Elf\", permite a los usuarios elegir ropa, peinados, colores y accesorios para crear su propio elfo, y generar una página para colorear mediante ChatGPT. La segunda, \"Toy Workshop\", ofrece la personalización de un juguete con detalles como alas o brillo festivo, y una visualización de cómo quedaría. La tercera, \"Story Creator\", invita a rellenar huecos en clásicos como \"The Nutcracker\" y \"A Christmas Carol\", para que la IA continúe la narración y produzca un relato listo para leer en voz alta.",
+        "Todas las actividades están accesibles a través del NORAD Holiday Workshop, disponible en la web de NORAD (www.NORADSanta.org) junto a otras propuestas navideñas."
+      ],
+      "why": "Esta colaboración muestra cómo los [[llm|modelos de lenguaje]] pueden integrarse en experiencias lúdicas y educativas, ampliando el uso de la IA más allá de entornos profesionales.",
+      "context": "OpenAI ha incorporado funcionalidades interactivas en ChatGPT, mientras que NORAD mantiene su tradición anual de seguir el recorrido de Santa, combinando ambas iniciativas para ofrecer contenido festivo.",
+      "watch": "Se observará la adopción de estas actividades por parte de familias y posibles ampliaciones de la colaboración en futuras ediciones.",
+      "explain": {
+        "principiante": "Imagina que ChatGPT es como un asistente que ayuda a los niños a dibujar un elfo, inventar un juguete o contar una historia de Navidad, todo con solo indicar sus ideas.",
+        "intermedio": "La IA de ChatGPT genera imágenes y textos a partir de las elecciones del usuario, combinando generación de contenido visual y narrativo en tiempo real.",
+        "experto": "La integración de capacidades generativas de LLM en una interfaz de usuario dirigida a consumidores demuestra la expansión de [[api|APIs]] de IA en aplicaciones de ocio, con implicaciones para la personalización de contenido y la gestión de derechos de autor."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-14T20:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "link": "https://openai.com/index/norad-tracks-santa-2026"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r250fe17bbc",
+      "schema": 2,
+      "title": "OpenAI lanza Skydive, interfaz que controla el PC con voz y texto",
+      "dek": "Skydive permite a usuarios de ChatGPT Pro y Business Premium ejecutar acciones en macOS a más de diez veces la velocidad de la función anterior, con soporte de voz y anotaciones en pantalla.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "Skydive se integra en la app de escritorio de ChatGPT para macOS y está disponible para usuarios Pro fuera del EEE, Reino Unido y Suiza, y para Business Premium a nivel global.",
+        "La velocidad de ejecución es 17‑26× superior a la función de uso de ordenador anterior, completando tareas en unos 2 minutos frente a 11 minutos.",
+        "Se basa en la familia de modelos GPT‑6, transmite vídeo en tiempo real y audio continuo al modelo, y mantiene salvaguardas de seguridad en tiempo real."
+      ],
+      "body": [
+        "OpenAI ha puesto en marcha Skydive, una nueva interfaz que permite controlar el ordenador mediante texto o voz desde la aplicación de escritorio de ChatGPT para macOS. La funcionalidad está dirigida a usuarios Pro fuera del Área Económica Europea, Reino Unido y Suiza, y a todos los usuarios Business Premium a nivel mundial, con planes de ampliarse a Windows próximamente.",
+        "Skydive aprovecha los avances de la familia de modelos GPT‑6, enviando un flujo continuo de vídeo del escritorio y audio al modelo, lo que elimina el ciclo de captura de pantalla tradicional. Según los datos de OpenAI, la respuesta del modelo es 17‑26 veces más rápida que la versión anterior, reduciendo el tiempo medio de una tarea de 11 a 2 minutos, y superando el promedio humano de 1,6 horas.",
+        "La herramienta muestra en pantalla anotaciones, dibujos y texto para guiar al usuario, y permite interrumpir o modificar la ejecución en cualquier momento. OpenAI ha reforzado sus sistemas de seguridad para bloquear acciones potencialmente peligrosas en tiempo real y garantiza que ni imágenes ni vídeos se almacenan."
+      ],
+      "why": "Skydive muestra cómo los modelos de gran escala pueden interactuar con el entorno de escritorio de forma casi instantánea, lo que abre nuevas posibilidades de productividad para profesionales que usan IA en su flujo de trabajo diario.",
+      "context": "Hasta ahora, la función de uso de ordenador de ChatGPT operaba mediante capturas de pantalla intermitentes, lo que limitaba la velocidad y la fluidez de la interacción. La llegada de modelos multimodales como GPT‑6 permite procesar vídeo y audio en tiempo real.",
+      "watch": "Se seguirá de cerca la expansión a Windows y a usuarios en el EEE, así como la evolución de las salvaguardas de seguridad ante usos más complejos.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que ve lo que haces en la pantalla y, con solo decirle o escribirle lo que quieres, mueve el ratón y hace clic por ti, casi al instante.",
+        "intermedio": "Skydive envía un vídeo continuo del escritorio y audio al modelo GPT‑6, que interpreta la información y ejecuta acciones en tiempo real, superando el método anterior de capturas de pantalla por solicitud.",
+        "experto": "Al combinar [[inferencia|inferencia]] multimodal en tiempo real con una arquitectura optimizada de streaming, Skydive reduce la latencia de computer-use en un factor de 17‑26, manteniendo alineación y seguridad mediante filtros de acción en tiempo real."
+      },
+      "concepts": [
+        "computer-use",
+        "modelo",
+        "benchmark",
+        "inferencia"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-14T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Meet Skydive",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Meet Skydive",
+          "link": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ref287b396f",
+      "schema": 2,
+      "title": "Nvidia recomienda invertir en datos y flujos de trabajo para adaptar modelos abiertos",
+      "dek": "Según la propia Nvidia, la mayor ventaja competitiva de las empresas será su capacidad para actualizar y evaluar continuamente modelos abiertos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada directamente por Nvidia en su blog oficial.",
+      "bullets": [
+        "Los activos más valiosos son los datos internos, evaluaciones y flujos de trabajo que permiten el posentrenamiento.",
+        "Empresas como Shopify y CrowdStrike mejoran sus [[agente|agentes]] mediante ciclos nocturnos de revisión y re‑entrenamiento.",
+        "Nvidia ofrece herramientas como NeMo Gym y NeMo RL para automatizar la evaluación y el posentrenamiento."
+      ],
+      "body": [
+        "Nvidia explica que, a medida que los modelos de IA evolucionan cada pocos meses, la clave para las compañías no es solo adquirir el modelo más potente, sino adaptarlo a sus propios datos y procesos mediante posentrenamiento continuo. Los conocimientos internos, las evaluaciones y los flujos de trabajo se convierten en los activos más valiosos para mantener la precisión y reducir costes.",
+        "El blog muestra casos prácticos: Shopify revisa cada noche sus conversaciones de Sidekick, convierte errores en ejemplos de entrenamiento y vuelve a evaluar el modelo Nemotron, duplicando su puntuación de tarea. CrowdStrike, por su parte, incorpora detecciones de ataques simulados en su entorno de pruebas para actualizar su agente SafeMind de forma iterativa.",
+        "Nvidia también destaca cuatro prácticas comunes, entre ellas la actualización periódica según la velocidad de cambio del trabajo y el uso de sus librerías NeMo Gym y NeMo RL, que convierten la evaluación y el posentrenamiento en procesos repetibles y escalables."
+      ],
+      "why": "Entender estas prácticas permite a los profesionales de IA optimizar el rendimiento de sus sistemas sin depender exclusivamente de modelos más grandes. Es relevante para equipos que buscan reducir costes y mejorar la precisión en entornos productivos.",
+      "context": "Los modelos de IA abiertos pueden ser adaptados por cualquier empresa, a diferencia de los modelos propietarios que limitan el control sobre datos y despliegue. El posentrenamiento es una fase donde el modelo se ajusta con datos específicos del cliente.",
+      "watch": "Seguir la adopción de NeMo Gym y la frecuencia con la que las empresas actualizan sus modelos para medir el impacto real en costes y precisión.",
+      "explain": {
+        "principiante": "Imagina que tienes una receta de pastel y la vas mejorando cada vez que la pruebas, añadiendo los ajustes que funcionan mejor para tu familia. Así hacen las empresas con los modelos de IA.",
+        "intermedio": "Las compañías usan sus propios datos y métricas para re‑entrenar [[modelo-abierto|modelos abiertos]], creando ciclos de evaluación y ajuste que mantienen la precisión a medida que aparecen versiones nuevas del modelo base.",
+        "experto": "El enfoque de Nvidia combina posentrenamiento continuo con infraestructuras como NeMo Gym/RL, facilitando la integración de modelos base y de frontera en pipelines de agente, reduciendo la brecha de deriva y optimizando costos de inferencia."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "posentrenamiento",
+        "agente",
+        "modelo-frontera"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-14T17:00:57.000Z",
+      "readMin": 3,
+      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9c6dcac455",
+      "schema": 2,
+      "title": "Una diseñadora usa Codex de OpenAI para crear y publicar animaciones en CodeRabbit",
+      "dek": "Isabella Wang convierte diseños de Figma en código y los lleva a producción sin pasar por ingenieros, gracias a Codex.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "Isabella Wang crea una animación ASCII en 2 horas usando Codex, en lugar de una semana manual.",
+        "Con Codex pasa de diseño en Figma a pull request y despliegue en un día.",
+        "La animación se integra como GIF en GitHub Markdown dentro del flujo de revisión de CodeRabbit."
+      ],
+      "body": [
+        "OpenAI ha publicado que su modelo Codex permite a la diseñadora de producto Isabella Wang de CodeRabbit transformar directamente sus maquetas de Figma en código funcional. Con la ayuda de Codex, Wang genera una vista previa interactiva, abre un pull request y lo envía a producción en su primer día.",
+        "El proyecto más visible ha sido una animación ASCII de un conejo que aparece en los comentarios de revisión de CodeRabbit. Wang exploró alrededor de 30 propuestas en Codex y, tras 20 minutos de ajustes, obtuvo la versión final que se muestra como GIF en GitHub Markdown, cumpliendo con las limitaciones de estilo y color del entorno.",
+        "Según la propia OpenAI, el uso de Codex ha reducido el tiempo de creación de la animación de una semana a unas dos horas, eliminando la necesidad de una entrega a ingenieros y permitiendo a la diseñadora iterar y lanzar cambios de forma autónoma."
+      ],
+      "why": "Esta noticia muestra cómo los [[llm|modelos de lenguaje]] pueden integrarse en flujos de trabajo de diseño y desarrollo, acelerando la entrega de funcionalidades y reduciendo la dependencia entre equipos.",
+      "context": "Codex es un modelo de IA de OpenAI especializado en generar código a partir de instrucciones en lenguaje natural. Se ha usado previamente para asistir a programadores, pero su aplicación a diseñadores amplía su alcance.",
+      "watch": "Será relevante observar si otras empresas adoptan Codex para cerrar la brecha entre diseño y desarrollo y cómo evoluciona la calidad del código generado.",
+      "explain": {
+        "principiante": "Imagina que en vez de pedir a un programador que convierta tu dibujo en una aplicación, le das la orden a un asistente que lo hace al instante. Así Isabella crea y publica su animación sin esperar a otro.",
+        "intermedio": "Codex interpreta descripciones de diseño y genera el código necesario para crear una vista previa, abrir un pull request y desplegarlo, reduciendo los pasos manuales típicos del flujo de desarrollo.",
+        "experto": "El uso de Codex como [[agente|agente]] de generación de código dentro de la cadena CI/CD implica una mayor integración de LLMs en pipelines de producción, lo que plantea cuestiones de calidad de código, seguridad y gobernanza de IA en entornos de desarrollo."
+      },
+      "concepts": [
+        "llm",
+        "api",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-14T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7de49fa4d9",
+      "schema": 2,
+      "title": "Expertos critican la doble postura de Altman y Amodei sobre el ritmo de la IA",
+      "dek": "Michael I. Jordan y Yann LeCun acusan a los directivos de OpenAI y Anthropic de usar la IA para beneficio propio mientras piden frenar su desarrollo.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
+      "bullets": [
+        "Jordan y LeCun denuncian la contradicción entre los avisos de riesgo y el lanzamiento de modelos más potentes.",
+        "Los expertos señalan que los directivos han firmado declaraciones sobre riesgos, pero continúan acelerando el desarrollo.",
+        "Amodei advirtió en 2025 que la IA podría eliminar la mitad de los empleos de oficina y en 2026 pidió reducir el ritmo de mejora."
+      ],
+      "body": [
+        "En la AI Frontiers Summit 2026, celebrada en París, el profesor Michael I. Jordan y el ganador del Premio Turing Yann LeCun criticaron a Sam Altman (OpenAI) y Dario Amodei (Anthropic) por una supuesta disonancia entre sus declaraciones públicas y sus acciones empresariales.",
+        "Según el artículo de Xataka, ambos investigadores, con casi cuatro décadas de experiencia en IA, acusaron a los directivos de aprovechar el trabajo académico sin haberlo construido y de usar la tecnología como herramienta de marketing, mientras advertían sobre sus riesgos.",
+        "Los críticos recordaron que en 2023 los directivos firmaron una declaración sobre la prioridad global del riesgo de extinción por IA y que Amodei, en 2025, pronosticó la pérdida de la mitad de los empleos de oficina, pidiendo en 2026 una reducción del ritmo de desarrollo."
+      ],
+      "why": "Entender la tensión entre la regulación ética y la presión comercial ayuda a quienes siguen la IA a evaluar la credibilidad de los mensajes de los líderes del sector.",
+      "context": "OpenAI y Anthropic son dos de los principales laboratorios que lanzan [[llm|modelos de lenguaje]] cada año, mientras la comunidad académica lleva décadas investigando la IA.",
+      "watch": "Seguir las próximas declaraciones de Altman y Amodei y la posible adopción de medidas regulatorias sobre el ritmo de desarrollo.",
+      "explain": {
+        "principiante": "Es como si un chef dijera que la comida rápida es peligrosa, pero al mismo tiempo abriera más restaurantes de comida rápida.",
+        "intermedio": "Los directivos de empresas de IA advierten sobre los riesgos de sus modelos, pero continúan entrenando versiones más potentes, lo que genera una contradicción entre discurso y práctica.",
+        "experto": "La crítica destaca una posible falta de alineación entre la gobernanza interna de OpenAI y Anthropic y sus declaraciones públicas, lo que podría influir en la percepción regulatoria y en la confianza del mercado."
+      },
+      "concepts": [
+        "modelo",
+        "llm"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-14T19:10:20.000Z",
+      "readMin": 2,
+      "originalTitle": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+          "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra88f38f77d",
+      "schema": 2,
+      "title": "OpenAI lanza Skydive, interfaz de ChatGPT 17 veces más rápida",
+      "dek": "La nueva función de la app de escritorio para macOS permite a ChatGPT controlar el ordenador con velocidad 17× superior y mostrar anotaciones en pantalla.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de The Verge que resume el anuncio de OpenAI.",
+      "bullets": [
+        "Skydive usa el modelo GPT‑6.1 Terra y ejecuta acciones en el PC 17 veces más rápido que la versión anterior.",
+        "Recibe un flujo de vídeo en tiempo real del escritorio y muestra dibujos o textos como superposiciones para guiar al usuario.",
+        "Disponible para usuarios Pro de macOS, excluyendo EEA, Suiza y Reino Unido; se prevé su llegada a Windows."
+      ],
+      "body": [
+        "OpenAI ha actualizado la aplicación de escritorio de ChatGPT para macOS con una nueva interfaz llamada Skydive, basada en el modelo GPT‑6.1 Terra. Según la empresa, la herramienta puede controlar el ordenador y completar tareas en una fracción del tiempo que tardaría una persona, alcanzando una velocidad 17 veces mayor que la versión anterior.",
+        "Skydive recibe una transmisión de vídeo en directo del escritorio y procesa la voz del usuario, lo que le permite interactuar con aplicaciones, editar archivos y navegar por la web con mayor rapidez y precisión. Además, muestra anotaciones, dibujos y texto superpuestos en la pantalla para indicar qué está haciendo.",
+        "En pruebas con el [[benchmark|benchmark]] OSWorld 2.1, Skydive completó una tarea en unos dos minutos, frente a los once minutos que necesitaba la configuración anterior. La función está disponible para todos los usuarios Pro de macOS, excepto en la zona económica europea, Suiza y el Reino Unido, y también se ofrecerá a usuarios Business Premium."
+      ],
+      "why": "Esta mejora acelera la productividad de usuarios que delegan tareas a la IA y muestra cómo los modelos de gran escala pueden integrarse de forma más fluida con el entorno de escritorio.",
+      "context": "En los últimos años, varias empresas, entre ellas Anthropic, Google y Microsoft, han introducido funciones de control de ordenadores mediante IA. OpenAI amplía esa tendencia con un modelo que procesa vídeo en tiempo real.",
+      "watch": "Se seguirá la expansión a Windows y la evolución de las medidas de seguridad y privacidad en la captura de pantalla.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que ve lo que haces en la pantalla y, con la voz, hace clic, escribe o dibuja sobre lo que necesitas, pero mucho más rápido que tú.",
+        "intermedio": "Skydive combina un modelo de lenguaje grande (GPT‑6.1 Terra) con visión en tiempo real del escritorio, permitiendo que la IA interprete tanto texto como imágenes para ejecutar acciones directamente.",
+        "experto": "Al usar un modelo multimodal que procesa vídeo en vivo, Skydive reduce la latencia de los bucles de retroalimentación y mejora la precisión de los [[agente|agentes]] de IA en entornos de escritorio, aunque sigue dependiendo de la capacidad de respuesta de las aplicaciones."
+      },
+      "concepts": [
+        "modelo",
+        "agente",
+        "benchmark",
+        "caracteristicas"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-14T19:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf87c9385f8",
+      "schema": 2,
+      "title": "Brox crea clones de IA de médicos para investigación farmacéutica",
+      "dek": "La startup paga a médicos hasta 3.000 dólares por entrenar un modelo que reproduce sus decisiones y lo vende a compañías farmacéuticas.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de MIT Technology Review que cita datos de la propia empresa.",
+      "bullets": [
+        "Brox ha reclutado más de mil médicos, pagándoles hasta 3.000 USD por entrevistas que sirven para [[entrenamiento|entrenar]] su IA.",
+        "Los clones de IA de los médicos se utilizan en estudios de mercado para farmacéuticas, reduciendo costes y logística.",
+        "Según un estudio interno de Brox, los clones coinciden con las respuestas reales en un 87 % de los casos."
+      ],
+      "body": [
+        "La startup estadounidense Brox ha desarrollado una plataforma que crea “clones” de inteligencia artificial a partir de entrevistas breves con médicos. Cada profesional recibe una compensación que puede alcanzar los 3.000 dólares por participar, y la empresa ha incorporado a más de mil doctores a su programa.",
+        "Una vez entrenados, los clones se ponen a disposición de compañías farmacéuticas que los utilizan para realizar entrevistas de investigación de mercado. El modelo permite obtener opiniones médicas sin la necesidad de contactar directamente a los especialistas, lo que supone un ahorro de tiempo y recursos.",
+        "Brox afirma que sus clones reproducen las respuestas de los médicos con una precisión del 87 % según un estudio interno. La empresa compara estos resultados con investigaciones previas de Stanford y DeepMind que mostraron que pocas horas de entrevista pueden capturar rasgos de personalidad en un modelo de IA."
+      ],
+      "why": "Esta iniciativa muestra cómo la IA se está incorporando a la investigación farmacéutica, ofreciendo una herramienta más ágil y económica. Para profesionales y estudiantes de IA, ilustra un caso de uso concreto de modelos de comportamiento humano.",
+      "context": "En los últimos años, varias startups han intentado replicar preferencias y decisiones humanas mediante IA, aprovechando avances en entrenamiento de modelos con datos limitados. La precisión de estos clones es clave para su adopción comercial.",
+      "watch": "Será importante seguir la evolución de la precisión de los clones y la respuesta regulatoria a la utilización de IA para decisiones médicas.",
+      "explain": {
+        "principiante": "Imagina que grabas una entrevista corta a un médico y, a partir de ella, una computadora aprende a responder como él cuando le hacen preguntas similares.",
+        "intermedio": "Brox entrena un modelo de IA con respuestas obtenidas en entrevistas breves, creando un agente que imita el razonamiento clínico del profesional y lo ofrece a farmacéuticas para estudios de mercado.",
+        "experto": "El proceso implica fine‑tuning de un modelo de lenguaje con datos de entrevistas estructuradas, evaluado mediante métricas de coincidencia de respuestas; su viabilidad depende de la robustez del entrenamiento y de la gestión de sesgos y cumplimiento regulatorio."
+      },
+      "concepts": [
+        "modelo",
+        "entrenamiento",
+        "algoritmo"
+      ],
+      "sensitive": false,
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "sources": 1,
+      "published": "2026-12-14T18:07:49.000Z",
+      "readMin": 3,
+      "originalTitle": "The AI clone economy",
+      "coverage": [
+        {
+          "source": "MIT Technology Review",
+          "title": "The AI clone economy",
+          "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r4d64bf9561",
       "schema": 2,
@@ -986,117 +1412,6 @@
       }
     },
     {
-      "id": "ra0beaac744",
-      "schema": 2,
-      "title": "OpenAI lanza GPT‑6.3 Astra, modelo multimodal con visión y audio nativos",
-      "dek": "El nuevo modelo supera a Gemini 4 Neon y Claude Fable 5.2 en benchmarks clave, a una fracción del coste y con capacidad de procesar vídeo y sonido directamente.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "GPT‑6.3 Astra supera a Gemini 4 Neon y Claude Fable 5.2 en Terminal‑Bench 4.1, con un coste diez veces menor que Claude.",
-        "Por primera vez el modelo percibe movimiento y sonido como tokens, permitiendo análisis de vídeo y audio sin transcripción previa.",
-        "En pruebas de diseño web, los resultados de Astra fueron preferidos en casi 80 % de las comparaciones frente a su predecesor."
-      ],
-      "body": [
-        "OpenAI ha presentado GPT‑6.3 Astra, su modelo frontera orientado a tareas profesionales. Según la empresa, el modelo es más rápido, más barato y colabora mejor con los usuarios, ofreciendo respuestas más directas y contextualmente precisas.",
-        "Astra destaca por su capacidad [[multimodal|multimodal]]: procesa vídeo y audio de forma nativa, lo que permite entender la relación entre sonido y movimiento. En pruebas de LVBench, reconstruyó la trayectoria tridimensional de una pelota de tenis a partir de un vídeo de un solo ángulo, combinando información visual y sonora.",
-        "En el ámbito del desarrollo y diseño, Astra obtuvo la mayor puntuación en el [[benchmark|benchmark]] Vals AI Code Migration (89,6 %) y superó a GPT‑6.2 Astra en 855 comparaciones de generación de sitios web, con una preferencia del 78 % por sus diseños."
-      ],
-      "why": "Este anuncio marca un salto en la capacidad multimodal de los LLM, ampliando su uso en ingeniería, creación de contenido y desarrollo de software. Los profesionales que dependen de IA para tareas complejas podrán hacerlo con menos recursos y mayor precisión.",
-      "context": "Los modelos frontera de OpenAI compiten con Gemini de Google y Claude de Anthropic, buscando combinar mayor inteligencia con menores costes operativos. La incorporación de audio y vídeo nativo responde a la demanda de herramientas que comprendan contenido más allá del texto.",
-      "watch": "Se observará la disponibilidad de Astra en la API y su adopción por parte de desarrolladores, así como la evolución de los precios y el rendimiento en entornos de producción.",
-      "explain": {
-        "principiante": "Imagina un asistente que no solo lee textos, sino que también ve vídeos y escucha sonidos, como si pudiera ver y oír al mismo tiempo para responder tus preguntas.",
-        "intermedio": "GPT‑6.3 Astra es un modelo de lenguaje grande que, además de texto, procesa directamente tokens de audio y fotogramas de vídeo, lo que le permite combinar información visual y sonora en sus respuestas.",
-        "experto": "Astra introduce tokenización de audio y compresión de fotogramas, reduciendo el número de tokens necesarios para análisis de vídeo. Su rendimiento superior en benchmarks como Terminal‑Bench 4.1 y Vals AI Code Migration sugiere mejoras en arquitectura y entrenamiento multimodal, con implicaciones para la competitividad de los LLM frontera."
-      },
-      "concepts": [
-        "modelo-frontera",
-        "multimodal",
-        "benchmark",
-        "modelo"
-      ],
-      "sensitive": true,
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-11T18:57:48.000Z",
-      "readMin": 3,
-      "originalTitle": "Introducing GPT‑6.3 Astra",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Introducing GPT‑6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra"
-        },
-        {
-          "source": "The Verge",
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r34019ad799",
-      "schema": 2,
-      "title": "DeepMind lanza modelos de IA para aliviar la congestión de redes eléctricas",
-      "dek": "Los nuevos modelos CANOS‑PST y CANOS‑Switch pueden encontrar ajustes de red en milisegundos, reduciendo sobrecargas y costes de congestión.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre los modelos CANOS‑PST y CANOS‑Switch.",
-      "bullets": [
-        "CANOS‑PST y CANOS‑Switch generan configuraciones de transformadores y conmutadores en milisegundos, mucho más rápido que los optimizadores tradicionales.",
-        "En pruebas con redes sintéticas basadas en EE. UU., CANOS‑PST reduce sobrecargas en un 31 % y CANOS‑Switch en un 21 %, con velocidad 100‑1000 veces mayor.",
-        "Los modelos combinan [[red-neuronal|redes neuronales]] de grafos y un solucionador de flujo de potencia diferenciable, garantizando resultados físicamente válidos."
-      ],
-      "body": [
-        "Google DeepMind ha presentado dos nuevos modelos de [[aprendizaje-automatico|aprendizaje automático]], CANOS‑PST y CANOS‑Switch, diseñados para aliviar la congestión en redes de transmisión eléctrica. Ambos sistemas analizan una instantánea de la red y proponen ajustes de transformadores de fase (PST) o de conmutadores de subestación en milisegundos, superando en velocidad a los métodos tradicionales que requieren minutos u horas.",
-        "En simulaciones basadas en redes de transmisión realistas de EE. UU., CANOS‑PST logró reducir la sobrecarga total de líneas en un 31 %, equiparable a optimizadores clásicos pero 2‑3 órdenes de magnitud más rápido. CANOS‑Switch, probado en una red con 15 conmutadores, disminuyó las sobrecargas en un 21 %, duplicando el rendimiento de un solucionador rápido y alcanzando la precisión de optimizadores más lentos.",
-        "Los modelos emplean una arquitectura de red neuronal de grafos acoplada a un solucionador de flujo de potencia diferenciable, lo que permite predecir configuraciones físicamente coherentes. Aunque todavía requieren validación exhaustiva por expertos antes de su despliegue en salas de control, podrían facilitar la gestión diaria de cuellos de botella y abrir más capacidad para energías renovables."
-      ],
-      "why": "Esta innovación puede reducir costes de congestión que superaron los 17 000 millones de dólares en EE. UU. en 2025, beneficiando tanto a operadores como a consumidores. Además, acelera la evaluación de proyectos renovables, ampliando opciones de energía limpia.",
-      "context": "La congestión eléctrica ocurre cuando las líneas de transmisión alcanzan su límite de carga, obligando a los operadores a recortar generación o a pagar costes elevados. Los métodos actuales son lentos y a menudo requieren ajustes costosos de generación.",
-      "watch": "Se seguirá la fase de pruebas offline y la posible integración de ambos modelos en entornos reales de control de redes.",
-      "explain": {
-        "principiante": "Imagínate que la red eléctrica es como una autopista con varios carriles; los modelos de DeepMind actúan como un GPS que, en milisegundos, indica la mejor ruta para evitar atascos sin cerrar carriles.",
-        "intermedio": "Los modelos usan una red neuronal de grafos para representar la topología de la red y un solucionador de flujo de potencia diferenciable que garantiza que las recomendaciones cumplan con las leyes físicas del electricidad.",
-        "experto": "CANOS‑PST y CANOS‑Switch combinan aprendizaje supervisado con restricciones físicas, ofreciendo optimizaciones de control de PST y conmutadores a escala de miles de nodos en tiempo real, lo que abre la puerta a una coordinación multi‑activa de recursos de red."
-      },
-      "concepts": [
-        "aprendizaje-automatico",
-        "modelo",
-        "red-neuronal",
-        "transformer"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "sources": 1,
-      "published": "2026-12-11T14:59:34.000Z",
-      "readMin": 3,
-      "originalTitle": "Easing power grid congestion",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Easing power grid congestion",
-          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r1092c7a737",
       "schema": 2,
       "title": "Google suspende su colaboración con la startup de etiquetado de datos Mercor",
@@ -1861,59 +2176,6 @@
           "source": "TechCrunch",
           "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
           "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb6eb3b962e",
-      "schema": 2,
-      "title": "Los “fabricantes de software dim” proponen una revisión selectiva en la era de los agentes IA",
-      "dek": "Solo el 5 % de los equipos usa fábricas de código con agentes, pero el 34 % planea adoptarlas y busca un modelo intermedio que combine automatización y control humano.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de MIT Technology Review, que cita estudios y entrevistas con expertos.",
-      "bullets": [
-        "Los [[agente|agentes]] de código aumentan la producción en más del 2 400 % mientras los lanzamientos solo crecen un 30 %.",
-        "Solo el 5 % de los desarrolladores usa fábricas de software con agentes; 34 % esperan adoptarlas en un año.",
-        "El modelo “dim” mantiene humanos en puntos críticos, con verificaciones deterministas y auditoría de cambios."
-      ],
-      "body": [
-        "Un estudio del NBER muestra que la adopción de agentes autónomos eleva la cantidad de líneas de código generadas en 2 450 %, pero los lanzamientos de software apenas aumentan un 30 %. Ante este desbalance, la práctica tradicional de \"humano en el bucle\" resulta insuficiente, ya que los revisores no pueden leer todo el código generado.",
-        "Según el artículo de MIT Technology Review, solo el 5 % de los desarrolladores emplea fábricas de software basadas en agentes, aunque el 34 % prevé hacerlo dentro de un año. La mayoría de estos equipos optará por lo que el autor denomina una fábrica \"dim\": los humanos intervienen en etapas clave, mientras que la calidad está integrada en el resto del proceso mediante verificaciones automáticas.",
-        "Para que este modelo funcione, se proponen tres pilares: definir claramente los desencadenantes que detienen la línea de producción, usar comprobaciones deterministas fuera del alcance del agente y proporcionar un registro de auditoría que facilite la revisión humana. Así se busca combinar la velocidad de los agentes con la responsabilidad y la confianza requeridas, sobre todo en entornos regulados."
-      ],
-      "why": "El enfoque \"dim\" permite escalar la generación de código con IA sin perder control ni trazabilidad, algo crucial para empresas que deben cumplir normativas y garantizar la calidad del software.",
-      "context": "Los agentes de IA están sustituyendo gran parte de la escritura de código, pero la revisión humana tradicional no escala. La industria busca métodos que mantengan la seguridad y la fiabilidad sin frenar la productividad.",
-      "watch": "Será importante seguir la adopción de fábricas \"dim\" y la evolución de normas que exijan auditorías y verificaciones deterministas en entornos de desarrollo automatizado.",
-      "explain": {
-        "principiante": "Imagínate una fábrica de coches donde, en vez de que un inspector revise cada pieza, solo se detenga la línea cuando detecta un problema grave. Así, los humanos revisan solo los momentos críticos.",
-        "intermedio": "Los agentes generan gran cantidad de código; las verificaciones automáticas y los puntos de parada definidos permiten que los humanos intervengan solo cuando se supera un umbral de riesgo, manteniendo trazabilidad y control.",
-        "experto": "El modelo \"dim\" combina agentes de generación de código con checks deterministas y auditorías fuera del alcance del modelo generador, reduciendo la dependencia de revisiones humanas y alineándose con requisitos regulatorios de trazabilidad y seguridad de IA."
-      },
-      "concepts": [
-        "humano-en-bucle",
-        "seguridad-ia",
-        "agente",
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review",
-      "sources": 1,
-      "published": "2026-12-11T18:23:07.000Z",
-      "readMin": 3,
-      "originalTitle": "Why dim software factories are the way forward",
-      "coverage": [
-        {
-          "source": "MIT Technology Review",
-          "title": "Why dim software factories are the way forward",
-          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
         }
       ],
       "fullArticle": true,
