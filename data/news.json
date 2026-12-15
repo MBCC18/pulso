@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:52:03.058Z",
+  "generatedAt": "2026-12-15T19:41:05.472Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,386 @@
     }
   ],
   "items": [
+    {
+      "id": "rc082269cff",
+      "schema": 2,
+      "title": "Gemini 4 acelera investigaciones en física cuántica y predicción de proteínas",
+      "dek": "Google DeepMind muestra casos de uso de Gemini 4 en pruebas de pruebas cuánticas y mejora de estructuras proteicas en el piloto Antigravity.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
+      "bullets": [
+        "Gemini 4 verificó formalmente una prueba de memoria cuántica pasiva en 3D, usando Lean 4.",
+        "En la competición CASP17, los [[agente|agentes]] Gemini aumentaron la precisión media de AlphaFold 3 de 0,66 a 0,84 TM‑score.",
+        "Más de 10 000 investigadores participan en el piloto gratuito de Gemini en la plataforma Google Antigravity."
+      ],
+      "body": [
+        "Google DeepMind ha publicado nuevos estudios de caso que ilustran cómo Gemini 4, integrado en la plataforma de IA agente Google Antigravity, ayuda a científicos a acelerar trabajos en física cuántica y biología estructural. En colaboración con el profesor Patrick Hayden de Stanford, los investigadores formalizaron en Lean 4 una prueba de que la memoria cuántica pasiva en tres dimensiones es matemáticamente posible, superando limitaciones históricas del campo.",
+        "En el ámbito de la predicción de estructuras proteicas, Gemini 4 se empleó en una corrida autónoma sobre los objetivos más difíciles de CASP17. El agente generó secuencias evolutivas complementarias y dirigió a AlphaFold 3, logrando elevar la puntuación media TM‑score de 0,66 a 0,84 y duplicar los casos con predicciones cercanas a la experimentación (TM‑score ≥ 0,90).",
+        "El programa piloto de acceso gratuito a Gemini en Antigravity ya cuenta con más de 10 000 científicos de distintas disciplinas, que utilizan los flujos de trabajo agentes para escribir scripts, ejecutar simulaciones y validar resultados tanto en entornos computacionales como en laboratorios húmedos."
+      ],
+      "why": "Esta iniciativa muestra cómo la IA agente puede reducir tiempos de simulación y mejorar la precisión de predicciones biológicas, beneficiando a investigadores que dependen de herramientas de modelado avanzado.",
+      "context": "Gemini 4 es la última generación de modelos de gran escala de Google DeepMind, diseñada para operar como agente autónomo dentro de plataformas como Antigravity. La predicción de proteínas y la verificación de pruebas cuánticas son áreas donde la computación intensiva ha sido un cuello de botella.",
+      "watch": "Se seguirá la evolución de la adopción del piloto y la publicación de resultados revisados por pares, especialmente en la validación experimental de las predicciones de Gemini.",
+      "explain": {
+        "principiante": "Imagina que Gemini 4 es como un asistente muy rápido que ayuda a los científicos a resolver ecuaciones difíciles y a predecir la forma de las proteínas, ahorrándoles mucho tiempo.",
+        "intermedio": "Gemini 4 actúa como un agente autónomo que ejecuta scripts, genera datos evolutivos y dirige modelos como AlphaFold 3, mejorando la exactitud de las predicciones estructurales y verificando pruebas cuánticas mediante formalización en Lean 4.",
+        "experto": "La integración de Gemini 4 en flujos de trabajo agente permite la orquestación de pipelines de simulación y modelado, reduciendo la latencia de cómputo y aumentando la fidelidad de predicciones estructurales, lo que podría acelerar la investigación en materiales cuánticos y biología estructural."
+      },
+      "concepts": [
+        "agente",
+        "modelo",
+        "benchmark",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-15T17:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+        },
+        {
+          "source": "Google AI",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ref287b396f",
+      "schema": 2,
+      "title": "Nvidia recomienda invertir en datos y flujos de trabajo para adaptar modelos abiertos",
+      "dek": "Según la propia Nvidia, la mayor ventaja competitiva de las empresas será su capacidad para actualizar y evaluar continuamente modelos abiertos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada directamente por Nvidia en su blog oficial.",
+      "bullets": [
+        "Los activos más valiosos son los datos internos, evaluaciones y flujos de trabajo que permiten el posentrenamiento.",
+        "Empresas como Shopify y CrowdStrike mejoran sus [[agente|agentes]] mediante ciclos nocturnos de revisión y re‑entrenamiento.",
+        "Nvidia ofrece herramientas como NeMo Gym y NeMo RL para automatizar la evaluación y el posentrenamiento."
+      ],
+      "body": [
+        "Nvidia explica que, a medida que los modelos de IA evolucionan cada pocos meses, la clave para las compañías no es solo adquirir el modelo más potente, sino adaptarlo a sus propios datos y procesos mediante posentrenamiento continuo. Los conocimientos internos, las evaluaciones y los flujos de trabajo se convierten en los activos más valiosos para mantener la precisión y reducir costes.",
+        "El blog muestra casos prácticos: Shopify revisa cada noche sus conversaciones de Sidekick, convierte errores en ejemplos de entrenamiento y vuelve a evaluar el modelo Nemotron, duplicando su puntuación de tarea. CrowdStrike, por su parte, incorpora detecciones de ataques simulados en su entorno de pruebas para actualizar su agente SafeMind de forma iterativa.",
+        "Nvidia también destaca cuatro prácticas comunes, entre ellas la actualización periódica según la velocidad de cambio del trabajo y el uso de sus librerías NeMo Gym y NeMo RL, que convierten la evaluación y el posentrenamiento en procesos repetibles y escalables."
+      ],
+      "why": "Entender estas prácticas permite a los profesionales de IA optimizar el rendimiento de sus sistemas sin depender exclusivamente de modelos más grandes. Es relevante para equipos que buscan reducir costes y mejorar la precisión en entornos productivos.",
+      "context": "Los modelos de IA abiertos pueden ser adaptados por cualquier empresa, a diferencia de los modelos propietarios que limitan el control sobre datos y despliegue. El posentrenamiento es una fase donde el modelo se ajusta con datos específicos del cliente.",
+      "watch": "Seguir la adopción de NeMo Gym y la frecuencia con la que las empresas actualizan sus modelos para medir el impacto real en costes y precisión.",
+      "explain": {
+        "principiante": "Imagina que tienes una receta de pastel y la vas mejorando cada vez que la pruebas, añadiendo los ajustes que funcionan mejor para tu familia. Así hacen las empresas con los modelos de IA.",
+        "intermedio": "Las compañías usan sus propios datos y métricas para re‑entrenar [[modelo-abierto|modelos abiertos]], creando ciclos de evaluación y ajuste que mantienen la precisión a medida que aparecen versiones nuevas del modelo base.",
+        "experto": "El enfoque de Nvidia combina posentrenamiento continuo con infraestructuras como NeMo Gym/RL, facilitando la integración de modelos base y de frontera en pipelines de agente, reduciendo la brecha de deriva y optimizando costos de inferencia."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "posentrenamiento",
+        "agente",
+        "modelo-frontera"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "Nvidia",
+      "sources": 2,
+      "published": "2026-12-14T17:00:57.000Z",
+      "readMin": 3,
+      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        },
+        {
+          "source": "The Verge",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc89a305ded",
+      "schema": 2,
+      "title": "DeepMind lanza Lyria 4, modelo de IA para co‑producción musical",
+      "dek": "El nuevo modelo permite crear, editar y re‑orquestar canciones a partir de grabaciones propias y está disponible en Google Flow Music y la API Gemini.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por DeepMind en su comunicado oficial.",
+      "bullets": [
+        "Lyria 4 genera canciones a partir de un plan estructurado con secciones, tempo y instrumentación antes de producir audio.",
+        "Permite subir stems o melodías tarareadas y modificar partes específicas sin rehacer la pista completa.",
+        "Se despliega en Google Flow Music, Google AI Studio, la [[api|API]] Gemini y la app Gemini para suscriptores Ultra."
+      ],
+      "body": [
+        "DeepMind ha presentado Lyria 4, su último modelo de generación musical, diseñado para actuar como colaborador en el estudio. El modelo analiza la pista de entrada, desglosa la canción en secciones con información de tempo, instrumentos y letras, y elabora un esquema timestamped antes de generar audio.",
+        "Con Lyria 4 los usuarios pueden cargar un stem –por ejemplo, un ritmo de batería o una melodía tarareada– y hacer que el modelo construya una canción completa alrededor de ese material. También es posible reescribir versos, cambiar instrumentos o transformar el género de una pista manteniendo la melodía y la voz.",
+        "El modelo está disponible desde hoy en Google Flow Music, Google AI Studio, la API Gemini y la aplicación Gemini para suscriptores de Google AI Ultra, y en previsualización privada para clientes empresariales a través de la API."
+      ],
+      "why": "Esta herramienta amplía las posibilidades creativas de músicos y productores, reduciendo el tiempo de iteración y facilitando la experimentación sonora. Es relevante para quienes siguen la evolución de la IA generativa en la música.",
+      "context": "Los primeros modelos de IA musical generaban clips a partir de texto sin permitir ajustes finos. Lyria 4 incorpora una fase de planificación estructurada que permite ediciones puntuales, acercándose al flujo de trabajo tradicional de estudio.",
+      "watch": "Se observará la ampliación del acceso a Lyria 4 y la integración de sus capacidades en más productos de Google, así como la respuesta de la comunidad musical.",
+      "explain": {
+        "principiante": "Imagina que tienes una hoja en blanco y un borrador que te ayuda a dibujar una canción paso a paso, corrigiendo solo las partes que no te gustan.",
+        "intermedio": "Lyria 4 primero descompone la canción en secciones con tempo e instrumentación, crea un plan timestamped y luego genera audio, permitiendo editar fragmentos sin rehacer todo.",
+        "experto": "El modelo combina análisis multimodal de audio con generación condicional basada en un esquema estructurado, ofreciendo edición granular de stems y cambios de género mediante [[prompt|prompts]], y se expone vía la API Gemini y plataformas de Google."
+      },
+      "concepts": [
+        "api",
+        "modelo",
+        "prompt",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-15T18:01:30.000Z",
+      "readMin": 3,
+      "originalTitle": "Lyria 4: Evolving music generation into co-production",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3234257a61",
+      "schema": 2,
+      "title": "OpenAI introduce el concepto de “burbuja de juicio” frente a la superinteligencia",
+      "dek": "En un ensayo, OpenAI reflexiona sobre los límites de delegar decisiones a IA y propone la noción de “burbuja de juicio” como espacio protegido de sobre‑asesoramiento.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "El ensayo es publicado por OpenAI como su propia visión, sin verificación externa.",
+      "bullets": [
+        "Define la “burbuja de juicio” como el margen donde el coste de recibir consejo supera su valor añadido.",
+        "Argumenta que la IA superinteligente puede reducir la burbuja en tareas asíncronas, pero no en decisiones en tiempo real.",
+        "Sugiere que una IA bien diseñada ampliará la burbuja, permitiendo a usuarios sin expertise tomar decisiones informadas."
+      ],
+      "body": [
+        "OpenAI ha publicado un nuevo ensayo en el que plantea que, aunque una IA superinteligente pueda ofrecer un juicio superior, existen límites económicos y cognitivos para delegar todas nuestras decisiones. Introduce el término “burbuja de juicio”, que delimita el espacio donde el coste de la comunicación con el asesor supera cualquier mejora en la calidad de la decisión.",
+        "El texto distingue entre tareas asíncronas, como redactar informes o generar código, donde la IA puede reducir la burbuja al entregar resultados completos, y actividades de alta velocidad que requieren presencia humana, como interacciones en una sala de juicios o la atención a pacientes, donde la burbuja permanece más amplia.",
+        "Finalmente, el ensayo sugiere que una IA bien diseñada puede ampliar la burbuja al proporcionar a los usuarios conocimientos especializados que antes estaban fuera de su alcance, facilitando decisiones más informadas en ámbitos como la medicina o el derecho."
+      ],
+      "why": "Entender la “burbuja de juicio” ayuda a profesionales y usuarios a calibrar cuándo confiar plenamente en una IA y cuándo preservar su propia toma de decisiones. Es relevante para quienes diseñan sistemas de asistencia y para quienes los emplean en entornos críticos.",
+      "context": "El debate sobre la delegación de decisiones a sistemas de IA ha cobrado fuerza con el avance de los modelos de lenguaje grande ([[llm|LLM]]) y [[agente|agentes]] autónomos. OpenAI, como líder en este campo, aporta una perspectiva teórica sobre los límites prácticos de esa delegación.",
+      "watch": "Será importante observar cómo se traducen estas ideas en diseños de productos y políticas de uso responsable de IA en los próximos meses.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que te susurra qué decir en una conversación. Si el asistente habla demasiado, te distrae y pierdes tu propio estilo. La “burbuja de juicio” es el espacio donde decides cuánto escuchar.",
+        "intermedio": "La “burbuja de juicio” representa el punto donde el coste de recibir información de una IA supera el beneficio que aporta a la decisión. En tareas rápidas y en tiempo real, esa burbuja es mayor que en tareas que pueden entregarse como resultados finales.",
+        "experto": "El concepto plantea un marco para equilibrar la latencia de comunicación y la ganancia marginal de la inferencia de LLMs en flujos de trabajo humanos, sugiriendo que la arquitectura de agentes debe modular la granularidad del feedback para evitar sobrecarga cognitiva."
+      },
+      "concepts": [
+        "superinteligencia",
+        "grounding",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-15T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "The judgement bubble",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "The judgement bubble",
+          "link": "https://openai.com/index/the-judgement-bubble"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4474ad40f1",
+      "schema": 2,
+      "title": "OpenAI muestra que IA puede automatizar exploits de vulnerabilidades",
+      "dek": "El modelo GPT‑6 Cyber logró ejecutar código en todas las pruebas contra una vulnerabilidad de NGINX HTTP/2, superando a los exploits tradicionales.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "OpenAI describe la técnica \"dynamic weird machine programming\" que permite a un modelo adaptar el payload en tiempo real.",
+        "En pruebas contra una vulnerabilidad de NGINX HTTP/2, GPT‑6 Cyber obtuvo ejecución de código en cada intento.",
+        "La empresa recomienda a los defensores incluir pruebas asistidas por IA en la valoración de riesgos y CVSS."
+      ],
+      "body": [
+        "OpenAI ha publicado un informe en el que presenta una nueva técnica de explotación denominada \"dynamic weird machine programming\". Según el documento, un modelo de [[razonamiento|razonamiento]] puede personalizar su carga útil y la estrategia de ataque según el estado del objetivo en tiempo real, algo que antes requería semanas de trabajo humano.",
+        "El equipo probó la técnica contra una vulnerabilidad de heap overflow en NGINX HTTP/2. El modelo GPT‑6 Cyber, guiado por investigadores, logró ejecutar código en todas las ejecuciones, mientras que un exploit convencional falló de forma consistente bajo las mismas condiciones.",
+        "OpenAI advierte que esta capacidad cambia la forma en que se debe evaluar la explotabilidad de las vulnerabilidades. Recomienda a los equipos de seguridad incorporar pruebas asistidas por IA en la priorización de parches y revisar las puntuaciones CVSS cuando la evidencia indique una mayor probabilidad de explotación."
+      ],
+      "why": "Esta evolución afecta a la forma en que se gestionan los riesgos de seguridad, ya que vulnerabilidades antes consideradas difíciles de explotar pueden volverse triviales. Los profesionales de ciberseguridad y los responsables de TI deben adaptar sus procesos de valoración y mitigación.",
+      "context": "Tradicionalmente, crear un exploit fiable requería adaptar el código a múltiples versiones, configuraciones y estados de memoria del objetivo. La IA ha empezado a automatizar partes de este proceso, reduciendo la dependencia de expertos humanos.",
+      "watch": "Será clave observar cómo evolucionan las defensas basadas en IA y si otras empresas adoptan técnicas similares para pruebas de penetración.",
+      "explain": {
+        "principiante": "Imagínate que un robot aprende a abrir una cerradura observando cómo está montada en cada casa y adapta su herramienta al momento; la IA hace lo mismo con los fallos de software.",
+        "intermedio": "El modelo de razonamiento analiza la memoria del servidor en tiempo real y genera instrucciones específicas para aprovechar la vulnerabilidad, ajustando el payload según el estado del heap.",
+        "experto": "Dynamic weird machine programming permite que un [[llm|LLM]] actúe como [[agente|agente]] de explotación, cerrando la brecha entre la generación de primitives y la ejecución fiable, lo que obliga a replantear métricas como CVSS y a integrar IA en pipelines de evaluación de vulnerabilidades."
+      },
+      "concepts": [
+        "modelo",
+        "razonamiento",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-15T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Dynamic Weird Machine Programming",
+          "link": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcfa097ca47",
+      "schema": 2,
+      "title": "Google Flow incorpora agente creativo para videos de 60 s",
+      "dek": "Los suscriptores de Google AI Ultra pueden generar, editar y sincronizar videos completos en un único chat, con acceso anticipado desde hoy.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Google AI en su comunicado oficial.",
+      "bullets": [
+        "El nuevo [[agente|agente]] de Google Flow permite crear videos de hasta 60 s en un solo hilo de conversación.",
+        "Incluye modos Standard y Deep Thinking para planificar, generar, puntuar y editar secuencias múltiples.",
+        "El acceso anticipado está disponible hoy para suscriptores elegibles de Google AI Ultra en la web de escritorio."
+      ],
+      "body": [
+        "Google ha lanzado una versión rediseñada de su agente creativo en Google Flow, orientada a la producción de videos de hasta 60 segundos. El agente guía al usuario desde la planificación de tomas hasta la generación de visuales, voces en off y música, todo dentro de un único chat.",
+        "La herramienta ofrece dos modos de funcionamiento, Standard y Deep Thinking, que permiten gestionar proyectos más extensos y con varios pasos. Los usuarios pueden ajustar clips o textos de forma puntual sin reiniciar el proceso.",
+        "El acceso anticipado comienza hoy para los suscriptores de Google AI Ultra que usen la versión de escritorio en flow.google.com. Los usuarios pueden volver al modo clásico en cualquier momento desde la configuración."
+      ],
+      "why": "Esta mejora facilita la creación de contenido audiovisual sin necesidad de software de edición especializado, lo que interesa a creadores, marketers y pequeñas empresas que buscan producir videos rápidamente.",
+      "context": "Google Flow es una herramienta basada en IA que ya permitía generar contenidos visuales mediante texto. La nueva versión amplía su capacidad a la producción completa de videos cortos.",
+      "watch": "Se espera una ampliación del acceso a principios de 2027 y la incorporación de funcionalidades adicionales según el feedback de los usuarios.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que, con una sola conversación, te ayuda a escribir, dibujar y montar un video de un minuto, sin que tengas que usar varios programas.",
+        "intermedio": "El agente de Google Flow combina generación de texto, imágenes y audio en un flujo continuo, permitiendo planificar tomas, crear visuales, generar voces y sincronizar música dentro de un mismo chat.",
+        "experto": "Al integrar capacidades [[multimodal|multimodales]] y modos de razonamiento profundo, el agente optimiza la cadena de producción de video, reduciendo la latencia entre generación y edición, y abre posibilidades para flujos de trabajo automatizados en marketing y contenido digital."
+      },
+      "concepts": [
+        "agente",
+        "multimodal",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-15T18:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "A more helpful creative agent in Google Flow",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "A more helpful creative agent in Google Flow",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rba2aeecae3",
+      "schema": 2,
+      "title": "Ash-Droid controla brazo robótico desde Jetson Orin Nano",
+      "dek": "El modelo reducido Ash-Droid ejecuta en tiempo real tareas de manipulación en un brazo SO‑101 usando solo un Jetson Orin Nano de 8 GB, sin conexión a la nube.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "Ash-Droid, con 1,51 B parámetros, funciona en un Jetson Orin Nano (8 GB) consumiendo 21 W.",
+        "Realiza decisiones en 230 ms (TensorRT) y completa tareas como entregar una barra o colocar un bolígrafo sin teleoperación.",
+        "El modelo se entrenó en simulación MuJoCo y se adapta a un brazo SO‑101 diferente al usado en la fase de entrenamiento."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha presentado Ash-Droid, una versión optimizada del modelo original π0.5, capaz de ejecutarse íntegramente en un Jetson Orin Nano Super de 8 GB conectado a un brazo robótico SO‑101. El modelo, con 1,51 billones de parámetros, ocupa menos memoria que el original (3,62 B) y permite una [[latencia|latencia]] de 230 ms por decisión cuando se sirve con TensorRT.",
+        "En dos demostraciones, el brazo recoge un bolígrafo y lo coloca en una taza, y entrega una barra de snack a una mano humana en movimiento, usando únicamente la cámara frontal y la cámara del muñón como entrada, junto con una instrucción de texto. No se utilizó teleoperación ni datos de demostración reales; las tareas se generaron en una simulación MuJoCo con un experto scriptado y un modelo de vídeo.",
+        "El consumo energético del sistema es de aproximadamente 21 W, lo que equivale a 5 J por decisión, y la arquitectura permite que el “cerebro” del robot resida en el propio dispositivo sin depender de servidores en la nube. Los resultados comparativos muestran que Ash-Droid es 1,7‑2× más rápido que el modelo original en la misma hardware."
+      ],
+      "why": "Esta demostración muestra que políticas robóticas avanzadas pueden ejecutarse en hardware de borde económico, lo que abre la puerta a una mayor adopción de robots autónomos en pequeñas empresas y laboratorios de investigación.",
+      "context": "Tradicionalmente, entrenar políticas de control para robots requiere grandes conjuntos de datos recopilados manualmente y hardware potente en la nube. La simulación y la reducción de modelos permiten superar esas limitaciones.",
+      "watch": "Se espera la publicación de los checkpoints finamente ajustados para SO‑101 y la evaluación de la tasa de éxito en pruebas más extensas.",
+      "explain": {
+        "principiante": "Imagínate un coche de juguete que aprende a conducir en un videojuego y luego lo pones a circular en la vida real sin necesidad de un control remoto; así funciona Ash-Droid con el brazo robótico.",
+        "intermedio": "Ash-Droid es una red neuronal reducida que, tras entrenarse en simulación, procesa imágenes de dos cámaras y una instrucción de texto para generar movimientos del brazo, todo dentro de un dispositivo Jetson con TensorRT para acelerar la inferencia.",
+        "experto": "La compresión de parámetros de 3,62 B a 1,51 B permite la ejecución en memoria limitada del Orin Nano, mientras que la inferencia con TensorRT reduce la latencia a 230 ms y el consumo a 21 W, demostrando viabilidad de despliegues de políticas multimodales en edge sin dependencia de GPU externas."
+      },
+      "concepts": [
+        "modelo",
+        "latencia",
+        "checkpoint",
+        "hugging-face"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-15T15:47:52.000Z",
+      "readMin": 3,
+      "originalTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "ra88f38f77d",
       "schema": 2,
@@ -385,59 +765,6 @@
       }
     },
     {
-      "id": "ref287b396f",
-      "schema": 2,
-      "title": "Nvidia recomienda invertir en datos y flujos de trabajo para adaptar modelos abiertos",
-      "dek": "Según la propia Nvidia, la mayor ventaja competitiva de las empresas será su capacidad para actualizar y evaluar continuamente modelos abiertos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada directamente por Nvidia en su blog oficial.",
-      "bullets": [
-        "Los activos más valiosos son los datos internos, evaluaciones y flujos de trabajo que permiten el posentrenamiento.",
-        "Empresas como Shopify y CrowdStrike mejoran sus [[agente|agentes]] mediante ciclos nocturnos de revisión y re‑entrenamiento.",
-        "Nvidia ofrece herramientas como NeMo Gym y NeMo RL para automatizar la evaluación y el posentrenamiento."
-      ],
-      "body": [
-        "Nvidia explica que, a medida que los modelos de IA evolucionan cada pocos meses, la clave para las compañías no es solo adquirir el modelo más potente, sino adaptarlo a sus propios datos y procesos mediante posentrenamiento continuo. Los conocimientos internos, las evaluaciones y los flujos de trabajo se convierten en los activos más valiosos para mantener la precisión y reducir costes.",
-        "El blog muestra casos prácticos: Shopify revisa cada noche sus conversaciones de Sidekick, convierte errores en ejemplos de entrenamiento y vuelve a evaluar el modelo Nemotron, duplicando su puntuación de tarea. CrowdStrike, por su parte, incorpora detecciones de ataques simulados en su entorno de pruebas para actualizar su agente SafeMind de forma iterativa.",
-        "Nvidia también destaca cuatro prácticas comunes, entre ellas la actualización periódica según la velocidad de cambio del trabajo y el uso de sus librerías NeMo Gym y NeMo RL, que convierten la evaluación y el posentrenamiento en procesos repetibles y escalables."
-      ],
-      "why": "Entender estas prácticas permite a los profesionales de IA optimizar el rendimiento de sus sistemas sin depender exclusivamente de modelos más grandes. Es relevante para equipos que buscan reducir costes y mejorar la precisión en entornos productivos.",
-      "context": "Los modelos de IA abiertos pueden ser adaptados por cualquier empresa, a diferencia de los modelos propietarios que limitan el control sobre datos y despliegue. El posentrenamiento es una fase donde el modelo se ajusta con datos específicos del cliente.",
-      "watch": "Seguir la adopción de NeMo Gym y la frecuencia con la que las empresas actualizan sus modelos para medir el impacto real en costes y precisión.",
-      "explain": {
-        "principiante": "Imagina que tienes una receta de pastel y la vas mejorando cada vez que la pruebas, añadiendo los ajustes que funcionan mejor para tu familia. Así hacen las empresas con los modelos de IA.",
-        "intermedio": "Las compañías usan sus propios datos y métricas para re‑entrenar [[modelo-abierto|modelos abiertos]], creando ciclos de evaluación y ajuste que mantienen la precisión a medida que aparecen versiones nuevas del modelo base.",
-        "experto": "El enfoque de Nvidia combina posentrenamiento continuo con infraestructuras como NeMo Gym/RL, facilitando la integración de modelos base y de frontera en pipelines de agente, reduciendo la brecha de deriva y optimizando costos de inferencia."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "posentrenamiento",
-        "agente",
-        "modelo-frontera"
-      ],
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "source": "Nvidia",
-      "sources": 1,
-      "published": "2026-12-14T17:00:57.000Z",
-      "readMin": 3,
-      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r9c6dcac455",
       "schema": 2,
       "title": "Una diseñadora usa Codex de OpenAI para crear y publicar animaciones en CodeRabbit",
@@ -584,62 +911,6 @@
           "source": "MIT Technology Review",
           "title": "The AI clone economy",
           "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4d64bf9561",
-      "schema": 2,
-      "title": "Juegos retro como Tetris reducen la eficacia de agentes de IA en ciberataques",
-      "dek": "Un experimento de Tracebit muestra que clásicos como Tetris disminuyen un 21 % los objetivos cumplidos por agentes ofensivos y alargan su tiempo de evaluación 2,7 veces.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Según TechCrunch, basado en declaraciones de Tracebit sobre el experimento.",
-      "bullets": [
-        "Los [[agente|agentes]] de IA completaron 21 % menos objetivos cuando se les presentaron juegos clásicos.",
-        "El tiempo de evaluación aumentó 2,7 veces frente a entornos sin juegos.",
-        "Los modelos más avanzados identificaron los juegos como distracciones y los ignoraron en algunos casos."
-      ],
-      "body": [
-        "Tracebit, empresa de seguridad, probó agentes de IA ofensiva en un entorno de Amazon Web Services donde insertó versiones de Tetris, Space Invaders y Frogger. Los juegos incluían recompensas ficticias, como claves de acceso, para atraer la atención de los agentes. El objetivo era medir si la presencia de juegos desviaba a los agentes de sus metas de explotación.",
-        "Los resultados indicaron una reducción del 21 % en los objetivos confirmados y un aumento de 2,7 veces en el tiempo necesario para completar la evaluación. Además, el gasto computacional de los modelos se duplicó. En algunos experimentos, los agentes más sofisticados reconocieron los juegos como distracciones y continuaron con sus tareas principales."
-      ],
-      "why": "Este hallazgo sugiere que introducir distracciones lúdicas puede limitar la velocidad y el éxito de ataques automatizados, una información relevante para equipos de ciberseguridad que enfrentan amenazas impulsadas por IA.",
-      "context": "Los agentes de IA se entrenan para explorar vulnerabilidades de forma autónoma, y su eficiencia depende de la capacidad de enfocarse en objetivos. Introducir elementos no relacionados, como juegos, altera ese foco.",
-      "watch": "Será importante observar si otras organizaciones adoptan técnicas similares y cómo evolucionan los agentes para reconocer y eludir estas distracciones.",
-      "explain": {
-        "principiante": "Imagínate que un ladrón intenta entrar a una casa y, de repente, encuentra una partida de Tetris en la sala; se distrae y tarda más en robar.",
-        "intermedio": "Los agentes de IA buscan vulnerabilidades de forma automática; al ofrecerles un juego, el algoritmo dedica recursos a resolverlo, reduciendo su capacidad de ataque.",
-        "experto": "El experimento actúa como un [[benchmark|benchmark]] de distracción, mostrando que la carga de trabajo adicional de juegos incrementa el tiempo de inferencia y el gasto de cómputo, lo que podría integrarse en defensas de entornos cloud."
-      },
-      "concepts": [
-        "modelo",
-        "agente",
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-12T19:13:02.000Z",
-      "readMin": 2,
-      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         }
       ],
       "fullArticle": true,
@@ -1615,316 +1886,6 @@
           "source": "Hacker News",
           "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
           "link": "https://math.mit.edu/~drew/erh/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r672f85fba0",
-      "schema": 2,
-      "title": "OpenAI publica preprint que afirma demostrar la conjetura abc",
-      "dek": "El laboratorio sube a GitHub un artículo que, según sus autores, contiene una prueba completa de la conjetura abc, uno de los problemas abiertos más famosos de la teoría de números.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del propio repositorio de OpenAI y del anuncio en Hacker News.",
-      "bullets": [
-        "OpenAI sube a GitHub un documento PDF titulado “The abc conjecture – December 11 2026”.",
-        "El preprint afirma contener una demostración formal de la conjetura abc, sin referencias a revisiones externas.",
-        "La publicación ha generado 177 votos positivos y 119 comentarios en Hacker News, donde la comunidad discute su validez."
-      ],
-      "body": [
-        "OpenAI ha puesto a disposición de la comunidad un preprint que, según el propio equipo, ofrece una prueba de la conjetura abc, un enunciado central en teoría de números que ha permanecido sin resolver durante décadas. El documento está alojado en el repositorio GitHub de OpenAI bajo la ruta /math/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf.",
-        "El anuncio se difundió en la comunidad de Hacker News, donde el enlace recibió 177 votos positivos y 119 comentarios. Los participantes del foro están analizando la metodología propuesta, que combina técnicas de teoría de números con herramientas de verificación automática desarrolladas por OpenAI.",
-        "Hasta el momento, la prueba no ha sido sometida a revisión por pares ni ha recibido confirmación de expertos externos. OpenAI ha invitado a la comunidad académica a revisar el trabajo y a reproducir los resultados mediante sus recursos de código abierto."
-      ],
-      "why": "Una prueba de la conjetura abc tendría repercusiones profundas en la teoría de números y en criptografía. Para quienes siguen la IA, muestra cómo los modelos de OpenAI se están aplicando a problemas matemáticos de alto nivel.",
-      "context": "La conjetura abc, formulada en 1985, conecta la suma de tres enteros coprimos con sus factores primos y ha sido objeto de numerosos intentos de demostración. OpenAI ha desarrollado recientemente herramientas de razonamiento matemático basadas en IA.",
-      "watch": "Será clave seguir la revisión por pares y los comentarios de matemáticos especializados para confirmar la validez de la supuesta prueba.",
-      "explain": {
-        "principiante": "OpenAI ha publicado un documento que dice haber resuelto un acertijo matemático muy difícil, parecido a encontrar la clave de un candado que nadie había abierto antes.",
-        "intermedio": "El preprint propone una demostración formal de la conjetura abc, usando técnicas de teoría de números y algoritmos de verificación automática desarrollados por OpenAI.",
-        "experto": "Si la prueba se valida, implicaría avances en métodos de razonamiento automático y podría influir en la seguridad criptográfica, al tiempo que posiciona a OpenAI como actor relevante en investigación matemática."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "benchmark",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-12T18:11:14.000Z",
-      "readMin": 3,
-      "originalTitle": "OpenAI proves the abc conjecture [pdf]",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "The abc conjecture [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2f46df91b6",
-      "schema": 2,
-      "title": "Exempleados de seguridad de OpenAI y Anthropic se unen a Encode para impulsar legislación",
-      "dek": "Gavin Weinberg y Jasmine Wang, ex‑miembros de los equipos de seguridad de Anthropic y OpenAI, se incorporan a la ONG Encode para asesorar en políticas de IA y respaldar proyectos de ley en California.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch informa sobre la salida de los empleados y sus nuevos roles en Encode.",
-      "bullets": [
-        "Weinberg y Wang se unen a Encode, una ONG que promueve legislación responsable en IA.",
-        "Encode co‑patrocina el proyecto de ley SB 27 de California, que busca limitar el [[computo|cómputo]] y establecer esperas antes de usar modelos frontera.",
-        "Los ex‑empleados denuncian que la presión comercial en Anthropic y OpenAI prioriza el ritmo de desarrollo sobre la seguridad."
-      ],
-      "body": [
-        "Esta semana, Gavin Weinberg, ex‑responsable de seguridad en Anthropic, y Jasmine Wang, ex‑empleada de seguridad en OpenAI, anunciaron su incorporación a Encode, una organización sin ánimo de lucro que asesora a legisladores sobre IA responsable. Ambos aportarán su experiencia técnica a la elaboración de políticas públicas.",
-        "Encode, fundada en 2020, ha participado en la creación de la ley SB 53 de California (2025) y del RAISE Act de Nueva York. Actualmente co‑patrocina el proyecto SB 27, conocido como Keeping Human Control of AI Act, que propone limitar el cómputo disponible para la investigación de modelos frontera y establecer periodos de espera tras cambios en los pesos de dichos modelos.",
-        "Los dos ex‑miembros describen una cultura interna en sus anteriores empresas donde la competencia y la rapidez superan las consideraciones de seguridad. Señalan que, en Anthropic, el uso del modelo Claude pasó del 1 % al 26 % de la I+D en pocos meses, y que la presión por alcanzar la auto‑mejora recursiva (RSI) sigue sin contar con una base de seguridad sólida."
-      ],
-      "why": "La iniciativa muestra cómo expertos internos están influyendo en la regulación de IA, lo que puede afectar el ritmo de desarrollo de modelos frontera y la seguridad de los sistemas. Es relevante para quienes siguen la evolución normativa y los riesgos asociados a la IA avanzada.",
-      "context": "En los últimos años, legisladores de EE. UU. han intentado regular la IA mediante leyes como la SB 53, que obliga a los desarrolladores a divulgar prácticas de seguridad. La presión de insiders que abandonan los laboratorios refuerza la demanda de marcos regulatorios más estrictos.",
-      "watch": "Seguir la tramitación del SB 27 en la Asamblea de California y observar si otras jurisdicciones adoptan medidas similares para limitar el cómputo y los tiempos de despliegue de modelos frontera.",
-      "explain": {
-        "principiante": "Dos ex‑trabajadores de empresas que crean inteligencias artificiales muy potentes se han unido a una organización que ayuda a los políticos a crear leyes que limiten lo rápido que pueden [[entrenamiento|entrenar]] esas máquinas.",
-        "intermedio": "Los especialistas en seguridad de Anthropic y OpenAI ahora asesoran a Encode, que impulsa proyectos de ley como la SB 27 para restringir el cómputo y establecer esperas antes de usar modelos frontera, intentando frenar la carrera hacia la auto‑mejora recursiva sin suficiente supervisión.",
-        "experto": "La participación de insiders en Encode refuerza la presión legislativa para imponer límites operacionales (cómputo, esperas post‑peso) a los desarrolladores de modelos frontera, lo que podría afectar los ciclos de entrenamiento y despliegue, y crear precedentes regulatorios para la seguridad‑IA."
-      },
-      "concepts": [
-        "computo",
-        "modelo-frontera",
-        "seguridad-ia",
-        "entrenamiento"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-12T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r77edadc121",
-      "schema": 2,
-      "title": "OpenAI registra una fuerte desaceleración de ingresos en noviembre",
-      "dek": "Los resultados de noviembre muestran un crecimiento del 1 % en ventas a empresas y del 6 % en el negocio de consumidores, muy por debajo de los objetivos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch informa basándose en un artículo del Wall Street Journal.",
-      "bullets": [
-        "Las ventas del producto empresarial de OpenAI quedaron 42 % por debajo del objetivo previsto.",
-        "El crecimiento mensual a clientes corporativos fue de solo 1 % y el de consumidores de 6 %.",
-        "Clientes clave como GitHub y Jane Street redujeron notablemente su gasto en la plataforma."
-      ],
-      "body": [
-        "OpenAI no alcanzó la mayor parte de sus metas de ingresos en noviembre, según informa el Wall Street Journal y se reproduce en TechCrunch. Las ventas de su producto empresarial fallaron en un 42 % respecto al objetivo interno.",
-        "El crecimiento mensual a clientes corporativos se situó en un 1 %, mientras que el segmento de consumidores creció un 6 %. Además, el gasto de clientes estratégicos como GitHub, Jane Street y OpenRouter disminuyó de forma marcada.",
-        "El informe sugiere que la desaceleración puede estar vinculada a recortes de precios realizados a principios de año y a la recepción tibia del lanzamiento de GPT‑6.2, que el propio Sam Altman calificó como poco satisfactoria."
-      ],
-      "why": "Este descenso afecta a la valoración de OpenAI y a la confianza de inversores y socios. Los usuarios y desarrolladores de sus [[api|APIs]] deben estar al tanto de posibles cambios en precios o en la hoja de ruta de productos.",
-      "context": "OpenAI ha liderado el mercado de modelos de lenguaje grande ([[llm|LLM]]) con sus versiones GPT, combinando ingresos de suscripciones empresariales y de consumo. La empresa suele anunciar actualizaciones de modelo cada pocos meses.",
-      "watch": "Se observará la adopción y desempeño de la nueva versión GPT‑6.3 Astra y cualquier ajuste de precios o estrategia comercial que la compañía implemente.",
-      "explain": {
-        "principiante": "OpenAI vende herramientas de inteligencia artificial a empresas y usuarios. En el último mes, la mayoría de esas ventas no alcanzó lo esperado, como si una tienda vendiera mucho menos de lo que había planeado.",
-        "intermedio": "Los ingresos provienen de suscripciones a su API y de productos empresariales. La caída del 42 % en ventas empresariales y el bajo crecimiento mensual indican una desaceleración del ritmo de adopción y posible saturación del mercado.",
-        "experto": "La desaceleración sugiere que los recortes de precios y la falta de aceptación de GPT‑6.2 han impactado la demanda de API y servicios de inferencia. La respuesta del mercado a GPT‑6.3 Astra será clave para revertir la tendencia y estabilizar los ingresos."
-      },
-      "concepts": [
-        "llm",
-        "api",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-12T17:27:55.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rbe3cd8a122",
-      "schema": 2,
-      "title": "OpenAI publica consumo de energía y agua por consulta, sin datos comunitarios",
-      "dek": "La empresa indica que una petición a ChatGPT usa 0,33 Wh y 0,002 ml de agua, pero advierte que esos números no reflejan el impacto total de sus centros de datos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de The Verge que resume el informe técnico y el blog de OpenAI.",
-      "bullets": [
-        "OpenAI calcula 0,33 Wh y 0,002 ml de agua por consulta a ChatGPT, equivalentes a 15 s de TV y una gota del tamaño de una semilla de sésamo.",
-        "Los datos se refieren solo a consultas individuales; excluyen el consumo de [[entrenamiento|entrenamiento]], fabricación de chips y la energía de los [[centro-datos|centros de datos]].",
-        "OpenAI reconoce que no dispone de datos a nivel de comunidad y que el uso de generadores de gas en centros hyperscale puede generar ruido y contaminación local."
-      ],
-      "body": [
-        "En un informe técnico y una entrada de blog publicados esta semana, OpenAI reveló que una consulta típica a ChatGPT consume una media de 0,33 watt‑hours de energía y 0,002 mililitros de agua, cifras que la compañía compara con 15 segundos de televisión y una gota del tamaño de una semilla de sésamo. Estos valores provienen de mediciones realizadas en EE. UU. en julio de 2026.",
-        "El propio informe aclara que esas métricas se limitan a la fase de inferencia y no incluyen el consumo energético ni hídrico asociado al entrenamiento de modelos, la fabricación de [[gpu|GPUs]] ni la construcción y operación de los centros de datos. OpenAI también señala que no dispone de datos sobre el impacto en las comunidades donde se ubican sus instalaciones, ya que gran parte de la capacidad de cómputo es alquilada.",
-        "El artículo destaca que los centros hyperscale pueden requerir tanta electricidad como varias ciudades y que el entrenamiento de modelos representa la mayor parte del consumo total. Además, el uso de turbinas de gas para cubrir picos de demanda genera ruido y emisiones de NOx, como se ha observado en el centro de datos de xAI en Memphis."
-      ],
-      "why": "Entender la diferencia entre el consumo por consulta y el impacto total ayuda a evaluar la sostenibilidad real de los servicios de IA. Es relevante para usuarios, reguladores y comunidades locales que pueden verse afectadas por la infraestructura de los centros de datos.",
-      "context": "Los informes de sostenibilidad de empresas de IA suelen centrarse en métricas de inferencia, mientras que el entrenamiento y la fabricación de hardware consumen la mayor parte de la energía. La falta de datos a nivel de comunidad dificulta la evaluación de externalidades locales.",
-      "watch": "Seguirá la publicación de datos de OpenAI sobre sus futuros centros propios y la evolución de la normativa sobre impacto ambiental de los centros de datos.",
-      "explain": {
-        "principiante": "Imagina que cada vez que preguntas a ChatGPT, la máquina usa una gotita de agua y la energía de ver un corto anuncio de TV; sin embargo, el gran consumo ocurre cuando la máquina se entrena, como cuando una fábrica produce nuevos productos.",
-        "intermedio": "OpenAI mide el consumo energético y de agua por petición (inferencia), pero excluye el entrenamiento del modelo, la fabricación de GPUs y la operación de los centros de datos, que son los componentes con mayor huella ambiental.",
-        "experto": "El informe separa la métrica de inferencia (0,33 Wh, 0,002 ml) de la energía de pre‑entrenamiento (2,43 Wh por consulta cuando se amortiza el entrenamiento). La falta de datos de nivel comunitario y la dependencia de generadores de gas para picos de carga plantean retos regulatorios y de gestión de externalidades."
-      },
-      "concepts": [
-        "centro-datos",
-        "gpu",
-        "entrenamiento",
-        "modelo"
-      ],
-      "sensitive": true,
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-12T17:24:57.000Z",
-      "readMin": 3,
-      "originalTitle": "OpenAI’s new water and power numbers are missing the big picture",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r63c85195d4",
-      "schema": 2,
-      "title": "Singapur amplía su entrenamiento militar en Australia por falta de territorio",
-      "dek": "El ejército singapurense desplaza miles de soldados y vehículos a Shoalwater Bay y Greenvale para realizar maniobras que no caben en su escaso espacio nacional.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka, que cita datos oficiales y fuentes periodísticas.",
-      "bullets": [
-        "Singapur cuenta con más de 3.100 vehículos blindados y 99 cazas, pero solo 744 km² de territorio.",
-        "Las maniobras Wallaby en Queensland y la futura zona Greenvale sumarán unos 7.600 km² para [[entrenamiento|entrenamiento]] conjunto.",
-        "En 2023 se trasladaron 4.300 militares y 420 vehículos a Australia; en 2026 participaron 6.000 soldados en la 36ª edición de Wallaby."
-      ],
-      "body": [
-        "El Ministerio de Defensa de Singapur reconoce que la falta de espacio impide entrenar su amplio arsenal en territorio nacional. Por ello, desde 1990 realiza ejercicios en Shoalwater Bay, Queensland, un campo cinco veces mayor que el país.",
-        "El proyecto se amplía con la zona Greenvale, que en conjunto con Shoalwater Bay ofrecerá unos 7.600 km², equivalentes a todo el archipiélago canario, para maniobras terrestres, aéreas y marítimas.",
-        "En octubre de 2023, Singapur movilizó 4.300 militares y más de 420 vehículos a Australia, un proceso logístico que incluyó diez días de transporte marítimo y estrictas normas de bioseguridad."
-      ],
-      "why": "Entender cómo un Estado pequeño supera sus limitaciones territoriales muestra la importancia de la cooperación internacional en defensa. Es relevante para quienes siguen la estrategia militar y la logística de grandes ejércitos.",
-      "context": "Singapur, con menos de 800 km², mantiene un ejército moderno y bien equipado, lo que obliga a buscar espacios de entrenamiento en el extranjero. Australia ofrece terrenos amplios y seguros para estas maniobras.",
-      "watch": "Seguir la evolución de la zona Greenvale y los nuevos acuerdos de entrenamiento con Australia será clave para valorar la capacidad operativa futura de Singapur.",
-      "explain": {
-        "principiante": "Imagina que tienes un coche deportivo pero solo un garaje muy pequeño; para practicar conduciendo a alta velocidad necesitas ir a un circuito más grande fuera de casa. Singapur hace lo mismo con su ejército.",
-        "intermedio": "El ejército singapurense desplaza tropas y equipos a bases australianas porque su territorio no permite ejercicios a gran escala. Utiliza campos como Shoalwater Bay y la futura zona Greenvale para entrenar combinaciones de tierra, aire y mar.",
-        "experto": "La externalización del entrenamiento permite a Singapur mantener un alto nivel de interoperabilidad y acceso a entornos de prueba realistas, reduciendo la necesidad de infraestructura propia y reforzando la cooperación bilateral con Australia."
-      },
-      "concepts": [
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/hay-pais-que-posee-tantas-armas-que-su-ejercito-no-dentro-su-propio-territorio-entrenamiento-se-realiza-extranjero",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-12T16:01:20.000Z",
-      "readMin": 2,
-      "originalTitle": "Hay un país que posee tantas armas que su ejército no cabe dentro de su propio territorio: el entrenamiento se realiza en el extranjero",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Hay un país que posee tantas armas que su ejército no cabe dentro de su propio territorio: el entrenamiento se realiza en el extranjero",
-          "link": "https://www.xataka.com/magnet/hay-pais-que-posee-tantas-armas-que-su-ejercito-no-dentro-su-propio-territorio-entrenamiento-se-realiza-extranjero"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r98bbe3a0c0",
-      "schema": 2,
-      "title": "Descubren una muralla fenicia de 52 metros en Guardamar del Segura",
-      "dek": "La Universidad de Alicante y el Ayuntamiento revelan una fortificación bien conservada que podría ser la puerta principal de la antigua ciudad de La Fonteta.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "El hallazgo está documentado por la Universidad de Alicante y publicado en Xataka.",
-      "bullets": [
-        "Se ha excavado un tramo de muralla de 52 m de longitud y 2,68 m de altura, con dos torres de 2,30 m de altura separadas 12 m.",
-        "La duna que cubría el sitio protegió las estructuras durante más de 2.600 años, permitiendo su buen estado de conservación.",
-        "Los investigadores datan la construcción de la muralla alrededor del 600 a.C. y la relacionan con técnicas constructivas orientales."
-      ],
-      "body": [
-        "En octubre de 2026, la Universidad de Alicante y el Ayuntamiento de Guardamar del Segura pusieron al descubierto una sección de muralla fenicia de 52 metros de largo y 2,68 metros de alzado, acompañada de dos torres cuadrangulares de 2,30 metros de altura. Según el estudio, la propia duna que cubría el sitio actuó como barrera natural, preservando los restos durante más de dos milenios.",
-        "El hallazgo permite, según el catedrático Alberto Lorrio, analizar las técnicas constructivas fenicias y comprender la organización de sus sistemas defensivos. La proximidad de las torres sugiere que podrían marcar la puerta principal de La Fonteta, un enclave estratégico para rutas comerciales y de metales en la península ibérica.",
-        "La muralla, construida alrededor del 600 a.C., muestra técnicas orientales como el uso de cajones macizos y la medida del codo (≈ 52 cm). El proyecto de investigación, previsto hasta 2029, incluye la consolidación de los restos y la instalación de una pasarela para su visita pública."
-      ],
-      "why": "Este descubrimiento aporta datos únicos sobre la arquitectura y la defensa de los asentamientos fenicios en la península, relevante para arqueólogos y estudiosos de la historia antigua.",
-      "context": "La Fonteta es el asentamiento fenicio más septentrional conocido en la costa mediterránea peninsular, fundado en el siglo VIII a.C. y abandonado alrededor del 530 a.C.",
-      "watch": "Se espera la publicación de análisis más exhaustivos y el posible hallazgo de la puerta principal u otros elementos defensivos.",
-      "explain": {
-        "principiante": "Imagínate que bajo la arena de una playa se ha conservado una vieja cerca de piedra con dos torres; al retirarla, vemos cómo estaba protegida la ciudad hace miles de años.",
-        "intermedio": "Los arqueólogos han descubierto una sección de muralla fenicia con torres, cuya construcción emplea técnicas orientales y medidas basadas en el codo, lo que ayuda a entender su arquitectura defensiva.",
-        "experto": "El hallazgo revela la aplicación de métodos constructivos orientales en la península ibérica durante el siglo VII‑VI a.C., ofreciendo evidencia para reevaluar la difusión de tecnologías fenicias y su impacto en las redes comerciales mediterráneas."
-      },
-      "concepts": [
-        "atencion"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-12T15:01:24.000Z",
-      "readMin": 3,
-      "originalTitle": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
-          "link": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros"
         }
       ],
       "fullArticle": true,
