@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:03:09.862Z",
+  "generatedAt": "2026-12-15T13:52:03.058Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,55 +58,55 @@
   ],
   "items": [
     {
-      "id": "rdd0a1ccf9e",
+      "id": "ra88f38f77d",
       "schema": 2,
-      "title": "OpenAI lanza Skydive, control por voz 17 veces más rápido",
-      "dek": "La nueva función de la app de escritorio de ChatGPT permite operar el PC mediante voz con latencia mínima, pero su uso es intensivo en tokens.",
+      "title": "OpenAI lanza Skydive, la nueva interfaz de ChatGPT que controla el PC 17 veces más rápido",
+      "dek": "La función, basada en el modelo GPT‑6.1 Terra, permite ejecutar acciones en macOS con voz y muestra anotaciones en pantalla, disponible para usuarios Pro y Business Premium.",
       "cat": "herramientas",
       "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "evidence": "confirmado",
+      "evidenceNote": "La información proviene de un artículo de The Verge y se corrobora con cobertura de TechCrunch.",
       "bullets": [
-        "Skydive controla el ordenador por voz y es 17 x más rápido que la oferta de voz anterior.",
-        "En modo \"rápido\" puede ejecutar hasta 300 clics por minuto, 26 x más que el modelo Terra.",
-        "El uso es costoso: usuarios Pro de $100/mes disponen de 5 h semanales, $500/mes de 25 h."
+        "Skydive usa GPT‑6.1 Terra y procesa vídeo en tiempo real, logrando 17 × la velocidad anterior.",
+        "En pruebas OSWorld 2.1 completa una tarea en 2 min contra 11 min antes.",
+        "Los usuarios pueden ver anotaciones, detener la IA y se guardan solo transcripciones bajo supervisión."
       ],
       "body": [
-        "OpenAI ha puesto en marcha hoy Skydive, una función integrada en la aplicación de escritorio de ChatGPT que permite controlar el ordenador mediante comandos de voz. Según la empresa, la [[latencia|latencia]] es 17 veces menor que la de su anterior solución de voz, lo que permite ejecutar tareas digitales a una velocidad superior a la humana.",
-        "En una demostración en directo, ingenieros de OpenAI mostraron a Skydive resolviendo un juego numérico, redactando un correo y dibujando un diagrama. En el modo \"rápido\", el sistema puede generar hasta 300 clics por minuto, cifra que supera en 26 veces al modelo Terra usado en ChatGPT.",
-        "El producto está disponible para usuarios Pro, pero su consumo de [[token|tokens]] es elevado. Un plan de $100 al mes permite alrededor de cinco horas de uso semanal, mientras que el de $500 al mes extiende ese límite a 25 horas. OpenAI ha añadido una nueva pila de seguridad en tiempo real para supervisar el comportamiento del modelo durante la interacción."
+        "OpenAI ha actualizado la aplicación de escritorio de ChatGPT para macOS con una nueva interfaz llamada Skydive. El sistema, alimentado por el modelo GPT‑6.1 Terra, controla el ordenador mediante comandos de voz y puede interactuar con aplicaciones, archivos y navegadores a una velocidad 17 veces superior a la versión anterior.",
+        "Skydive recibe una transmisión de vídeo en directo de la pantalla, lo que le permite entender el contexto y responder con mayor rapidez. Además, muestra dibujos, texto y anotaciones superpuestos para guiar al usuario, por ejemplo señalando dónde hacer clic en una herramienta de edición de imágenes.",
+        "En el [[benchmark|benchmark]] OSWorld 2.1, Skydive completó una tarea en aproximadamente dos minutos, frente a los once minutos que necesitaba la versión previa. La función está disponible para usuarios Pro, excluyendo la zona económica europea, Suiza y Reino Unido, y también para clientes Business Premium. Se planea su llegada a Windows según Bloomberg."
       ],
-      "why": "Skydive muestra cómo la IA puede acelerar la interacción con el ordenador, lo que interesa a profesionales que buscan productividad y a usuarios con necesidades de accesibilidad.",
-      "context": "OpenAI ya ofrece productos de uso de IA en el ordenador y de interacción por voz. Skydive combina ambas capacidades, requiriendo un modelo potente y una infraestructura de baja latencia.",
-      "watch": "Será clave observar la evolución del consumo de tokens y la adopción de la función entre usuarios Pro, así como posibles mejoras en la seguridad en tiempo real.",
+      "why": "Esta mejora acelera la interacción con el ordenador, lo que resulta relevante para profesionales que usan IA para automatizar tareas repetitivas. Además, muestra la evolución de los [[agente|agentes]] de IA en entornos de escritorio.",
+      "context": "En los últimos años, varias empresas, entre ellas Anthropic, Perplexity, Google y Microsoft, han introducido funciones de control de ordenadores mediante IA. OpenAI diferencia su propuesta al usar un modelo [[multimodal|multimodal]] que procesa vídeo en tiempo real en lugar de capturas estáticas.",
+      "watch": "Seguir el despliegue de Skydive en Windows y la respuesta de los reguladores europeos a la recopilación de transcripciones bajo condiciones de seguridad.",
       "explain": {
-        "principiante": "Imagina que le pides a tu ordenador que haga cosas como abrir programas o escribir correos, pero en vez de usar el teclado, lo haces con la voz y el ordenador responde casi al instante.",
-        "intermedio": "Skydive usa un modelo de lenguaje grande que interpreta comandos de voz y ejecuta acciones en el PC con una latencia muy baja, gracias a una arquitectura optimizada y una capa de seguridad en tiempo real.",
-        "experto": "La integración de un modelo como Astra con una infraestructura de inferencia de alta velocidad permite 300 clics por minuto, pero el alto consumo de tokens y la necesidad de una pila de seguridad de dos etapas plantean retos de coste y fiabilidad para despliegues a gran escala."
+        "principiante": "Skydive es como un asistente que, con tu voz, mueve el ratón y escribe por ti, mostrándote en la pantalla dónde está trabajando.",
+        "intermedio": "Utiliza el modelo GPT‑6.1 Terra, que recibe vídeo en directo de tu pantalla y responde a comandos de voz, ejecutando acciones en aplicaciones con anotaciones visuales.",
+        "experto": "Al combinar un LLM multimodal con procesamiento de vídeo en tiempo real, Skydive reduce la latencia de interacción y abre posibilidades para agentes de IA más autónomos, aunque plantea retos de privacidad y cumplimiento normativo en EEZ y UK."
       },
       "concepts": [
+        "benchmark",
         "modelo",
-        "latencia",
-        "token",
-        "computer-use"
+        "agente",
+        "multimodal"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
       "sources": 2,
       "published": "2026-12-14T19:00:00.000Z",
       "readMin": 3,
-      "originalTitle": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-        },
         {
           "source": "The Verge",
           "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
         }
       ],
       "fullArticle": true,
@@ -116,58 +116,53 @@
       }
     },
     {
-      "id": "r91f91bd975",
+      "id": "r6766033d8d",
       "schema": 2,
-      "title": "Apple pospone Siri Recap y Live Rewind en la actualización 27.3",
-      "dek": "La nueva versión de software incluye mejoras en Siri AI y nuevos idiomas, pero mantiene los dos módulos de audio en beta.",
-      "cat": "empresas",
+      "title": "Apple amplía Siri AI con iOS 27.3",
+      "dek": "La actualización iOS 27.3 permite a Siri ejecutar acciones en Mensajes, Mail, Música y otras apps nativas, además de mejoras en Safari y Health.",
+      "cat": "herramientas",
       "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por TechCrunch basada en el anuncio oficial de Apple.",
+      "evidence": "confirmado",
+      "evidenceNote": "Información extraída del artículo de The Verge",
       "bullets": [
-        "Siri Recap y Live Rewind siguen solo en versiones beta y no se lanzarán al público con la actualización 27.3.",
-        "La actualización amplía Siri AI a cuatro idiomas nuevos y la integra en más aplicaciones, como el iPad Camera y HomePod mini 2.",
-        "Se añaden funciones de IA en apps propias de Apple, soporte de Dark Mode adaptativo en Safari y mejoras en Health y Fitness+."
+        "Siri AI ahora gestiona eventos de calendario, crea listas de reproducción y organiza archivos en iOS 27.3.",
+        "Se incorpora una pestaña Insights y otra Longevity en la nueva app Health, mostrando datos de salud y edad biológica.",
+        "El iPhone Duo recibe desbloqueo facial y pestañas verticales en Safari; más de 500 000 apps están optimizadas."
       ],
       "body": [
-        "Apple ha anunciado que la actualización de software 27.3 no incluirá los módulos de audio Siri Recap y Live Rewind para el público general. Ambos seguirán disponibles en las versiones beta para desarrolladores y usuarios avanzados, mientras la compañía los refina tras recibir comentarios.",
-        "El foco de la actualización es mejorar la capacidad de Siri AI al interactuar con aplicaciones nativas, añadiendo soporte para chino tradicional, noruego, turco y vietnamita, y ampliando su presencia a dispositivos como HomePod mini 2 y la cámara del iPad.",
-        "Entre las novedades, Siri podrá gestionar tareas en apps como Calendario, Mensajes o Salud, y se incorpora una función similar a Circle to Search que permite preguntar sobre elementos señalados con el Apple Pencil. Safari gana modo oscuro adaptativo y pestañas verticales."
+        "Apple ha lanzado iOS 27.3, que extiende las capacidades de Siri AI más allá de respuestas simples, permitiendo ejecutar acciones en apps propias como Mensajes, Mail, Música, Fotos y Calendario. La actualización también incluye mejoras en Safari, Health y la funcionalidad del iPhone Duo.",
+        "La nueva versión de Health introduce una pestaña Insights para datos relevantes y una pestaña Longevity que muestra la “edad de salud”. Además, el iPhone Duo incorpora desbloqueo con cámara frontal y pestañas verticales en Safari, con más de medio millón de apps optimizadas. iOS 27.3 está disponible para iPhone 11, iPhone SE (2ª gen) y modelos posteriores, y se lanza simultáneamente iPadOS, macOS, tvOS, HomePod, visionOS y watchOS, aunque este último retrasa Siri Recap y Live Rewind."
       ],
-      "why": "Esta decisión muestra la prioridad de Apple en pulir la experiencia de IA antes de un despliegue masivo, lo que afecta a usuarios que dependen de Siri para productividad y accesibilidad.",
-      "context": "Siri Recap y Live Rewind son herramientas de inteligencia de audio que transcriben y resumen conversaciones en tiempo real. Apple ha estado integrando cada vez más IA generativa en sus productos.",
-      "watch": "Es necesario seguir si Apple lanza finalmente estos módulos en una próxima actualización y cómo evoluciona la adopción de los nuevos idiomas y funciones de Siri AI.",
+      "why": "Amplía el uso práctico de la IA conversacional en dispositivos cotidianos, lo que interesa a usuarios y desarrolladores que integran funcionalidades de Siri en sus flujos. También muestra la dirección de Apple hacia una IA más proactiva dentro de su ecosistema.",
+      "context": "Siri recibió una revisión importante con iOS 27 en septiembre, introduciendo una arquitectura basada en IA generativa. Desde entonces, Apple ha ido incorporando funciones más integradas en sus apps nativas.",
+      "watch": "Seguir la incorporación de Siri Recap y Live Rewind en futuras versiones de watchOS y la evolución de las capacidades multitarea anunciadas para iOS 28.",
       "explain": {
-        "principiante": "Apple ha retrasado dos funciones que convierten lo que dices en texto y resúmenes, pero sigue mejorando su asistente de voz en más idiomas y aplicaciones.",
-        "intermedio": "Siri Recap y Live Rewind, que usan IA para transcribir y resumir audio, permanecen en beta mientras Apple refina su precisión. La actualización 27.3 amplía la cobertura lingüística y la integración de Siri en apps nativas.",
-        "experto": "El aplazamiento indica que Apple prioriza la robustez del pipeline de procesamiento de audio antes de un despliegue global, mientras fortalece su arquitectura híbrida de IA on‑device y Private Cloud Compute para ampliar funcionalidades en ecosistemas de apps y nuevos idiomas."
+        "principiante": "Imagina que Siri pasa de ser un asistente que solo responde preguntas a uno que también puede organizar tu agenda, crear listas de música y ordenar tus fotos, como un ayudante personal que hace varias tareas por ti.",
+        "intermedio": "Con iOS 27.3, Siri AI se conecta directamente a las [[api|APIs]] internas de apps como Mensajes y Calendar, permitiendo ejecutar comandos de gestión de contenido y eventos, ampliando su papel de simple reconocimiento de voz a [[agente|agente]] de productividad.",
+        "experto": "La ampliación de Siri AI implica una mayor integración de modelos de lenguaje en el stack de iOS, con potenciales implicaciones en la arquitectura de privacidad, consumo de recursos y diferenciación competitiva frente a asistentes de terceros."
       },
       "concepts": [
         "caracteristicas",
-        "computo"
+        "agente",
+        "api"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
       "sources": 2,
-      "published": "2026-12-14T18:16:12.000Z",
-      "readMin": 3,
-      "originalTitle": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "published": "2026-12-14T18:32:19.000Z",
+      "readMin": 2,
+      "originalTitle": "Apple’s iOS 27.3 update expands Siri AI",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-        },
         {
           "source": "The Verge",
           "title": "Apple’s iOS 27.3 update expands Siri AI",
           "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
         },
         {
-          "source": "The Verge",
-          "title": "Apple is delaying Siri Recap and Live Rewind",
-          "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+          "source": "TechCrunch",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
         }
       ],
       "fullArticle": true,
@@ -177,49 +172,50 @@
       }
     },
     {
-      "id": "r9c625edf74",
+      "id": "r1437be5840",
       "schema": 2,
-      "title": "Google lanza Gemini agent para competir con Instinct y Muse",
-      "dek": "El nuevo agente de IA unifica conversaciones y se integra con Gmail, Calendar y Drive, disponible en EE UU, Canadá, Australia y Corea del Sur.",
+      "title": "Google lanza Gemini Agent, asistente proactivo disponible en EE UU y otros países",
+      "dek": "El nuevo agente de IA, integrado en Gemini, ofrece gestión de correo, agenda y compras de forma gratuita, pero su despliegue inicial excluye España.",
       "cat": "herramientas",
       "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Google recogido por Xataka y otros medios.",
       "bullets": [
-        "Gemini agent centraliza el historial de conversación y permite cambiar de tarea sin perder contexto.",
-        "Se conecta a Gmail, Calendar, Drive y otros servicios para comprar, reservar citas y resumir correos.",
-        "El [[agente|agente]] se despliega en Android, iOS, web, macOS y Windows, con soporte multilingüe y funciones de Gemini Live."
+        "Gemini Agent se presenta como una pestaña dentro de Gemini con conversación continua y acciones en segundo plano.",
+        "El servicio se lanza gratis en EE UU, Canadá, Australia y Corea del Sur, sin fechas previstas para España.",
+        "Puede interactuar vía web, app, iMessage, RCS y correo, y accede a Gmail, Calendar, Drive, contraseñas y Google Pay."
       ],
       "body": [
-        "Google ha anunciado Gemini agent, un nuevo asistente de IA que agrupa todas las interacciones en una única pestaña. El agente mantiene el contexto de mensajes anteriores, similar a Instinct y al Dot de OpenAI, y permite a los usuarios iniciar varias tareas en Gmail, Calendar, Drive, Docs o la web con una sola solicitud.",
-        "Gracias a la integración con aplicaciones de Google, Gemini agent puede investigar productos, comprobar disponibilidad en tiendas, realizar pedidos mediante el Universal Commerce Protocol y gestionar correos electrónicos. Además, el agente puede llamar a negocios, reservar citas y ofrecer resúmenes de sus actividades, utilizando los últimos modelos de voz de la compañía.",
-        "El despliegue inicial cubre EE UU, Canadá, Australia y Corea del Sur, y está disponible en Android, iOS, web, macOS y Windows. Google también ha ampliado Gemini Live a más de 70 idiomas y ha añadido la capacidad de analizar vídeos en tiempo real para generar listas de la compra o actualizar inventarios."
+        "Google anunció el lunes 14 de diciembre la incorporación de Gemini Agent, una nueva pestaña dentro de Gemini que funciona como un [[agente|agente]] proactivo, a diferencia de un chatbot tradicional. La conversación se mantiene en un único hilo que recuerda interacciones anteriores y permite combinar preguntas rápidas con encargos que se ejecutan en segundo plano.",
+        "El despliegue inicial es gratuito y está limitado a EE UU, Canadá, Australia y Corea del Sur, sin fechas anunciadas para España o el resto de Europa. Según Josh Woodward, responsable de Gemini, el objetivo es que el agente ayude tanto a obtener información como a realizar tareas.",
+        "Gemini Agent se comunica a través de la app, la web, iMessage, RCS y correo electrónico, y se conecta con Gmail, Calendar y Drive. Con permiso del usuario, puede iniciar sesión en sitios web, usar el gestor de contraseñas de Google y pagar con Google Pay, así como llamar a negocios para concertar citas o comparar precios."
       ],
-      "why": "Este lanzamiento amplía la oferta de asistentes personales de Google, lo que puede influir en la adopción de IA conversacional tanto en consumidores como en empresas. Los usuarios y desarrolladores deben conocer sus capacidades para evaluar su integración en flujos de trabajo.",
-      "context": "Google ya había lanzado versiones anteriores de agentes Gemini y los Minis, avatares con direcciones de correo. La competencia en asistentes IA se intensifica con productos como Instinct y Muse, que también buscan centralizar tareas en una conversación continua.",
-      "watch": "Seguiremos la expansión a nuevos mercados y la evolución de las funciones de Gemini Live, así como la respuesta de competidores como Instinct y Muse.",
+      "why": "Es relevante para usuarios y desarrolladores que siguen la evolución de los asistentes de IA, ya que muestra cómo Google apuesta por la proactividad y la integración profunda con sus servicios. Además, plantea cuestiones de privacidad y modelo de negocio para agentes gratuitos.",
+      "context": "Los agentes de IA proactivos han surgido recientemente, con ejemplos como OpenAI Dots, Meta Muse o Claude Duet. Google busca competir en este segmento tras varios intentos anteriores con Gemini.",
+      "watch": "Se deberá observar cómo Google monetiza Gemini Agent y qué restricciones de permisos aplicará al acceder a datos sensibles.",
       "explain": {
-        "principiante": "Imagina que tienes un asistente virtual que recuerda todo lo que le has dicho y puede hacer varias gestiones, como comprar o reservar, sin que tengas que abrir distintas apps.",
-        "intermedio": "Gemini agent mantiene el contexto de la conversación y se conecta a los servicios de Google para ejecutar acciones como enviar correos, programar citas o realizar compras mediante APIs internas.",
-        "experto": "El agente combina [[llm|modelos de lenguaje]] y voz multimodales con integraciones de API de Google Workspace, ofreciendo ejecución de tareas en tiempo real y soporte multilingüe, lo que plantea retos de privacidad y gestión de datos en entornos híbridos."
+        "principiante": "Imagina un asistente virtual que no solo responde a tus preguntas, sino que también revisa tu correo y agenda para recordarte citas o hacer compras sin que se lo pidas cada vez.",
+        "intermedio": "Gemini Agent mantiene una conversación continua, accede a tus servicios de Google y ejecuta acciones en segundo plano mediante [[api|APIs]], ofreciendo respuestas proactivas basadas en tu calendario y correos.",
+        "experto": "El agente combina LLM con integración de APIs de Gmail, Calendar y Google Pay, planteando desafíos de inferencia en tiempo real, gestión de permisos y un modelo de negocio basado en servicios gratuitos con alto coste computacional."
       },
       "concepts": [
         "agente",
-        "caracteristicas",
-        "llm"
+        "despliegue",
+        "api",
+        "computo"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "source": "TechCrunch",
+      "link": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+      "source": "Xataka",
       "sources": 2,
-      "published": "2026-12-14T17:00:00.000Z",
+      "published": "2026-12-14T17:12:31.000Z",
       "readMin": 3,
-      "originalTitle": "Google’s new Gemini agent takes on Muse and Instinct",
+      "originalTitle": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
       "coverage": [
         {
-          "source": "TechCrunch",
-          "title": "Google’s new Gemini agent takes on Muse and Instinct",
-          "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+          "source": "Xataka",
+          "title": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
+          "link": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras"
         },
         {
           "source": "Hacker News",
@@ -329,59 +325,6 @@
           "source": "OpenAI",
           "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
           "link": "https://openai.com/index/norad-tracks-santa-2026"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r250fe17bbc",
-      "schema": 2,
-      "title": "OpenAI lanza Skydive, interfaz que controla el PC con voz y texto",
-      "dek": "Skydive permite a usuarios de ChatGPT Pro y Business Premium ejecutar acciones en macOS a más de diez veces la velocidad de la función anterior, con soporte de voz y anotaciones en pantalla.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "Skydive se integra en la app de escritorio de ChatGPT para macOS y está disponible para usuarios Pro fuera del EEE, Reino Unido y Suiza, y para Business Premium a nivel global.",
-        "La velocidad de ejecución es 17‑26× superior a la función de uso de ordenador anterior, completando tareas en unos 2 minutos frente a 11 minutos.",
-        "Se basa en la familia de modelos GPT‑6, transmite vídeo en tiempo real y audio continuo al modelo, y mantiene salvaguardas de seguridad en tiempo real."
-      ],
-      "body": [
-        "OpenAI ha puesto en marcha Skydive, una nueva interfaz que permite controlar el ordenador mediante texto o voz desde la aplicación de escritorio de ChatGPT para macOS. La funcionalidad está dirigida a usuarios Pro fuera del Área Económica Europea, Reino Unido y Suiza, y a todos los usuarios Business Premium a nivel mundial, con planes de ampliarse a Windows próximamente.",
-        "Skydive aprovecha los avances de la familia de modelos GPT‑6, enviando un flujo continuo de vídeo del escritorio y audio al modelo, lo que elimina el ciclo de captura de pantalla tradicional. Según los datos de OpenAI, la respuesta del modelo es 17‑26 veces más rápida que la versión anterior, reduciendo el tiempo medio de una tarea de 11 a 2 minutos, y superando el promedio humano de 1,6 horas.",
-        "La herramienta muestra en pantalla anotaciones, dibujos y texto para guiar al usuario, y permite interrumpir o modificar la ejecución en cualquier momento. OpenAI ha reforzado sus sistemas de seguridad para bloquear acciones potencialmente peligrosas en tiempo real y garantiza que ni imágenes ni vídeos se almacenan."
-      ],
-      "why": "Skydive muestra cómo los modelos de gran escala pueden interactuar con el entorno de escritorio de forma casi instantánea, lo que abre nuevas posibilidades de productividad para profesionales que usan IA en su flujo de trabajo diario.",
-      "context": "Hasta ahora, la función de uso de ordenador de ChatGPT operaba mediante capturas de pantalla intermitentes, lo que limitaba la velocidad y la fluidez de la interacción. La llegada de modelos multimodales como GPT‑6 permite procesar vídeo y audio en tiempo real.",
-      "watch": "Se seguirá de cerca la expansión a Windows y a usuarios en el EEE, así como la evolución de las salvaguardas de seguridad ante usos más complejos.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que ve lo que haces en la pantalla y, con solo decirle o escribirle lo que quieres, mueve el ratón y hace clic por ti, casi al instante.",
-        "intermedio": "Skydive envía un vídeo continuo del escritorio y audio al modelo GPT‑6, que interpreta la información y ejecuta acciones en tiempo real, superando el método anterior de capturas de pantalla por solicitud.",
-        "experto": "Al combinar [[inferencia|inferencia]] multimodal en tiempo real con una arquitectura optimizada de streaming, Skydive reduce la latencia de computer-use en un factor de 17‑26, manteniendo alineación y seguridad mediante filtros de acción en tiempo real."
-      },
-      "concepts": [
-        "computer-use",
-        "modelo",
-        "benchmark",
-        "inferencia"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-14T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Meet Skydive",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Meet Skydive",
-          "link": "https://openai.com/index/meet-skydive"
         }
       ],
       "fullArticle": true,
@@ -1982,161 +1925,6 @@
           "source": "Xataka",
           "title": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
           "link": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc4d283eb67",
-      "schema": 2,
-      "title": "Los cortos de IA de Batman no alcanzan la chispa de los fan‑films tradicionales",
-      "dek": "El proyecto “Desi Batman”, creado por el joven Sujal Jaiswar con herramientas de IA de consumo, cuesta entre 2.500 y 5.000 rupias por vídeo y carece de la creatividad humana de los homenajes caseros.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Resumen basado en el artículo de The Verge",
-      "bullets": [
-        "El creador, Sujal Jaiswar, produce vídeos de 1‑5 minutos usando IA de consumo, con un coste de 2.500‑5.000 rupias cada uno.",
-        "Los episodios presentan a un Batman indio que protege su aldea en un toro, sin diálogos y con referencias visuales a películas de estudio.",
-        "La serie carece del ingenio y la emotividad de los fan‑films hechos a mano, priorizando estilo sobre contenido."
-      ],
-      "body": [
-        "Sujal Jaiswar, de 23 años, ha publicado en línea una serie de cortos titulada “Desi Batman”. Cada vídeo, generado con herramientas de IA accesibles al público, dura entre uno y cinco minutos y su producción supone un gasto de entre 2.500 y 5.000 rupias (aprox. 24‑57 dólares). La trama sitúa a un héroe enmascarado en una zona rural india, usando un toro como vehículo y un viejo móvil Nokia como señal de auxilio.",
-        "Los episodios imitan estéticamente a producciones de gran presupuesto, como la prueba de cámara de “The Batman” o la escena de Harley Quinn en “Birds of Prey”. Sin embargo, la ausencia de diálogos y la falta de una narrativa coherente hacen que la serie resulte más una muestra de estilo que una historia con sustancia, según el análisis de The Verge.",
-        "El autor mantiene su anonimato, pero la serie incluye guiños humorísticos, como la aparición de un vigilante con un traje casero de Iron Man. A diferencia de los fan‑films tradicionales, que se basan en recursos limitados pero en creatividad colectiva, “Desi Batman” depende de la generación automática de imágenes, lo que reduce la participación humana en el proceso creativo."
-      ],
-      "why": "Esta noticia muestra los límites actuales de la IA generativa en la producción audiovisual, relevante para creadores y seguidores de la IA que buscan entender su impacto en la cultura de fans.",
-      "context": "Los fan‑films caseros han sido históricamente una forma de expresión creativa con recursos modestos. La IA generativa permite producir imágenes y vídeos rápidamente, pero aún no replica la inventiva humana que caracteriza a esos proyectos.",
-      "watch": "Observará si Jaiswar y otros creadores mejoran la narrativa y la interacción humana en futuros proyectos de IA, y si surgen herramientas que integren mejor el guion con la generación visual.",
-      "explain": {
-        "principiante": "Imagina que usas una aplicación para crear dibujos de superhéroes sin dibujar nada tú mismo; el resultado se ve bonito, pero falta la historia y el toque personal que ponen los fans cuando lo hacen a mano.",
-        "intermedio": "Jaiswar emplea modelos de IA [[multimodal|multimodales]] que convierten texto en vídeo, pero sin incluir diálogos ni guiones elaborados, lo que limita la profundidad narrativa del contenido generado.",
-        "experto": "El caso evidencia que, aunque los modelos de generación visual son cada vez más sofisticados, la integración de componentes narrativos y la reducción de alucinaciones siguen siendo desafíos críticos para la adopción comercial de IA en producción audiovisual."
-      },
-      "concepts": [
-        "multimodal",
-        "llm",
-        "caracteristicas"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-12T12:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "AI fan films have none of their low-budget predecessors’ human charm",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "AI fan films have none of their low-budget predecessors’ human charm",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r118622e7fb",
-      "schema": 2,
-      "title": "WhatsApp lanza alerta de estafas para mensajes de desconocidos",
-      "dek": "Meta despliega una función opcional que avisa de posibles fraudes antes de que el usuario abra el mensaje",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka",
-      "bullets": [
-        "Función opcional llamada Alerta de estafas que pausa la conversación y muestra datos del remitente sospechoso",
-        "El modelo de IA se ejecuta localmente en el móvil, respetando el cifrado de extremo a extremo",
-        "El despliegue comienza en países de habla inglesa y se ampliará a otros idiomas durante el próximo año"
-      ],
-      "body": [
-        "Meta ha activado en WhatsApp una nueva función, Alerta de estafas, que se puede habilitar desde Configuración > Cuenta. Cuando un número no guardado envía un mensaje que parece fraudulento, la app detiene la conversación y muestra información como la ubicación del remitente o grupos en común, permitiendo al usuario decidir si bloquear o confiar.",
-        "El análisis se realiza mediante un modelo de IA que funciona localmente en el dispositivo, sin que Meta acceda al contenido cifrado. El modelo se entrenó con mensajes denunciados como fraudulentos y se centra en el lenguaje y la progresión del chat para identificar posibles engaños.",
-        "El despliegue se está realizando progresivamente, empezando por países de habla inglesa. Meta indica que ampliará la disponibilidad a más idiomas en el transcurso del próximo año, aunque aún no hay fecha concreta para España, donde el 95,3 % de los usuarios móviles utilizan WhatsApp."
-      ],
-      "why": "Mejora la seguridad de una aplicación usada por la gran mayoría de usuarios en España, reduciendo el riesgo de phishing y estafas. Es relevante para quienes dependen de WhatsApp para comunicaciones diarias.",
-      "context": "WhatsApp protege los mensajes con cifrado de extremo a extremo, lo que impide que la empresa lea el contenido. Para detectar fraudes, Meta emplea IA que opera localmente en el dispositivo, sin romper ese cifrado.",
-      "watch": "Seguir la ampliación del despliegue a España y la incorporación de más idiomas, así como posibles actualizaciones del modelo de detección.",
-      "explain": {
-        "principiante": "Es como un filtro que, antes de que leas un mensaje sospechoso, te avisa y te muestra de dónde viene, para que decidas si abrirlo o no.",
-        "intermedio": "Una IA integrada en tu móvil analiza el texto de mensajes de números desconocidos, usando patrones aprendidos de estafas anteriores, y muestra una alerta sin que la empresa vea el contenido cifrado.",
-        "experto": "El modelo de detección se ejecuta en el dispositivo (inferencia local) y se entrenó con datos de denuncias de fraude, garantizando privacidad bajo cifrado E2E. Su despliegue gradual y multilingüe plantea retos de adaptación y actualización continua."
-      },
-      "concepts": [
-        "modelo",
-        "entrenamiento",
-        "despliegue"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-12T10:01:29.000Z",
-      "readMin": 3,
-      "originalTitle": "WhatsApp estrena \"Alerta de estafas\" para avisar cuando te escribe un desconocido sospechoso",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "WhatsApp estrena \"Alerta de estafas\" para avisar cuando te escribe un desconocido sospechoso",
-          "link": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1a78cf704d",
-      "schema": 2,
-      "title": "Bélgica rechaza el nuevo proyecto de centro de datos de Google en Écaussinnes",
-      "dek": "La autoridad valona niega el permiso tras la ampliación de potencia a 162 MW y cambios en el diseño, tras un rechazo similar en Charleroi.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de la cobertura de Xataka basada en fuentes locales como RTBF y Brussels Times.",
-      "bullets": [
-        "Google solicitó elevar la potencia de 60 MW a 162 MW y concentrar la construcción en un único edificio.",
-        "Valonia exige un acuerdo regional para proyectos superiores a 25 MW y critica la impermeabilización del 60 % del terreno.",
-        "El proyecto tiene 20 días para presentar alegaciones antes de que el ministro François Desquesnes tome la decisión final."
-      ],
-      "body": [
-        "Valonia ha denegado el permiso solicitado por la filial belga de Google, Crystal Computing, para un [[centro-datos|centro de datos]] en Écaussinnes. La solicitud modificada eleva la potencia prevista a 162 MW, casi el triple del proyecto original de 60 MW aprobado en 2024 para tres edificios.",
-        "Las autoridades regionales señalan que el nuevo plan no cumple con el requisito de un acuerdo específico para instalaciones de más de 25 MW y critican la impermeabilización del 60 % del terreno, que cubriría 13 de las 21 hectáreas con hormigón. Además, el sistema de refrigeración cambiaría de agua a aire, lo que altera el impacto ambiental previsto.",
-        "Este rechazo sigue a la paralización de otro proyecto de Google cerca de Charleroi a finales de noviembre, donde también se cuestionaron modificaciones sustanciales durante el proceso de autorización. Google dispone de 20 días para presentar sus alegaciones antes de que el ministro de Ordenación del Territorio, François Desquesnes, emita la decisión final."
-      ],
-      "why": "El caso muestra cómo los cambios de proyecto pueden desencadenar rechazos regulatorios, afectando la expansión de la infraestructura cloud en Europa. Es relevante para quienes siguen la evolución de los centros de datos y la política energética del continente.",
-      "context": "La UE busca triplicar la capacidad de centros de datos en los próximos cinco a siete años, pero los permisos siguen dependientes de autoridades regionales y de la aceptación social. La demanda energética de estos centros está proyectada a duplicarse para 2030.",
-      "watch": "Se observará si Google presenta alegaciones que modifiquen nuevamente el proyecto o si apela la decisión ante el Consejo de Estado.",
-      "explain": {
-        "principiante": "Imagina que una empresa quiere construir una gran fábrica y, a mitad del proceso, decide hacerla tres veces más grande; las autoridades locales pueden decir que no porque el plan original ya no se cumple.",
-        "intermedio": "Google pidió ampliar la potencia eléctrica de su centro de datos de 60 MW a 162 MW y concentrar la construcción en un solo edificio, lo que requiere un acuerdo regional y genera preocupaciones sobre el uso del suelo y la refrigeración.",
-        "experto": "La ampliación de potencia implica mayor consumo energético y mayor impermeabilización del terreno, lo que contraviene la normativa regional de Valonia que exige acuerdos específicos para instalaciones >25 MW y limita la huella ambiental de los centros de datos."
-      },
-      "concepts": [
-        "centro-datos",
-        "nube"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-12T09:01:22.000Z",
-      "readMin": 3,
-      "originalTitle": "Bélgica dice no a Google por segunda vez en dos semanas: el centro de datos que pasó de 60 a 162 MW",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Bélgica dice no a Google por segunda vez en dos semanas: el centro de datos que pasó de 60 a 162 MW",
-          "link": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw"
         }
       ],
       "fullArticle": true,
