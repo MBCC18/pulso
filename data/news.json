@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:39:54.144Z",
+  "generatedAt": "2026-12-15T01:50:52.958Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,64 @@
   ],
   "items": [
     {
+      "id": "rdd0a1ccf9e",
+      "schema": 2,
+      "title": "OpenAI lanza Skydive, control por voz 17 veces más rápido",
+      "dek": "La nueva función de la app de escritorio de ChatGPT permite operar el PC mediante voz con latencia mínima, pero su uso es intensivo en tokens.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Skydive controla el ordenador por voz y es 17 x más rápido que la oferta de voz anterior.",
+        "En modo \"rápido\" puede ejecutar hasta 300 clics por minuto, 26 x más que el modelo Terra.",
+        "El uso es costoso: usuarios Pro de $100/mes disponen de 5 h semanales, $500/mes de 25 h."
+      ],
+      "body": [
+        "OpenAI ha puesto en marcha hoy Skydive, una función integrada en la aplicación de escritorio de ChatGPT que permite controlar el ordenador mediante comandos de voz. Según la empresa, la [[latencia|latencia]] es 17 veces menor que la de su anterior solución de voz, lo que permite ejecutar tareas digitales a una velocidad superior a la humana.",
+        "En una demostración en directo, ingenieros de OpenAI mostraron a Skydive resolviendo un juego numérico, redactando un correo y dibujando un diagrama. En el modo \"rápido\", el sistema puede generar hasta 300 clics por minuto, cifra que supera en 26 veces al modelo Terra usado en ChatGPT.",
+        "El producto está disponible para usuarios Pro, pero su consumo de [[token|tokens]] es elevado. Un plan de $100 al mes permite alrededor de cinco horas de uso semanal, mientras que el de $500 al mes extiende ese límite a 25 horas. OpenAI ha añadido una nueva pila de seguridad en tiempo real para supervisar el comportamiento del modelo durante la interacción."
+      ],
+      "why": "Skydive muestra cómo la IA puede acelerar la interacción con el ordenador, lo que interesa a profesionales que buscan productividad y a usuarios con necesidades de accesibilidad.",
+      "context": "OpenAI ya ofrece productos de uso de IA en el ordenador y de interacción por voz. Skydive combina ambas capacidades, requiriendo un modelo potente y una infraestructura de baja latencia.",
+      "watch": "Será clave observar la evolución del consumo de tokens y la adopción de la función entre usuarios Pro, así como posibles mejoras en la seguridad en tiempo real.",
+      "explain": {
+        "principiante": "Imagina que le pides a tu ordenador que haga cosas como abrir programas o escribir correos, pero en vez de usar el teclado, lo haces con la voz y el ordenador responde casi al instante.",
+        "intermedio": "Skydive usa un modelo de lenguaje grande que interpreta comandos de voz y ejecuta acciones en el PC con una latencia muy baja, gracias a una arquitectura optimizada y una capa de seguridad en tiempo real.",
+        "experto": "La integración de un modelo como Astra con una infraestructura de inferencia de alta velocidad permite 300 clics por minuto, pero el alto consumo de tokens y la necesidad de una pila de seguridad de dos etapas plantean retos de coste y fiabilidad para despliegues a gran escala."
+      },
+      "concepts": [
+        "modelo",
+        "latencia",
+        "token",
+        "computer-use"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-14T19:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "source": "The Verge",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r91f91bd975",
       "schema": 2,
       "title": "Apple pospone Siri Recap y Live Rewind en la actualización 27.3",
@@ -110,6 +168,116 @@
           "source": "The Verge",
           "title": "Apple is delaying Siri Recap and Live Rewind",
           "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9c625edf74",
+      "schema": 2,
+      "title": "Google lanza Gemini agent para competir con Instinct y Muse",
+      "dek": "El nuevo agente de IA unifica conversaciones y se integra con Gmail, Calendar y Drive, disponible en EE UU, Canadá, Australia y Corea del Sur.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Gemini agent centraliza el historial de conversación y permite cambiar de tarea sin perder contexto.",
+        "Se conecta a Gmail, Calendar, Drive y otros servicios para comprar, reservar citas y resumir correos.",
+        "El [[agente|agente]] se despliega en Android, iOS, web, macOS y Windows, con soporte multilingüe y funciones de Gemini Live."
+      ],
+      "body": [
+        "Google ha anunciado Gemini agent, un nuevo asistente de IA que agrupa todas las interacciones en una única pestaña. El agente mantiene el contexto de mensajes anteriores, similar a Instinct y al Dot de OpenAI, y permite a los usuarios iniciar varias tareas en Gmail, Calendar, Drive, Docs o la web con una sola solicitud.",
+        "Gracias a la integración con aplicaciones de Google, Gemini agent puede investigar productos, comprobar disponibilidad en tiendas, realizar pedidos mediante el Universal Commerce Protocol y gestionar correos electrónicos. Además, el agente puede llamar a negocios, reservar citas y ofrecer resúmenes de sus actividades, utilizando los últimos modelos de voz de la compañía.",
+        "El despliegue inicial cubre EE UU, Canadá, Australia y Corea del Sur, y está disponible en Android, iOS, web, macOS y Windows. Google también ha ampliado Gemini Live a más de 70 idiomas y ha añadido la capacidad de analizar vídeos en tiempo real para generar listas de la compra o actualizar inventarios."
+      ],
+      "why": "Este lanzamiento amplía la oferta de asistentes personales de Google, lo que puede influir en la adopción de IA conversacional tanto en consumidores como en empresas. Los usuarios y desarrolladores deben conocer sus capacidades para evaluar su integración en flujos de trabajo.",
+      "context": "Google ya había lanzado versiones anteriores de agentes Gemini y los Minis, avatares con direcciones de correo. La competencia en asistentes IA se intensifica con productos como Instinct y Muse, que también buscan centralizar tareas en una conversación continua.",
+      "watch": "Seguiremos la expansión a nuevos mercados y la evolución de las funciones de Gemini Live, así como la respuesta de competidores como Instinct y Muse.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente virtual que recuerda todo lo que le has dicho y puede hacer varias gestiones, como comprar o reservar, sin que tengas que abrir distintas apps.",
+        "intermedio": "Gemini agent mantiene el contexto de la conversación y se conecta a los servicios de Google para ejecutar acciones como enviar correos, programar citas o realizar compras mediante APIs internas.",
+        "experto": "El agente combina [[llm|modelos de lenguaje]] y voz multimodales con integraciones de API de Google Workspace, ofreciendo ejecución de tareas en tiempo real y soporte multilingüe, lo que plantea retos de privacidad y gestión de datos en entornos híbridos."
+      },
+      "concepts": [
+        "agente",
+        "caracteristicas",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-14T17:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Google’s new Gemini agent takes on Muse and Instinct",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Agent",
+          "link": "https://gemini.google/overview/agent/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r91f25bb736",
+      "schema": 2,
+      "title": "IBM presenta Programmatic Inference para mejorar la precisión de los LLM",
+      "dek": "El método combina un generador de programas y un ejecutor para validar y reparar respuestas, aumentando hasta 5,3 puntos en pruebas de instrucción.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del comunicado oficial de IBM Research publicado en Hugging Face.",
+      "bullets": [
+        "ProgInf genera un programa Python que incluye comprobaciones y reintentos automáticos para cada solicitud.",
+        "Con Granite 4.1, la técnica mejora en 4,7‑5,3 puntos la puntuación media en siete [[benchmark|benchmarks]] de seguimiento de instrucciones.",
+        "El modelo de 3 B con ProgInf iguala el rendimiento de un modelo directo de 8 B, reduciendo costes de cómputo."
+      ],
+      "body": [
+        "IBM Research ha desarrollado Programmatic Inference (ProgInf), un enfoque que separa la generación de un programa específico para cada petición y su ejecución. El generador, entrenado con un adaptador [[lora|LoRA]] ligero, escribe código Python que combina llamadas al modelo y validaciones, mientras que el ejecutor utiliza el modelo base Granite sin adaptación.",
+        "En pruebas con Granite 4.1 de 3 B y 8 B, ProgInf aumentó la puntuación media en siete benchmarks de instrucción en 4,7 y 5,3 puntos respectivamente. Además, el modelo de 3 B alcanzó el nivel de rendimiento del modelo directo de 8 B, demostrando una mayor eficiencia.",
+        "El proceso se ejecuta en un entorno sandbox limitado, donde el programa generado incluye verificaciones de formato y contenido. Si una comprobación falla, el sistema reintenta la llamada al modelo con retroalimentación, respetando un presupuesto de intentos predefinido."
+      ],
+      "why": "Esta mejora permite a desarrolladores crear aplicaciones de IA más fiables sin depender de revisiones manuales, lo que acelera la integración de LLM en productos comerciales.",
+      "context": "Los LLM a menudo generan respuestas que cumplen el sentido de la petición pero violan requisitos explícitos, como límites de palabras o formatos estructurados. Métodos previos como PAL o Program of Thoughts introducían código para razonamiento, pero no incluían validación automática.",
+      "watch": "Será importante seguir la adopción de ProgInf en otros modelos y observar si la mejora se mantiene en tareas más complejas o en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina que pides a un asistente que escriba una lista y él revisa cada punto para asegurarse de que cumple tus reglas antes de entregártela.",
+        "intermedio": "ProgInf crea un pequeño programa que llama al modelo y, después de cada respuesta, ejecuta comprobaciones en Python; si falla, vuelve a preguntar al modelo con correcciones.",
+        "experto": "Al entrenar solo el generador con LoRA y usar el modelo base como ejecutor, ProgInf separa la lógica de verificación del modelo, reduciendo la carga de entrenamiento y mejorando la robustez en benchmarks de instrucción y tareas estructuradas."
+      },
+      "concepts": [
+        "modelo",
+        "lora",
+        "inferencia",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-14T21:49:44.000Z",
+      "readMin": 3,
+      "originalTitle": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "link": "https://huggingface.co/blog/ibm-research/programmatic-inference"
         }
       ],
       "fullArticle": true,
@@ -214,6 +382,57 @@
           "source": "OpenAI",
           "title": "Meet Skydive",
           "link": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6b47347d51",
+      "schema": 2,
+      "title": "OpenAI propone el seguro como herramienta de gobernanza para IA de frontera",
+      "dek": "En un artículo reciente, OpenAI sugiere que el modelo de seguros podría equilibrar innovación y seguridad en el desarrollo de IA avanzada, creando un nuevo mercado de cobertura para riesgos emergentes.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La propuesta proviene de un post oficial de OpenAI y aún no está verificada por terceros.",
+      "bullets": [
+        "OpenAI plantea que el seguro puede incentivar a desarrolladores de IA a gestionar riesgos mediante precios de pólizas.",
+        "Propone que los aseguradores seleccionen evaluadores técnicos independientes, reduciendo riesgos de captura regulatoria.",
+        "Reconoce que actualmente no existe un producto de seguro para IA de frontera y plantea cómo podría surgir el mercado."
+      ],
+      "body": [
+        "OpenAI ha publicado un artículo en el que argumenta que el seguro, como institución consolidada en la economía estadounidense, podría servir de mecanismo intermedio entre la regulación estricta y la mera asesoría en la gobernanza de IA de frontera. Según el texto, los aseguradores tendrían incentivos financieros para valorar con precisión los riesgos y seleccionar evaluadores técnicos independientes, evitando tanto la captura regulatoria como la falta de rigor en las evaluaciones.",
+        "El documento señala que, a diferencia de un proceso de aprobación tipo FDA, el seguro no paralizaría la innovación pero sí impondría disciplina mediante el precio de la cobertura. Si una IA causa daño, la aseguradora asumiría la pérdida, lo que la motivaría a exigir estándares de seguridad elevados. Sin embargo, la propuesta reconoce que aún no existe un producto de seguro específico para estos riesgos y plantea la necesidad de crear un mercado que pueda evolucionar rápidamente ante el rápido avance de la IA."
+      ],
+      "why": "Esta propuesta es relevante para quienes siguen la evolución de la IA porque introduce una posible vía de gobernanza que combina incentivos de mercado y control de riesgos. Entenderla ayuda a anticipar futuros marcos regulatorios y modelos de negocio en el sector.",
+      "context": "La discusión sobre evaluaciones técnicas independientes ha ganado fuerza a medida que la IA de frontera avanza. Tradicionalmente, la regulación se ha centrado en enfoques gubernamentales o auto‑regulación de la industria, sin un mecanismo de mercado que internalice los riesgos.",
+      "watch": "Será importante observar si aparecen los primeros productos de seguro para IA y cómo los aseguradores eligen a los evaluadores técnicos independientes.",
+      "explain": {
+        "principiante": "Imagínate que una compañía de seguros decide cubrir los riesgos de un coche nuevo y, para fijar el precio, contrata a expertos que revisan el vehículo. OpenAI sugiere algo similar para la IA: que los seguros paguen por cubrir posibles daños y, para ello, contraten a expertos que evalúen la seguridad del sistema.",
+        "intermedio": "OpenAI propone que los aseguradores, al asumir el riesgo financiero de una IA, contraten evaluadores técnicos independientes para valorar ese riesgo y fijar primas. Así, el precio de la póliza reflejaría la seguridad del modelo, creando un incentivo económico para mejorar la gobernanza.",
+        "experto": "La propuesta plantea un modelo de gobernanza basado en seguros que internaliza externalidades mediante precios de riesgo, delegando la selección de evaluadores a los suscriptores. Esto podría mitigar problemas de captura regulatoria y crear un mercado de cobertura para IA de frontera, aunque requiere el desarrollo de productos de seguro específicos y marcos actuariales adaptados a riesgos emergentes."
+      },
+      "concepts": [
+        "gobernanza",
+        "despliegue",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-14T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Is insurance the answer?",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Is insurance the answer?",
+          "link": "https://openai.com/index/is-insurance-the-answer"
         }
       ],
       "fullArticle": true,
@@ -370,59 +589,6 @@
           "source": "Xataka",
           "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
           "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra88f38f77d",
-      "schema": 2,
-      "title": "OpenAI lanza Skydive, interfaz de ChatGPT 17 veces más rápida",
-      "dek": "La nueva función de la app de escritorio para macOS permite a ChatGPT controlar el ordenador con velocidad 17× superior y mostrar anotaciones en pantalla.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de The Verge que resume el anuncio de OpenAI.",
-      "bullets": [
-        "Skydive usa el modelo GPT‑6.1 Terra y ejecuta acciones en el PC 17 veces más rápido que la versión anterior.",
-        "Recibe un flujo de vídeo en tiempo real del escritorio y muestra dibujos o textos como superposiciones para guiar al usuario.",
-        "Disponible para usuarios Pro de macOS, excluyendo EEA, Suiza y Reino Unido; se prevé su llegada a Windows."
-      ],
-      "body": [
-        "OpenAI ha actualizado la aplicación de escritorio de ChatGPT para macOS con una nueva interfaz llamada Skydive, basada en el modelo GPT‑6.1 Terra. Según la empresa, la herramienta puede controlar el ordenador y completar tareas en una fracción del tiempo que tardaría una persona, alcanzando una velocidad 17 veces mayor que la versión anterior.",
-        "Skydive recibe una transmisión de vídeo en directo del escritorio y procesa la voz del usuario, lo que le permite interactuar con aplicaciones, editar archivos y navegar por la web con mayor rapidez y precisión. Además, muestra anotaciones, dibujos y texto superpuestos en la pantalla para indicar qué está haciendo.",
-        "En pruebas con el [[benchmark|benchmark]] OSWorld 2.1, Skydive completó una tarea en unos dos minutos, frente a los once minutos que necesitaba la configuración anterior. La función está disponible para todos los usuarios Pro de macOS, excepto en la zona económica europea, Suiza y el Reino Unido, y también se ofrecerá a usuarios Business Premium."
-      ],
-      "why": "Esta mejora acelera la productividad de usuarios que delegan tareas a la IA y muestra cómo los modelos de gran escala pueden integrarse de forma más fluida con el entorno de escritorio.",
-      "context": "En los últimos años, varias empresas, entre ellas Anthropic, Google y Microsoft, han introducido funciones de control de ordenadores mediante IA. OpenAI amplía esa tendencia con un modelo que procesa vídeo en tiempo real.",
-      "watch": "Se seguirá la expansión a Windows y la evolución de las medidas de seguridad y privacidad en la captura de pantalla.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que ve lo que haces en la pantalla y, con la voz, hace clic, escribe o dibuja sobre lo que necesitas, pero mucho más rápido que tú.",
-        "intermedio": "Skydive combina un modelo de lenguaje grande (GPT‑6.1 Terra) con visión en tiempo real del escritorio, permitiendo que la IA interprete tanto texto como imágenes para ejecutar acciones directamente.",
-        "experto": "Al usar un modelo multimodal que procesa vídeo en vivo, Skydive reduce la latencia de los bucles de retroalimentación y mejora la precisión de los [[agente|agentes]] de IA en entornos de escritorio, aunque sigue dependiendo de la capacidad de respuesta de las aplicaciones."
-      },
-      "concepts": [
-        "modelo",
-        "agente",
-        "benchmark",
-        "caracteristicas"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-14T19:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
         }
       ],
       "fullArticle": true,
@@ -2074,108 +2240,6 @@
           "source": "Hacker News",
           "title": "Search smuggling: AI rigs its research to prove its point",
           "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rcc07113791",
-      "schema": 2,
-      "title": "Hyprlabs presenta Roobot, robot de reparto sin tarifa de entrega",
-      "dek": "El nuevo robot de Tim Kentley‑Klay, exco‑fundador de Zoox, promete entregar comida sin coste para el cliente y operar en calles, aceras e interiores.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch.",
-      "bullets": [
-        "Roobot cobra a los restaurantes un 10 % de comisión y no impone tarifa al cliente.",
-        "Puede circular a 25 mph, subir bordillos, entrar en edificios y transformar su forma para almacenaje.",
-        "Hyprlabs fabricará 40 unidades en su planta de Colonia para un piloto en EE. UU. el próximo año."
-      ],
-      "body": [
-        "Hyprlabs, la startup fundada por el exco‑fundador de Zoox Tim Kentley‑Klay, ha mostrado su robot de reparto Roobot en un evento en San Francisco. El robot entregó una ensalada a una comensal, demostrando su capacidad para operar en entornos urbanos y en interiores.",
-        "La propuesta comercial se basa en que los clientes no paguen ninguna tarifa de entrega; los restaurantes abonarán un 10 % de comisión a la plataforma y los propinas irán al personal del restaurante. Según la empresa, cada entrega cuesta alrededor de 20 céntimos, lo que permite mantener el modelo sin cargos al consumidor.",
-        "Roobot está diseñado para desplazarse a 25 mph, subir bordillos, entrar en edificios y transformarse de posición vertical a modo compacto para facilitar su almacenamiento. La compañía producirá 40 unidades en su fábrica de Colonia, Alemania, y planea lanzar un programa piloto en una ciudad estadounidense el próximo año."
-      ],
-      "why": "El modelo sin tarifa de entrega y la capacidad multiterreno podrían cambiar la logística de última milla, afectando a restaurantes y plataformas de delivery. Es relevante para quienes siguen la evolución de la automatización urbana.",
-      "context": "Los robots de reparto están creciendo en EE. UU., con competidores como Serve Robotics, Starship y DoorDash. Hyprlabs busca diferenciarse mediante un modelo de negocio sin coste para el cliente y una mayor versatilidad de movimiento.",
-      "watch": "Se deberá seguir la puesta en marcha del piloto, la respuesta de los restaurantes y la posible expansión a otras ciudades.",
-      "explain": {
-        "principiante": "Imagina un carrito de supermercado que, sin que pagues nada, lleva la comida desde el restaurante hasta tu mesa, y que puede pasar por la calle, subir al borde de la acera y entrar al edificio por sí solo.",
-        "intermedio": "Roobot combina movilidad de vehículo y agilidad peatonal, con ruedas grandes y la capacidad de transformarse para ocupar menos espacio. Su modelo de negocio se basa en una comisión fija al restaurante, eliminando la tarifa al consumidor.",
-        "experto": "El robot incorpora una arquitectura modular que permite operar en diferentes superficies y modos, reduciendo costes operativos a 0,20 USD por entrega. Su estrategia de precios y la producción en serie apuntan a escalar rápidamente en el mercado de entregas automatizadas."
-      },
-      "concepts": [
-        "transformer",
-        "arquitectura",
-        "caracteristicas"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-12T00:11:21.000Z",
-      "readMin": 3,
-      "originalTitle": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r258b5fbced",
-      "schema": 2,
-      "title": "SpaceX construirá un muro de 64 pies alrededor de su centro de datos en Mississippi",
-      "dek": "La empresa erige una barrera de seis pisos para mitigar las quejas de ruido de los vecinos del complejo Colossus.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información provista por TechCrunch a partir de declaraciones del alcalde de Southaven y fuentes locales.",
-      "bullets": [
-        "SpaceX iniciará la construcción de un muro de 64 pies de altura alrededor del [[centro-datos|centro de datos]] Colossus en Southaven, Mississippi.",
-        "El objetivo declarado es reducir el ruido percibido por los residentes, que han presentado denuncias y una demanda contra la compañía.",
-        "El muro, previsto para estar operativo a finales de enero, no abordará las emisiones de óxidos de nitrógeno del sitio."
-      ],
-      "body": [
-        "SpaceX ha anunciado la construcción de una pared de seis pisos, de 64 pies de altura, que rodeará el centro de datos Colossus y la planta eléctrica adyacente en Southaven, Mississippi. Según el alcalde Darren Musselwhite, la barrera busca atenuar el ruido que los vecinos han denunciado durante más de un año.",
-        "Los residentes han presentado una demanda alegando ruido constante, y la empresa se apoya en una disposición del ordenamiento municipal que obliga a la policía a hacer cumplir la normativa, no a los particulares. SpaceX ya cuenta con una pared más baja en parte del perímetro, pero esta no supera la altura de las chimeneas de los turbinas de gas.",
-        "Aunque la nueva estructura podría disminuir la molestia acústica, no mitigará la contaminación atmosférica. Un estudio del MIT indica que las emisiones de óxido de nitrógeno del centro de datos Colossus 2 alcanzan 870 kg por hora, mucho más que los turbinas con controles estándar."
-      ],
-      "why": "Entender cómo las infraestructuras de IA gestionan su impacto ambiental y social es clave para quienes siguen el desarrollo de centros de datos y su relación con las comunidades locales.",
-      "context": "Los centros de datos de gran escala, como los de SpaceX, generan ruido y emisiones que pueden afectar a los entornos urbanos. La presión de los vecinos ha llevado a medidas de mitigación en varios casos.",
-      "watch": "Se deberá observar si el muro cumple con los objetivos de reducción de ruido y si se adoptan medidas adicionales para controlar la contaminación del aire.",
-      "explain": {
-        "principiante": "SpaceX está poniendo una cerca muy alta alrededor de su edificio de servidores para que el ruido que hacen no moleste a la gente que vive cerca.",
-        "intermedio": "La empresa erige una pared de 64 pies para amortiguar el sonido generado por la planta y los equipos del centro de datos, respondiendo a quejas vecinales y a una demanda por ruido constante.",
-        "experto": "La barrera física de seis pisos pretende cumplir con la normativa local de ruido, aunque no aborda las emisiones de NOx del sitio, lo que plantea un desafío regulatorio y de sostenibilidad para la operación del centro de datos."
-      },
-      "concepts": [
-        "centro-datos"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-11T20:57:05.000Z",
-      "readMin": 3,
-      "originalTitle": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
         }
       ],
       "fullArticle": true,
