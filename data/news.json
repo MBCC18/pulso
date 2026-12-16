@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:41:05.472Z",
+  "generatedAt": "2026-12-16T01:24:10.951Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -107,6 +107,63 @@
           "source": "Google AI",
           "title": "How Gemini 4 is helping scientists accelerate their research",
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rff2380d1c0",
+      "schema": 2,
+      "title": "Google DeepMind lanza Gemini Decision 2, modelo de decisión multimodal",
+      "dek": "El nuevo modelo ofrece puntuaciones de probabilidad en milisegundos para texto, imágenes, audio, vídeo y PDF, manteniendo el mismo coste de $0,10 por millón de tokens de entrada.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre Gemini Decision 2",
+      "bullets": [
+        "Gemini Decision 2 alcanza la puntuación más alta (79) en el Artificial Analysis Decision Index.",
+        "Procesa entradas [[multimodal|multimodales]] y de contexto largo con [[latencia|latencia]] de 120‑170 ms.",
+        "El precio sigue siendo $0,10 por millón de tokens de entrada, sin cargos por tokens de salida."
+      ],
+      "body": [
+        "Google DeepMind ha puesto a disposición Gemini Decision 2, su modelo de decisión de última generación. El modelo supera a su predecesor en velocidad y precisión, y se sitúa en la posición más alta del Artificial Analysis Decision Index con una puntuación de 79. Está disponible a través de la [[api|API]] Gemini Decisions en Google AI Studio y en vista previa pública de Gemini for Business.",
+        "Gemini Decision 2 permite evaluar texto, imágenes, audio, vídeo y PDF en milisegundos, devolviendo puntuaciones de probabilidad para preguntas de sí/no, opción múltiple o rúbricas. La latencia total del API se sitúa entre 120 y 170 ms, y el coste se mantiene en $0,10 por millón de tokens de entrada, sin cargos por tokens de salida. Desde su lanzamiento, más de 30 000 millones de decisiones se han procesado mediante la API."
+      ],
+      "why": "Este modelo facilita la sustitución de clasificadores personalizados y flujos generativos lentos, lo que resulta relevante para desarrolladores y empresas que gestionan grandes volúmenes de datos multimodales.",
+      "context": "Los modelos de decisión se diferencian de los generativos porque devuelven directamente puntuaciones en lugar de generar texto. Google ya había introducido la API Gemini Decisions el mes anterior, acumulando miles de millones de consultas.",
+      "watch": "Seguir la adopción en entornos de producción y la posible ampliación de la oferta a más tipos de datos o precios.",
+      "explain": {
+        "principiante": "Imagina que en vez de escribir una respuesta larga a una pregunta, el modelo te dice directamente si la respuesta es sí o no, y lo hace en milisegundos para cualquier tipo de archivo, como fotos o videos.",
+        "intermedio": "Gemini Decision 2 recibe entradas multimodales y, mediante una única pasada, devuelve probabilidades para cada opción planteada, sin generar texto intermedio ni cobrar por tokens de salida.",
+        "experto": "El modelo combina inferencia de larga longitud (256 K tokens) y procesamiento multimodal con latencia de 120‑170 ms, manteniendo un coste fijo de $0,10/M tokens de entrada, lo que lo posiciona como una solución competitiva frente a clasificadores personalizados y modelos generativos en entornos de alta escala."
+      },
+      "concepts": [
+        "api",
+        "latencia",
+        "modelo",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-15T09:55:26.000Z",
+      "readMin": 2,
+      "originalTitle": "Gemini Decision 2: A frontier decision model",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
         }
       ],
       "fullArticle": true,
@@ -1783,109 +1840,6 @@
           "source": "Xataka",
           "title": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a las empresas a atender por teléfono en menos de 3 minutos",
           "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1092c7a737",
-      "schema": 2,
-      "title": "Google suspende su colaboración con la startup de etiquetado de datos Mercor",
-      "dek": "Según informa TechCrunch, Google ha detenido temporalmente los trabajos con Mercor, aunque la empresa asegura que la decisión no está vinculada a sus actividades en China.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La noticia se basa en el artículo de TechCrunch que cita a Forbes y a fuentes cercanas.",
-      "bullets": [
-        "Google ha pausado su relación con Mercor, uno de sus mayores clientes en etiquetado de datos.",
-        "Mercor niega las acusaciones de facilitar la distilación de modelos estadounidenses para compañías chinas.",
-        "La empresa indica que menos del 1 % de sus ingresos provienen de ventas a China y está cerrando su operación allí."
-      ],
-      "body": [
-        "TechCrunch informa que Google ha suspendido temporalmente su trabajo con Mercor, una startup especializada en el etiquetado de datos para IA. La medida, confirmada por fuentes cercanas, no estaría relacionada con la actividad de Mercor en China, según la propia empresa.",
-        "Mercor ha rechazado las acusaciones de que permitiría a compañías chinas distilar modelos estadounidenses, afirmando que mantiene una política estricta contra esa práctica. El CEO Brendan Foody ha señalado que las ventas a China representan menos del 1 % de sus ingresos y que otros proveedores manejan volúmenes mayores en ese mercado.",
-        "El debate surgió tras un blog de la competidora Micro1, que alegó que empresas chinas están cerrando la brecha con EE. UU. mediante la compra de datos de posentrenamiento. Aunque la polémica no ha sido confirmada oficialmente, Mercor ha comunicado a The Economist que está reduciendo su presencia en China."
-      ],
-      "why": "Esta pausa puede afectar la disponibilidad de [[datos-entrenamiento|datos de entrenamiento]] de alta calidad para los proyectos de IA de Google, un factor clave para la competitividad en el sector. Los profesionales y estudiantes de IA deben seguir la evolución de estas relaciones para entender cómo influyen en el acceso a datos críticos.",
-      "context": "El etiquetado de datos es esencial para entrenar y refinar modelos de IA, especialmente en fases de posentrenamiento. Las tensiones geopolíticas han puesto bajo escrutinio la cadena de suministro de datos entre EE. UU. y China.",
-      "watch": "Será importante observar si Google reanuda la colaboración con Mercor o busca alternativas, y cómo evoluciona la normativa sobre la exportación de datos de entrenamiento.",
-      "explain": {
-        "principiante": "Google dejó de trabajar con una empresa que ayuda a enseñar a las máquinas a reconocer cosas, como si un profesor dejara de dar clases a un alumno.",
-        "intermedio": "Mercor proporciona etiquetas a grandes volúmenes de datos, lo que permite a los modelos de IA aprender y mejorar después del entrenamiento inicial, una fase conocida como posentrenamiento.",
-        "experto": "La suspensión refleja riesgos de compliance y de dependencia de proveedores de datos críticos; podría impulsar a Google a internalizar más procesos de etiquetado o diversificar su cadena de suministro de datos de entrenamiento."
-      },
-      "concepts": [
-        "datos-entrenamiento",
-        "posentrenamiento",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-12T20:50:56.000Z",
-      "readMin": 3,
-      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r05e71a1c0e",
-      "schema": 2,
-      "title": "OpenAI verifica formalmente su prueba de la Hipótesis Extendida de Riemann",
-      "dek": "Los módulos de la prueba, revisados con Lean en una máquina de 192 núcleos, superan todos los chequeos automatizados.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "OpenAI publica los resultados del proceso de verificación en su repositorio público.",
-      "bullets": [
-        "La prueba cubre la Hipótesis Extendida de Riemann y variantes para funciones L de Dedekind, Dirichlet, Hecke y Artin.",
-        "Se ejecutaron 2.008 módulos en Lean, con 199.784 líneas de código, en una instancia AWS de 192 núcleos AMD EPYC.",
-        "Todos los chequeos automatizados finalizan sin errores, aunque la correspondencia con los enunciados de los artículos originales no está confirmada."
-      ],
-      "body": [
-        "OpenAI ha publicado una serie de módulos en Lean que formalizan la prueba de la Hipótesis Extendida de Riemann (ERH) y de conjeturas relacionadas. El proceso, liderado por Andrew Sutherland del MIT, se ejecutó en una máquina AWS con 192 núcleos y sin acceso a red, garantizando un entorno aislado.",
-        "El repositorio incluye 1.081 módulos específicos de la prueba y 927 módulos adicionales del proyecto abc, sumando 199.784 líneas de código. Cada paso que ejecuta código de la prueba se verifica mediante el verificador de pruebas Lean v4.34.1 y la biblioteca Mathlib.",
-        "Los resultados indican que todos los chequeos automatizados pasan satisfactoriamente. No obstante, la fuente aclara que la validez de los enunciados respecto a los artículos científicos originales sigue sin resolverse."
-      ],
-      "why": "Esta verificación muestra el potencial de los sistemas de IA para asistir en la formalización de matemáticas avanzadas, un área de gran interés para investigadores y desarrolladores de herramientas de prueba automática.",
-      "context": "Lean es un lenguaje de programación y verificador de pruebas usado para formalizar teoremas matemáticos. La Hipótesis Extendida de Riemann es una generalización de la famosa conjetura de Riemann, central en teoría de números.",
-      "watch": "Será relevante seguir si la comunidad matemática valida que los enunciados formalizados coinciden con los resultados publicados en la literatura.",
-      "explain": {
-        "principiante": "OpenAI ha usado un programa de ordenador para comprobar paso a paso una demostración matemática muy compleja, como si siguiera una receta muy larga sin cometer errores.",
-        "intermedio": "Utilizando el lenguaje Lean, OpenAI tradujo la prueba de la Hipótesis Extendida de Riemann a código verificable, ejecutándolo en un entorno aislado que revisa cada inferencia lógica.",
-        "experto": "La formalización abarca 2.008 módulos y casi 200 k líneas, integrando definiciones de funciones L de Dedekind, Dirichlet, Hecke y Artin. El éxito del chequeo sugiere que los [[llm|LLM]] pueden generar pruebas formales, aunque la correspondencia con la literatura matemática sigue pendiente de revisión por pares."
-      },
-      "concepts": [
-        "llm",
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://math.mit.edu/~drew/erh/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-12T22:48:46.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "link": "https://math.mit.edu/~drew/erh/"
         }
       ],
       "fullArticle": true,
