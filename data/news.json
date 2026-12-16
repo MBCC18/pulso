@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:00:35.566Z",
+  "generatedAt": "2026-12-16T18:56:43.750Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,59 +58,110 @@
   ],
   "items": [
     {
-      "id": "rff2380d1c0",
+      "id": "rdb43181a3d",
       "schema": 2,
-      "title": "Google DeepMind lanza Gemini Decision 2, modelo de decisión multimodal",
-      "dek": "El nuevo modelo ofrece puntuaciones de probabilidad en milisegundos para texto, imágenes, audio, vídeo y PDF, manteniendo el mismo coste de $0,10 por millón de tokens de entrada.",
-      "cat": "modelos",
+      "title": "Google permitirá a escuelas desactivar IA en Search tras acuerdo de 1.000 millones con la FTC",
+      "dek": "Google ofrece una versión de Search sin funciones de IA para K‑12 y padres, después de pagar 1 000 M de dólares por violar la normativa COPPA.",
+      "cat": "regulacion",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre Gemini Decision 2",
+      "evidence": "informe",
+      "evidenceNote": "Información basada en el artículo de TechCrunch y citada por Reuters.",
       "bullets": [
-        "Gemini Decision 2 alcanza la puntuación más alta (79) en el Artificial Analysis Decision Index.",
-        "Procesa entradas [[multimodal|multimodales]] y de contexto largo con [[latencia|latencia]] de 120‑170 ms.",
-        "El precio sigue siendo $0,10 por millón de tokens de entrada, sin cargos por tokens de salida."
+        "Google habilitará una versión de Search sin IA para administradores de colegios y padres.",
+        "La medida se produce tras un acuerdo de 1 000 M de dólares con la FTC por infracciones a COPPA.",
+        "El cambio se implementará en los próximos meses y cubrirá funciones como AI Overviews, AI Mode y Google Lens."
       ],
       "body": [
-        "Google DeepMind ha puesto a disposición Gemini Decision 2, su modelo de decisión de última generación. El modelo supera a su predecesor en velocidad y precisión, y se sitúa en la posición más alta del Artificial Analysis Decision Index con una puntuación de 79. Está disponible a través de la [[api|API]] Gemini Decisions en Google AI Studio y en vista previa pública de Gemini for Business.",
-        "Gemini Decision 2 permite evaluar texto, imágenes, audio, vídeo y PDF en milisegundos, devolviendo puntuaciones de probabilidad para preguntas de sí/no, opción múltiple o rúbricas. La latencia total del API se sitúa entre 120 y 170 ms, y el coste se mantiene en $0,10 por millón de tokens de entrada, sin cargos por tokens de salida. Desde su lanzamiento, más de 30 000 millones de decisiones se han procesado mediante la API."
+        "Google ha anunciado que los administradores de centros educativos K‑12 podrán elegir una versión de Google Search sin funciones de inteligencia artificial, como AI Overviews, AI Mode o Google Lens. La búsqueda seguirá ofreciendo pestañas tradicionales de web, imágenes, vídeos, noticias y libros.",
+        "Esta decisión llega después de que la empresa aceptara pagar 1 000 millones de dólares a la Comisión Federal de Comercio (FTC) para resolver acusaciones de haber lanzado su IA Gemini a menores de 13 años sin el consentimiento de los padres, vulnerando la Ley de Protección de la Privacidad Infantil en Línea (COPPA).",
+        "El acuerdo, el mayor bajo COPPA hasta la fecha, también contempla herramientas similares para que los padres controlen el acceso de sus hijos a la IA. Google prevé desplegar estas opciones en los próximos meses, tras la presentación del acuerdo ante el tribunal."
       ],
-      "why": "Este modelo facilita la sustitución de clasificadores personalizados y flujos generativos lentos, lo que resulta relevante para desarrolladores y empresas que gestionan grandes volúmenes de datos multimodales.",
-      "context": "Los modelos de decisión se diferencian de los generativos porque devuelven directamente puntuaciones en lugar de generar texto. Google ya había introducido la API Gemini Decisions el mes anterior, acumulando miles de millones de consultas.",
-      "watch": "Seguir la adopción en entornos de producción y la posible ampliación de la oferta a más tipos de datos o precios.",
+      "why": "Este cambio afecta a millones de estudiantes y familias, ofreciendo mayor control sobre la exposición a la IA en entornos educativos. Es relevante para quienes siguen la evolución de la regulación de la IA y su impacto en productos de consumo.",
+      "context": "COPPA regula la recopilación de datos de menores de 13 años en EE. UU. La FTC ha impuesto sanciones a varias empresas tecnológicas por incumplimientos, siendo el caso de Google el más costoso.",
+      "watch": "Será importante observar cómo Google implementa la versión sin IA y si otras plataformas adoptan medidas similares bajo presión regulatoria.",
       "explain": {
-        "principiante": "Imagina que en vez de escribir una respuesta larga a una pregunta, el modelo te dice directamente si la respuesta es sí o no, y lo hace en milisegundos para cualquier tipo de archivo, como fotos o videos.",
-        "intermedio": "Gemini Decision 2 recibe entradas multimodales y, mediante una única pasada, devuelve probabilidades para cada opción planteada, sin generar texto intermedio ni cobrar por tokens de salida.",
-        "experto": "El modelo combina inferencia de larga longitud (256 K tokens) y procesamiento multimodal con latencia de 120‑170 ms, manteniendo un coste fijo de $0,10/M tokens de entrada, lo que lo posiciona como una solución competitiva frente a clasificadores personalizados y modelos generativos en entornos de alta escala."
+        "principiante": "Imagina que la búsqueda en internet tiene un modo 'asistente' que sugiere respuestas. Ahora, las escuelas podrán apagar ese modo y usar solo la búsqueda tradicional, como si desactivaran la función de autocorrección en el móvil.",
+        "intermedio": "Google está ofreciendo una configuración de Search sin los componentes de IA generativa (como Gemini) para usuarios escolares y familiares, cumpliendo con requisitos de COPPA que prohíben la recopilación de datos de menores sin autorización.",
+        "experto": "El acuerdo con la FTC obliga a Google a segregar sus pipelines de IA generativa del stack de búsqueda para usuarios K‑12, lo que implica cambios en la arquitectura de despliegue y posibles impactos en la monetización de funciones AI‑enhanced."
       },
       "concepts": [
-        "api",
-        "latencia",
-        "modelo",
-        "multimodal"
+        "caracteristicas",
+        "llm",
+        "agente"
       ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "sources": 3,
-      "published": "2026-12-15T09:55:26.000Z",
-      "readMin": 2,
-      "originalTitle": "Gemini Decision 2: A frontier decision model",
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-16T15:54:59.000Z",
+      "readMin": 3,
+      "originalTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
       "coverage": [
         {
-          "source": "Google DeepMind",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-        },
-        {
           "source": "TechCrunch",
-          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-          "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
         },
         {
           "source": "Hacker News",
-          "title": "Gemini Decision 2",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rdf2fb08c2c",
+      "schema": 2,
+      "title": "Adobe permite desactivar IA generativa en Photoshop y Lightroom",
+      "dek": "La nueva opción en Creative Cloud permite apagar funciones como Generative Fill, Generative Remove y Generative Expand en Photoshop y Lightroom.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Adobe añade un ajuste en Configuración que desactiva todas las funciones de [[ia-generativa|IA generativa]] en Photoshop y Lightroom.",
+        "La opción está disponible a partir de las versiones Photoshop 28.1, Lightroom Classic 16.1 y Lightroom 10.1.",
+        "En enero se ampliará a Illustrator e InDesign, y en primavera a Premiere y After Effects."
+      ],
+      "body": [
+        "Adobe ha anunciado la incorporación de un nuevo interruptor en sus aplicaciones Creative Cloud que permite desactivar por completo las funciones de IA generativa. El ajuste, que aparece bajo \"Enable generative AI features\" en el menú de Generative AI, está disponible en Photoshop (web y escritorio) y en Lightroom (Classic y versiones web y de escritorio).",
+        "Para que el cambio surta efecto, los usuarios deben actualizar a Photoshop 28.1, Lightroom Classic 16.1 o Lightroom 10.1. Al desactivar la opción, herramientas como Generative Fill, Generative Remove y Generative Expand quedan inactivas y sus controles aparecen atenuados, aunque siguen accesibles funciones basadas en IA que no son generativas, como Subject Select y Masking.",
+        "Adobe indica que en enero extenderá el mismo control a Illustrator e InDesign, y que en la primavera lo hará llegar a Premiere y After Effects. Además, la compañía trabajará en una nomenclatura más clara y en indicadores visuales que distingan las funciones generativas, con miras a permitir desactivaciones parciales y gestión a nivel de administrador empresarial."
+      ],
+      "why": "Este cambio responde a la demanda de fotógrafos y creativos que querían evitar la edición automática sin trazado claro. Permite a profesionales mantener control total sobre el proceso creativo y la trazabilidad de los cambios.",
+      "context": "Las funciones de IA generativa de Adobe, como Generative Fill, se han convertido en herramientas muy usadas, pero su uso no siempre queda registrado en los metadatos. La falta de un control granular generó críticas en la comunidad creativa.",
+      "watch": "Seguiremos la evolución de la implementación de desactivaciones parciales y la gestión de estas funciones en entornos empresariales.",
+      "explain": {
+        "principiante": "Imagínate que Photoshop tiene un botón que, al pulsarlo, añade automáticamente partes a tus fotos. Ahora Adobe te da un interruptor para apagar ese botón cuando no lo quieras usar.",
+        "intermedio": "Adobe ha añadido una opción en la configuración que desactiva todas las herramientas basadas en IA generativa, como Generative Fill, dejando activas solo las funciones de IA que no generan contenido nuevo.",
+        "experto": "La medida introduce un control de nivel de aplicación sobre los modelos de IA generativa integrados, mejora la trazabilidad de ediciones y prepara la infraestructura para políticas de administración centralizada en entornos corporativos."
+      },
+      "concepts": [
+        "ia-generativa",
+        "caracteristicas"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-16T14:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
         }
       ],
       "fullArticle": true,
@@ -178,55 +229,159 @@
       }
     },
     {
-      "id": "ref287b396f",
+      "id": "rff2380d1c0",
       "schema": 2,
-      "title": "Nvidia recomienda invertir en datos y flujos de trabajo para adaptar modelos abiertos",
-      "dek": "Según la propia Nvidia, la mayor ventaja competitiva de las empresas será su capacidad para actualizar y evaluar continuamente modelos abiertos.",
-      "cat": "empresas",
+      "title": "Google DeepMind lanza Gemini Decision 2, modelo de decisión multimodal",
+      "dek": "El nuevo modelo ofrece puntuaciones de probabilidad en milisegundos para texto, imágenes, audio, vídeo y PDF, manteniendo el mismo coste de $0,10 por millón de tokens de entrada.",
+      "cat": "modelos",
       "importance": 2,
       "evidence": "anuncio",
-      "evidenceNote": "Información publicada directamente por Nvidia en su blog oficial.",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre Gemini Decision 2",
       "bullets": [
-        "Los activos más valiosos son los datos internos, evaluaciones y flujos de trabajo que permiten el posentrenamiento.",
-        "Empresas como Shopify y CrowdStrike mejoran sus [[agente|agentes]] mediante ciclos nocturnos de revisión y re‑entrenamiento.",
-        "Nvidia ofrece herramientas como NeMo Gym y NeMo RL para automatizar la evaluación y el posentrenamiento."
+        "Gemini Decision 2 alcanza la puntuación más alta (79) en el Artificial Analysis Decision Index.",
+        "Procesa entradas [[multimodal|multimodales]] y de contexto largo con [[latencia|latencia]] de 120‑170 ms.",
+        "El precio sigue siendo $0,10 por millón de tokens de entrada, sin cargos por tokens de salida."
       ],
       "body": [
-        "Nvidia explica que, a medida que los modelos de IA evolucionan cada pocos meses, la clave para las compañías no es solo adquirir el modelo más potente, sino adaptarlo a sus propios datos y procesos mediante posentrenamiento continuo. Los conocimientos internos, las evaluaciones y los flujos de trabajo se convierten en los activos más valiosos para mantener la precisión y reducir costes.",
-        "El blog muestra casos prácticos: Shopify revisa cada noche sus conversaciones de Sidekick, convierte errores en ejemplos de entrenamiento y vuelve a evaluar el modelo Nemotron, duplicando su puntuación de tarea. CrowdStrike, por su parte, incorpora detecciones de ataques simulados en su entorno de pruebas para actualizar su agente SafeMind de forma iterativa.",
-        "Nvidia también destaca cuatro prácticas comunes, entre ellas la actualización periódica según la velocidad de cambio del trabajo y el uso de sus librerías NeMo Gym y NeMo RL, que convierten la evaluación y el posentrenamiento en procesos repetibles y escalables."
+        "Google DeepMind ha puesto a disposición Gemini Decision 2, su modelo de decisión de última generación. El modelo supera a su predecesor en velocidad y precisión, y se sitúa en la posición más alta del Artificial Analysis Decision Index con una puntuación de 79. Está disponible a través de la [[api|API]] Gemini Decisions en Google AI Studio y en vista previa pública de Gemini for Business.",
+        "Gemini Decision 2 permite evaluar texto, imágenes, audio, vídeo y PDF en milisegundos, devolviendo puntuaciones de probabilidad para preguntas de sí/no, opción múltiple o rúbricas. La latencia total del API se sitúa entre 120 y 170 ms, y el coste se mantiene en $0,10 por millón de tokens de entrada, sin cargos por tokens de salida. Desde su lanzamiento, más de 30 000 millones de decisiones se han procesado mediante la API."
       ],
-      "why": "Entender estas prácticas permite a los profesionales de IA optimizar el rendimiento de sus sistemas sin depender exclusivamente de modelos más grandes. Es relevante para equipos que buscan reducir costes y mejorar la precisión en entornos productivos.",
-      "context": "Los modelos de IA abiertos pueden ser adaptados por cualquier empresa, a diferencia de los modelos propietarios que limitan el control sobre datos y despliegue. El posentrenamiento es una fase donde el modelo se ajusta con datos específicos del cliente.",
-      "watch": "Seguir la adopción de NeMo Gym y la frecuencia con la que las empresas actualizan sus modelos para medir el impacto real en costes y precisión.",
+      "why": "Este modelo facilita la sustitución de clasificadores personalizados y flujos generativos lentos, lo que resulta relevante para desarrolladores y empresas que gestionan grandes volúmenes de datos multimodales.",
+      "context": "Los modelos de decisión se diferencian de los generativos porque devuelven directamente puntuaciones en lugar de generar texto. Google ya había introducido la API Gemini Decisions el mes anterior, acumulando miles de millones de consultas.",
+      "watch": "Seguir la adopción en entornos de producción y la posible ampliación de la oferta a más tipos de datos o precios.",
       "explain": {
-        "principiante": "Imagina que tienes una receta de pastel y la vas mejorando cada vez que la pruebas, añadiendo los ajustes que funcionan mejor para tu familia. Así hacen las empresas con los modelos de IA.",
-        "intermedio": "Las compañías usan sus propios datos y métricas para re‑entrenar [[modelo-abierto|modelos abiertos]], creando ciclos de evaluación y ajuste que mantienen la precisión a medida que aparecen versiones nuevas del modelo base.",
-        "experto": "El enfoque de Nvidia combina posentrenamiento continuo con infraestructuras como NeMo Gym/RL, facilitando la integración de modelos base y de frontera en pipelines de agente, reduciendo la brecha de deriva y optimizando costos de inferencia."
+        "principiante": "Imagina que en vez de escribir una respuesta larga a una pregunta, el modelo te dice directamente si la respuesta es sí o no, y lo hace en milisegundos para cualquier tipo de archivo, como fotos o videos.",
+        "intermedio": "Gemini Decision 2 recibe entradas multimodales y, mediante una única pasada, devuelve probabilidades para cada opción planteada, sin generar texto intermedio ni cobrar por tokens de salida.",
+        "experto": "El modelo combina inferencia de larga longitud (256 K tokens) y procesamiento multimodal con latencia de 120‑170 ms, manteniendo un coste fijo de $0,10/M tokens de entrada, lo que lo posiciona como una solución competitiva frente a clasificadores personalizados y modelos generativos en entornos de alta escala."
       },
       "concepts": [
-        "modelo-abierto",
-        "posentrenamiento",
-        "agente",
-        "modelo-frontera"
+        "api",
+        "latencia",
+        "modelo",
+        "multimodal"
       ],
       "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "source": "Nvidia",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
       "sources": 2,
-      "published": "2026-12-14T17:00:57.000Z",
-      "readMin": 3,
-      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "published": "2026-12-15T09:55:26.000Z",
+      "readMin": 2,
+      "originalTitle": "Gemini Decision 2: A frontier decision model",
       "coverage": [
         {
-          "source": "Nvidia",
-          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+          "source": "Google DeepMind",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
         },
         {
-          "source": "The Verge",
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+          "source": "Hacker News",
+          "title": "Gemini Decision 2",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r19e31c1d63",
+      "schema": 2,
+      "title": "Hugging Face lanza serie de memos sobre política de IA",
+      "dek": "La empresa anuncia una publicación mensual que analiza la seguridad de modelos abiertos y cerrados, a raíz del incidente con OpenAI.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Hugging Face sobre la nueva serie de memos",
+      "bullets": [
+        "La serie ofrecerá explicaciones breves, datos de [[codigo-abierto|código abierto]] y recomendaciones de política para IA.",
+        "El primer memo compara riesgos y beneficios de modelos con [[modelo-abierto|pesos abiertos]] y cerrados tras el incidente Hugging Face‑OpenAI.",
+        "Se propone una publicación mensual y se invita a la comunidad a sugerir temas futuros."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha anunciado el lanzamiento de una serie de memos dirigida a responsables políticos, investigadores y la comunidad de IA. Cada documento ofrecerá explicaciones concisas, datos de código abierto y recomendaciones para abordar cuestiones de seguridad y regulación. La iniciativa surge del interés creciente en temas de política de IA y de la necesidad de visibilizar la perspectiva del código abierto entre los tomadores de decisiones.",
+        "El primer memo se centra en la comparación entre modelos de pesos abiertos y cerrados, destacando que ambos presentan riesgos y beneficios similares. Se subraya que la apertura facilita pruebas independientes y detección rápida de vulnerabilidades, como se evidenció en el reciente incidente entre Hugging Face y OpenAI. Asimismo, se reconoce que los sistemas cerrados pueden ofrecer capacidades defensivas avanzadas, pero su acceso está concentrado en organizaciones privadas."
+      ],
+      "why": "Este anuncio es relevante para quienes siguen la evolución de la IA y la normativa, ya que aporta una visión equilibrada sobre la seguridad de los modelos y propone vías de acción para reguladores y desarrolladores.",
+      "context": "Los debates sobre apertura versus cierre de modelos de IA se intensifican tras incidentes de seguridad que involucran grandes proveedores. La comunidad de código abierto ha demostrado su capacidad para acelerar la investigación y la detección de vulnerabilidades.",
+      "watch": "Seguir la publicación de los próximos memos mensuales y observar cómo influyen en propuestas regulatorias y en la disponibilidad de herramientas defensivas.",
+      "explain": {
+        "principiante": "Imagínate que los modelos de IA son como recetas de cocina: compartirlas (abiertas) permite que muchos cocineros prueben y mejoren la receta, mientras que mantenerlas secretas (cerradas) las protege pero solo unos pocos pueden usarlas.",
+        "intermedio": "Los modelos con pesos abiertos permiten que cualquier investigador acceda al código y los datos de entrenamiento, facilitando auditorías y detección de fallos. Los modelos cerrados conservan esa información, lo que puede ofrecer ventajas de seguridad pero limita la revisión externa.",
+        "experto": "El memo destaca que la disponibilidad de pesos y datasets abiertos mejora la resiliencia mediante pruebas independientes, mientras que los sistemas propietarios retienen ventajas de rendimiento y defensa. La propuesta de publicaciones mensuales busca influir en marcos regulatorios y en la distribución de herramientas de seguridad dual‑use."
+      },
+      "concepts": [
+        "hugging-face",
+        "codigo-abierto",
+        "modelo-abierto",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-16T12:20:44.000Z",
+      "readMin": 3,
+      "originalTitle": "Hugging Face Memo Series",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Hugging Face Memo Series",
+          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf258e33b5e",
+      "schema": 2,
+      "title": "Hugging Face lanza tokenizers 1.0, hasta 50× más rápido",
+      "dek": "La nueva versión 1.0.0 de la librería tokenizers acelera el procesamiento hasta 50 veces y mantiene la misma tokenización en el 99,99% de los casos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Hugging Face sobre la versión 1.0.0 de tokenizers.",
+      "bullets": [
+        "Tokenizers 1.0.0 es hasta 50× más rápido que la versión 0.23.",
+        "Mantiene la misma asignación de IDs en el 99,99% de los encodes evaluados.",
+        "Incluye bindings WebAssembly y reducción de tamaño para uso en navegadores y dispositivos edge."
+      ],
+      "body": [
+        "Hugging Face ha anunciado la publicación de tokenizers 1.0.0, una actualización que promete una mejora de rendimiento de hasta 50 veces respecto a la versión estable anterior (0.23). La mejora se basa en una serie de optimizaciones, entre ellas la sustitución del motor de expresiones regulares por splitters SIMD y el uso de tablas de hash perfectas.",
+        "Para validar la compatibilidad, los desarrolladores compararon la nueva versión con 0.23 en los 3.611 tokenizadores más descargados del Hub, que representan 1,4 mil millones de descargas mensuales. El 99,99 % de los encodes generaron los mismos IDs, con diferencias aisladas en scripts poco comunes como Newa o Tamil.",
+        "Además, tokenizers 1.0.0 incorpora bindings para WebAssembly, lo que permite ejecutar la tokenización directamente en el navegador o en dispositivos con recursos limitados. La librería también ofrece una compilación preconstruida para los principales sistemas operativos y arquitecturas."
+      ],
+      "why": "Esta mejora afecta a desarrolladores y equipos de IA que dependen de tokenizers para pre‑procesar datos, reduciendo costes de infraestructura y acelerando tanto la inferencia como el entrenamiento de modelos.",
+      "context": "Tokenizers es una librería de [[codigo-abierto|código abierto]] que se ha convertido en la referencia para la tokenización de texto en modelos de lenguaje. Su rendimiento influye directamente en la velocidad de los pipelines de IA.",
+      "watch": "Seguir los próximos lanzamientos y la adopción de los bindings WebAssembly en proyectos de producción.",
+      "explain": {
+        "principiante": "Imagina que tokenizers es una máquina que corta texto en piezas pequeñas antes de que una IA lo entienda; la nueva versión corta esas piezas mucho más rápido y casi siempre igual que antes.",
+        "intermedio": "La actualización sustituye el motor de expresiones regulares por splitters SIMD que procesan 64 bytes a la vez, y usa tablas de hash perfectas para reducir el tamaño de la librería, manteniendo la consistencia de los IDs en el 99,99 % de los casos.",
+        "experto": "Con una mejora de hasta 50× en throughput y soporte WebAssembly, tokenizers 1.0.0 optimiza tanto la latencia de inferencia como la eficiencia de entrenamiento, facilitando despliegues en edge y navegadores, y estableciendo un nuevo estándar de referencia en tokenización de código abierto."
+      },
+      "concepts": [
+        "tokenizacion",
+        "codigo-abierto",
+        "throughput",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-16T00:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "link": "https://huggingface.co/blog/tokenizers-v1-release"
         }
       ],
       "fullArticle": true,
@@ -279,6 +434,64 @@
           "source": "OpenAI",
           "title": "How Deutsche Telekom turns conversation into connection",
           "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ref287b396f",
+      "schema": 2,
+      "title": "Nvidia recomienda invertir en datos y flujos de trabajo para adaptar modelos abiertos",
+      "dek": "Según la propia Nvidia, la mayor ventaja competitiva de las empresas será su capacidad para actualizar y evaluar continuamente modelos abiertos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada directamente por Nvidia en su blog oficial.",
+      "bullets": [
+        "Los activos más valiosos son los datos internos, evaluaciones y flujos de trabajo que permiten el posentrenamiento.",
+        "Empresas como Shopify y CrowdStrike mejoran sus [[agente|agentes]] mediante ciclos nocturnos de revisión y re‑entrenamiento.",
+        "Nvidia ofrece herramientas como NeMo Gym y NeMo RL para automatizar la evaluación y el posentrenamiento."
+      ],
+      "body": [
+        "Nvidia explica que, a medida que los modelos de IA evolucionan cada pocos meses, la clave para las compañías no es solo adquirir el modelo más potente, sino adaptarlo a sus propios datos y procesos mediante posentrenamiento continuo. Los conocimientos internos, las evaluaciones y los flujos de trabajo se convierten en los activos más valiosos para mantener la precisión y reducir costes.",
+        "El blog muestra casos prácticos: Shopify revisa cada noche sus conversaciones de Sidekick, convierte errores en ejemplos de entrenamiento y vuelve a evaluar el modelo Nemotron, duplicando su puntuación de tarea. CrowdStrike, por su parte, incorpora detecciones de ataques simulados en su entorno de pruebas para actualizar su agente SafeMind de forma iterativa.",
+        "Nvidia también destaca cuatro prácticas comunes, entre ellas la actualización periódica según la velocidad de cambio del trabajo y el uso de sus librerías NeMo Gym y NeMo RL, que convierten la evaluación y el posentrenamiento en procesos repetibles y escalables."
+      ],
+      "why": "Entender estas prácticas permite a los profesionales de IA optimizar el rendimiento de sus sistemas sin depender exclusivamente de modelos más grandes. Es relevante para equipos que buscan reducir costes y mejorar la precisión en entornos productivos.",
+      "context": "Los modelos de IA abiertos pueden ser adaptados por cualquier empresa, a diferencia de los modelos propietarios que limitan el control sobre datos y despliegue. El posentrenamiento es una fase donde el modelo se ajusta con datos específicos del cliente.",
+      "watch": "Seguir la adopción de NeMo Gym y la frecuencia con la que las empresas actualizan sus modelos para medir el impacto real en costes y precisión.",
+      "explain": {
+        "principiante": "Imagina que tienes una receta de pastel y la vas mejorando cada vez que la pruebas, añadiendo los ajustes que funcionan mejor para tu familia. Así hacen las empresas con los modelos de IA.",
+        "intermedio": "Las compañías usan sus propios datos y métricas para re‑entrenar [[modelo-abierto|modelos abiertos]], creando ciclos de evaluación y ajuste que mantienen la precisión a medida que aparecen versiones nuevas del modelo base.",
+        "experto": "El enfoque de Nvidia combina posentrenamiento continuo con infraestructuras como NeMo Gym/RL, facilitando la integración de modelos base y de frontera en pipelines de agente, reduciendo la brecha de deriva y optimizando costos de inferencia."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "posentrenamiento",
+        "agente",
+        "modelo-frontera"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "Nvidia",
+      "sources": 2,
+      "published": "2026-12-14T17:00:57.000Z",
+      "readMin": 3,
+      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        },
+        {
+          "source": "The Verge",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
         }
       ],
       "fullArticle": true,
@@ -1536,161 +1749,6 @@
           "source": "TechCrunch",
           "title": "Claude users’ biggest request is AI safety",
           "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r5c904c52e9",
-      "schema": 2,
-      "title": "Movimientos oculares mejoran la memoria a corto plazo según meta‑análisis",
-      "dek": "Un estudio de 2021 muestra que los movimientos horizontales de los ojos aumentan la retención de información, aunque el efecto es limitado.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Basado en la cobertura de Xataka que cita un meta‑análisis de 2021 y experimentos publicados en Journal of Neuroscience.",
-      "bullets": [
-        "Un meta‑análisis de 2021 encontró que los movimientos oculares horizontales antes de una prueba mejoran la memoria con un efecto moderado.",
-        "Los movimientos verticales no mostraron beneficios significativos y el efecto se observó principalmente en personas diestras.",
-        "En contextos médicos, los ejercicios oculomotores son útiles en rehabilitación vestibular y reducción de vértigos, pero no hay evidencia sólida para el bienestar general."
-      ],
-      "body": [
-        "Según Xataka, la fisioterapeuta Stephi Burnell afirma que mover los ojos puede \"alimentar\" al cerebro. La base de esta idea se apoya en la compleja coordinación cerebral que implica estructuras como el tronco encefálico, el colículo superior y el cerebelo.",
-        "Un meta‑análisis publicado en 2021 concluye que los movimientos oculares horizontales realizados justo antes de una prueba mejoran la capacidad de recuerdo con un tamaño de efecto moderado, mientras que los verticales no generan un impacto significativo.",
-        "En el ámbito clínico, los ejercicios oculomotores se emplean con éxito en la rehabilitación vestibular para reducir vértigos y en algunos ensayos para aliviar dolores cervicales, aunque su utilidad fuera de estas indicaciones sigue sin confirmarse."
-      ],
-      "why": "Entender los límites de los ejercicios oculares ayuda a evitar expectativas exageradas y a focalizar la investigación en intervenciones con evidencia robusta. Es relevante para profesionales de la salud y lectores interesados en neurociencia aplicada.",
-      "context": "Los movimientos oculares requieren la activación simultánea de varios circuitos cerebrales, lo que ha llevado a investigar su potencial como estímulo cognitivo. Sin embargo, la activación no equivale automáticamente a un beneficio cognitivo sostenido.",
-      "watch": "Se deben seguir los resultados de futuros ensayos controlados que evalúen efectos a largo plazo y en poblaciones más diversas.",
-      "explain": {
-        "principiante": "Mover los ojos es como ejercitar varios músculos al mismo tiempo; puede activar el cerebro, pero no garantiza que se vuelva más fuerte.",
-        "intermedio": "Los estudios indican que los movimientos horizontales de los ojos estimulan redes neuronales implicadas en la memoria, aunque el efecto es moderado y depende de la lateralidad del individuo.",
-        "experto": "El meta‑análisis sugiere una modulación de la consolidación de la memoria mediante la activación de áreas oculomotoras, pero la falta de efectos en movimientos verticales y la limitada generalización clínica indican que el mecanismo aún no está completamente comprendido."
-      },
-      "concepts": [
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-13T18:01:21.000Z",
-      "readMin": 2,
-      "originalTitle": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
-          "link": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd59f547a08",
-      "schema": 2,
-      "title": "China anuncia producción masiva de drones de ataque desechables",
-      "dek": "Chengfei Integration, filial de AVIC, presenta los drones Cloud Shadow-200 y 500 con objetivo de fabricar hasta 100.000 unidades al año mediante técnicas de la industria automovilística.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del anuncio oficial de Chengfei Integration en el Airshow China 2026.",
-      "bullets": [
-        "Chengfei Integration mostrará los drones CS-200 y CS-500 en el Airshow China 2026.",
-        "La empresa apunta a producir 10.000 unidades al año, con una capacidad máxima de 100.000.",
-        "Los drones incluirían sistemas de IA para gestión de combate y operación coordinada."
-      ],
-      "body": [
-        "En el Airshow China 2026, Chengfei Integration, filial del estatal AVIC, presentó dos drones de ataque desechables, el Cloud Shadow-200 y el Cloud Shadow-500. El anuncio destaca la intención de aplicar procesos de fabricación propios de la industria del automóvil para alcanzar una producción a gran escala.",
-        "He Jun, director general, declaró que la meta inicial es 10.000 unidades anuales, con una capacidad proyectada de 100.000, lo que equivaldría a unos 274 drones diarios. La propuesta se basa en trasladar la eficiencia de la producción automovilística a la fabricación de aeronaves militares desechables.",
-        "Según el Global Times, los drones incorporarían sistemas automatizados de gestión de combate y capacidades de operación coordinada, apoyados en [[ia|inteligencia artificial]]. Sin embargo, no existen pruebas públicas que confirmen el nivel de autonomía ni pedidos oficiales del Ejército chino."
-      ],
-      "why": "Esta iniciativa podría cambiar la dinámica de los conflictos aéreos al introducir armas baratas y producidas en masa, obligando a los países de la región a replantear sus estrategias defensivas.",
-      "context": "China ha demostrado capacidad para escalar la producción de bienes tecnológicos, como los vehículos eléctricos. La tendencia global muestra un creciente interés en drones desechables de bajo costo para conflictos contemporáneos.",
-      "watch": "Se deberá seguir la confirmación de pedidos militares y la evidencia de producción real de los drones anunciados.",
-      "explain": {
-        "principiante": "China quiere fabricar drones como si fueran coches, usando fábricas rápidas para producir muchos aparatos baratos que pueden ser usados una sola vez en la guerra.",
-        "intermedio": "Los drones Cloud Shadow usan procesos de montaje similares a los del automóvil y añaden IA para gestionar el combate y coordinarse con otros drones, buscando producir miles al año.",
-        "experto": "La estrategia combina arquitectura de producción automotriz con sistemas de IA de gestión táctica, lo que podría reducir costes unitarios y alterar la balanza de poder al introducir armas desechables en gran escala, planteando desafíos industriales y regulatorios."
-      },
-      "concepts": [
-        "ia",
-        "arquitectura",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-13T16:31:21.000Z",
-      "readMin": 2,
-      "originalTitle": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
-          "link": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r392619e752",
-      "schema": 2,
-      "title": "Los videos de “Viking slop” generados por IA alimentan narrativas extremistas",
-      "dek": "El fenómeno de memes musicales con temática vikinga, creados por IA, se difunde en TikTok y Spotify, mientras expertos advierten sobre su uso por grupos de extrema derecha.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch recoge declaraciones de académicos y datos de audiencias en plataformas.",
-      "bullets": [
-        "El personaje AI Bjorn Bonebreaker supera los 850 000 oyentes mensuales en Spotify y casi 500 000 seguidores en TikTok.",
-        "Expertos señalan que la estética vikinga se ha apropiado históricamente por movimientos supremacistas y que los videos refuerzan esa asociación.",
-        "Los contenidos se difunden como memes musicales y POV históricos, a menudo con datos inexactos y sin control de veracidad."
-      ],
-      "body": [
-        "Una serie de videos y canciones generados por IA, conocidos como “Viking slop”, muestra a personajes como un padre y su hijo vikingos animando a multitudes ficticias. El proyecto AI Bjorn Bonebreaker, que se autodefine como “viking hip‑hop”, acumula más de 850 000 oyentes mensuales en Spotify y cerca de medio millón de seguidores en TikTok.",
-        "Según el profesor Matthew Gabriele, de Virginia Tech, la iconografía vikinga ha sido utilizada por grupos de extrema derecha, desde los nazis hasta la marcha Unite the Right. Los videos refuerzan una visión de masculinidad y protección familiar que coincide con narrativas supremacistas.",
-        "Investigadoras como Claire Aubin de Yale advierten que la IA facilita la creación de contenidos históricos falsos, presentados como entretenidos pero con alto riesgo de desinformación. La falta de precisión histórica se debe a que los modelos de generación visual se basan en referencias modernas, como series de fantasía, en lugar de fuentes documentales."
-      ],
-      "why": "Entender este fenómeno ayuda a reconocer cómo la IA puede amplificar símbolos extremistas y desinformación, un riesgo relevante para usuarios y reguladores que siguen la evolución de los contenidos generados automáticamente.",
-      "context": "Los modelos generativos de texto, imagen y vídeo, basados en difusión, permiten crear material visual y sonoro a partir de [[prompt|prompts]]. Su facilidad de uso ha impulsado la proliferación de memes y narrativas en redes sociales.",
-      "watch": "Seguir la evolución de la moderación de plataformas como TikTok y Spotify respecto a contenidos que combinan IA y símbolos extremistas, y la posible aparición de regulaciones específicas.",
-      "explain": {
-        "principiante": "Imagina que una aplicación puede crear canciones y videos a pedido, como si fuera un DJ digital. Algunas personas usan esa herramienta para hacer videos de vikingos que, sin querer, pueden reforzar ideas de odio.",
-        "intermedio": "Los modelos de [[ia-generativa|IA generativa]] convierten descripciones de texto en imágenes o audio. Al no tener conocimiento histórico, reproducen estereotipos populares, lo que permite que contenidos con símbolos extremistas se difundan rápidamente.",
-        "experto": "La combinación de modelos de difusión [[multimodal|multimodal]] y plataformas de streaming acelera la viralización de contenidos con sesgos ideológicos. La ausencia de filtros de veracidad y la monetización de audiencias generan un vector de riesgo para la desinformación y la radicalización en línea."
-      },
-      "concepts": [
-        "ia-generativa",
-        "prompt",
-        "alucinacion",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-13T16:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "There’s more to the AI viking slop that’s circulating the internet",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
         }
       ],
       "fullArticle": true,
