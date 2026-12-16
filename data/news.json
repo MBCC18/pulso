@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:24:10.951Z",
+  "generatedAt": "2026-12-16T07:03:47.895Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,68 @@
   ],
   "items": [
     {
+      "id": "rff2380d1c0",
+      "schema": 2,
+      "title": "Google DeepMind lanza Gemini Decision 2, modelo de decisión multimodal",
+      "dek": "El nuevo modelo ofrece puntuaciones de probabilidad en milisegundos para texto, imágenes, audio, vídeo y PDF, manteniendo el mismo coste de $0,10 por millón de tokens de entrada.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Google DeepMind sobre Gemini Decision 2",
+      "bullets": [
+        "Gemini Decision 2 alcanza la puntuación más alta (79) en el Artificial Analysis Decision Index.",
+        "Procesa entradas [[multimodal|multimodales]] y de contexto largo con [[latencia|latencia]] de 120‑170 ms.",
+        "El precio sigue siendo $0,10 por millón de tokens de entrada, sin cargos por tokens de salida."
+      ],
+      "body": [
+        "Google DeepMind ha puesto a disposición Gemini Decision 2, su modelo de decisión de última generación. El modelo supera a su predecesor en velocidad y precisión, y se sitúa en la posición más alta del Artificial Analysis Decision Index con una puntuación de 79. Está disponible a través de la [[api|API]] Gemini Decisions en Google AI Studio y en vista previa pública de Gemini for Business.",
+        "Gemini Decision 2 permite evaluar texto, imágenes, audio, vídeo y PDF en milisegundos, devolviendo puntuaciones de probabilidad para preguntas de sí/no, opción múltiple o rúbricas. La latencia total del API se sitúa entre 120 y 170 ms, y el coste se mantiene en $0,10 por millón de tokens de entrada, sin cargos por tokens de salida. Desde su lanzamiento, más de 30 000 millones de decisiones se han procesado mediante la API."
+      ],
+      "why": "Este modelo facilita la sustitución de clasificadores personalizados y flujos generativos lentos, lo que resulta relevante para desarrolladores y empresas que gestionan grandes volúmenes de datos multimodales.",
+      "context": "Los modelos de decisión se diferencian de los generativos porque devuelven directamente puntuaciones en lugar de generar texto. Google ya había introducido la API Gemini Decisions el mes anterior, acumulando miles de millones de consultas.",
+      "watch": "Seguir la adopción en entornos de producción y la posible ampliación de la oferta a más tipos de datos o precios.",
+      "explain": {
+        "principiante": "Imagina que en vez de escribir una respuesta larga a una pregunta, el modelo te dice directamente si la respuesta es sí o no, y lo hace en milisegundos para cualquier tipo de archivo, como fotos o videos.",
+        "intermedio": "Gemini Decision 2 recibe entradas multimodales y, mediante una única pasada, devuelve probabilidades para cada opción planteada, sin generar texto intermedio ni cobrar por tokens de salida.",
+        "experto": "El modelo combina inferencia de larga longitud (256 K tokens) y procesamiento multimodal con latencia de 120‑170 ms, manteniendo un coste fijo de $0,10/M tokens de entrada, lo que lo posiciona como una solución competitiva frente a clasificadores personalizados y modelos generativos en entornos de alta escala."
+      },
+      "concepts": [
+        "api",
+        "latencia",
+        "modelo",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "sources": 3,
+      "published": "2026-12-15T09:55:26.000Z",
+      "readMin": 2,
+      "originalTitle": "Gemini Decision 2: A frontier decision model",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Decision 2",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rc082269cff",
       "schema": 2,
       "title": "Gemini 4 acelera investigaciones en física cuántica y predicción de proteínas",
@@ -107,63 +169,6 @@
           "source": "Google AI",
           "title": "How Gemini 4 is helping scientists accelerate their research",
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rff2380d1c0",
-      "schema": 2,
-      "title": "Google DeepMind lanza Gemini Decision 2, modelo de decisión multimodal",
-      "dek": "El nuevo modelo ofrece puntuaciones de probabilidad en milisegundos para texto, imágenes, audio, vídeo y PDF, manteniendo el mismo coste de $0,10 por millón de tokens de entrada.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre Gemini Decision 2",
-      "bullets": [
-        "Gemini Decision 2 alcanza la puntuación más alta (79) en el Artificial Analysis Decision Index.",
-        "Procesa entradas [[multimodal|multimodales]] y de contexto largo con [[latencia|latencia]] de 120‑170 ms.",
-        "El precio sigue siendo $0,10 por millón de tokens de entrada, sin cargos por tokens de salida."
-      ],
-      "body": [
-        "Google DeepMind ha puesto a disposición Gemini Decision 2, su modelo de decisión de última generación. El modelo supera a su predecesor en velocidad y precisión, y se sitúa en la posición más alta del Artificial Analysis Decision Index con una puntuación de 79. Está disponible a través de la [[api|API]] Gemini Decisions en Google AI Studio y en vista previa pública de Gemini for Business.",
-        "Gemini Decision 2 permite evaluar texto, imágenes, audio, vídeo y PDF en milisegundos, devolviendo puntuaciones de probabilidad para preguntas de sí/no, opción múltiple o rúbricas. La latencia total del API se sitúa entre 120 y 170 ms, y el coste se mantiene en $0,10 por millón de tokens de entrada, sin cargos por tokens de salida. Desde su lanzamiento, más de 30 000 millones de decisiones se han procesado mediante la API."
-      ],
-      "why": "Este modelo facilita la sustitución de clasificadores personalizados y flujos generativos lentos, lo que resulta relevante para desarrolladores y empresas que gestionan grandes volúmenes de datos multimodales.",
-      "context": "Los modelos de decisión se diferencian de los generativos porque devuelven directamente puntuaciones en lugar de generar texto. Google ya había introducido la API Gemini Decisions el mes anterior, acumulando miles de millones de consultas.",
-      "watch": "Seguir la adopción en entornos de producción y la posible ampliación de la oferta a más tipos de datos o precios.",
-      "explain": {
-        "principiante": "Imagina que en vez de escribir una respuesta larga a una pregunta, el modelo te dice directamente si la respuesta es sí o no, y lo hace en milisegundos para cualquier tipo de archivo, como fotos o videos.",
-        "intermedio": "Gemini Decision 2 recibe entradas multimodales y, mediante una única pasada, devuelve probabilidades para cada opción planteada, sin generar texto intermedio ni cobrar por tokens de salida.",
-        "experto": "El modelo combina inferencia de larga longitud (256 K tokens) y procesamiento multimodal con latencia de 120‑170 ms, manteniendo un coste fijo de $0,10/M tokens de entrada, lo que lo posiciona como una solución competitiva frente a clasificadores personalizados y modelos generativos en entornos de alta escala."
-      },
-      "concepts": [
-        "api",
-        "latencia",
-        "modelo",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "sources": 2,
-      "published": "2026-12-15T09:55:26.000Z",
-      "readMin": 2,
-      "originalTitle": "Gemini Decision 2: A frontier decision model",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-          "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
         }
       ],
       "fullArticle": true,
@@ -275,6 +280,59 @@
           "source": "Google DeepMind",
           "title": "Lyria 4: Evolving music generation into co-production",
           "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r0eed3d618a",
+      "schema": 2,
+      "title": "NVIDIA lanza modelo multimodal Kumo-Labs TLP para predicción en tablas",
+      "dek": "El modelo combina un codificador tabular y un LLM, y está disponible bajo licencia OpenMDW‑1.1 en Hugging Face.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del anuncio oficial de NVIDIA en Hugging Face.",
+      "bullets": [
+        "Kumo-Labs TLP usa el codificador tabular NVIDIA Kumo y el [[llm|LLM]] Nemotron 3 Nano.",
+        "Acepta una tabla y descripciones textuales de columnas y tarea para guiar la predicción.",
+        "El modelo y su código están publicados como [[codigo-abierto|código abierto]] bajo la licencia OpenMDW‑1.1."
+      ],
+      "body": [
+        "NVIDIA ha presentado Kumo-Labs Tabular Language Prediction (TLP), un modelo [[multimodal|multimodal]] que integra el codificador tabular NVIDIA Kumo con el LLM Nemotron 3 Nano. El modelo procesa una tabla junto con descripciones en texto de sus columnas, contenido y objetivo de predicción, combinando esa información con el conocimiento adquirido durante el pre‑entrenamiento del LLM.",
+        "Kumo-Labs TLP se entrenó exclusivamente con datos sintéticos y está disponible a través de la biblioteca oficial de NVIDIA bajo la licencia OpenMDW‑1.1, que permite su uso comercial. El modelo y su código se publican en Hugging Face y GitHub, formando parte de la colección Structured de NVIDIA Kumo.",
+        "Según los autores, el enfoque permite reducir la cantidad de filas de ejemplo necesarias para obtener predicciones precisas, al aprovechar descripciones textuales que aportan contexto adicional que no está presente en la tabla."
+      ],
+      "why": "Este modelo muestra cómo combinar codificadores tabulares y LLMs para mejorar la predicción en datos estructurados, una tendencia relevante para científicos de datos y desarrolladores que trabajan con grandes volúmenes de tablas.",
+      "context": "Los modelos fundacionales tabulares (TFM) han simplificado la ciencia de datos al reducir la necesidad de ingeniería de características. Paralelamente, los LLMs han demostrado capacidad de aprendizaje en contexto con pocos ejemplos, pero su manejo de tablas grandes es limitado.",
+      "watch": "Será importante seguir la adopción del modelo y la disponibilidad de los datos sintéticos y el código para evaluar su rendimiento en casos reales.",
+      "explain": {
+        "principiante": "Imagina que tienes una hoja de cálculo y, además, una descripción escrita de lo que cada columna representa; el modelo usa ambas cosas para decidir, por ejemplo, si una fila indica fraude.",
+        "intermedio": "Kumo-Labs TLP combina un codificador especializado en tablas (TFM) con un LLM mediante un proyector que traduce la representación tabular a tokens del LLM, permitiendo que el LLM procese tablas muy grandes sin superar su ventana de contexto.",
+        "experto": "El modelo emplea LoRA para afinar tanto el TFM como el LLM y proyecta la salida del TFM a un espacio de tokens limitado, manteniendo la eficiencia de la ventana de contexto mientras incorpora conocimiento semántico mediante descripciones textuales."
+      },
+      "concepts": [
+        "modelo",
+        "multimodal",
+        "llm",
+        "codigo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-15T18:00:53.000Z",
+      "readMin": 2,
+      "originalTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
         }
       ],
       "fullArticle": true,
