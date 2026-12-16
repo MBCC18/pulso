@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:03:47.895Z",
+  "generatedAt": "2026-12-16T13:00:35.566Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -236,6 +236,58 @@
       }
     },
     {
+      "id": "rbab42aca15",
+      "schema": 2,
+      "title": "Deutsche Telekom lanza asistente de traducción en tiempo real con OpenAI",
+      "dek": "El nuevo Magenta AI Assistant traduce conversaciones telefónicas al instante, sin apps adicionales, usando modelos de OpenAI y Codex.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información provista por OpenAI en su comunicado oficial",
+      "bullets": [
+        "El asistente, llamado Magenta AI Assistant, traduce voz en tiempo real durante llamadas móviles.",
+        "Se integra directamente en la red de Deutsche Telekom, sin necesidad de aplicaciones externas.",
+        "El desarrollo se acelera con Codex, que permite crear prototipos en horas en lugar de días."
+      ],
+      "body": [
+        "Deutsche Telekom ha puesto en marcha el Magenta AI Assistant, un servicio que traduce conversaciones telefónicas al instante. El producto, disponible desde diciembre de 2026, se basa en modelos de OpenAI accedidos mediante su [[api|API]] y en prototipos generados con Codex. La integración se realiza a nivel de red, por lo que los usuarios no necesitan instalar ninguna aplicación adicional.",
+        "El equipo de Consumer AI de Deutsche Telekom, liderado por Julia Blankenheim y Khaoula Ben Chabaane, ha trabajado estrechamente con OpenAI para adaptar el modelo a los requisitos de [[latencia|latencia]] y precisión propios de una llamada. Gracias a Codex, los prototipos que antes llevaban días ahora se construyen en horas, lo que acelera la detección de fallos y la incorporación de feedback de usuarios."
+      ],
+      "why": "Este lanzamiento muestra cómo la IA generativa puede mejorar la comunicación multilingüe en infraestructuras de telecomunicaciones, beneficiando a usuarios que necesitan asistencia inmediata en llamadas. Es relevante para profesionales que siguen la integración de IA en servicios de red.",
+      "context": "La traducción automática ha avanzado con modelos de lenguaje grande, pero su uso en tiempo real durante llamadas requiere baja latencia y alta fiabilidad. OpenAI ofrece APIs que permiten a empresas integrar estas capacidades sin desarrollar sus propios modelos.",
+      "watch": "Seguir la evolución de la latencia y la calidad de traducción en entornos de red, y la posible ampliación del servicio a otros tipos de interacción vocal.",
+      "explain": {
+        "principiante": "Imagínate que durante una llamada telefónica, una persona traduce al instante lo que dices a otro idioma, como si fuera un intérprete invisible en la línea.",
+        "intermedio": "El asistente usa un modelo de lenguaje grande de OpenAI para convertir la voz en texto, traducirlo y volver a generar voz, todo en milisegundos, integrado directamente en la infraestructura de la operadora.",
+        "experto": "La integración de la API de OpenAI y Codex permite iterar rápidamente prototipos de bajo nivel, reduciendo ciclos de desarrollo y ajustando parámetros de latencia y calidad de traducción, lo que podría redefinir los estándares de servicios de IA en telecomunicaciones."
+      },
+      "concepts": [
+        "api",
+        "latencia",
+        "modelo",
+        "guardrails"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-16T00:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "How Deutsche Telekom turns conversation into connection",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rc89a305ded",
       "schema": 2,
       "title": "DeepMind lanza Lyria 4, modelo de IA para co‑producción musical",
@@ -342,59 +394,6 @@
       }
     },
     {
-      "id": "r3234257a61",
-      "schema": 2,
-      "title": "OpenAI introduce el concepto de “burbuja de juicio” frente a la superinteligencia",
-      "dek": "En un ensayo, OpenAI reflexiona sobre los límites de delegar decisiones a IA y propone la noción de “burbuja de juicio” como espacio protegido de sobre‑asesoramiento.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "El ensayo es publicado por OpenAI como su propia visión, sin verificación externa.",
-      "bullets": [
-        "Define la “burbuja de juicio” como el margen donde el coste de recibir consejo supera su valor añadido.",
-        "Argumenta que la IA superinteligente puede reducir la burbuja en tareas asíncronas, pero no en decisiones en tiempo real.",
-        "Sugiere que una IA bien diseñada ampliará la burbuja, permitiendo a usuarios sin expertise tomar decisiones informadas."
-      ],
-      "body": [
-        "OpenAI ha publicado un nuevo ensayo en el que plantea que, aunque una IA superinteligente pueda ofrecer un juicio superior, existen límites económicos y cognitivos para delegar todas nuestras decisiones. Introduce el término “burbuja de juicio”, que delimita el espacio donde el coste de la comunicación con el asesor supera cualquier mejora en la calidad de la decisión.",
-        "El texto distingue entre tareas asíncronas, como redactar informes o generar código, donde la IA puede reducir la burbuja al entregar resultados completos, y actividades de alta velocidad que requieren presencia humana, como interacciones en una sala de juicios o la atención a pacientes, donde la burbuja permanece más amplia.",
-        "Finalmente, el ensayo sugiere que una IA bien diseñada puede ampliar la burbuja al proporcionar a los usuarios conocimientos especializados que antes estaban fuera de su alcance, facilitando decisiones más informadas en ámbitos como la medicina o el derecho."
-      ],
-      "why": "Entender la “burbuja de juicio” ayuda a profesionales y usuarios a calibrar cuándo confiar plenamente en una IA y cuándo preservar su propia toma de decisiones. Es relevante para quienes diseñan sistemas de asistencia y para quienes los emplean en entornos críticos.",
-      "context": "El debate sobre la delegación de decisiones a sistemas de IA ha cobrado fuerza con el avance de los modelos de lenguaje grande ([[llm|LLM]]) y [[agente|agentes]] autónomos. OpenAI, como líder en este campo, aporta una perspectiva teórica sobre los límites prácticos de esa delegación.",
-      "watch": "Será importante observar cómo se traducen estas ideas en diseños de productos y políticas de uso responsable de IA en los próximos meses.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que te susurra qué decir en una conversación. Si el asistente habla demasiado, te distrae y pierdes tu propio estilo. La “burbuja de juicio” es el espacio donde decides cuánto escuchar.",
-        "intermedio": "La “burbuja de juicio” representa el punto donde el coste de recibir información de una IA supera el beneficio que aporta a la decisión. En tareas rápidas y en tiempo real, esa burbuja es mayor que en tareas que pueden entregarse como resultados finales.",
-        "experto": "El concepto plantea un marco para equilibrar la latencia de comunicación y la ganancia marginal de la inferencia de LLMs en flujos de trabajo humanos, sugiriendo que la arquitectura de agentes debe modular la granularidad del feedback para evitar sobrecarga cognitiva."
-      },
-      "concepts": [
-        "superinteligencia",
-        "grounding",
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-15T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The judgement bubble",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "The judgement bubble",
-          "link": "https://openai.com/index/the-judgement-bubble"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r4474ad40f1",
       "schema": 2,
       "title": "OpenAI muestra que IA puede automatizar exploits de vulnerabilidades",
@@ -439,6 +438,59 @@
           "source": "OpenAI",
           "title": "Dynamic Weird Machine Programming",
           "link": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3234257a61",
+      "schema": 2,
+      "title": "OpenAI introduce el concepto de “burbuja de juicio” frente a la superinteligencia",
+      "dek": "En un ensayo, OpenAI reflexiona sobre los límites de delegar decisiones a IA y propone la noción de “burbuja de juicio” como espacio protegido de sobre‑asesoramiento.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "El ensayo es publicado por OpenAI como su propia visión, sin verificación externa.",
+      "bullets": [
+        "Define la “burbuja de juicio” como el margen donde el coste de recibir consejo supera su valor añadido.",
+        "Argumenta que la IA superinteligente puede reducir la burbuja en tareas asíncronas, pero no en decisiones en tiempo real.",
+        "Sugiere que una IA bien diseñada ampliará la burbuja, permitiendo a usuarios sin expertise tomar decisiones informadas."
+      ],
+      "body": [
+        "OpenAI ha publicado un nuevo ensayo en el que plantea que, aunque una IA superinteligente pueda ofrecer un juicio superior, existen límites económicos y cognitivos para delegar todas nuestras decisiones. Introduce el término “burbuja de juicio”, que delimita el espacio donde el coste de la comunicación con el asesor supera cualquier mejora en la calidad de la decisión.",
+        "El texto distingue entre tareas asíncronas, como redactar informes o generar código, donde la IA puede reducir la burbuja al entregar resultados completos, y actividades de alta velocidad que requieren presencia humana, como interacciones en una sala de juicios o la atención a pacientes, donde la burbuja permanece más amplia.",
+        "Finalmente, el ensayo sugiere que una IA bien diseñada puede ampliar la burbuja al proporcionar a los usuarios conocimientos especializados que antes estaban fuera de su alcance, facilitando decisiones más informadas en ámbitos como la medicina o el derecho."
+      ],
+      "why": "Entender la “burbuja de juicio” ayuda a profesionales y usuarios a calibrar cuándo confiar plenamente en una IA y cuándo preservar su propia toma de decisiones. Es relevante para quienes diseñan sistemas de asistencia y para quienes los emplean en entornos críticos.",
+      "context": "El debate sobre la delegación de decisiones a sistemas de IA ha cobrado fuerza con el avance de los modelos de lenguaje grande ([[llm|LLM]]) y [[agente|agentes]] autónomos. OpenAI, como líder en este campo, aporta una perspectiva teórica sobre los límites prácticos de esa delegación.",
+      "watch": "Será importante observar cómo se traducen estas ideas en diseños de productos y políticas de uso responsable de IA en los próximos meses.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que te susurra qué decir en una conversación. Si el asistente habla demasiado, te distrae y pierdes tu propio estilo. La “burbuja de juicio” es el espacio donde decides cuánto escuchar.",
+        "intermedio": "La “burbuja de juicio” representa el punto donde el coste de recibir información de una IA supera el beneficio que aporta a la decisión. En tareas rápidas y en tiempo real, esa burbuja es mayor que en tareas que pueden entregarse como resultados finales.",
+        "experto": "El concepto plantea un marco para equilibrar la latencia de comunicación y la ganancia marginal de la inferencia de LLMs en flujos de trabajo humanos, sugiriendo que la arquitectura de agentes debe modular la granularidad del feedback para evitar sobrecarga cognitiva."
+      },
+      "concepts": [
+        "superinteligencia",
+        "grounding",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-15T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "The judgement bubble",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "The judgement bubble",
+          "link": "https://openai.com/index/the-judgement-bubble"
         }
       ],
       "fullArticle": true,
@@ -1648,59 +1700,6 @@
       }
     },
     {
-      "id": "r394ca89863",
-      "schema": 2,
-      "title": "Modder duplica la VRAM de una GTX 970 usando plancha y soldadura",
-      "dek": "Un usuario de Reddit reemplazó los chips de memoria de una GeForce GTX 970, alcanzando 8 GB de VRAM sin modificar el firmware.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka que describe el proceso y los resultados del modder.",
-      "bullets": [
-        "El modder sustituyó ocho chips GDDR5 de 512 MB por módulos de 1 GB, logrando 8 GB de [[vram|VRAM]] total.",
-        "Utilizó una plancha de ropa como superficie calefactora y una estación de aire caliente para retirar los chips originales.",
-        "La VBIOS original ya contenía un perfil de 8 GB, por lo que no fue necesario modificar el firmware."
-      ],
-      "body": [
-        "Un usuario de Reddit, bajo el alias Think286, modificó una tarjeta gráfica GeForce GTX 970 de segunda mano, aumentando su memoria de vídeo de 4 GB a 8 GB. El proceso implicó retirar los ocho chips de memoria originales de 512 MB y soldar en su lugar módulos Samsung de 1 GB, usando una plancha de ropa como calefacción y una estación de aire caliente para el reballing.",
-        "La VBIOS de la GTX 970, según indica el modder, ya incluye un perfil de 8 GB que se activa mediante una resistencia de 45 kΩ; él añadió dos resistencias de 22 kΩ en serie para activar dicho perfil. Con la nueva configuración, la tarjeta muestra 7 GB a plena velocidad y 1 GB a velocidad reducida, replicando la distribución original de 3,5 GB y 512 MB.",
-        "En pruebas con Unigine Superposition (preset 8K Optimized) la tarjeta alcanzó 1 429 puntos, frente a los ~800 puntos de la versión original. El coste total del proyecto fue de unos 70 USD, incluyendo los chips de memoria y los materiales de soldadura."
-      ],
-      "why": "Esta hazaña muestra cómo el hardware antiguo puede revitalizarse mediante técnicas de modding, relevante para entusiastas y profesionales que buscan prolongar la vida útil de sus [[gpu|GPUs]].",
-      "context": "La GTX 970 fue objeto de una demanda colectiva en 2016 por su arquitectura de memoria de 3,5 GB a plena velocidad y 512 MB más lenta. La VBIOS contiene perfiles de memoria que pueden ser activados mediante resistencias específicas.",
-      "watch": "Será importante seguir si otros usuarios replican el método y si Nvidia responde con actualizaciones de firmware o advertencias de seguridad.",
-      "explain": {
-        "principiante": "Imagina que cambias los ladrillos de una casa por otros más grandes usando una plancha para calentar la pared y pegarlos de nuevo; así aumentas el espacio disponible sin cambiar la estructura principal.",
-        "intermedio": "El modder sustituyó los chips de memoria GDDR5 de 512 MB por módulos de 1 GB, usando reballing y una plancha como fuente de calor, y activó un perfil de 8 GB presente en la VBIOS mediante resistencias específicas.",
-        "experto": "La técnica combina reballing a 360 °C con soldadura sin plomo y la manipulación de la resistencia de configuración (45 kΩ) para activar un perfil de memoria no documentado en la VBIOS, lo que plantea preguntas sobre la seguridad del firmware y la viabilidad de escalar este método a GPUs de mayor gama."
-      },
-      "concepts": [
-        "gpu",
-        "vram",
-        "temperatura",
-        "benchmark"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-13T12:31:19.000Z",
-      "readMin": 3,
-      "originalTitle": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
-          "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rd80592ee5e",
       "schema": 2,
       "title": "Los LLM generan cada 15 días el equivalente al contenido del web público",
@@ -1745,159 +1744,6 @@
           "source": "Hacker News",
           "title": "AI is writing the equivalent of the public internet every 15 days",
           "link": "https://www.sid.ai/research/llm-output-vs-human-text"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8b2a625c52",
-      "schema": 2,
-      "title": "Descubren el primer asentamiento alano en la península ibérica",
-      "dek": "El yacimiento de El Salmoral, en Parla (Madrid), revela una aldea del siglo V con viviendas, producción y necrópolis, confirmando la presencia alana tras su llegada en 409.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo publicado por Xataka, basado en el estudio de varias universidades y la consultora Audema.",
-      "bullets": [
-        "El yacimiento, llamado El Salmoral, contiene más de 400 estructuras, pozos y ocho tumbas hipogéicas datadas en el primer cuarto del siglo V.",
-        "Los investigadores atribuyen el asentamiento a los alanos que ingresaron a Hispania en 409, ofreciendo datos sobre su vida, producción y costumbres funerarias.",
-        "El hallazgo incluye una pieza de protoporcelana china y sugiere una comunidad ganadera ligada a la trashumancia, con la mayoría de los individuos menores de 25 años."
-      ],
-      "body": [
-        "Un equipo de investigación liderado por la Universidad de Salamanca y las universidades Pablo de Olavide y Autónoma de Madrid ha documentado el yacimiento de El Salmoral en Parla, Madrid. El sitio, trabajado desde 2022, muestra más de 400 estructuras, pozos y ocho tumbas hipogéicas, fechadas en el primer cuarto del siglo V, coincidiendo con la llegada de los alanos a la península en 409.",
-        "Los alanos, pastores nómadas de origen irano, se asentaron brevemente en la región de Carthaginensis, hoy parte de la Comunidad de Madrid. El hallazgo incluye viviendas, instalaciones productivas y una necrópolis, así como una pieza de protoporcelana china que indica contactos lejanos. Los análisis antropológicos indican que la mayoría de los individuos enterrados tenían menos de 25 años.",
-        "Este descubrimiento es relevante porque la información sobre los alanos proviene mayormente de crónicas escritas, como la de Hidacio, y carece de evidencia material. El asentamiento permite estudiar su arquitectura, economía y prácticas funerarias, aportando datos concretos sobre su breve presencia en la península."
-      ],
-      "why": "El hallazgo amplía el conocimiento sobre un grupo nómada poco documentado en la historia de Hispania. Es de interés para historiadores, arqueólogos y lectores que siguen la evolución de las poblaciones en la península.",
-      "context": "Los alanos entraron en la península ibérica en 409 junto a vándalos y suevos, pero su dominio fue breve, desapareciendo antes de 418. Hasta ahora, su presencia se conocía principalmente a través de fuentes escritas.",
-      "watch": "Se esperan análisis de ADN antiguo y estudios isotópicos para confirmar el origen de los individuos y la posible continuidad de la población alana en la zona.",
-      "explain": {
-        "principiante": "Imagínate encontrar una aldea antigua en tu barrio que nunca se había visto antes; ahora sabemos que hace casi 1.600 años vivía allí un grupo de pastores llamado alanos.",
-        "intermedio": "El yacimiento muestra viviendas, pozos y tumbas que datan del siglo V, coincidiendo con la llegada de los alanos a Hispania en 409, lo que permite estudiar su modo de vida y su breve presencia en la península.",
-        "experto": "El descubrimiento de El Salmoral aporta evidencia material sobre la colonización alana, complementando fuentes literarias y ofreciendo datos para análisis bioarqueológicos y de comercio transregional, como la protoporcelana china hallada."
-      },
-      "concepts": [
-        "epoca"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-13T12:15:31.000Z",
-      "readMin": 3,
-      "originalTitle": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
-          "link": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r964c5019c2",
-      "schema": 2,
-      "title": "Taiwán registra crecimiento del 13,28 % impulsado por la IA",
-      "dek": "El PIB y las exportaciones del país alcanzan niveles récord en 2026, gracias a su papel clave en la cadena de suministro de chips y servidores de IA.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Datos publicados por Xataka basados en cifras oficiales del DGBAS y otras fuentes gubernamentales.",
-      "bullets": [
-        "El PIB de Taiwán crecerá 13,28 % en 2026, la mayor tasa desde 1978.",
-        "Las exportaciones de IA y semiconductores superarán los 938.640 millones de dólares.",
-        "TSMC y la producción de servidores de IA, que cubren más del 90 % del mercado mundial, impulsan el auge."
-      ],
-      "body": [
-        "Según la Oficina de Estadística de Taiwán (DGBAS), el crecimiento del PIB en 2026 alcanzará el 13,28 %, una cifra no vista desde 1978. Las previsiones iniciales del año, de 3,54 %, fueron revisadas a 7,71 % en febrero y finalmente a más del 13 % en agosto, marcando el quinto trimestre consecutivo con crecimiento de dos dígitos.",
-        "Las exportaciones del país se sitúan en torno a los 938.640 millones de dólares, frente a los 640.000 millones del año anterior, y se espera que en 2027 superen el billón de dólares. El PIB per cápita alcanzará 46.767 USD en 2026 y 50.779 USD en 2027, posicionando a Taiwán en el puesto 29 mundial.",
-        "El motor de este boom es la cadena de suministro de IA: TSMC fabrica la mayor parte de los chips avanzados y la isla suministra más del 90 % de los servidores de IA a nivel global. Sin embargo, la dependencia de un solo sector genera riesgos, como posibles restricciones estadounidenses a la exportación de chips y una regulación más estricta de la IA."
-      ],
-      "why": "Entender el crecimiento de Taiwán muestra cómo la demanda de IA puede transformar economías enteras y revela vulnerabilidades en la cadena de suministro global.",
-      "context": "Taiwán es líder mundial en fabricación de semiconductores y servidores de IA, sectores que han experimentado un fuerte impulso con la expansión de la [[ia|inteligencia artificial]].",
-      "watch": "Seguir las políticas estadounidenses sobre exportación de chips y la evolución de la regulación de IA, que podrían afectar el ritmo de crecimiento de Taiwán.",
-      "explain": {
-        "principiante": "Imagina que la IA es como una fábrica de coches y Taiwán es la ciudad que produce la mayor parte de los motores; si la demanda de coches sube, la ciudad crece rápidamente.",
-        "intermedio": "El crecimiento se debe a que TSMC fabrica la mayoría de los chips avanzados y la isla suministra más del 90 % de los servidores de IA, lo que eleva tanto el PIB como las exportaciones.",
-        "experto": "El fuerte vínculo entre la producción de [[gpu|GPUs]] y ASICs para entrenamiento e inferencia y la economía de Taiwán crea una exposición significativa a restricciones de exportación y a posibles regulaciones de IA, lo que podría reconfigurar la cadena de suministro global."
-      },
-      "concepts": [
-        "ia",
-        "centro-datos",
-        "gpu"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-13T12:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
-          "link": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9c4ec809ad",
-      "schema": 2,
-      "title": "España obliga a atender el 95% de las llamadas en menos de tres minutos",
-      "dek": "La Ley 10/2025 entra en vigor el 28 de diciembre, imponiendo plazos de respuesta y prohibiendo cortes por tiempo de espera en servicios básicos.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "La norma se publicó en el BOE el 27 de diciembre de 2025 y su entrada en vigor está confirmada.",
-      "bullets": [
-        "El 95 % de las llamadas debe atenderse en menos de tres minutos, con un plazo de adaptación que finaliza el 28‑12‑2026.",
-        "La ley prohíbe cortar la comunicación por tiempo de espera y obliga a ofrecer la opción de hablar con un operador humano en cualquier momento.",
-        "Afecta a proveedores de servicios básicos y a empresas con al menos 250 empleados, facturación > 50 M €, o balance > 43 M €, salvo excepciones por cuota de mercado."
-      ],
-      "body": [
-        "La Ley 10/2025, publicada en el Boletín Oficial del Estado el 27 de diciembre de 2025, establece que el 95 % de las llamadas a empresas de servicios básicos deben ser atendidas en menos de tres minutos. El periodo de gracia de un año concluye el 28 de diciembre de 2026, fecha a partir de la cual la norma será de cumplimiento obligatorio.",
-        "Además, el artículo 8 prohíbe cortar la comunicación por tiempos de espera elevados y obliga a que, desde el menú principal, el cliente pueda solicitar la atención de un operador humano en cualquier momento, aunque la empresa pueda seguir utilizando bots o sistemas de IA.",
-        "La obligación se extiende a proveedores de agua, gas, electricidad, transporte de pasajeros, correos, comunicaciones electrónicas y servicios financieros. Las empresas que no pertenezcan a estos sectores deberán cumplir si superan 250 empleados, facturan más de 50 millones de euros o tienen un balance superior a 43 millones de euros, con una excepción para compañías con menos del 5 % de cuota de mercado."
-      ],
-      "why": "Mejorar la atención al cliente reduce la fricción entre consumidores y empresas y aumenta la confianza en los servicios esenciales. La medida también obliga a las compañías a auditar y publicar la calidad de sus call centers.",
-      "context": "En los últimos años, la insatisfacción por largas esperas telefónicas ha sido una queja recurrente entre los usuarios de servicios básicos. La normativa busca establecer un estándar de tiempo de respuesta razonable.",
-      "watch": "Será importante seguir la supervisión de la entidad externa encargada de auditar los call centers y la posible adaptación de los sistemas de IA para cumplir con la obligación de ofrecer un operador humano.",
-      "explain": {
-        "principiante": "Imagina que llamas a la compañía de agua y, en vez de esperar mucho, siempre te contestan en menos de tres minutos y puedes hablar con una persona si lo deseas.",
-        "intermedio": "La ley fija un objetivo del 95 % de llamadas atendidas en menos de tres minutos y prohíbe cortar la llamada por exceso de espera, obligando a ofrecer siempre la opción de un operador humano, aunque se usen bots.",
-        "experto": "El marco regulatorio impone métricas de tiempo de respuesta y auditorías externas, lo que obliga a los proveedores a integrar sistemas de IA que puedan escalar la atención sin sacrificar la disponibilidad de [[agente|agentes]] humanos, afectando tanto a la arquitectura de call centers como a la gestión de datos de cumplimiento."
-      },
-      "concepts": [
-        "atencion",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-13T08:25:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a las empresas a atender por teléfono en menos de 3 minutos",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a las empresas a atender por teléfono en menos de 3 minutos",
-          "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena"
         }
       ],
       "fullArticle": true,
