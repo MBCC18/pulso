@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:02:54.679Z",
+  "generatedAt": "2026-12-17T18:59:58.059Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -105,6 +105,319 @@
           "source": "MIT Technology Review",
           "title": "Making data security an advantage in the AI era",
           "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf4110be563",
+      "schema": 2,
+      "title": "Granite Switch 4.1.2 acelera decisiones en agentes empresariales",
+      "dek": "La nueva versión mejora el adaptador Decision y permite combinarlo con modelos frontera en una única GPU, reduciendo a la mitad el tiempo de enrutamiento.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su anuncio oficial.",
+      "bullets": [
+        "El adaptador Decision retrainado alcanza 67,6 % en el Jev Decision Index para el modelo de 30 B.",
+        "Un modelo Switch con tres adaptadores procesa un turno completo en 3,65 s, frente a los 8,5 s de Claude Sonnet 5.",
+        "Los adaptadores pre‑cargados permiten funciones de [[agente|agente]] como clarificación, detección de alucinaciones y citación mediante endpoint /v1/systemone."
+      ],
+      "body": [
+        "Hugging Face ha lanzado Granite Switch 4.1.2, centrado en un Decision adapter mejorado. El nuevo entrenamiento premia la clasificación correcta y la calibración de probabilidades, lo que eleva el rendimiento del [[lora|LoRA]] de 30 B de 53,8 % a 67,6 % en el Jev Decision Index, y el de 8 B de 48,2 % a 64,4 %.",
+        "La versión incorpora soporte para el endpoint /v1/systemone de vLLM, que devuelve probabilidades calibradas sin necesidad de ingeniería de prompts. Además, permite usar el Decision aLoRA con caché compartida en chats en tiempo real, activándose en el turno del usuario que plantea la pregunta.",
+        "En pruebas internas con el agente interno AskIBM, un modelo Switch que combina tres adaptadores (Decision, quick‑action y router) ejecutado en una única GPU redujo el tiempo medio de un turno a 3,65 s, más del doble de rápido que el modelo Claude Sonnet 5. El router replicó la decisión de Claude en el 85 % de los casos y el adaptador de quick‑action alcanzó un 87 % de acierto tras afinado con datos de IBM."
+      ],
+      "why": "Esta mejora muestra cómo los adaptadores modulares pueden acelerar tareas de enrutamiento y acción rápida en entornos empresariales, reduciendo costes de inferencia y mejorando la experiencia de usuario.",
+      "context": "Granite Switch es una arquitectura que permite añadir habilidades a un modelo sin volver a entrenar el modelo base, usando adaptadores como LoRA. La versión anterior, 4.1.1, ya combinaba capacidades de decisión, guardian y speech.",
+      "watch": "Se observará si otras empresas adoptan la arquitectura Switch para sus agentes y cómo evoluciona la integración con modelos frontera en producción.",
+      "explain": {
+        "principiante": "Imagine que un robot puede cambiar de herramienta según la tarea sin necesidad de ser reconstruido; Granite Switch permite al modelo añadir nuevas funciones sin volver a entrenarlo desde cero.",
+        "intermedio": "Granite Switch usa adaptadores (como LoRA) que se entrenan por separado y se acoplan al modelo base. La versión 4.1.2 mejora la calibración de probabilidades y permite consultas simultáneas mediante un endpoint especializado.",
+        "experto": "El retraining del Decision adapter con un objetivo de ranking y calibración eleva significativamente el Jev Decision Index. La composición de adaptadores en una única GPU, con caché compartida, reduce la latencia de enrutamiento y abre la puerta a pipelines de agenteic loop más eficientes, especialmente al combinar modelos frontera con adaptadores especializados."
+      },
+      "concepts": [
+        "agente",
+        "lora",
+        "endpoint",
+        "modelo-frontera"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-17T17:52:43.000Z",
+      "readMin": 3,
+      "originalTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbaf7193e75",
+      "schema": 2,
+      "title": "NVIDIA muestra cómo agentes de IA aceleran el desarrollo en Omniverse",
+      "dek": "Desarrolladores usan GPT‑6 Astra y Claude para crear simulaciones de robots, dominó y nieve en Isaac Sim con GPUs RTX.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de NVIDIA.",
+      "bullets": [
+        "Connor Secrist construyó un coro de Microducks en Isaac Sim en cinco días, usando Claude y una RTX 3090.",
+        "Chungmin Liu optimizó una escena de dominó a 100 000 piezas mediante Claude Haiku y el PointInstancer de OpenUSD.",
+        "Richard Yarlett creó un globo de nieve con partículas realistas guiando a GPT‑6 Astra a través de Codex."
+      ],
+      "body": [
+        "NVIDIA ha publicado varios ejemplos de cómo sus bibliotecas Omniverse, combinadas con modelos de IA de frontera, pueden simplificar la creación de simulaciones complejas. Los desarrolladores describen su flujo de trabajo como una serie de instrucciones en lenguaje natural a [[agente|agentes]] de IA, que generan código, ajustan parámetros y verifican resultados dentro de Isaac Sim.",
+        "El proyecto de Connor Secrist consistió en un coro de cuatro Microducks que cantan \"Silent Night\". Utilizó Claude Opus 5.5 para crear un sintetizador en el navegador y una extensión personalizada para Isaac Sim, ejecutando la simulación en una [[gpu|GPU]] GeForce RTX 3090. El ajuste de sincronía entre audio y movimiento se logró alineando la línea de tiempo de Omniverse Kit.",
+        "Chungmin Liu, inspirado por una simulación externa de más de dos millones de dominó, amplió su propia escena a 100 000 piezas. Con la ayuda de Claude Haiku 5.5 y GitHub Copilot, identificó un cuello de botella y sustituyó la actualización individual por OpenUSD PointInstancer, manteniendo la física independiente de cada pieza.",
+        "Richard Yarlett, técnico de NVIDIA, dirigió a GPT‑6 Astra mediante Codex para diseñar un globo de nieve con partículas de nieve realistas. Utilizó el motor Newton para la física y el trazado RTX para previsualizar los efectos, ajustando iterativamente el tamaño y la densidad de los granos."
+      ],
+      "why": "Esta iniciativa muestra cómo la IA generativa puede reducir la carga de programación en entornos de simulación, facilitando prototipos más rápidos para ingenieros y artistas. Es relevante para quienes desarrollan aplicaciones de física, renderizado o robótica en tiempo real.",
+      "context": "Omniverse es la plataforma de NVIDIA para crear y compartir mundos virtuales con aceleración GPU. Los modelos de IA como GPT‑6 Astra y Claude permiten generar código y contenidos a partir de texto, integrándose con herramientas como Isaac Sim y Codex.",
+      "watch": "Se observará si NVIDIA amplía la integración de agentes de IA a más módulos de Omniverse y cómo evoluciona la adopción de estas técnicas en la industria.",
+      "explain": {
+        "principiante": "Imagínate que le das instrucciones a un asistente virtual para que construya una maqueta digital paso a paso, y el asistente escribe el código necesario mientras tú revisas el resultado.",
+        "intermedio": "Los desarrolladores usan modelos de lenguaje grande (LLM) que, mediante prompts, generan scripts y ajustes de parámetros en entornos como Isaac Sim, acelerando la iteración de simulaciones físicas y visuales.",
+        "experto": "La combinación de LLMs con APIs de Omniverse permite la generación automática de código USD, optimizaciones como PointInstancer y pruebas de rendimiento en GPUs RTX, reduciendo ciclos de desarrollo y costes de cómputo."
+      },
+      "concepts": [
+        "gpu",
+        "agente",
+        "modelo",
+        "copiloto"
+      ],
+      "sensitive": false,
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "Nvidia",
+      "sources": 1,
+      "published": "2026-12-17T17:00:35.000Z",
+      "readMin": 3,
+      "originalTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "coverage": [
+        {
+          "source": "Nvidia",
+          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7379159793",
+      "schema": 2,
+      "title": "OpenAI publica informe sobre su preparación para elecciones de 2026",
+      "dek": "El reporte detalla cómo ChatGPT ha apoyado a votantes, reforzado salvaguardas y colaborado con socios como Democracy Works y AP.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del propio comunicado oficial de OpenAI.",
+      "bullets": [
+        "ChatGPT alcanzó mil millones de usuarios activos semanales desde las elecciones de 2024.",
+        "Más de 20 M de consultas sobre registro y proceso de voto fueron respondidas con datos de Democracy Works.",
+        "Cerca de 15 M de preguntas sobre resultados electorales se atendieron con información en tiempo real de The Associated Press."
+      ],
+      "body": [
+        "OpenAI ha publicado un informe que resume sus acciones en torno a las elecciones globales de 2026. El documento destaca el crecimiento de ChatGPT, que suma aproximadamente mil millones de usuarios activos semanales, y la incorporación de nuevas integraciones y flujos de trabajo basados en agentes que mejoran la capacidad de razonamiento y codificación del modelo.",
+        "La compañía ha reforzado su papel como asistente cívico mediante alianzas con Democracy Works y The Associated Press, proporcionando respuestas verificadas sobre registro electoral y resultados en tiempo real. En total, más de 20 millones de preguntas sobre registro y proceso de voto y casi 15 millones sobre resultados electorales fueron atendidas con información de estos socios.",
+        "OpenAI también ha ampliado sus salvaguardas, introduciendo guardrails que garantizan respuestas políticamente neutrales y trazables, y ha intensificado sus actividades de red‑teaming y evaluaciones de sesgo. El informe subraya que la preparación electoral es una responsabilidad compartida entre industria, gobiernos y sociedad civil, y anuncia la continuidad de estos esfuerzos para 2027."
+      ],
+      "why": "Entender cómo una de las principales IA generativas aborda la información electoral ayuda a evaluar su influencia en la opinión pública y la integridad de los procesos democráticos.",
+      "context": "Los [[llm|modelos de lenguaje]] grande se usan cada vez más para consultas cívicas, lo que plantea riesgos de desinformación y sesgo. OpenAI ha respondido con herramientas de búsqueda y colaboraciones con fuentes fiables.",
+      "watch": "Se seguirá de cerca la efectividad de los guardrails y la expansión de las alianzas con proveedores de datos electorales en futuras elecciones.",
+      "explain": {
+        "principiante": "OpenAI ha añadido a ChatGPT datos fiables sobre cómo votar y los resultados de las elecciones, como si fuera una guía que te ayuda a encontrar la información correcta sin influirte.",
+        "intermedio": "El modelo incorpora búsquedas en tiempo real y colabora con organizaciones como Democracy Works y AP, mientras aplica filtros (guardrails) y pruebas de seguridad (red‑teaming) para evitar sesgos políticos.",
+        "experto": "El informe muestra una consolidación de la infraestructura de LLM con integraciones de datos externos, reforzando la neutralidad mediante guardrails y ampliando la superficie de ataque mediante red‑teaming, lo que implica mayores requisitos de auditoría y cumplimiento regulatorio."
+      },
+      "concepts": [
+        "guardrails",
+        "red-teaming",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-17T17:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Global post-election report",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Global post-election report",
+          "link": "https://openai.com/index/global-post-election-report"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r68b223ca4c",
+      "schema": 2,
+      "title": "Google lanza EmbeddingGemma para biomedicina",
+      "dek": "El nuevo modelo abierto de embeddings multimodales permite búsquedas y clasificación locales de imágenes médicas, texto clínico y datos de célula única.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI",
+      "bullets": [
+        "EmbeddingGemma for Biomedicine es un modelo ligero que funciona offline y en dispositivos locales.",
+        "Mapea imágenes médicas, notas clínicas y perfiles de célula única a un espacio de [[embeddings|embeddings]] compartido.",
+        "Supera a modelos de referencia en 32 de 33 benchmarks biomédicos y mejora [[rag|RAG]] con MedGemma 2."
+      ],
+      "body": [
+        "Google AI ha anunciado el lanzamiento de EmbeddingGemma for Biomedicine, un modelo abierto de embeddings [[multimodal|multimodales]] orientado a desarrolladores e investigadores de IA en salud. El modelo, basado en la arquitectura Gemma 4, integra imágenes médicas, texto clínico y datos de expresión génica de célula única en un mismo espacio vectorial, facilitando búsquedas, clasificación y clustering locales sin necesidad de enviar datos fuera de la infraestructura del hospital.",
+        "El modelo está diseñado para ejecutarse en estaciones de trabajo, servidores hospitalarios o incluso dispositivos sin conexión a internet, cumpliendo con los estrictos requisitos de privacidad del sector sanitario. En pruebas internas, EmbeddingGemma supera a los principales modelos de referencia en 32 de 33 benchmarks biomédicos, destacando frente a MedSigLIP en 26 de 27 tareas de imagen y texto clínico, y lidera en los seis benchmarks de célula única frente a modelos especializados como scFoundation y Geneformer."
+      ],
+      "why": "Es relevante para profesionales que desarrollan IA en salud porque ofrece una solución privada y de alto rendimiento para gestionar datos multimodales sensibles. Además, permite mejorar aplicaciones de recuperación aumentada (RAG) sin comprometer la confidencialidad de los pacientes.",
+      "context": "Los modelos de embeddings generales entrenados con datos web no capturan la terminología ni la complejidad de la información médica. La normativa de privacidad obliga a que muchos datos clínicos permanezcan dentro de los entornos hospitalarios, creando demanda de soluciones locales.",
+      "watch": "Seguir la adopción de EmbeddingGemma en entornos clínicos y la disponibilidad de herramientas y APIs que faciliten su integración con modelos de lenguaje como MedGemma 2.",
+      "explain": {
+        "principiante": "Imagínate una biblioteca donde cada libro, foto o muestra está representado por una ficha única; EmbeddingGemma crea esas fichas para datos médicos, permitiendo encontrarlos rápidamente sin salir de la biblioteca.",
+        "intermedio": "El modelo convierte imágenes, textos y datos de célula única en vectores numéricos que comparten el mismo espacio, lo que permite comparar y buscar información de forma eficiente y privada.",
+        "experto": "EmbeddingGemma utiliza una arquitectura ligera basada en Gemma 4 y Matryoshka Representation Learning para reducir la dimensionalidad de los embeddings, ofreciendo mejoras significativas en benchmarks biomédicos y potenciando flujos de trabajo RAG en entornos on‑premise."
+      },
+      "concepts": [
+        "embeddings",
+        "multimodal",
+        "modelo",
+        "rag"
+      ],
+      "sensitive": true,
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-17T17:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r839530fbda",
+      "schema": 2,
+      "title": "Google Finance llega a iOS con datos de mercado en tiempo real",
+      "dek": "La aplicación se lanza globalmente en iOS tras su debut en Android a principios de este año, disponible en la App Store.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Anuncio oficial de Google AI publicado en su blog.",
+      "bullets": [
+        "Google Finance ya está disponible para su descarga en la App Store.",
+        "La app ofrece datos de mercado en tiempo real y análisis instantáneos.",
+        "Se trata de la expansión global de la versión iOS tras el lanzamiento previo en Android."
+      ],
+      "body": [
+        "Google ha puesto a disposición la aplicación Google Finance para dispositivos iOS, ampliando su presencia global después del lanzamiento inicial en Android a principios de este año. La publicación oficial de Google AI confirma que la app ya se puede descargar desde la App Store.",
+        "Con la nueva versión, los usuarios pueden consultar datos bursátiles en tiempo real y recibir insights inmediatos directamente desde su móvil, facilitando el seguimiento de los mercados financieros mientras están en movimiento."
+      ],
+      "why": "Es relevante para usuarios que siguen la evolución de herramientas financieras móviles y para quienes buscan acceso rápido a datos de mercado. La disponibilidad en iOS amplía el alcance de la app a una mayor audiencia.",
+      "context": "Google Finance ya ofrecía una versión para Android, permitiendo a los usuarios consultar cotizaciones y noticias financieras. La expansión a iOS completa su cobertura en los principales sistemas operativos móviles.",
+      "watch": "Se observará la incorporación de nuevas funcionalidades y la integración con otros servicios de Google, así como la adopción por parte de usuarios de iOS.",
+      "explain": {
+        "principiante": "Imagina una aplicación que te muestra, al instante, el precio de tus acciones favoritas en el móvil, como si fuera una ventana al mercado financiero.",
+        "intermedio": "Google Finance en iOS permite consultar cotizaciones en tiempo real y recibir análisis automáticos, similar a una herramienta de escritorio pero optimizada para smartphones.",
+        "experto": "El despliegue multiplataforma refuerza la estrategia de Google de consolidar sus servicios financieros, potencialmente incrementando la captura de datos de usuarios y la integración con su ecosistema de [[api|APIs]]."
+      },
+      "concepts": [
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-17T17:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9536f9f14d",
+      "schema": 2,
+      "title": "Google AI muestra cómo artistas impulsan nuevas herramientas creativas",
+      "dek": "Durante el último año Google colaboró con cineastas, músicos y diseñadores para adaptar sus herramientas generativas a flujos de trabajo reales.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Colaboraciones con creadores han guiado mejoras en Google Flow, Lyria 4 y Gemini.",
+        "Se han usado herramientas para reconstruir recuerdos históricos y animar obras originales.",
+        "Los proyectos buscan mantener el control de autoría y estilo del artista mientras aprovechan la IA."
+      ],
+      "body": [
+        "Google AI ha publicado un informe que resume la experiencia de trabajar con artistas, cineastas, músicos y diseñadores durante el último año. Estas colaboraciones han servido para afinar herramientas como Google Flow, Lyria 4 y el modelo Gemini, ofreciendo mayor precisión y opciones de control creativo.",
+        "Entre los casos destacados, el documental de Liz Garbus y Darren Aronofsky utilizó técnicas de restauración de imagen y video‑to‑video para recrear un encuentro nunca filmado. En el ámbito del arte, Google Arts & Culture, junto a la artista Esther Mahlangu y el Petit Palais, empleó Gemini para modelar en 3D estudios de escultoras del siglo XIX, garantizando fidelidad histórica.",
+        "Los resultados muestran que, aunque la IA puede generar contenido, los creadores siguen siendo los responsables de la visión y la autoría. Herramientas como Veo y Nano Banana se han adaptado para que los artistas mantengan su estilo personal, evitando la homogenización típica de los modelos genéricos."
+      ],
+      "why": "Esta iniciativa ilustra cómo la [[ia-generativa|IA generativa]] puede integrarse en procesos creativos sin sustituir al artista, lo que interesa a profesionales que buscan herramientas de apoyo fiables.",
+      "context": "En los últimos años la IA generativa ha avanzado rápidamente, pero su adopción en la producción artística ha sido limitada por problemas de control de estilo y derechos de autor. Google busca cerrar esa brecha mediante colaboraciones directas.",
+      "watch": "Se observará cómo evolucionan las versiones de Flow, Lyria 4 y Gemini y si se amplían a más sectores creativos.",
+      "explain": {
+        "principiante": "Imagina que la IA es como una caja de colores que el artista puede usar, pero siempre bajo su dirección para pintar lo que imagina.",
+        "intermedio": "Google ha ajustado sus modelos generativos para que respondan a indicaciones específicas de estilo y permitan a los creadores editar resultados manteniendo su firma artística.",
+        "experto": "Las mejoras en Gemini y en pipelines de video‑to‑video apuntan a una mayor personalización de pesos y a la integración de control de pose, lo que reduce la alucinación y mejora la coherencia temporal en producciones audiovisuales."
+      },
+      "concepts": [
+        "ia-generativa",
+        "modelo",
+        "prompt",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-17T14:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "What artists taught us about creative tools in 2026",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "What artists taught us about creative tools in 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
         }
       ],
       "fullArticle": true,
@@ -1018,64 +1331,6 @@
       }
     },
     {
-      "id": "ref287b396f",
-      "schema": 2,
-      "title": "Nvidia recomienda invertir en datos y flujos de trabajo para adaptar modelos abiertos",
-      "dek": "Según la propia Nvidia, la mayor ventaja competitiva de las empresas será su capacidad para actualizar y evaluar continuamente modelos abiertos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada directamente por Nvidia en su blog oficial.",
-      "bullets": [
-        "Los activos más valiosos son los datos internos, evaluaciones y flujos de trabajo que permiten el posentrenamiento.",
-        "Empresas como Shopify y CrowdStrike mejoran sus [[agente|agentes]] mediante ciclos nocturnos de revisión y re‑entrenamiento.",
-        "Nvidia ofrece herramientas como NeMo Gym y NeMo RL para automatizar la evaluación y el posentrenamiento."
-      ],
-      "body": [
-        "Nvidia explica que, a medida que los modelos de IA evolucionan cada pocos meses, la clave para las compañías no es solo adquirir el modelo más potente, sino adaptarlo a sus propios datos y procesos mediante posentrenamiento continuo. Los conocimientos internos, las evaluaciones y los flujos de trabajo se convierten en los activos más valiosos para mantener la precisión y reducir costes.",
-        "El blog muestra casos prácticos: Shopify revisa cada noche sus conversaciones de Sidekick, convierte errores en ejemplos de entrenamiento y vuelve a evaluar el modelo Nemotron, duplicando su puntuación de tarea. CrowdStrike, por su parte, incorpora detecciones de ataques simulados en su entorno de pruebas para actualizar su agente SafeMind de forma iterativa.",
-        "Nvidia también destaca cuatro prácticas comunes, entre ellas la actualización periódica según la velocidad de cambio del trabajo y el uso de sus librerías NeMo Gym y NeMo RL, que convierten la evaluación y el posentrenamiento en procesos repetibles y escalables."
-      ],
-      "why": "Entender estas prácticas permite a los profesionales de IA optimizar el rendimiento de sus sistemas sin depender exclusivamente de modelos más grandes. Es relevante para equipos que buscan reducir costes y mejorar la precisión en entornos productivos.",
-      "context": "Los modelos de IA abiertos pueden ser adaptados por cualquier empresa, a diferencia de los modelos propietarios que limitan el control sobre datos y despliegue. El posentrenamiento es una fase donde el modelo se ajusta con datos específicos del cliente.",
-      "watch": "Seguir la adopción de NeMo Gym y la frecuencia con la que las empresas actualizan sus modelos para medir el impacto real en costes y precisión.",
-      "explain": {
-        "principiante": "Imagina que tienes una receta de pastel y la vas mejorando cada vez que la pruebas, añadiendo los ajustes que funcionan mejor para tu familia. Así hacen las empresas con los modelos de IA.",
-        "intermedio": "Las compañías usan sus propios datos y métricas para re‑entrenar [[modelo-abierto|modelos abiertos]], creando ciclos de evaluación y ajuste que mantienen la precisión a medida que aparecen versiones nuevas del modelo base.",
-        "experto": "El enfoque de Nvidia combina posentrenamiento continuo con infraestructuras como NeMo Gym/RL, facilitando la integración de modelos base y de frontera en pipelines de agente, reduciendo la brecha de deriva y optimizando costos de inferencia."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "posentrenamiento",
-        "agente",
-        "modelo-frontera"
-      ],
-      "sensitive": false,
-      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "source": "Nvidia",
-      "sources": 2,
-      "published": "2026-12-14T17:00:57.000Z",
-      "readMin": 3,
-      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "coverage": [
-        {
-          "source": "Nvidia",
-          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
-        },
-        {
-          "source": "The Verge",
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rc89a305ded",
       "schema": 2,
       "title": "DeepMind lanza Lyria 4, modelo de IA para co‑producción musical",
@@ -1451,120 +1706,6 @@
       }
     },
     {
-      "id": "r6766033d8d",
-      "schema": 2,
-      "title": "Apple amplía Siri AI con iOS 27.3",
-      "dek": "La actualización iOS 27.3 permite a Siri ejecutar acciones en Mensajes, Mail, Música y otras apps nativas, además de mejoras en Safari y Health.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información extraída del artículo de The Verge",
-      "bullets": [
-        "Siri AI ahora gestiona eventos de calendario, crea listas de reproducción y organiza archivos en iOS 27.3.",
-        "Se incorpora una pestaña Insights y otra Longevity en la nueva app Health, mostrando datos de salud y edad biológica.",
-        "El iPhone Duo recibe desbloqueo facial y pestañas verticales en Safari; más de 500 000 apps están optimizadas."
-      ],
-      "body": [
-        "Apple ha lanzado iOS 27.3, que extiende las capacidades de Siri AI más allá de respuestas simples, permitiendo ejecutar acciones en apps propias como Mensajes, Mail, Música, Fotos y Calendario. La actualización también incluye mejoras en Safari, Health y la funcionalidad del iPhone Duo.",
-        "La nueva versión de Health introduce una pestaña Insights para datos relevantes y una pestaña Longevity que muestra la “edad de salud”. Además, el iPhone Duo incorpora desbloqueo con cámara frontal y pestañas verticales en Safari, con más de medio millón de apps optimizadas. iOS 27.3 está disponible para iPhone 11, iPhone SE (2ª gen) y modelos posteriores, y se lanza simultáneamente iPadOS, macOS, tvOS, HomePod, visionOS y watchOS, aunque este último retrasa Siri Recap y Live Rewind."
-      ],
-      "why": "Amplía el uso práctico de la IA conversacional en dispositivos cotidianos, lo que interesa a usuarios y desarrolladores que integran funcionalidades de Siri en sus flujos. También muestra la dirección de Apple hacia una IA más proactiva dentro de su ecosistema.",
-      "context": "Siri recibió una revisión importante con iOS 27 en septiembre, introduciendo una arquitectura basada en IA generativa. Desde entonces, Apple ha ido incorporando funciones más integradas en sus apps nativas.",
-      "watch": "Seguir la incorporación de Siri Recap y Live Rewind en futuras versiones de watchOS y la evolución de las capacidades multitarea anunciadas para iOS 28.",
-      "explain": {
-        "principiante": "Imagina que Siri pasa de ser un asistente que solo responde preguntas a uno que también puede organizar tu agenda, crear listas de música y ordenar tus fotos, como un ayudante personal que hace varias tareas por ti.",
-        "intermedio": "Con iOS 27.3, Siri AI se conecta directamente a las [[api|APIs]] internas de apps como Mensajes y Calendar, permitiendo ejecutar comandos de gestión de contenido y eventos, ampliando su papel de simple reconocimiento de voz a [[agente|agente]] de productividad.",
-        "experto": "La ampliación de Siri AI implica una mayor integración de modelos de lenguaje en el stack de iOS, con potenciales implicaciones en la arquitectura de privacidad, consumo de recursos y diferenciación competitiva frente a asistentes de terceros."
-      },
-      "concepts": [
-        "caracteristicas",
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-14T18:32:19.000Z",
-      "readMin": 2,
-      "originalTitle": "Apple’s iOS 27.3 update expands Siri AI",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Apple’s iOS 27.3 update expands Siri AI",
-          "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1437be5840",
-      "schema": 2,
-      "title": "Google lanza Gemini Agent, asistente proactivo disponible en EE UU y otros países",
-      "dek": "El nuevo agente de IA, integrado en Gemini, ofrece gestión de correo, agenda y compras de forma gratuita, pero su despliegue inicial excluye España.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Anuncio oficial de Google recogido por Xataka y otros medios.",
-      "bullets": [
-        "Gemini Agent se presenta como una pestaña dentro de Gemini con conversación continua y acciones en segundo plano.",
-        "El servicio se lanza gratis en EE UU, Canadá, Australia y Corea del Sur, sin fechas previstas para España.",
-        "Puede interactuar vía web, app, iMessage, RCS y correo, y accede a Gmail, Calendar, Drive, contraseñas y Google Pay."
-      ],
-      "body": [
-        "Google anunció el lunes 14 de diciembre la incorporación de Gemini Agent, una nueva pestaña dentro de Gemini que funciona como un [[agente|agente]] proactivo, a diferencia de un chatbot tradicional. La conversación se mantiene en un único hilo que recuerda interacciones anteriores y permite combinar preguntas rápidas con encargos que se ejecutan en segundo plano.",
-        "El despliegue inicial es gratuito y está limitado a EE UU, Canadá, Australia y Corea del Sur, sin fechas anunciadas para España o el resto de Europa. Según Josh Woodward, responsable de Gemini, el objetivo es que el agente ayude tanto a obtener información como a realizar tareas.",
-        "Gemini Agent se comunica a través de la app, la web, iMessage, RCS y correo electrónico, y se conecta con Gmail, Calendar y Drive. Con permiso del usuario, puede iniciar sesión en sitios web, usar el gestor de contraseñas de Google y pagar con Google Pay, así como llamar a negocios para concertar citas o comparar precios."
-      ],
-      "why": "Es relevante para usuarios y desarrolladores que siguen la evolución de los asistentes de IA, ya que muestra cómo Google apuesta por la proactividad y la integración profunda con sus servicios. Además, plantea cuestiones de privacidad y modelo de negocio para agentes gratuitos.",
-      "context": "Los agentes de IA proactivos han surgido recientemente, con ejemplos como OpenAI Dots, Meta Muse o Claude Duet. Google busca competir en este segmento tras varios intentos anteriores con Gemini.",
-      "watch": "Se deberá observar cómo Google monetiza Gemini Agent y qué restricciones de permisos aplicará al acceder a datos sensibles.",
-      "explain": {
-        "principiante": "Imagina un asistente virtual que no solo responde a tus preguntas, sino que también revisa tu correo y agenda para recordarte citas o hacer compras sin que se lo pidas cada vez.",
-        "intermedio": "Gemini Agent mantiene una conversación continua, accede a tus servicios de Google y ejecuta acciones en segundo plano mediante [[api|APIs]], ofreciendo respuestas proactivas basadas en tu calendario y correos.",
-        "experto": "El agente combina LLM con integración de APIs de Gmail, Calendar y Google Pay, planteando desafíos de inferencia en tiempo real, gestión de permisos y un modelo de negocio basado en servicios gratuitos con alto coste computacional."
-      },
-      "concepts": [
-        "agente",
-        "despliegue",
-        "api",
-        "computo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
-      "source": "Xataka",
-      "sources": 2,
-      "published": "2026-12-14T17:12:31.000Z",
-      "readMin": 3,
-      "originalTitle": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
-          "link": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Gemini Agent",
-          "link": "https://gemini.google/overview/agent/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r91f25bb736",
       "schema": 2,
       "title": "IBM presenta Programmatic Inference para mejorar la precisión de los LLM",
@@ -1669,57 +1810,6 @@
       }
     },
     {
-      "id": "r6b47347d51",
-      "schema": 2,
-      "title": "OpenAI propone el seguro como herramienta de gobernanza para IA de frontera",
-      "dek": "En un artículo reciente, OpenAI sugiere que el modelo de seguros podría equilibrar innovación y seguridad en el desarrollo de IA avanzada, creando un nuevo mercado de cobertura para riesgos emergentes.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La propuesta proviene de un post oficial de OpenAI y aún no está verificada por terceros.",
-      "bullets": [
-        "OpenAI plantea que el seguro puede incentivar a desarrolladores de IA a gestionar riesgos mediante precios de pólizas.",
-        "Propone que los aseguradores seleccionen evaluadores técnicos independientes, reduciendo riesgos de captura regulatoria.",
-        "Reconoce que actualmente no existe un producto de seguro para IA de frontera y plantea cómo podría surgir el mercado."
-      ],
-      "body": [
-        "OpenAI ha publicado un artículo en el que argumenta que el seguro, como institución consolidada en la economía estadounidense, podría servir de mecanismo intermedio entre la regulación estricta y la mera asesoría en la gobernanza de IA de frontera. Según el texto, los aseguradores tendrían incentivos financieros para valorar con precisión los riesgos y seleccionar evaluadores técnicos independientes, evitando tanto la captura regulatoria como la falta de rigor en las evaluaciones.",
-        "El documento señala que, a diferencia de un proceso de aprobación tipo FDA, el seguro no paralizaría la innovación pero sí impondría disciplina mediante el precio de la cobertura. Si una IA causa daño, la aseguradora asumiría la pérdida, lo que la motivaría a exigir estándares de seguridad elevados. Sin embargo, la propuesta reconoce que aún no existe un producto de seguro específico para estos riesgos y plantea la necesidad de crear un mercado que pueda evolucionar rápidamente ante el rápido avance de la IA."
-      ],
-      "why": "Esta propuesta es relevante para quienes siguen la evolución de la IA porque introduce una posible vía de gobernanza que combina incentivos de mercado y control de riesgos. Entenderla ayuda a anticipar futuros marcos regulatorios y modelos de negocio en el sector.",
-      "context": "La discusión sobre evaluaciones técnicas independientes ha ganado fuerza a medida que la IA de frontera avanza. Tradicionalmente, la regulación se ha centrado en enfoques gubernamentales o auto‑regulación de la industria, sin un mecanismo de mercado que internalice los riesgos.",
-      "watch": "Será importante observar si aparecen los primeros productos de seguro para IA y cómo los aseguradores eligen a los evaluadores técnicos independientes.",
-      "explain": {
-        "principiante": "Imagínate que una compañía de seguros decide cubrir los riesgos de un coche nuevo y, para fijar el precio, contrata a expertos que revisan el vehículo. OpenAI sugiere algo similar para la IA: que los seguros paguen por cubrir posibles daños y, para ello, contraten a expertos que evalúen la seguridad del sistema.",
-        "intermedio": "OpenAI propone que los aseguradores, al asumir el riesgo financiero de una IA, contraten evaluadores técnicos independientes para valorar ese riesgo y fijar primas. Así, el precio de la póliza reflejaría la seguridad del modelo, creando un incentivo económico para mejorar la gobernanza.",
-        "experto": "La propuesta plantea un modelo de gobernanza basado en seguros que internaliza externalidades mediante precios de riesgo, delegando la selección de evaluadores a los suscriptores. Esto podría mitigar problemas de captura regulatoria y crear un mercado de cobertura para IA de frontera, aunque requiere el desarrollo de productos de seguro específicos y marcos actuariales adaptados a riesgos emergentes."
-      },
-      "concepts": [
-        "gobernanza",
-        "despliegue",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-14T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Is insurance the answer?",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Is insurance the answer?",
-          "link": "https://openai.com/index/is-insurance-the-answer"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r7de49fa4d9",
       "schema": 2,
       "title": "Expertos critican la doble postura de Altman y Amodei sobre el ritmo de la IA",
@@ -1762,261 +1852,6 @@
           "source": "Xataka",
           "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
           "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf87c9385f8",
-      "schema": 2,
-      "title": "Brox crea clones de IA de médicos para investigación farmacéutica",
-      "dek": "La startup paga a médicos hasta 3.000 dólares por entrenar un modelo que reproduce sus decisiones y lo vende a compañías farmacéuticas.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de MIT Technology Review que cita datos de la propia empresa.",
-      "bullets": [
-        "Brox ha reclutado más de mil médicos, pagándoles hasta 3.000 USD por entrevistas que sirven para [[entrenamiento|entrenar]] su IA.",
-        "Los clones de IA de los médicos se utilizan en estudios de mercado para farmacéuticas, reduciendo costes y logística.",
-        "Según un estudio interno de Brox, los clones coinciden con las respuestas reales en un 87 % de los casos."
-      ],
-      "body": [
-        "La startup estadounidense Brox ha desarrollado una plataforma que crea “clones” de inteligencia artificial a partir de entrevistas breves con médicos. Cada profesional recibe una compensación que puede alcanzar los 3.000 dólares por participar, y la empresa ha incorporado a más de mil doctores a su programa.",
-        "Una vez entrenados, los clones se ponen a disposición de compañías farmacéuticas que los utilizan para realizar entrevistas de investigación de mercado. El modelo permite obtener opiniones médicas sin la necesidad de contactar directamente a los especialistas, lo que supone un ahorro de tiempo y recursos.",
-        "Brox afirma que sus clones reproducen las respuestas de los médicos con una precisión del 87 % según un estudio interno. La empresa compara estos resultados con investigaciones previas de Stanford y DeepMind que mostraron que pocas horas de entrevista pueden capturar rasgos de personalidad en un modelo de IA."
-      ],
-      "why": "Esta iniciativa muestra cómo la IA se está incorporando a la investigación farmacéutica, ofreciendo una herramienta más ágil y económica. Para profesionales y estudiantes de IA, ilustra un caso de uso concreto de modelos de comportamiento humano.",
-      "context": "En los últimos años, varias startups han intentado replicar preferencias y decisiones humanas mediante IA, aprovechando avances en entrenamiento de modelos con datos limitados. La precisión de estos clones es clave para su adopción comercial.",
-      "watch": "Será importante seguir la evolución de la precisión de los clones y la respuesta regulatoria a la utilización de IA para decisiones médicas.",
-      "explain": {
-        "principiante": "Imagina que grabas una entrevista corta a un médico y, a partir de ella, una computadora aprende a responder como él cuando le hacen preguntas similares.",
-        "intermedio": "Brox entrena un modelo de IA con respuestas obtenidas en entrevistas breves, creando un agente que imita el razonamiento clínico del profesional y lo ofrece a farmacéuticas para estudios de mercado.",
-        "experto": "El proceso implica fine‑tuning de un modelo de lenguaje con datos de entrevistas estructuradas, evaluado mediante métricas de coincidencia de respuestas; su viabilidad depende de la robustez del entrenamiento y de la gestión de sesgos y cumplimiento regulatorio."
-      },
-      "concepts": [
-        "modelo",
-        "entrenamiento",
-        "algoritmo"
-      ],
-      "sensitive": false,
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review",
-      "sources": 1,
-      "published": "2026-12-14T18:07:49.000Z",
-      "readMin": 3,
-      "originalTitle": "The AI clone economy",
-      "coverage": [
-        {
-          "source": "MIT Technology Review",
-          "title": "The AI clone economy",
-          "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd8cc65ec12",
-      "schema": 2,
-      "title": "Europa necesita 358 TWh para centros de datos de IA en 2032",
-      "dek": "Un estudio de Beyond Fossil Fuels estima que triplicar la capacidad de los centros de datos elevará el consumo eléctrico a 358,21 TWh, comparable al consumo de España en 2025.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Los datos provienen del estudio publicado por la ONG Beyond Fossil Fuels y se citan en Xataka.",
-      "bullets": [
-        "El consumo eléctrico de los [[centro-datos|centros de datos]] europeos podría alcanzar 358,21 TWh en 2032, según Beyond Fossil Fuels.",
-        "Ese nivel equivale al consumo total de España en 2025 y supone un aumento de 230 TWh respecto al escenario base.",
-        "El coste estimado de la expansión sería 73,560 millones de euros, con 44,760 millones vinculados al gas fósil."
-      ],
-      "body": [
-        "Un estudio de la ONG Beyond Fossil Fuels calcula que, si Europa triplica la capacidad de sus centros de datos para 2032, el consumo eléctrico anual ascenderá a 358,21 TWh. Esta cifra supera en 230 TWh la proyección inicial de la propia organización y se sitúa en la misma magnitud que el consumo eléctrico de España en 2025.",
-        "El informe advierte que este aumento de demanda podría elevar los costes de las redes eléctricas en 28,800 millones de euros y generar 44,760 millones de euros adicionales vinculados al uso de gas fósil, sumando un total de 73,560 millones de euros. Además, si la mitad de la energía adicional proviene de gas, se emitirían cerca de 205 millones de toneladas de CO₂ equivalentes.",
-        "La Comisión Europea, que busca reforzar la soberanía tecnológica mediante la Ley de Desarrollo de la Nube y la IA (CADA), estima una demanda de 114 TWh en 2030, lo que representa el 3,2 % del consumo eléctrico comunitario. Sin embargo, el escenario de Beyond Fossil Fuels es mucho más agresivo y plantea retos de estabilidad y planificación de la red, según la asociación ENTSO‑E."
-      ],
-      "why": "Entender la magnitud del consumo energético de la IA es clave para evaluar su sostenibilidad y los costes asociados. La información afecta a decisores políticos, operadores de redes y empresas tecnológicas que planifican su infraestructura.",
-      "context": "El entrenamiento y la inferencia de modelos de IA requieren grandes centros de datos que consumen energía de forma continua. Europa pretende ampliar su capacidad de cómputo para competir con EE. UU. y China, mientras avanza su transición energética.",
-      "watch": "Será importante seguir la evolución de la normativa CADA y los planes de inversión en energías renovables para cubrir la demanda proyectada.",
-      "explain": {
-        "principiante": "Imagina que cada vez que usas una app de IA, es como encender una bombilla. Si se multiplican millones de apps, la cantidad de luz necesaria crece mucho, y Europa necesita decidir de dónde sacará esa energía.",
-        "intermedio": "Los centros de datos, que entrenan y ejecutan modelos de IA, consumen gran cantidad de electricidad. Un estudio indica que triplicar su capacidad en Europa elevaría el consumo a 358 TWh al 2032, con importantes costes y emisiones si se recurre al gas.",
-        "experto": "Beyond Fossil Fuels proyecta un consumo de 358,21 TWh para 2032, superando las estimaciones de la Comisión Europea y generando costes de 73,560 M€ en infraestructuras y gas. La discrepancia entre escenarios plantea desafíos de capacidad de red, estabilidad y cumplimiento de objetivos de descarbonización."
-      },
-      "concepts": [
-        "centro-datos",
-        "despliegue",
-        "ia"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T13:52:00.000Z",
-      "readMin": 3,
-      "originalTitle": "La IA necesita cada vez más electricidad y Europa se enfrenta a un problema: no tiene claro de dónde va a sacarla",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "La IA necesita cada vez más electricidad y Europa se enfrenta a un problema: no tiene claro de dónde va a sacarla",
-          "link": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf3a0e999e0",
-      "schema": 2,
-      "title": "Los auriculares Sony MDR‑3R bajan a menos de 50 € en MediaMarkt",
-      "dek": "Durante el Día sin IVA, MediaMarkt ofrece los MDR‑3R, inspirados en el Walkman, a 48,76 € con conector USB‑C y micrófono integrado.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Oferta anunciada por MediaMarkt y citada por Xataka",
-      "bullets": [
-        "Precio de 48,76 € en la campaña Día sin IVA de MediaMarkt.",
-        "Diseño retro con almohadillas naranja y opción de color azul, peso 38 g.",
-        "Conexión por cable USB‑C, micrófono integrado y almohadillas de repuesto."
-      ],
-      "body": [
-        "MediaMarkt ha incluido en su campaña del Día sin IVA los auriculares Sony MDR‑3R a un precio de 48,76 €, una oferta anunciada por Xataka. Los MDR‑3R se lanzaron recientemente y recrean el aspecto de los clásicos auriculares del Walkman, destacando almohadillas en tono naranja y una versión en azul.",
-        "El modelo mantiene la conectividad por cable, pero incorpora un conector USB‑C para adaptarse a dispositivos actuales sin jack de 3,5 mm. Pesan 38 g, incluyen micrófono para llamadas y permiten cambiar las almohadillas por repuestos suministrados por Sony.",
-        "Estos auriculares están dirigidos a usuarios que buscan un regalo retro y económico, aunque no son adecuados para quienes prefieren la comodidad de la tecnología inalámbrica."
-      ],
-      "why": "Es relevante para los lectores que buscan regalos tecnológicos con buen precio y diseño nostálgico. También muestra cómo los fabricantes reutilizan referencias históricas para captar segmentos de mercado.",
-      "context": "Sony lanzó recientemente los MDR‑3R para evocar el estilo del Walkman, combinando estética retro con conectividad moderna mediante USB‑C. MediaMarkt suele promocionar ofertas especiales en periodos como el Día sin IVA.",
-      "watch": "Seguir la disponibilidad de la oferta y posibles rebajas posteriores en otros distribuidores.",
-      "explain": {
-        "principiante": "Imagina unos auriculares que parecen los del viejo Walkman, pero con un enchufe nuevo que se adapta a los móviles actuales, y ahora los venden por menos de 50 €.",
-        "intermedio": "Los Sony MDR‑3R son auriculares con cable, peso ligero (38 g), con conector USB‑C y micrófono integrado, diseñados para replicar el diseño del Walkman y ofrecer almohadillas intercambiables.",
-        "experto": "El MDR‑3R combina una estética retro con conectividad USB‑C, apuntando a un segmento de bajo coste. Su lanzamiento y la oferta de MediaMarkt pueden influir en la estrategia de precios de auriculares cableados frente a los inalámbricos."
-      },
-      "concepts": [
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seleccion/te-falta-regalo-navidad-auriculares-sony-que-estan-inspirados-walkman-ahora-cuestan-50-euros",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T13:45:29.000Z",
-      "readMin": 2,
-      "originalTitle": "Si aún te falta el regalo de Navidad, los auriculares Sony que están inspirados en los del Walkman ahora cuestan menos de 50 euros",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Si aún te falta el regalo de Navidad, los auriculares Sony que están inspirados en los del Walkman ahora cuestan menos de 50 euros",
-          "link": "https://www.xataka.com/seleccion/te-falta-regalo-navidad-auriculares-sony-que-estan-inspirados-walkman-ahora-cuestan-50-euros"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r836115d888",
-      "schema": 2,
-      "title": "José Antonio Marina advierte sobre la sobreprotección y la gratificación instantánea en jóvenes",
-      "dek": "El filósofo critica el énfasis en la felicidad inmediata y propone una educación centrada en la resolución de problemas y la tolerancia a la frustración.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka y de entrevistas citadas en el mismo.",
-      "bullets": [
-        "Marina sostiene que enseñar solo la búsqueda de la felicidad genera vulnerabilidad y dependencia en los jóvenes.",
-        "Propone [[entrenamiento|entrenar]] la atención, el autocontrol y la tolerancia a la frustración como pilares educativos.",
-        "Cita datos del proyecto EMOChild que indican que 1 de cada 8 menores presenta ansiedad elevada."
-      ],
-      "body": [
-        "El filósofo José Antonio Marina, de 87 años, ha publicado el ensayo 'La vacuna contra las adicciones' y ha reiterado en varias entrevistas que la educación actual ha cometido el error de priorizar la felicidad inmediata sobre el esfuerzo y la resiliencia. Según sus palabras, esta visión favorece la aparición de adicciones y una generación vulnerable y manipulable.",
-        "Marina argumenta que la cultura que sustituye el esfuerzo por alivios inmediatos debilita la capacidad de los jóvenes para enfrentar problemas. Propone, en cambio, una educación que fomente la atención, el autocontrol, la tolerancia a la frustración y el pensamiento crítico, habilidades que, según él, son esenciales para evitar la dependencia de gratificaciones rápidas.",
-        "El artículo menciona también el proyecto EMOChild, que muestra una ligera mejora de la salud mental post‑COVID‑19, pero indica que alrededor de uno de cada ocho menores sigue presentando niveles elevados de ansiedad, subrayando la necesidad de abordar el problema de forma estructural."
-      ],
-      "why": "Entender esta crítica ayuda a educadores y responsables de políticas a replantear métodos pedagógicos. La propuesta de Marina apunta a reducir riesgos de adicción y mejorar la salud mental juvenil.",
-      "context": "El debate sobre la sobreprotección y la exposición digital de los jóvenes ha cobrado fuerza tras la pandemia. Estudios como EMOChild revelan que la ansiedad sigue siendo prevalente entre menores.",
-      "watch": "Será relevante observar si instituciones educativas adoptan programas de entrenamiento en autocontrol y tolerancia a la frustración, y cómo evolucionan los indicadores de salud mental juvenil.",
-      "explain": {
-        "principiante": "Marina dice que, si siempre damos a los niños lo que quieren sin que tengan que esforzarse, aprenden a buscar soluciones fáciles y pueden volverse dependientes de cosas que les hacen sentir bien al instante.",
-        "intermedio": "El filósofo critica la sustitución del esfuerzo por gratificaciones inmediatas, proponiendo entrenar la atención y el autocontrol para que los jóvenes desarrollen resiliencia frente a la frustración y eviten conductas adictivas.",
-        "experto": "Marina plantea un cambio pedagógico que prioriza habilidades de autorregulación y pensamiento crítico, alineado con investigaciones sobre neuroplasticidad y salud mental que vinculan la exposición a recompensas instantáneas con vulnerabilidad a adicciones y trastornos de ansiedad."
-      },
-      "concepts": [
-        "atencion",
-        "entrenamiento",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/jose-antonio-marina-filosofo-87-anos-mayor-error-ha-sido-decirles-a-jovenes-que-solo-importa-su-felicidad",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T13:15:22.000Z",
-      "readMin": 3,
-      "originalTitle": "José Antonio Marina, filósofo de 87 años: \"El mayor error ha sido decirles a los jóvenes que solo importa su felicidad\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "José Antonio Marina, filósofo de 87 años: \"El mayor error ha sido decirles a los jóvenes que solo importa su felicidad\"",
-          "link": "https://www.xataka.com/magnet/jose-antonio-marina-filosofo-87-anos-mayor-error-ha-sido-decirles-a-jovenes-que-solo-importa-su-felicidad"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r99829550d9",
-      "schema": 2,
-      "title": "MediaMarkt rebaja el televisor OLED Samsung de 48 pulgadas a 756 €",
-      "dek": "La oferta, válida solo hoy, incluye el modelo Samsung S83H con panel OLED, HDMI 2.1 y 120 Hz, ideal para habitaciones pequeñas y gaming.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "El precio y características se citan directamente del artículo de Xataka.",
-      "bullets": [
-        "Samsung S83H de 48 pulgadas con panel OLED y procesador NQ4 AI Gen2 disponible por 756,20 € en MediaMarkt y Amazon.",
-        "Incluye HDMI 2.1, 120 Hz, VRR y FreeSync Premium, lo que lo hace adecuado para PS5 y Xbox Series X.",
-        "Sistema operativo Tizen, HDR10+, siete años de actualizaciones garantizadas y sin compatibilidad Dolby Vision."
-      ],
-      "body": [
-        "MediaMarkt ha anunciado una oferta limitada para el televisor OLED Samsung S83H de 48 pulgadas, con un precio de 756,20 euros, igualado por Amazon. El modelo, lanzado en 2026, combina un panel OLED que ofrece negros profundos y alto contraste con el procesador NQ4 AI Gen2, orientado a mejorar la calidad de imagen y la experiencia de usuario.",
-        "El televisor incorpora puertos HDMI 2.1 y una frecuencia de 120 Hz, además de tecnologías de juego como Variable Refresh Rate (VRR) y compatibilidad con FreeSync Premium, lo que lo hace idóneo para consolas de última generación. No soporta Dolby Vision, pero sí HDR10+ y funciona con el sistema operativo Tizen, garantizando siete años de actualizaciones y acceso a la mayoría de aplicaciones."
-      ],
-      "why": "Esta oferta es relevante para consumidores que buscan un televisor compacto con alto rendimiento visual y gaming. También interesa a profesionales que siguen la evolución de los paneles OLED en el mercado de consumo.",
-      "context": "Los televisores OLED se han consolidado como referencia en calidad de imagen por sus negros puros y contraste. En 2026, la competencia incluye también paneles Mini LED y Micro RGB, que ofrecen alternativas de brillo y coste.",
-      "watch": "Vigilar la disponibilidad de stock y posibles variaciones de precio tras el día de la oferta, así como la respuesta del mercado frente a la ausencia de Dolby Vision.",
-      "explain": {
-        "principiante": "Imagina una pantalla de cine en miniatura que muestra colores muy vivos y negros profundos, perfecta para ver películas o jugar en una habitación pequeña.",
-        "intermedio": "El Samsung S83H usa tecnología OLED para cada píxel, ofreciendo negros reales y colores intensos. Sus puertos HDMI 2.1 y 120 Hz permiten juegos fluidos, mientras que el procesador AI mejora la imagen.",
-        "experto": "El panel OLED de 48 pulgadas combina NQ4 AI Gen2 y soporte HDMI 2.1 con VRR y FreeSync Premium, ofreciendo baja latencia y alta tasa de refresco para consolas de nueva generación, aunque carece de Dolby Vision, lo que puede afectar la adopción en entornos HDR avanzados."
-      },
-      "concepts": [
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seleccion/mediamarkt-rebaja-solo-hoy-este-televisor-oled-samsung-para-habitaciones-pequenas-ideal-para-pelis-videojuegos",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T13:15:22.000Z",
-      "readMin": 3,
-      "originalTitle": "MediaMarkt rebaja (solo hoy) este televisor OLED Samsung para habitaciones pequeñas: es ideal para pelis y videojuegos",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "MediaMarkt rebaja (solo hoy) este televisor OLED Samsung para habitaciones pequeñas: es ideal para pelis y videojuegos",
-          "link": "https://www.xataka.com/seleccion/mediamarkt-rebaja-solo-hoy-este-televisor-oled-samsung-para-habitaciones-pequenas-ideal-para-pelis-videojuegos"
         }
       ],
       "fullArticle": true,
