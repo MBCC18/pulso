@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:09:36.569Z",
+  "generatedAt": "2026-12-17T13:02:54.679Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,54 +58,53 @@
   ],
   "items": [
     {
-      "id": "r1b0d3f6ab7",
+      "id": "r3bf7f4bcff",
       "schema": 2,
-      "title": "Google DeepMind lanza Gemini Live 1 y Gemini Live Duplex 1",
-      "dek": "Los nuevos modelos permiten conversaciones en tiempo real con audio, vídeo y respuesta simultánea, disponibles hoy en Google AI Studio y la app Gemini.",
-      "cat": "modelos",
-      "importance": 3,
+      "title": "PerfectTed amplía su uso de ChatGPT para escalar la producción y el marketing",
+      "dek": "La startup de bebidas de matcha registra más de 84.000 interacciones con ChatGPT en 2026 y prepara su lanzamiento en EE.UU. con apoyo de IA.",
+      "cat": "herramientas",
+      "importance": 2,
       "evidence": "anuncio",
-      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
+      "evidenceNote": "Información provista por OpenAI en su comunicado oficial",
       "bullets": [
-        "Gemini Live Duplex 1 habla, escucha y ve al mismo tiempo, eliminando la necesidad de turnos en la conversación.",
-        "Gemini Live 1 mejora el motor de producción para escalar globalmente y está disponible en la app Gemini para móvil.",
-        "Ambos modelos alcanzan los primeros puestos en los índices Speech‑to‑Speech y VoiceEQ y ofrecen descuento del 95 % en tokens en caché."
+        "Más de 84.000 interacciones con ChatGPT en 2026, duplicando su uso respecto a principios de año",
+        "El 10 % del personal participa en la red de \"automation champions\" para compartir buenas prácticas",
+        "ChatGPT se emplea en diseño de productos, campañas publicitarias y gestión de eventos, ahorrando unas 600 horas"
       ],
       "body": [
-        "Google DeepMind ha presentado Gemini Live 1 y Gemini Live Duplex 1, dos modelos diseñados para conversaciones naturales en tiempo real con audio y vídeo. Gemini Live Duplex 1 es un modelo full‑duplex que puede ver, escuchar y hablar simultáneamente, mientras que Gemini Live 1 optimiza la infraestructura para un despliegue a gran escala.",
-        "Los dos modelos se basan en la arquitectura de Gemini 4 Live, ofreciendo voces más cálidas y expresivas y comprensión visual en tiempo real. En pruebas de la Artificial Analysis Speech‑to‑Speech Index, Gemini Live Duplex 1 se sitúa en el primer puesto y Gemini Live 1 en el tercer puesto, liderando también la tabla VoiceEQ de Hume."
+        "PerfectTed, la empresa británica de bebidas de matcha, ha integrado ChatGPT en múltiples procesos internos, desde el diseño de escenarios 3D hasta la planificación de campañas publicitarias. En 2026 la compañía ha registrado más de 84.000 interacciones con el modelo, con un uso que se ha duplicado entre enero y noviembre. La herramienta también ha permitido transformar bocetos manuales en planos técnicos listos para proveedores, agilizando la producción de nuevos productos.",
+        "Con una plantilla de unos 90 empleados y una facturación prevista de 100 millones de dólares anuales, PerfectTed se prepara para lanzar sus productos en supermercados y cafeterías de EE.UU. en enero de 2027. Para ello, ha creado una red interna de \"automation champions\" que reúne al 10 % de la organización y ofrece sesiones semanales de apoyo y gobernanza de IA. La adopción de ChatGPT ha reducido alrededor de 600 horas de trabajo manual en la gestión de eventos y logística."
       ],
-      "why": "Este avance permite interacciones más fluidas con asistentes de IA, beneficiando a desarrolladores y usuarios que buscan colaboración en tiempo real sin interrupciones.",
-      "context": "Hasta ahora, la mayoría de los sistemas de IA operan por turnos, obligando al usuario a esperar la respuesta antes de seguir hablando. Los modelos multimodales combinan texto, audio y visión, pero rara vez gestionan los tres flujos simultáneamente.",
-      "watch": "Seguir la evolución de la API Live Interactions y la adopción de los [[benchmark|benchmarks]] Full‑Duplex‑Bench y VoiceEQ para medir el rendimiento en entornos reales.",
+      "why": "Esta iniciativa muestra cómo una pyme puede escalar su operativa mediante IA generativa, ofreciendo un modelo replicable para otras empresas en expansión. Además, evidencia el impacto tangible de la automatización en costes y tiempos de lanzamiento.",
+      "context": "ChatGPT, el modelo de lenguaje grande ([[llm|LLM]]) de OpenAI, se ha popularizado como asistente para tareas creativas y operativas. Cada vez más compañías lo integran mediante la [[api|API]] para crear [[agente|agentes]] internos que automatizan flujos de trabajo.",
+      "watch": "Seguir la evolución del lanzamiento en EE.UU. y la adopción de la red de \"automation champions\" para medir el impacto a largo plazo.",
       "explain": {
-        "principiante": "Imagina una conversación donde tú y la IA pueden hablar y mirarse al mismo tiempo, sin esperar a que el otro termine, como dos personas charlando cara a cara.",
-        "intermedio": "Gemini Live Duplex 1 integra audio, vídeo y generación de voz en un único flujo continuo, permitiendo que el modelo escuche, vea y responda simultáneamente, reduciendo la [[latencia|latencia]] de interacción.",
-        "experto": "El modelo full‑duplex combina streaming de audio‑visual y generación de lenguaje en tiempo real, superando benchmarks de interrupción y calidad de voz, y abre la puerta a aplicaciones de colaboración en tiempo real con costos reducidos gracias al caché de tokens."
+        "principiante": "Imagina que tienes un asistente que te ayuda a dibujar, escribir y organizar eventos con solo hablarle. PerfectTed lo usa para crear diseños y planificar campañas más rápido.",
+        "intermedio": "PerfectTed conecta la API de ChatGPT a sus sistemas internos, creando agentes que generan imágenes, planos técnicos y recomendaciones logísticas, reduciendo tareas repetitivas.",
+        "experto": "El uso intensivo de la API de OpenAI permite a PerfectTed escalar la generación de contenido y la automatización de procesos, con una red de governance que controla seguridad y fiabilidad, lo que podría influir en la adopción de LLMs en cadenas de suministro y marketing global."
       },
       "concepts": [
-        "modelo",
-        "benchmark",
-        "streaming",
-        "latencia"
+        "api",
+        "agente",
+        "llm"
       ],
       "sensitive": false,
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
       "sources": 2,
-      "published": "2026-12-16T20:03:38.000Z",
-      "readMin": 2,
-      "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "published": "2026-12-16T13:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "PerfectTed is making AI everyone’s advantage",
       "coverage": [
         {
-          "source": "Google DeepMind",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+          "source": "OpenAI",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "link": "https://openai.com/business/customer-stories/perfectted"
         },
         {
-          "source": "Hacker News",
-          "title": "Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+          "source": "MIT Technology Review",
+          "title": "Making data security an advantage in the AI era",
+          "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
         }
       ],
       "fullArticle": true,
@@ -222,6 +221,211 @@
           "source": "The Verge",
           "title": "You can talk to Muse on Meta’s AI smart glasses now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1b0d3f6ab7",
+      "schema": 2,
+      "title": "Google DeepMind lanza Gemini Live 1 y Gemini Live Duplex 1",
+      "dek": "Los nuevos modelos permiten conversaciones en tiempo real con audio, vídeo y respuesta simultánea, disponibles hoy en Google AI Studio y la app Gemini.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
+      "bullets": [
+        "Gemini Live Duplex 1 habla, escucha y ve al mismo tiempo, eliminando la necesidad de turnos en la conversación.",
+        "Gemini Live 1 mejora el motor de producción para escalar globalmente y está disponible en la app Gemini para móvil.",
+        "Ambos modelos alcanzan los primeros puestos en los índices Speech‑to‑Speech y VoiceEQ y ofrecen descuento del 95 % en tokens en caché."
+      ],
+      "body": [
+        "Google DeepMind ha presentado Gemini Live 1 y Gemini Live Duplex 1, dos modelos diseñados para conversaciones naturales en tiempo real con audio y vídeo. Gemini Live Duplex 1 es un modelo full‑duplex que puede ver, escuchar y hablar simultáneamente, mientras que Gemini Live 1 optimiza la infraestructura para un despliegue a gran escala.",
+        "Los dos modelos se basan en la arquitectura de Gemini 4 Live, ofreciendo voces más cálidas y expresivas y comprensión visual en tiempo real. En pruebas de la Artificial Analysis Speech‑to‑Speech Index, Gemini Live Duplex 1 se sitúa en el primer puesto y Gemini Live 1 en el tercer puesto, liderando también la tabla VoiceEQ de Hume."
+      ],
+      "why": "Este avance permite interacciones más fluidas con asistentes de IA, beneficiando a desarrolladores y usuarios que buscan colaboración en tiempo real sin interrupciones.",
+      "context": "Hasta ahora, la mayoría de los sistemas de IA operan por turnos, obligando al usuario a esperar la respuesta antes de seguir hablando. Los modelos multimodales combinan texto, audio y visión, pero rara vez gestionan los tres flujos simultáneamente.",
+      "watch": "Seguir la evolución de la API Live Interactions y la adopción de los [[benchmark|benchmarks]] Full‑Duplex‑Bench y VoiceEQ para medir el rendimiento en entornos reales.",
+      "explain": {
+        "principiante": "Imagina una conversación donde tú y la IA pueden hablar y mirarse al mismo tiempo, sin esperar a que el otro termine, como dos personas charlando cara a cara.",
+        "intermedio": "Gemini Live Duplex 1 integra audio, vídeo y generación de voz en un único flujo continuo, permitiendo que el modelo escuche, vea y responda simultáneamente, reduciendo la [[latencia|latencia]] de interacción.",
+        "experto": "El modelo full‑duplex combina streaming de audio‑visual y generación de lenguaje en tiempo real, superando benchmarks de interrupción y calidad de voz, y abre la puerta a aplicaciones de colaboración en tiempo real con costos reducidos gracias al caché de tokens."
+      },
+      "concepts": [
+        "modelo",
+        "benchmark",
+        "streaming",
+        "latencia"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-16T20:03:38.000Z",
+      "readMin": 2,
+      "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r270a74dd95",
+      "schema": 2,
+      "title": "GPT‑6.3 Astra adivina PIN en pruebas con vídeo y audio",
+      "dek": "Un experimento de Intelligence muestra que el modelo acertó 4 de 5 PINs en videos con sonido, aunque la metodología no está abierta.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka que resume la prueba y la entrevista en Android Authority.",
+      "bullets": [
+        "El modelo GPT‑6.3 Astra acertó 4 de 5 PINs en videos donde se escuchaba el tecleo.",
+        "Los PIN fueron generados aleatoriamente, descartando combinaciones triviales.",
+        "La prueba usó audio y herramientas externas, y no se ha publicado el prompt ni los videos."
+      ],
+      "body": [
+        "Según Xataka, el laboratorio Intelligence realizó cinco grabaciones con la webcam de un MacBook Pro 2024, en las que el autor introducía PINs de cuatro cifras generados aleatoriamente. GPT‑6.3 Astra devolvió una lista de diez códigos probables y acertó el PIN en cuatro de los cinco casos dentro de los diez intentos iniciales, superando a Gemini 4 Neon y Claude Opus 5.5.",
+        "El investigador John Fish señaló que los videos incluían audio del tecleo y que el modelo pudo haber usado esas pistas sonoras, ya que en otro experimento similar el audio resultó ser la principal fuente de información. No se realizaron pruebas en silencio y la empresa no ha publicado los videos ni el prompt exacto, lo que limita la reproducibilidad.",
+        "Cada modelo recibió instrucciones idénticas y contó con acceso a herramientas externas, incluida la ejecución de código, lo que permite extraer y analizar fotogramas de forma automatizada. La muestra es pequeña y proviene de una única persona, por lo que la validez externa del resultado sigue sin confirmarse."
+      ],
+      "why": "Este experimento ilustra los riesgos de la captura de datos [[multimodal|multimodales]] en entornos cotidianos y alerta a usuarios y desarrolladores sobre posibles vulnerabilidades de seguridad. Es relevante para quienes estudian la interacción entre IA y privacidad.",
+      "context": "Los modelos multimodales pueden procesar simultáneamente texto, imagen y audio, lo que amplía sus capacidades de inferencia. La capacidad de extraer información de señales acústicas ya se había demostrado en otros estudios de IA.",
+      "watch": "Se espera que se publiquen pruebas independientes con videos sin sonido y con usuarios y dispositivos variados para validar la hipótesis.",
+      "explain": {
+        "principiante": "Imagina que una IA escucha y ve cómo pulsas los números en tu móvil; con esa información puede adivinar tu código, como si alguien escuchara los clics y los usara para abrir la cerradura.",
+        "intermedio": "El modelo multimodal analiza tanto los fotogramas como el audio del video, combinando pistas visuales y sonoras para generar una lista de posibles PINs, usando herramientas externas para procesar los datos.",
+        "experto": "La prueba sugiere que la inferencia multimodal, apoyada en ejecución de código externo, puede extraer señales acústicas relevantes, lo que plantea desafíos de seguridad y la necesidad de protocolos de transparencia y auditoría en la evaluación de LLMs."
+      },
+      "concepts": [
+        "modelo",
+        "multimodal",
+        "agente",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-17T12:55:33.000Z",
+      "readMin": 3,
+      "originalTitle": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
+          "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r595b8973e5",
+      "schema": 2,
+      "title": "Amazon Segunda Mano ofrece portátiles, auriculares y consolas con descuentos tras Black Friday",
+      "dek": "En la sección de segunda mano de Amazon aparecen cinco productos destacados, entre ellos un monitor 4K, un pack de AirTag y una Nintendo Switch usada, con precios reducidos y estados de conservación variados.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka, medio especializado que describe los productos y precios publicados por Amazon.",
+      "bullets": [
+        "Monitor Asus ProArt 4K de 27\" en estado \"Muy bueno\" por 305,42 €, con USB‑C y pequeñas imperfecciones traseras.",
+        "Pack de cuatro AirTag de 1ª generación en estado \"Aceptable\" por 66,36 €, con desperfectos estéticos pero sin problemas de batería.",
+        "Nintendo Switch de primera generación en estado \"Muy bueno\" por 252,79 €, con leves marcas estéticas y versatilidad de uso."
+      ],
+      "body": [
+        "Tras el Black Friday, Amazon ha puesto a la venta en su sección Segunda Mano una selección de productos reacondicionados a precios reducidos. Xataka ha revisado cinco de ellos, describiendo su estado y características principales. La oferta incluye dispositivos de distintas categorías, desde monitores profesionales hasta consolas de videojuegos.",
+        "El monitor Asus ProArt, con resolución 4K y puerto USB‑C, se oferta por 305,42 € en estado \"Muy bueno\". Un pack de cuatro AirTag de primera generación, con pequeñas imperfecciones estéticas, cuesta 66,36 €. La Nintendo Switch de primera generación, también en buen estado, se vende por 252,79 €."
+      ],
+      "why": "Esta información es útil para consumidores que buscan ahorrar en hardware tras el Black Friday y para quienes siguen de cerca el mercado de productos reacondicionados. Permite comparar precios y condiciones antes de comprar.",
+      "context": "Amazon Segunda Mano es la plataforma de la compañía para vender productos devueltos o reacondicionados. Cada artículo se clasifica según su estado de conservación, lo que influye en el precio final.",
+      "watch": "Será necesario observar la disponibilidad de estos productos y posibles cambios de precio en los próximos días, así como la aparición de nuevas ofertas en la sección Segunda Mano.",
+      "explain": {
+        "principiante": "Es como una tienda de segunda mano donde puedes comprar un portátil o una consola usada, pero con garantía de que funciona bien y a un precio más bajo.",
+        "intermedio": "Amazon Segunda Mano clasifica los artículos según su estado (como \"Muy bueno\" o \"Aceptable\") y los vende a precios reducidos tras el Black Friday, ofreciendo una alternativa a la compra nueva.",
+        "experto": "La oferta refleja la estrategia de Amazon de monetizar devoluciones mediante reacondicionamiento y venta en su marketplace, impactando el segmento de hardware reacondicionado y la percepción de valor residual de los dispositivos."
+      },
+      "concepts": [
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-17T12:51:58.000Z",
+      "readMin": 2,
+      "originalTitle": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
+          "link": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd39603ee6a",
+      "schema": 2,
+      "title": "Claude de Anthropic permite crear widgets personalizados en Android e iOS",
+      "dek": "La IA ahora genera y coloca widgets a medida directamente desde la app, disponible para suscriptores Pro, Max y Ultra.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka que describe la funcionalidad anunciada por Anthropic",
+      "bullets": [
+        "Claude ahora diseña widgets bajo órdenes del usuario en Android e iOS",
+        "Solo los suscriptores Pro, Max o Ultra pueden crear widgets, no está disponible en cuentas gratuitas",
+        "Los widgets se integran sin instalar apps adicionales, usando la propia aplicación de Claude"
+      ],
+      "body": [
+        "Anthropic ha ampliado la funcionalidad de Claude, su asistente de IA, permitiendo que los usuarios diseñen widgets personalizados para sus teléfonos Android e iOS. La creación se realiza mediante instrucciones de texto y el resultado se integra directamente en el escritorio, sin necesidad de instalar aplicaciones adicionales.",
+        "La novedad, anunciada el 14 de diciembre, está disponible para suscriptores de los planes Pro, Max y Ultra, siempre que la app esté actualizada a la última versión. Las cuentas gratuitas no pueden acceder a la generación de widgets, aunque siguen pudiendo usar los widgets predefinidos de Claude para conversar con la IA."
+      ],
+      "why": "Esta herramienta amplía la personalización de los dispositivos móviles mediante IA, lo que puede interesar a usuarios avanzados y desarrolladores de experiencias de usuario.",
+      "context": "Los widgets son elementos visuales que aparecen en la pantalla principal de los teléfonos y permiten acceso rápido a información o funciones. Claude ya ofrecía widgets para interactuar con la IA, pero ahora extiende su capacidad a la creación de cualquier tipo de widget bajo demanda.",
+      "watch": "Se observará si Anthropic amplía la función a cuentas gratuitas y cómo evoluciona la adopción entre usuarios de Android e iOS.",
+      "explain": {
+        "principiante": "Claude actúa como un asistente que, con solo decirle lo que quieres, crea pequeños cuadros en la pantalla de tu móvil para mostrar información o recordatorios, como un reloj o una lista de tareas.",
+        "intermedio": "Claude, un [[llm|modelo de lenguaje]] grande, genera código y diseño de widgets a partir de instrucciones textuales, integrándolos directamente en el sistema operativo sin apps extra.",
+        "experto": "La integración de generación de UI en tiempo real por un LLM plantea retos de seguridad y rendimiento, y abre oportunidades de monetización mediante suscripciones premium en el ecosistema móvil."
+      },
+      "concepts": [
+        "llm",
+        "api",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-17T12:31:59.000Z",
+      "readMin": 2,
+      "originalTitle": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
+          "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone"
         }
       ],
       "fullArticle": true,
@@ -1813,108 +2017,6 @@
           "source": "Xataka",
           "title": "MediaMarkt rebaja (solo hoy) este televisor OLED Samsung para habitaciones pequeñas: es ideal para pelis y videojuegos",
           "link": "https://www.xataka.com/seleccion/mediamarkt-rebaja-solo-hoy-este-televisor-oled-samsung-para-habitaciones-pequenas-ideal-para-pelis-videojuegos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf3a1c38a20",
-      "schema": 2,
-      "title": "Instinct mantiene su servicio pese a la caída de WhatsApp",
-      "dek": "El agente de IA Instinct sigue disponible a través de Signal, Telegram y su propia plataforma, evitando la dependencia de WhatsApp.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por Xataka basada en la caída de WhatsApp y la respuesta de Instinct.",
-      "bullets": [
-        "Instinct permite conectar el mismo [[agente|agente]] mediante Signal, Telegram o su espacio de trabajo propio.",
-        "La sesión del agente es única; la memoria y el contexto se comparten entre todos los canales.",
-        "Meta no eliminará Instinct de WhatsApp en Europa mientras dure la investigación de la Comisión Europea."
-      ],
-      "body": [
-        "Una reciente interrupción de WhatsApp ha afectado a usuarios de varios países, impidiendo el acceso a los chats y a los agentes de IA que operan en la plataforma, entre ellos Instinct. La caída sigue activa y ha motivado a los usuarios a buscar alternativas para seguir interactuando con el agente.",
-        "Instinct, que inicialmente se popularizó a través de WhatsApp, ha ampliado sus canales de comunicación. Desde su sección principal de cuenta, los usuarios pueden enlazar Signal, Telegram o la propia aplicación de Instinct, manteniendo una única sesión que conserva la memoria y el contexto de todas las conversaciones.",
-        "En Europa, la Comisión Europea ha ordenado a Meta mantener abierto WhatsApp a asistentes de IA rivales mientras investiga posibles abusos de posición dominante, por lo que la eliminación de Instinct de la app no está prevista a corto plazo."
-      ],
-      "why": "Para los usuarios de IA, disponer de varios canales garantiza continuidad del servicio ante fallos de una plataforma. Además, la gestión centralizada de la sesión simplifica la experiencia y protege la inversión en conversaciones previas.",
-      "context": "Instinct se lanzó como agente de IA integrado en WhatsApp, una de las apps de mensajería más usadas. La dependencia de un único canal puede generar interrupciones cuando el servicio sufre caídas.",
-      "watch": "Será relevante observar si Instinct amplía más canales y cómo evoluciona la investigación de la Comisión Europea sobre la posición de Meta.",
-      "explain": {
-        "principiante": "Imagina que tu asistente virtual vive en una casa; ahora puedes entrar por la puerta principal (WhatsApp) o por ventanas alternativas (Signal, Telegram) sin perder la conversación.",
-        "intermedio": "Instinct mantiene una única sesión de usuario, de modo que la información y el contexto se comparten entre todos los canales conectados, aunque solo responde por el medio activo.",
-        "experto": "La arquitectura multicanal de Instinct desacopla la capa de transporte del modelo LLM, facilitando la resiliencia operativa y reduciendo la exposición a riesgos regulatorios asociados a plataformas dominantes."
-      },
-      "concepts": [
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/se-cae-whatsapp-no-se-cae-tu-instinct-estas-todas-maneras-que-puedes-seguir-utilizando-agente",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T13:01:23.000Z",
-      "readMin": 2,
-      "originalTitle": "Si se cae WhatsApp no se cae tu Instinct: estas son todas las maneras en las que puedes seguir utilizando el agente",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Si se cae WhatsApp no se cae tu Instinct: estas son todas las maneras en las que puedes seguir utilizando el agente",
-          "link": "https://www.xataka.com/robotica-e-ia/se-cae-whatsapp-no-se-cae-tu-instinct-estas-todas-maneras-que-puedes-seguir-utilizando-agente"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rfb6b8e2a4b",
-      "schema": 2,
-      "title": "Se esperan hasta 50 cm de nieve en el Pirineo antes de Navidad",
-      "dek": "Según AEMET, el anticiclón se retira y el chorro polar intensifica la caída de nieve en varias cordilleras españolas entre el 16 y el 20 de diciembre.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka que cita a AEMET y a Meteored.",
-      "bullets": [
-        "Entre el 16 y el 20 de diciembre se prevé entre 40 y 50 cm de nieve en el Pirineo oscense.",
-        "El chorro polar, con vientos de más de 200 km/h a 9.000 m, empuja frentes atlánticos que bajan la cota de nieve.",
-        "Las temperaturas a 1.500 m no caerán bajo –5 °C, evitando una ola de frío severa."
-      ],
-      "body": [
-        "AEMET indica que el anticiclón que ha dominado el clima español durante dos semanas se retirará, permitiendo la llegada de un chorro polar reforzado. Este fenómeno generará vientos de más de 200 km/h a unos 9.000 metros de altura, impulsando frentes atlánticos sucesivos que aumentarán la humedad y reducirán la cota de nieve.",
-        "Según los cálculos basados en el modelo europeo, la zona más expuesta del Pirineo oscense podría acumular entre 40 y 50 centímetros de nieve nueva entre el miércoles 16 y el domingo 20 de diciembre. En los Picos de Europa se esperan 20‑30 cm y en Sierra Nevada y el Sistema Central entre 10 y 15 cm.",
-        "A pesar de la abundante nieve en las áreas de montaña, la [[temperatura|temperatura]] a 1.500 metros seguirá por encima de –5 °C, lo que limita la formación de hielo en las ciudades y evita una ola de frío extrema."
-      ],
-      "why": "Esta previsión es relevante para los usuarios de estaciones de esquí y para quienes viajan durante las vacaciones, ya que la nieve puede mejorar la oferta turística pero también complicar los desplazamientos.",
-      "context": "El clima español ha experimentado un otoño atípico, con temperaturas más altas de lo habitual. La llegada del chorro polar marca un retorno a condiciones invernales más típicas.",
-      "watch": "Se seguirá la evolución del anticiclón y la intensidad del chorro polar para confirmar la magnitud de la nevada en los próximos días.",
-      "explain": {
-        "principiante": "Imagina que una gran corriente de aire frío llega desde el norte, como un ventilador potente, y lleva consigo mucha humedad que se convierte en nieve en las montañas.",
-        "intermedio": "El retiro del anticiclón permite que el chorro polar, con vientos intensos a gran altitud, empuje frentes atlánticos que aumentan la humedad y reducen la altura a la que se forma la nieve.",
-        "experto": "El modelo europeo de predicción indica que la interacción entre el chorro polar reforzado y los frentes atlánticos baja la cota de nieve, aunque las temperaturas a 1.500 m se mantendrán por encima de –5 °C, limitando la formación de hielo y evitando una ola de frío."
-      },
-      "concepts": [
-        "modelo",
-        "temperatura"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T12:44:36.000Z",
-      "readMin": 3,
-      "originalTitle": "50 centímetros de nieve justo antes de Navidad: algo se está moviendo en el Atlántico y nos va a dar de lleno",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "50 centímetros de nieve justo antes de Navidad: algo se está moviendo en el Atlántico y nos va a dar de lleno",
-          "link": "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno"
         }
       ],
       "fullArticle": true,
