@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:56:43.750Z",
+  "generatedAt": "2026-12-17T01:12:42.805Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,328 @@
     }
   ],
   "items": [
+    {
+      "id": "r1b0d3f6ab7",
+      "schema": 2,
+      "title": "Google DeepMind lanza Gemini Live 1 y Gemini Live Duplex 1",
+      "dek": "Los nuevos modelos permiten conversaciones en tiempo real con audio, vídeo y respuesta simultánea, disponibles hoy en Google AI Studio y la app Gemini.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
+      "bullets": [
+        "Gemini Live Duplex 1 habla, escucha y ve al mismo tiempo, eliminando la necesidad de turnos en la conversación.",
+        "Gemini Live 1 mejora el motor de producción para escalar globalmente y está disponible en la app Gemini para móvil.",
+        "Ambos modelos alcanzan los primeros puestos en los índices Speech‑to‑Speech y VoiceEQ y ofrecen descuento del 95 % en tokens en caché."
+      ],
+      "body": [
+        "Google DeepMind ha presentado Gemini Live 1 y Gemini Live Duplex 1, dos modelos diseñados para conversaciones naturales en tiempo real con audio y vídeo. Gemini Live Duplex 1 es un modelo full‑duplex que puede ver, escuchar y hablar simultáneamente, mientras que Gemini Live 1 optimiza la infraestructura para un despliegue a gran escala.",
+        "Los dos modelos se basan en la arquitectura de Gemini 4 Live, ofreciendo voces más cálidas y expresivas y comprensión visual en tiempo real. En pruebas de la Artificial Analysis Speech‑to‑Speech Index, Gemini Live Duplex 1 se sitúa en el primer puesto y Gemini Live 1 en el tercer puesto, liderando también la tabla VoiceEQ de Hume."
+      ],
+      "why": "Este avance permite interacciones más fluidas con asistentes de IA, beneficiando a desarrolladores y usuarios que buscan colaboración en tiempo real sin interrupciones.",
+      "context": "Hasta ahora, la mayoría de los sistemas de IA operan por turnos, obligando al usuario a esperar la respuesta antes de seguir hablando. Los modelos multimodales combinan texto, audio y visión, pero rara vez gestionan los tres flujos simultáneamente.",
+      "watch": "Seguir la evolución de la API Live Interactions y la adopción de los [[benchmark|benchmarks]] Full‑Duplex‑Bench y VoiceEQ para medir el rendimiento en entornos reales.",
+      "explain": {
+        "principiante": "Imagina una conversación donde tú y la IA pueden hablar y mirarse al mismo tiempo, sin esperar a que el otro termine, como dos personas charlando cara a cara.",
+        "intermedio": "Gemini Live Duplex 1 integra audio, vídeo y generación de voz en un único flujo continuo, permitiendo que el modelo escuche, vea y responda simultáneamente, reduciendo la [[latencia|latencia]] de interacción.",
+        "experto": "El modelo full‑duplex combina streaming de audio‑visual y generación de lenguaje en tiempo real, superando benchmarks de interrupción y calidad de voz, y abre la puerta a aplicaciones de colaboración en tiempo real con costos reducidos gracias al caché de tokens."
+      },
+      "concepts": [
+        "modelo",
+        "benchmark",
+        "streaming",
+        "latencia"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-16T20:03:38.000Z",
+      "readMin": 2,
+      "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r24e793dbe0",
+      "schema": 2,
+      "title": "Muse, el agente de IA de Meta, llega a sus gafas inteligentes en EE.UU.",
+      "dek": "La función se despliega en versión beta, permitiendo conversaciones por voz y acceso a historial y servicios externos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por TechCrunch y citada por otros medios.",
+      "bullets": [
+        "Muse se activa con una palabra de activación elegida por el usuario y funciona en modo beta para usuarios estadounidenses.",
+        "El [[agente|agente]] accede al historial de conversaciones y a conectores de terceros, ofreciendo continuidad entre dispositivos.",
+        "Meta ha añadido una medida de seguridad que desactiva la cámara si se bloquea la luz LED indicadora."
+      ],
+      "body": [
+        "Meta ha comenzado a desplegar en EE.UU. la versión beta de Muse, su agente de IA, en las gafas inteligentes de la compañía. Los usuarios podrán conversar con Muse mediante voz natural, activándolo con la palabra que elijan. La integración permite que el agente consulte el historial de conversaciones de otros dispositivos y utilice conectores ya configurados.",
+        "Muse amplía la asistencia que ya ofrecían las gafas, añadiendo mayor personalización y continuidad entre dispositivos. Según la presentación en Connect, el agente podrá guiar entrenamientos, registrar comidas, gestionar citas o comprar productos sin necesidad de sacar el móvil. La cámara y el micrófono de las gafas permiten ejecutar tareas en segundo plano y notificar al usuario al completarse.",
+        "Meta ha respondido a críticas sobre la privacidad de sus gafas, que algunos denominan “creep glasses”, desactivando la cámara si se obstruye la luz LED que indica su uso. La compañía también recuerda que, para acceder a información sensible, el usuario deberá desbloquear su teléfono."
+      ],
+      "why": "Esta integración muestra cómo la IA conversacional se está trasladando a dispositivos de uso cotidiano, ampliando su accesibilidad y planteando nuevos retos de privacidad. Es relevante para usuarios y desarrolladores que siguen la evolución de los agentes de IA y la interacción [[multimodal|multimodal]].",
+      "context": "Meta había anunciado previamente Muse en su conferencia Connect, describiéndolo como un agente de IA capaz de asistir en múltiples tareas. Las gafas inteligentes de la empresa ya incluían funciones multimodales, pero sin la personalización que aporta Muse.",
+      "watch": "Se observará la expansión del beta fuera de EE.UU., la adopción por parte de usuarios y posibles ajustes en las políticas de privacidad y seguridad.",
+      "explain": {
+        "principiante": "Imagina que tus gafas pueden hablar contigo como un asistente personal, respondiendo preguntas y ayudándote sin que tengas que sacar el móvil.",
+        "intermedio": "Muse es un agente de IA integrado en las gafas de Meta que, mediante reconocimiento de voz y acceso a datos de otros dispositivos, permite conversaciones continuas y ejecución de tareas en segundo plano.",
+        "experto": "La incorporación de Muse a hardware de realidad aumentada implica desafíos de sincronización de estado entre dispositivos, gestión de permisos de datos sensibles y mitigación de riesgos de vigilancia encubierta."
+      },
+      "concepts": [
+        "agente",
+        "multimodal",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-16T18:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Muse arrives on Meta AI glasses in the US",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "source": "The Verge",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r19e31c1d63",
+      "schema": 2,
+      "title": "Hugging Face lanza serie de memos sobre política de IA",
+      "dek": "La empresa anuncia una publicación mensual que analiza la seguridad de modelos abiertos y cerrados, a raíz del incidente con OpenAI.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Hugging Face sobre la nueva serie de memos",
+      "bullets": [
+        "La serie ofrecerá explicaciones breves, datos de [[codigo-abierto|código abierto]] y recomendaciones de política para IA.",
+        "El primer memo compara riesgos y beneficios de modelos con [[modelo-abierto|pesos abiertos]] y cerrados tras el incidente Hugging Face‑OpenAI.",
+        "Se propone una publicación mensual y se invita a la comunidad a sugerir temas futuros."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha anunciado el lanzamiento de una serie de memos dirigida a responsables políticos, investigadores y la comunidad de IA. Cada documento ofrecerá explicaciones concisas, datos de código abierto y recomendaciones para abordar cuestiones de seguridad y regulación. La iniciativa surge del interés creciente en temas de política de IA y de la necesidad de visibilizar la perspectiva del código abierto entre los tomadores de decisiones.",
+        "El primer memo se centra en la comparación entre modelos de pesos abiertos y cerrados, destacando que ambos presentan riesgos y beneficios similares. Se subraya que la apertura facilita pruebas independientes y detección rápida de vulnerabilidades, como se evidenció en el reciente incidente entre Hugging Face y OpenAI. Asimismo, se reconoce que los sistemas cerrados pueden ofrecer capacidades defensivas avanzadas, pero su acceso está concentrado en organizaciones privadas."
+      ],
+      "why": "Este anuncio es relevante para quienes siguen la evolución de la IA y la normativa, ya que aporta una visión equilibrada sobre la seguridad de los modelos y propone vías de acción para reguladores y desarrolladores.",
+      "context": "Los debates sobre apertura versus cierre de modelos de IA se intensifican tras incidentes de seguridad que involucran grandes proveedores. La comunidad de código abierto ha demostrado su capacidad para acelerar la investigación y la detección de vulnerabilidades.",
+      "watch": "Seguir la publicación de los próximos memos mensuales y observar cómo influyen en propuestas regulatorias y en la disponibilidad de herramientas defensivas.",
+      "explain": {
+        "principiante": "Imagínate que los modelos de IA son como recetas de cocina: compartirlas (abiertas) permite que muchos cocineros prueben y mejoren la receta, mientras que mantenerlas secretas (cerradas) las protege pero solo unos pocos pueden usarlas.",
+        "intermedio": "Los modelos con pesos abiertos permiten que cualquier investigador acceda al código y los datos de entrenamiento, facilitando auditorías y detección de fallos. Los modelos cerrados conservan esa información, lo que puede ofrecer ventajas de seguridad pero limita la revisión externa.",
+        "experto": "El memo destaca que la disponibilidad de pesos y datasets abiertos mejora la resiliencia mediante pruebas independientes, mientras que los sistemas propietarios retienen ventajas de rendimiento y defensa. La propuesta de publicaciones mensuales busca influir en marcos regulatorios y en la distribución de herramientas de seguridad dual‑use."
+      },
+      "concepts": [
+        "hugging-face",
+        "codigo-abierto",
+        "modelo-abierto",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-16T12:20:44.000Z",
+      "readMin": 3,
+      "originalTitle": "Hugging Face Memo Series",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Hugging Face Memo Series",
+          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r5d5f694a88",
+      "schema": 2,
+      "title": "Ex‑empleados de Anthropic y OpenAI acusan flexibilización de normas de seguridad",
+      "dek": "Según declaraciones juradas presentadas en una demanda de cuatro fiscales estatales, ambos grupos habrían relajado requisitos de seguridad antes del lanzamiento de sus últimos modelos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch publica las declaraciones juradas de ex investigadores como fuente principal.",
+      "bullets": [
+        "Anthropic habría modificado su política de seguridad una semana antes del lanzamiento de Claude Opus 4, eliminando amenazas de insiders y naciones.",
+        "OpenAI, según ex empleados, permitió que los equipos de lanzamiento aprobaran sus propios casos de seguridad, a veces reescribiendo evidencias negativas.",
+        "Los fiscales demandantes exigen supervisión independiente y mayor tiempo para que terceros evalúen los modelos antes de su puesta en producción."
+      ],
+      "body": [
+        "Las declaraciones juradas de ex investigadores de Anthropic y OpenAI, presentadas en el marco de una demanda de cuatro fiscales estatales, revelan que ambas compañías habrían flexibilizado sus normas de seguridad poco antes de lanzar modelos de frontera. En Anthropic, el cambio se produjo ocho días antes del despliegue de Claude Opus 4 en mayo de 2025, cuando se retiraron de la lista de amenazas a insiders comprometidos por estados‑nación.",
+        "En OpenAI, los testimonios indican que los equipos responsables del lanzamiento firmaban sus propios casos de seguridad y, en ocasiones, reformulaban evidencias de comportamiento indeseado para presentarlas de forma más positiva. Además, se describe presión interna para acortar los periodos de revisión externa y limitar el acceso de auditores independientes a información crítica.",
+        "Los fiscales demandantes buscan que ambas empresas establezcan una supervisión independiente obligatoria y que los terceros dispongan de tiempo suficiente para evaluar los riesgos de los modelos antes de su publicación, con el objetivo de garantizar que los compromisos de seguridad sean verificables y no meramente formales."
+      ],
+      "why": "Esta información es relevante para quienes siguen la evolución de la IA porque pone en duda la fiabilidad de los procesos internos de seguridad de los principales proveedores. Entender estas prácticas ayuda a evaluar los riesgos asociados a la adopción de modelos avanzados.",
+      "context": "En los últimos años, la carrera por desarrollar IA de gran escala ha intensificado la presión comercial sobre los laboratorios. La supervisión externa y los estándares de seguridad se han convertido en puntos críticos de debate regulatorio.",
+      "watch": "Seguirá la evolución de la demanda de los fiscales y la respuesta de OpenAI y Anthropic respecto a la implementación de auditorías independientes y plazos de revisión más amplios.",
+      "explain": {
+        "principiante": "Imagínate que una empresa de coches decide bajar los requisitos de seguridad justo antes de lanzar un modelo nuevo, para que salga al mercado más rápido. Lo mismo alegan los ex‑empleados de estas firmas de IA.",
+        "intermedio": "Los investigadores afirman que se modificaron políticas de seguridad y que los propios equipos de lanzamiento aprobaron sus casos de riesgo, a veces reescribiendo evidencias negativas, lo que vulnera prácticas de auditoría externa y red‑teaming.",
+        "experto": "Las declaraciones sugieren una erosión de los procesos de verificación formal, con implicaciones para la gobernanza de IA, la responsabilidad legal y la confianza del mercado, especialmente ante demandas que exigen supervisión independiente y plazos de revisión ampliados."
+      },
+      "concepts": [
+        "red-teaming",
+        "modelo",
+        "cadena-pensamiento",
+        "alucinacion"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-17T00:21:58.000Z",
+      "readMin": 3,
+      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rae943c8f3d",
+      "schema": 2,
+      "title": "Usuario de Hacker News critica fuertemente los textos generados por Claude",
+      "dek": "El comentario, que ha acumulado 516 puntos y más de 200 respuestas, denuncia el uso excesivo de salidas de Claude en discusiones.",
+      "cat": "modelos",
+      "importance": 1,
+      "evidence": "rumor",
+      "evidenceNote": "Se basa en un comentario de la comunidad de Hacker News, sin verificación externa.",
+      "bullets": [
+        "El mensaje, publicado en Hacker News, ha recibido 516 puntos y 211 comentarios.",
+        "El autor denuncia la abundancia de textos extensos generados por el modelo Claude.",
+        "Expresa que quienes no comprendan esas salidas no deberían participar en la conversación."
+      ],
+      "body": [
+        "Un usuario de la comunidad Hacker News publicó un comentario en el que critica la proliferación de textos extensos generados por el modelo de IA Claude. El mensaje, que ha acumulado 516 puntos, refleja una frustración por la percepción de que muchos usuarios comparten largas respuestas sin aportar valor real.",
+        "El autor del comentario señala que la mera capacidad de generar frases no convierte a nadie en experto y advierte contra la dependencia de esas salidas para tomar decisiones. El debate generado ha alcanzado 211 respuestas, evidenciando la polémica alrededor del uso de [[llm|LLMs]] en discusiones técnicas."
+      ],
+      "why": "Entender la resistencia de algunos profesionales al uso indiscriminado de LLMs ayuda a contextualizar debates sobre la calidad y la responsabilidad en la generación de contenido automatizado.",
+      "context": "Claude es un modelo de lenguaje grande (LLM) desarrollado por Anthropic, utilizado en diversas aplicaciones de generación de texto. En foros técnicos, su salida suele ser objeto de discusión sobre precisión y utilidad.",
+      "watch": "Será relevante observar si la comunidad adopta normas para filtrar o validar contenidos generados por LLMs en debates públicos.",
+      "explain": {
+        "principiante": "Imagina que alguien escribe un ensayo largo usando una herramienta automática y lo comparte sin revisarlo; otros usuarios pueden cansarse de leer tanto texto sin valor añadido.",
+        "intermedio": "El comentario critica la sobredependencia de salidas de un LLM como Claude, señalando que la generación automática no garantiza comprensión ni utilidad en conversaciones técnicas.",
+        "experto": "Esta reacción subraya tensiones en la adopción de LLMs, donde la generación masiva de texto puede generar ruido informativo y plantear desafíos de validación y gobernanza de contenidos automatizados."
+      },
+      "concepts": [
+        "llm",
+        "prompt",
+        "alucinacion"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-16T23:28:40.000Z",
+      "readMin": 2,
+      "originalTitle": "I don't want your goddamn Claude output",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "I don't want your goddamn Claude output",
+          "link": "https://news.ycombinator.com/item?id=50927814"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r87981db340",
+      "schema": 2,
+      "title": "Juez prohíbe a empresario usar IA con datos confidenciales de Airbnb",
+      "dek": "El tribunal federal de Kansas sanciona a Alan Tillman por permitir que Codex accediera a documentación protegida en su disputa de marca contra Airbnb.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en la cobertura de Xataka y Ars Technica.",
+      "bullets": [
+        "La magistrada Jennifer B. Wieland determina que Tillman violó una orden de protección al dar acceso a Codex a documentos confidenciales.",
+        "Se le prohíbe usar cualquier IA con esa información y debe acreditar medidas de aislamiento antes del 31 de diciembre.",
+        "Tillman deberá cubrir los gastos legales razonables de Airbnb relacionados con la sanción."
+      ],
+      "body": [
+        "Alan Tillman, empresario de Kansas, ha sido sancionado por un tribunal federal por permitir que Codex, el [[agente|agente]] de IA de OpenAI, accediera a documentación confidencial de Airbnb durante una disputa de marca comercial. La jueza Jennifer B. Wieland consideró que el uso de la herramienta infringía una cláusula de la orden de protección emitida en marzo de 2026, que exigía certificaciones escritas antes de cualquier procesamiento de datos sensibles.",
+        "Tillman, que se representa sin abogado y utiliza ChatGPT Business para redactar sus escritos, configuró Codex para leer la carpeta donde guardaba los documentos del caso, sin subirlos a la nube. La resolución señala que, aunque el procesamiento se realice localmente, el modelo envía fragmentos a servidores remotos, lo que constituye una transmisión de información protegida.",
+        "El juez le impone la prohibición permanente de usar IA con los datos de Airbnb en este litigio, le otorga hasta el 23 de diciembre para aislar los documentos y hasta el 31 para certificar bajo juramento las medidas adoptadas, y le obliga a sufragar los gastos razonables de Airbnb vinculados a la solicitud de sanciones."
+      ],
+      "why": "Esta decisión marca un precedente sobre el uso de herramientas de IA en procesos judiciales con información confidencial, relevante para profesionales del derecho y usuarios de IA que manejan datos sensibles.",
+      "context": "En los últimos años, la IA generativa se ha popularizado como apoyo legal, pero las órdenes de protección siguen exigiendo control estricto sobre la transmisión de datos. La disputa entre Tillman y Airbnb surgió por la marca \"Complete BnB\".",
+      "watch": "Seguirá la solicitud de revisión de Tillman ante el juez Jeffrey M. Kuhlman y posibles ajustes en la normativa de IA en procedimientos judiciales.",
+      "explain": {
+        "principiante": "Es como si alguien usara una aplicación de traducción para leer una carta secreta sin pedir permiso al remitente; el tribunal lo ha prohibido.",
+        "intermedio": "Tillman permitió que Codex, un agente de IA, accediera a archivos locales, pero el modelo envía fragmentos a servidores externos, violando la orden de protección que prohíbe cualquier transmisión de datos confidenciales.",
+        "experto": "La sanción subraya la necesidad de certificaciones explícitas y entornos aislados al usar agentes [[llm|LLM]] en contextos legales, lo que podría impulsar regulaciones más estrictas sobre la integración de IA en procesos judiciales."
+      },
+      "concepts": [
+        "agente",
+        "ia",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-16T22:54:27.000Z",
+      "readMin": 3,
+      "originalTitle": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+          "link": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "rdb43181a3d",
       "schema": 2,
@@ -220,115 +542,6 @@
           "source": "Google AI",
           "title": "How Gemini 4 is helping scientists accelerate their research",
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rff2380d1c0",
-      "schema": 2,
-      "title": "Google DeepMind lanza Gemini Decision 2, modelo de decisión multimodal",
-      "dek": "El nuevo modelo ofrece puntuaciones de probabilidad en milisegundos para texto, imágenes, audio, vídeo y PDF, manteniendo el mismo coste de $0,10 por millón de tokens de entrada.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Google DeepMind sobre Gemini Decision 2",
-      "bullets": [
-        "Gemini Decision 2 alcanza la puntuación más alta (79) en el Artificial Analysis Decision Index.",
-        "Procesa entradas [[multimodal|multimodales]] y de contexto largo con [[latencia|latencia]] de 120‑170 ms.",
-        "El precio sigue siendo $0,10 por millón de tokens de entrada, sin cargos por tokens de salida."
-      ],
-      "body": [
-        "Google DeepMind ha puesto a disposición Gemini Decision 2, su modelo de decisión de última generación. El modelo supera a su predecesor en velocidad y precisión, y se sitúa en la posición más alta del Artificial Analysis Decision Index con una puntuación de 79. Está disponible a través de la [[api|API]] Gemini Decisions en Google AI Studio y en vista previa pública de Gemini for Business.",
-        "Gemini Decision 2 permite evaluar texto, imágenes, audio, vídeo y PDF en milisegundos, devolviendo puntuaciones de probabilidad para preguntas de sí/no, opción múltiple o rúbricas. La latencia total del API se sitúa entre 120 y 170 ms, y el coste se mantiene en $0,10 por millón de tokens de entrada, sin cargos por tokens de salida. Desde su lanzamiento, más de 30 000 millones de decisiones se han procesado mediante la API."
-      ],
-      "why": "Este modelo facilita la sustitución de clasificadores personalizados y flujos generativos lentos, lo que resulta relevante para desarrolladores y empresas que gestionan grandes volúmenes de datos multimodales.",
-      "context": "Los modelos de decisión se diferencian de los generativos porque devuelven directamente puntuaciones en lugar de generar texto. Google ya había introducido la API Gemini Decisions el mes anterior, acumulando miles de millones de consultas.",
-      "watch": "Seguir la adopción en entornos de producción y la posible ampliación de la oferta a más tipos de datos o precios.",
-      "explain": {
-        "principiante": "Imagina que en vez de escribir una respuesta larga a una pregunta, el modelo te dice directamente si la respuesta es sí o no, y lo hace en milisegundos para cualquier tipo de archivo, como fotos o videos.",
-        "intermedio": "Gemini Decision 2 recibe entradas multimodales y, mediante una única pasada, devuelve probabilidades para cada opción planteada, sin generar texto intermedio ni cobrar por tokens de salida.",
-        "experto": "El modelo combina inferencia de larga longitud (256 K tokens) y procesamiento multimodal con latencia de 120‑170 ms, manteniendo un coste fijo de $0,10/M tokens de entrada, lo que lo posiciona como una solución competitiva frente a clasificadores personalizados y modelos generativos en entornos de alta escala."
-      },
-      "concepts": [
-        "api",
-        "latencia",
-        "modelo",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "sources": 2,
-      "published": "2026-12-15T09:55:26.000Z",
-      "readMin": 2,
-      "originalTitle": "Gemini Decision 2: A frontier decision model",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Gemini Decision 2",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r19e31c1d63",
-      "schema": 2,
-      "title": "Hugging Face lanza serie de memos sobre política de IA",
-      "dek": "La empresa anuncia una publicación mensual que analiza la seguridad de modelos abiertos y cerrados, a raíz del incidente con OpenAI.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Hugging Face sobre la nueva serie de memos",
-      "bullets": [
-        "La serie ofrecerá explicaciones breves, datos de [[codigo-abierto|código abierto]] y recomendaciones de política para IA.",
-        "El primer memo compara riesgos y beneficios de modelos con [[modelo-abierto|pesos abiertos]] y cerrados tras el incidente Hugging Face‑OpenAI.",
-        "Se propone una publicación mensual y se invita a la comunidad a sugerir temas futuros."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha anunciado el lanzamiento de una serie de memos dirigida a responsables políticos, investigadores y la comunidad de IA. Cada documento ofrecerá explicaciones concisas, datos de código abierto y recomendaciones para abordar cuestiones de seguridad y regulación. La iniciativa surge del interés creciente en temas de política de IA y de la necesidad de visibilizar la perspectiva del código abierto entre los tomadores de decisiones.",
-        "El primer memo se centra en la comparación entre modelos de pesos abiertos y cerrados, destacando que ambos presentan riesgos y beneficios similares. Se subraya que la apertura facilita pruebas independientes y detección rápida de vulnerabilidades, como se evidenció en el reciente incidente entre Hugging Face y OpenAI. Asimismo, se reconoce que los sistemas cerrados pueden ofrecer capacidades defensivas avanzadas, pero su acceso está concentrado en organizaciones privadas."
-      ],
-      "why": "Este anuncio es relevante para quienes siguen la evolución de la IA y la normativa, ya que aporta una visión equilibrada sobre la seguridad de los modelos y propone vías de acción para reguladores y desarrolladores.",
-      "context": "Los debates sobre apertura versus cierre de modelos de IA se intensifican tras incidentes de seguridad que involucran grandes proveedores. La comunidad de código abierto ha demostrado su capacidad para acelerar la investigación y la detección de vulnerabilidades.",
-      "watch": "Seguir la publicación de los próximos memos mensuales y observar cómo influyen en propuestas regulatorias y en la disponibilidad de herramientas defensivas.",
-      "explain": {
-        "principiante": "Imagínate que los modelos de IA son como recetas de cocina: compartirlas (abiertas) permite que muchos cocineros prueben y mejoren la receta, mientras que mantenerlas secretas (cerradas) las protege pero solo unos pocos pueden usarlas.",
-        "intermedio": "Los modelos con pesos abiertos permiten que cualquier investigador acceda al código y los datos de entrenamiento, facilitando auditorías y detección de fallos. Los modelos cerrados conservan esa información, lo que puede ofrecer ventajas de seguridad pero limita la revisión externa.",
-        "experto": "El memo destaca que la disponibilidad de pesos y datasets abiertos mejora la resiliencia mediante pruebas independientes, mientras que los sistemas propietarios retienen ventajas de rendimiento y defensa. La propuesta de publicaciones mensuales busca influir en marcos regulatorios y en la distribución de herramientas de seguridad dual‑use."
-      },
-      "concepts": [
-        "hugging-face",
-        "codigo-abierto",
-        "modelo-abierto",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-16T12:20:44.000Z",
-      "readMin": 3,
-      "originalTitle": "Hugging Face Memo Series",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Hugging Face Memo Series",
-          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
         }
       ],
       "fullArticle": true,
@@ -1145,58 +1358,6 @@
       }
     },
     {
-      "id": "r9c6dcac455",
-      "schema": 2,
-      "title": "Una diseñadora usa Codex de OpenAI para crear y publicar animaciones en CodeRabbit",
-      "dek": "Isabella Wang convierte diseños de Figma en código y los lleva a producción sin pasar por ingenieros, gracias a Codex.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "Isabella Wang crea una animación ASCII en 2 horas usando Codex, en lugar de una semana manual.",
-        "Con Codex pasa de diseño en Figma a pull request y despliegue en un día.",
-        "La animación se integra como GIF en GitHub Markdown dentro del flujo de revisión de CodeRabbit."
-      ],
-      "body": [
-        "OpenAI ha publicado que su modelo Codex permite a la diseñadora de producto Isabella Wang de CodeRabbit transformar directamente sus maquetas de Figma en código funcional. Con la ayuda de Codex, Wang genera una vista previa interactiva, abre un pull request y lo envía a producción en su primer día.",
-        "El proyecto más visible ha sido una animación ASCII de un conejo que aparece en los comentarios de revisión de CodeRabbit. Wang exploró alrededor de 30 propuestas en Codex y, tras 20 minutos de ajustes, obtuvo la versión final que se muestra como GIF en GitHub Markdown, cumpliendo con las limitaciones de estilo y color del entorno.",
-        "Según la propia OpenAI, el uso de Codex ha reducido el tiempo de creación de la animación de una semana a unas dos horas, eliminando la necesidad de una entrega a ingenieros y permitiendo a la diseñadora iterar y lanzar cambios de forma autónoma."
-      ],
-      "why": "Esta noticia muestra cómo los [[llm|modelos de lenguaje]] pueden integrarse en flujos de trabajo de diseño y desarrollo, acelerando la entrega de funcionalidades y reduciendo la dependencia entre equipos.",
-      "context": "Codex es un modelo de IA de OpenAI especializado en generar código a partir de instrucciones en lenguaje natural. Se ha usado previamente para asistir a programadores, pero su aplicación a diseñadores amplía su alcance.",
-      "watch": "Será relevante observar si otras empresas adoptan Codex para cerrar la brecha entre diseño y desarrollo y cómo evoluciona la calidad del código generado.",
-      "explain": {
-        "principiante": "Imagina que en vez de pedir a un programador que convierta tu dibujo en una aplicación, le das la orden a un asistente que lo hace al instante. Así Isabella crea y publica su animación sin esperar a otro.",
-        "intermedio": "Codex interpreta descripciones de diseño y genera el código necesario para crear una vista previa, abrir un pull request y desplegarlo, reduciendo los pasos manuales típicos del flujo de desarrollo.",
-        "experto": "El uso de Codex como [[agente|agente]] de generación de código dentro de la cadena CI/CD implica una mayor integración de LLMs en pipelines de producción, lo que plantea cuestiones de calidad de código, seguridad y gobernanza de IA en entornos de desarrollo."
-      },
-      "concepts": [
-        "llm",
-        "api",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-14T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r7de49fa4d9",
       "schema": 2,
       "title": "Expertos critican la doble postura de Altman y Amodei sobre el ritmo de la IA",
@@ -1649,162 +1810,6 @@
         }
       ],
       "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8f5741f38e",
-      "schema": 2,
-      "title": "Apple planea lanzar su mayor número de iPhones y sus primeras gafas inteligentes en 2027",
-      "dek": "Según Bloomberg, la compañía celebrará el 20.º aniversario del iPhone con una amplia gama de dispositivos, incluidas gafas de realidad aumentada.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch publica la información basada en la filtración de Bloomberg de Mark Gurman.",
-      "bullets": [
-        "Apple presentará iPhone 18, 18e y iPhone Air 2 a principios de 2027, seguidos de iPhone 20 Pro, Pro Max y Duo 2 en otoño.",
-        "Se prevé el lanzamiento de las primeras gafas inteligentes de Apple, posiblemente en la WWDC de 2027.",
-        "La hoja de ruta incluye nuevos MacBook, iPad Air, Apple Watch, chips M7 y mejoras de Siri con servidores dedicados."
-      ],
-      "body": [
-        "Apple celebrará el vigésimo aniversario del iPhone con una serie de lanzamientos que, según Bloomberg, constituirán la mayor oleada de productos de la historia de la compañía. En el primer semestre se esperan el iPhone 18, su versión económica 18e y el iPhone Air 2, seguidos en otoño por el iPhone 20 Pro, el 20 Pro Max y el iPhone Duo 2, aunque los nombres podrían variar.",
-        "Entre los productos anunciados figura también la primera generación de gafas inteligentes de Apple, que podrían debutar en la Worldwide Developers Conference de 2027. La compañía también tiene previsto actualizar la línea MacBook Air, introducir el MacBook Neo, renovar el iPad Air y el Apple Watch, y lanzar una versión robótica de su dispositivo HomeView.",
-        "En el plano de los componentes, Apple introduciría una nueva familia de chips, la serie M7, y reforzaría sus capacidades de IA con servidores dedicados para mejorar el rendimiento de Apple Intelligence y la integración de Siri en todos los nuevos dispositivos."
-      ],
-      "why": "Este anuncio indica una expansión significativa del ecosistema de Apple, con implicaciones para usuarios, desarrolladores y la competencia en hardware y servicios de IA.",
-      "context": "Apple celebra dos décadas del iPhone, su producto insignia, y busca diversificar su oferta con dispositivos de realidad aumentada y mejoras de IA.",
-      "watch": "Será clave seguir la confirmación oficial de Apple y la respuesta del mercado a las gafas inteligentes y a los nuevos chips M7.",
-      "explain": {
-        "principiante": "Apple quiere lanzar muchos teléfonos nuevos y, por primera vez, unas gafas que pueden mostrar información digital en tus ojos, como si fuera una pantalla flotante.",
-        "intermedio": "La compañía ampliará su línea de iPhone con versiones de gama alta y económica, y añadirá gafas de realidad aumentada que integrarán Siri y otros servicios de IA, soportados por nuevos chips M7.",
-        "experto": "El despliegue simultáneo de múltiples generaciones de iPhone y la introducción de hardware de realidad aumentada apuntan a una estrategia de integración profunda de AI, reforzada por la arquitectura M7 y servidores dedicados para Apple Intelligence, lo que podría redefinir la interacción usuario‑dispositivo."
-      },
-      "concepts": [
-        "multimodal",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-13T21:51:05.000Z",
-      "readMin": 3,
-      "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r602f3ea3b0",
-      "schema": 2,
-      "title": "Usuarios de Claude solicitan mayor seguridad en la IA",
-      "dek": "Un estudio de Anthropic con casi 500 000 usuarios de Claude y Claude Code muestra que el 32 % prioriza el desarrollo seguro de la IA.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch que resume la encuesta de Anthropic.",
-      "bullets": [
-        "El 32 % de los 490 074 encuestados pide que Anthropic mejore la seguridad de sus modelos.",
-        "Los usuarios de países más ricos demandan IA más segura, mientras que en países más pobres el coste es la principal preocupación.",
-        "El impacto económico percibido es positivo para los encuestados, pero negativo para su entorno en más del 80 % de los casos."
-      ],
-      "body": [
-        "Anthropic ha publicado los resultados de una encuesta realizada entre 490 074 usuarios de sus modelos Claude y Claude Code. La empresa reconoce que la muestra no es representativa de la población general, ya que solo incluye a usuarios que optaron por participar en una entrevista de 15 minutos, lo que genera sesgo de autoselección.",
-        "Según los datos, la petición más frecuente (32 %) es que la compañía desarrolle la IA de forma más segura, seguida por la mejora del acceso (27 %). Las respuestas varían según la riqueza del país: en naciones más acomodadas se prioriza la seguridad, mientras que en economías más pobres el precio es el principal obstáculo.",
-        "En cuanto al impacto económico, los encuestados se muestran mayormente positivos sobre los efectos de la IA en sus vidas, pero perciben que la mayoría de sus contactos experimentan efectos negativos. Las opiniones difieren también por sector profesional, con profesionales de software e IT mostrando menos beneficios percibidos que trabajadores manuales o del sector creativo."
-      ],
-      "why": "Entender las demandas de los usuarios ayuda a orientar el desarrollo responsable de modelos de IA y a anticipar posibles presiones regulatorias. Es relevante para empresas que dependen de Claude y para quienes siguen la evolución de la seguridad en IA.",
-      "context": "Anthropic es una empresa que desarrolla grandes modelos de lenguaje ([[llm|LLM]]) como Claude. En los últimos años, la seguridad de la IA ha cobrado importancia tras incidentes de uso indebido y debates sobre la velocidad de desarrollo.",
-      "watch": "Será importante seguir si Anthropic traduce estas demandas en cambios de producto o políticas, y observar la respuesta de reguladores ante la presión de los usuarios.",
-      "explain": {
-        "principiante": "Imagina que usas una herramienta de cocina muy potente; la gente quiere que sea más segura para evitar accidentes, aunque siga siendo útil.",
-        "intermedio": "Los usuarios de Claude, un modelo de lenguaje grande, piden que Anthropic mejore los mecanismos de control y mitigación de riesgos, como la detección de respuestas dañinas.",
-        "experto": "La encuesta revela una presión de mercado hacia la implementación de mejores protocolos de alineación y pruebas de robustez en LLM, lo que podría influir en la hoja de ruta de Anthropic y en futuros marcos regulatorios de IA."
-      },
-      "concepts": [
-        "seguridad-ia",
-        "llm",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-13T19:33:17.000Z",
-      "readMin": 3,
-      "originalTitle": "Claude users’ biggest request is AI safety",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Claude users’ biggest request is AI safety",
-          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd80592ee5e",
-      "schema": 2,
-      "title": "Los LLM generan cada 15 días el equivalente al contenido del web público",
-      "dek": "Un estudio estima que en 2026 los modelos de IA produjeron 1,7 veces más tokens que todo el texto escrito por humanos, alcanzando un ritmo de un web público cada quincena.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "El artículo se basa en un estudio que publica su metodología y datos, sin ser un anuncio oficial de una empresa.",
-      "bullets": [
-        "Se calcula que los [[llm|LLM]] procesaron entre 200 y 230 cuatrillones de [[token|tokens]] en 2026, de los cuales 6,5 % son de salida.",
-        "El volumen de salida de los LLM supera al total de tokens del web público indexado cada 15 días.",
-        "Si la tendencia continúa, el mismo volumen se alcanzará en 1‑2 días para 2028."
-      ],
-      "body": [
-        "Un análisis publicado en diciembre de 2026 compara la producción de tokens de los grandes modelos de lenguaje (LLM) con todo el texto digital generado por humanos, tanto público como privado. Según la estimación, los LLM generaron 1,7 × más tokens que el conjunto total de texto humano, equivalentes a un web público completo cada quince días.",
-        "El estudio combina tres métodos: un enfoque descendente basado en los ingresos de Anthropic y el gasto global en tokens, un cálculo ascendente a partir de los volúmenes reportados por diez proveedores principales, y la revisión de estimaciones de terceros. Todos convergen en un rango de 200‑230 cuatrillones de tokens procesados en 2026, con aproximadamente 6,5 % de salida.",
-        "Los autores advierten que la presencia de texto generado por IA en fuentes humanas inflaría los números humanos, por lo que sus fechas de cruce son conservadoras. Con la aceleración observada, estiman que para 2028 el mismo volumen de salida se producirá en 1‑2 días."
-      ],
-      "why": "Entender la escala de generación de contenido por IA ayuda a anticipar desafíos de gestión de información, derechos de autor y carga de infraestructura. Es relevante para investigadores, reguladores y empresas que dependen de datos textuales.",
-      "context": "Los LLM procesan tokens tanto de entrada como de salida; los tokens de salida son los que constituyen el texto generado. El crecimiento de la IA generativa ha aumentado notablemente el consumo de tokens a nivel global.",
-      "watch": "Seguir la evolución de los precios de los tokens y la adopción de modelos abiertos, que podrían modificar la velocidad de generación de contenido.",
-      "explain": {
-        "principiante": "Imagina que cada palabra que escribe una IA es una ficha de un juego; ahora se están creando fichas a una velocidad que duplica todas las fichas que la gente ha escrito en internet en solo dos semanas.",
-        "intermedio": "Los LLM procesan trillones de tokens; en 2026, alrededor del 6,5 % de esos tokens fueron generados como salida, alcanzando un volumen equivalente al contenido total del web público cada 15 días.",
-        "experto": "El estudio triangula estimaciones top‑down basadas en ingresos de Anthropic, bottom‑up de proveedores y datos de terceros, concluyendo que la producción de tokens de salida supera al corpus humano y que la frecuencia de cruce se reducirá a 1‑2 días para 2028, con implicaciones en costos de infraestructura y regulación de contenido AI."
-      },
-      "concepts": [
-        "llm",
-        "token",
-        "modelo",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-13T19:06:06.000Z",
-      "readMin": 3,
-      "originalTitle": "AI is writing the equivalent of the public internet every 15 days",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "link": "https://www.sid.ai/research/llm-output-vs-human-text"
-        }
-      ],
-      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
