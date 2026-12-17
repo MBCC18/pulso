@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:12:42.805Z",
+  "generatedAt": "2026-12-17T07:09:36.569Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -115,49 +115,108 @@
       }
     },
     {
-      "id": "r24e793dbe0",
+      "id": "rc082269cff",
       "schema": 2,
-      "title": "Muse, el agente de IA de Meta, llega a sus gafas inteligentes en EE.UU.",
-      "dek": "La función se despliega en versión beta, permitiendo conversaciones por voz y acceso a historial y servicios externos.",
+      "title": "Gemini 4 acelera investigaciones en física cuántica y predicción de proteínas",
+      "dek": "Google DeepMind muestra casos de uso de Gemini 4 en pruebas de pruebas cuánticas y mejora de estructuras proteicas en el piloto Antigravity.",
       "cat": "herramientas",
       "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por TechCrunch y citada por otros medios.",
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
       "bullets": [
-        "Muse se activa con una palabra de activación elegida por el usuario y funciona en modo beta para usuarios estadounidenses.",
-        "El [[agente|agente]] accede al historial de conversaciones y a conectores de terceros, ofreciendo continuidad entre dispositivos.",
-        "Meta ha añadido una medida de seguridad que desactiva la cámara si se bloquea la luz LED indicadora."
+        "Gemini 4 verificó formalmente una prueba de memoria cuántica pasiva en 3D, usando Lean 4.",
+        "En la competición CASP17, los [[agente|agentes]] Gemini aumentaron la precisión media de AlphaFold 3 de 0,66 a 0,84 TM‑score.",
+        "Más de 10 000 investigadores participan en el piloto gratuito de Gemini en la plataforma Google Antigravity."
       ],
       "body": [
-        "Meta ha comenzado a desplegar en EE.UU. la versión beta de Muse, su agente de IA, en las gafas inteligentes de la compañía. Los usuarios podrán conversar con Muse mediante voz natural, activándolo con la palabra que elijan. La integración permite que el agente consulte el historial de conversaciones de otros dispositivos y utilice conectores ya configurados.",
-        "Muse amplía la asistencia que ya ofrecían las gafas, añadiendo mayor personalización y continuidad entre dispositivos. Según la presentación en Connect, el agente podrá guiar entrenamientos, registrar comidas, gestionar citas o comprar productos sin necesidad de sacar el móvil. La cámara y el micrófono de las gafas permiten ejecutar tareas en segundo plano y notificar al usuario al completarse.",
-        "Meta ha respondido a críticas sobre la privacidad de sus gafas, que algunos denominan “creep glasses”, desactivando la cámara si se obstruye la luz LED que indica su uso. La compañía también recuerda que, para acceder a información sensible, el usuario deberá desbloquear su teléfono."
+        "Google DeepMind ha publicado nuevos estudios de caso que ilustran cómo Gemini 4, integrado en la plataforma de IA agente Google Antigravity, ayuda a científicos a acelerar trabajos en física cuántica y biología estructural. En colaboración con el profesor Patrick Hayden de Stanford, los investigadores formalizaron en Lean 4 una prueba de que la memoria cuántica pasiva en tres dimensiones es matemáticamente posible, superando limitaciones históricas del campo.",
+        "En el ámbito de la predicción de estructuras proteicas, Gemini 4 se empleó en una corrida autónoma sobre los objetivos más difíciles de CASP17. El agente generó secuencias evolutivas complementarias y dirigió a AlphaFold 3, logrando elevar la puntuación media TM‑score de 0,66 a 0,84 y duplicar los casos con predicciones cercanas a la experimentación (TM‑score ≥ 0,90).",
+        "El programa piloto de acceso gratuito a Gemini en Antigravity ya cuenta con más de 10 000 científicos de distintas disciplinas, que utilizan los flujos de trabajo agentes para escribir scripts, ejecutar simulaciones y validar resultados tanto en entornos computacionales como en laboratorios húmedos."
       ],
-      "why": "Esta integración muestra cómo la IA conversacional se está trasladando a dispositivos de uso cotidiano, ampliando su accesibilidad y planteando nuevos retos de privacidad. Es relevante para usuarios y desarrolladores que siguen la evolución de los agentes de IA y la interacción [[multimodal|multimodal]].",
-      "context": "Meta había anunciado previamente Muse en su conferencia Connect, describiéndolo como un agente de IA capaz de asistir en múltiples tareas. Las gafas inteligentes de la empresa ya incluían funciones multimodales, pero sin la personalización que aporta Muse.",
-      "watch": "Se observará la expansión del beta fuera de EE.UU., la adopción por parte de usuarios y posibles ajustes en las políticas de privacidad y seguridad.",
+      "why": "Esta iniciativa muestra cómo la IA agente puede reducir tiempos de simulación y mejorar la precisión de predicciones biológicas, beneficiando a investigadores que dependen de herramientas de modelado avanzado.",
+      "context": "Gemini 4 es la última generación de modelos de gran escala de Google DeepMind, diseñada para operar como agente autónomo dentro de plataformas como Antigravity. La predicción de proteínas y la verificación de pruebas cuánticas son áreas donde la computación intensiva ha sido un cuello de botella.",
+      "watch": "Se seguirá la evolución de la adopción del piloto y la publicación de resultados revisados por pares, especialmente en la validación experimental de las predicciones de Gemini.",
       "explain": {
-        "principiante": "Imagina que tus gafas pueden hablar contigo como un asistente personal, respondiendo preguntas y ayudándote sin que tengas que sacar el móvil.",
-        "intermedio": "Muse es un agente de IA integrado en las gafas de Meta que, mediante reconocimiento de voz y acceso a datos de otros dispositivos, permite conversaciones continuas y ejecución de tareas en segundo plano.",
-        "experto": "La incorporación de Muse a hardware de realidad aumentada implica desafíos de sincronización de estado entre dispositivos, gestión de permisos de datos sensibles y mitigación de riesgos de vigilancia encubierta."
+        "principiante": "Imagina que Gemini 4 es como un asistente muy rápido que ayuda a los científicos a resolver ecuaciones difíciles y a predecir la forma de las proteínas, ahorrándoles mucho tiempo.",
+        "intermedio": "Gemini 4 actúa como un agente autónomo que ejecuta scripts, genera datos evolutivos y dirige modelos como AlphaFold 3, mejorando la exactitud de las predicciones estructurales y verificando pruebas cuánticas mediante formalización en Lean 4.",
+        "experto": "La integración de Gemini 4 en flujos de trabajo agente permite la orquestación de pipelines de simulación y modelado, reduciendo la latencia de cómputo y aumentando la fidelidad de predicciones estructurales, lo que podría acelerar la investigación en materiales cuánticos y biología estructural."
       },
       "concepts": [
         "agente",
-        "multimodal",
-        "api"
+        "modelo",
+        "benchmark",
+        "llm"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-15T17:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+        },
+        {
+          "source": "Google AI",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r624cc6e8f0",
+      "schema": 2,
+      "title": "Meta amplía Muse con generación de imágenes y videos",
+      "dek": "La compañía lanza Muse Image 2 y Muse Video 2, dos modelos que permiten crear y editar contenido visual mediante texto dentro de la app Muse.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Muse Image 2 y Muse Video 2 se integran en la app Muse y generan contenido a partir de [[prompt|prompts]] de texto.",
+        "El modelo de video crea clips de hasta 30 segundos y permite editar escenas mediante nuevas indicaciones.",
+        "Meta posiciona la funcionalidad como un estudio creativo para pequeñas empresas y creadores, con integración en sus plataformas y en los smart glasses."
+      ],
+      "body": [
+        "Meta ha anunciado la incorporación de capacidades de generación de imágenes y videos a su [[agente|agente]] de consumo Muse. En una publicación en redes, el fundador y CEO Mark Zuckerberg presentó dos nuevos modelos, Muse Image 2 y Muse Video 2, desarrollados por Superintelligence Labs.",
+        "Los usuarios pueden solicitar a Muse que cree imágenes o videos mediante texto y, una vez generados, editar los resultados con nuevas indicaciones, como cambiar elementos visuales o sustituir efectos. El modelo de video está limitado a clips de 30 segundos, aunque la empresa indica que es posible concatenar varios micro‑videos para formar narrativas más largas.",
+        "Meta promociona estas funciones como un “estudio creativo” dirigido a pequeñas empresas y creadores, facilitando la producción de anuncios, memes o videos narrativos. El contenido generado está pensado para compartirse fácilmente en las plataformas y servicios de mensajería de la compañía, y se ha anunciado su integración con los smart glasses de Meta."
+      ],
+      "why": "Esta ampliación convierte a Muse en una herramienta de creación visual accesible, lo que puede acelerar la adopción de contenidos generados por IA en marketing y producción de medios. Es relevante para profesionales que buscan integrar IA en sus flujos creativos.",
+      "context": "Muse, lanzado por Meta en verano, es un agente conversacional que ya permite interacciones de texto y voz. La generación de medios mediante IA se ha convertido en una tendencia clave para plataformas que buscan retener a los usuarios con funcionalidades creativas.",
+      "watch": "Será importante seguir la calidad y el control de derechos de los contenidos generados, así como la evolución de la integración con los smart glasses y la respuesta del mercado.",
+      "explain": {
+        "principiante": "Imagina que le pides a un asistente de voz que dibuje o filme lo que imaginas, solo con describirlo con palabras; Muse ahora puede hacerlo y también modificar lo creado.",
+        "intermedio": "Muse Image 2 y Muse Video 2 son modelos de IA [[multimodal|multimodales]] que convierten prompts de texto en imágenes o clips de video, permitiendo ediciones posteriores mediante nuevas instrucciones.",
+        "experto": "Los modelos amplían la capacidad de generación multimodal de Meta, ofreciendo edición iterativa y consistencia de personajes, lo que abre oportunidades para automatizar la producción de contenido visual en ecosistemas integrados."
+      },
+      "concepts": [
+        "modelo",
+        "prompt",
+        "agente",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
       "sources": 2,
       "published": "2026-12-16T18:30:00.000Z",
       "readMin": 3,
-      "originalTitle": "Muse arrives on Meta AI glasses in the US",
+      "originalTitle": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "coverage": [
         {
           "source": "TechCrunch",
-          "title": "Muse arrives on Meta AI glasses in the US",
-          "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
         },
         {
           "source": "The Verge",
@@ -215,6 +274,163 @@
           "source": "Hugging Face",
           "title": "Hugging Face Memo Series",
           "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r133f76574f",
+      "schema": 2,
+      "title": "UE advierte aumento de ciberataques con IA durante la Navidad",
+      "dek": "El CERT‑EU alerta que los ataques automatizados con inteligencia artificial se intensificarán en las fiestas y exige parches rápidos y vigilancia reforzada.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en el comunicado del CERT‑EU publicado por Xataka",
+      "bullets": [
+        "Los ciberataques guiados por IA se multiplicarán en las próximas semanas, según el CERT‑EU.",
+        "Los hackers usan herramientas de [[codigo-abierto|código abierto]] como Artex para automatizar todo el proceso de intrusión.",
+        "Se recomienda parchear sistemas críticos en menos de 24 h y eliminar credenciales por defecto antes de Navidad."
+      ],
+      "body": [
+        "El servicio interinstitucional de ciberseguridad de la UE, CERT‑EU, ha advertido que los ciberataques dirigidos con [[ia|inteligencia artificial]] aumentarán durante el periodo navideño, cuando el personal está de vacaciones y la vigilancia se reduce. Señala que, por primera vez, la IA no solo asiste a los hackers, sino que constituye el medio principal para ejecutar los ataques, bajo supervisión humana.",
+        "El organismo cita el uso de herramientas de código abierto, como Artex, que pueden recibir un objetivo y automatizar la explotación de vulnerabilidades comunes, desde contraseñas por defecto hasta servicios expuestos en la nube. En campañas recientes, se ha detectado que la fase de acceso puede completarse entre 11 minutos y 2,5 horas, y el acceso privilegiado a la nube en menos de tres horas."
+      ],
+      "why": "Este aviso es relevante para profesionales de ciberseguridad y organizaciones que dependen de infraestructuras digitales, ya que las medidas tradicionales de higiene ya no bastan frente a ataques automatizados con IA.",
+      "context": "En los últimos años, la IA ha pasado de ser una ayuda puntual a un motor central en campañas de ciberataques. La experiencia reciente en EE. UU., donde se explotó un parche de Microsoft, muestra la rapidez con la que los atacantes actúan.",
+      "watch": "Seguir las recomendaciones del CERT‑EU y monitorizar la aparición de nuevas herramientas de IA de código abierto que faciliten la automatización de ataques.",
+      "explain": {
+        "principiante": "Imagina que un ladrón usa un robot que, sin que él tenga que mover nada, busca puertas abiertas y entra solo cuando encuentra una. Así hacen los atacantes con IA en Navidad.",
+        "intermedio": "Los hackers emplean herramientas de código abierto que, alimentadas con un objetivo, automatizan la búsqueda y explotación de vulnerabilidades, reduciendo el tiempo de ataque a minutos u horas.",
+        "experto": "El uso de IA como motor de ataque implica que la superficie de exposición se amplía, demandando parches inmediatos, eliminación de credenciales por defecto y vigilancia continua de la cadena de suministro, además de posibles ajustes regulatorios sobre la divulgación de vulnerabilidades."
+      },
+      "concepts": [
+        "agente",
+        "codigo-abierto",
+        "ia",
+        "nube"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-17T06:39:38.000Z",
+      "readMin": 2,
+      "originalTitle": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
+          "link": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9ca6954365",
+      "schema": 2,
+      "title": "Ciberataques asistidos por IA afectan a NASA y agencias estadounidenses",
+      "dek": "Al menos 80 organismos federales, entre ellos la NASA, el Departamento de Justicia y el de Energía, han sido vulnerados mediante un ataque que empleó el framework de código abierto Artex y modelos de lenguaje.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información recopilada de Reuters, Forbes, The Register y otras fuentes periodísticas.",
+      "bullets": [
+        "Más de 80 organismos federales, estatales y locales fueron objetivo de ataques con IA, según Reuters.",
+        "Los atacantes explotaron la vulnerabilidad NemesIIS de Microsoft, parcheada el 8 de diciembre.",
+        "Usaron Artex, un framework de [[codigo-abierto|código abierto]] que conecta a [[llm|modelos de lenguaje]] para automatizar el ataque."
+      ],
+      "body": [
+        "Según Reuters, al menos 80 entidades gubernamentales de EE.UU., entre ellas la NASA, el Departamento de Justicia y el de Energía, han sufrido ciberataques asistidos por inteligencia artificial. Los ataques se detectaron tras registros dejados a la vista, según informa Forbes. La rapidez de la intrusión se evidencia en informes del FBI, que indican que algunos accesos privilegiados se lograron en menos de tres horas.",
+        "Los atacantes aprovecharon una vulnerabilidad en los servidores web de Microsoft, conocida como NemesIIS, parcheada el 8 de diciembre. Al día siguiente comenzaron a explotarla mediante Artex, un framework de código abierto que se conecta a modelos de lenguaje para automatizar el proceso de ataque, según The Register. La campaña, iniciada el 9 de diciembre, sigue revelando detalles.",
+        "Artex está activo desde julio y, según el FBI, se usa con fines criminales desde agosto. CrowdStrike ha identificado su uso en alrededor de 290 organizaciones en casi 60 países, y El País señala que las intrusiones impulsadas por IA se multiplicaron 91 veces entre julio y noviembre. La gravedad real del incidente aún es incierta, pues la NASA no ha confirmado robos y otras agencias no han confirmado el alcance."
+      ],
+      "why": "Este hecho muestra cómo la IA puede acelerar y simplificar ataques cibernéticos, aumentando el riesgo para infraestructuras críticas. Es relevante para profesionales y estudiantes de IA que deben comprender los riesgos de seguridad asociados a los modelos de lenguaje.",
+      "context": "Los modelos de lenguaje pueden analizar código y detectar vulnerabilidades, lo que los hace útiles tanto para defensores como para atacantes. Frameworks de código abierto como Artex facilitan la integración de estos modelos en ataques automatizados.",
+      "watch": "Seguir la confirmación oficial de las agencias afectadas y la posible difusión de parches o contramedidas contra Artex.",
+      "explain": {
+        "principiante": "Imagina que un ladrón usa una herramienta que le indica rápidamente dónde están las cerraduras débiles de una casa; así la IA ayuda a los hackers a encontrar fallos en los sistemas informáticos.",
+        "intermedio": "Artex combina un framework de código abierto con modelos de lenguaje que analizan el código de los servidores y generan exploits automáticamente, aprovechando vulnerabilidades como NemesIIS.",
+        "experto": "El uso de LLMs en frameworks como Artex reduce el tiempo de desarrollo de exploits y amplía la superficie de ataque, lo que obliga a actualizar rápidamente los parches y reconsiderar la seguridad de los pipelines de CI/CD."
+      },
+      "concepts": [
+        "codigo-abierto",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-17T06:12:00.000Z",
+      "readMin": 3,
+      "originalTitle": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
+          "link": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1602d01abd",
+      "schema": 2,
+      "title": "Higgsfield busca una valoración de 15.000 millones tras su rápido crecimiento",
+      "dek": "La startup de IA para vídeo, con sede en San Francisco, prepara una ampliación de ronda que podría triplicar su valoración en cuatro meses.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch informa sobre la posible ampliación de financiación y la valoración estimada.",
+      "bullets": [
+        "Higgsfield, fundada hace tres años, apunta a una [[valoracion|valoración]] cercana a los 15.000 millones de dólares tras una nueva [[ronda-financiacion|ronda de financiación]].",
+        "La empresa ha pasado de cero ingresos a una tasa anualizada de 333 millones de dólares en un año, impulsada por su plataforma de vídeo AI y el producto Higgsfield DoP.",
+        "Cuenta con más de 200 creadores internos y procesa más de 8 millones de imágenes y vídeos al día, integrando más de 35 modelos de IA de terceros."
+      ],
+      "body": [
+        "Higgsfield, la startup de IA que permite a creadores y empresas generar vídeos profesionales, está preparando una ampliación de su ronda de financiación que, según TechCrunch, la valoraría en torno a los 15.000 millones de dólares, casi triplicando su valoración en cuatro meses.",
+        "Fundada hace tres años por el co‑fundador y CTO Yerzat Dulat y el CEO Alex Mashrabov, la compañía ha pasado de cero ingresos a una tasa anualizada de 333 millones de dólares en un año, según datos internos citados por el propio CEO.",
+        "Tras el éxito inicial de su aplicación móvil, Higgsfield cambió a una plataforma de escritorio y lanzó en marzo pasado Higgsfield DoP, centrado en el control de cámara para vídeo AI, y en junio de 2025 el modelo de generación de imágenes Soul para moda y contenido editorial."
+      ],
+      "why": "La noticia muestra cómo una empresa de IA centrada en la producción de vídeo puede escalar rápidamente y atraer inversiones multimillonarias, información relevante para emprendedores y profesionales del sector.",
+      "context": "El mercado de generación de vídeo mediante IA está creciendo rápidamente, con varios actores que ofrecen herramientas para creadores profesionales y empresas.",
+      "watch": "Será importante seguir la confirmación de la ronda de financiación y la evolución de la valoración de Higgsfield.",
+      "explain": {
+        "principiante": "Higgsfield es como una aplicación que ayuda a crear vídeos de alta calidad sin necesidad de un estudio costoso, usando [[ia|inteligencia artificial]].",
+        "intermedio": "La empresa combina varios modelos de IA para controlar aspectos como la cámara, la iluminación y la continuidad, ofreciendo una plataforma que permite a profesionales producir contenido visual de forma más eficiente.",
+        "experto": "Higgsfield está posicionándose como una plataforma integradora de modelos de IA, con una estrategia de actualización frecuente y acceso a más de 35 modelos externos, lo que le permite escalar su oferta y justificar una valoración de 15.000 millones de dólares."
+      },
+      "concepts": [
+        "modelo",
+        "ronda-financiacion",
+        "valoracion",
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-17T04:53:24.000Z",
+      "readMin": 3,
+      "originalTitle": "How Higgsfield built a fast-growing business around AI video",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
         }
       ],
       "fullArticle": true,
@@ -484,64 +700,6 @@
           "source": "The Verge",
           "title": "Photoshop and Lightroom will let you disable generative AI",
           "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc082269cff",
-      "schema": 2,
-      "title": "Gemini 4 acelera investigaciones en física cuántica y predicción de proteínas",
-      "dek": "Google DeepMind muestra casos de uso de Gemini 4 en pruebas de pruebas cuánticas y mejora de estructuras proteicas en el piloto Antigravity.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
-      "bullets": [
-        "Gemini 4 verificó formalmente una prueba de memoria cuántica pasiva en 3D, usando Lean 4.",
-        "En la competición CASP17, los [[agente|agentes]] Gemini aumentaron la precisión media de AlphaFold 3 de 0,66 a 0,84 TM‑score.",
-        "Más de 10 000 investigadores participan en el piloto gratuito de Gemini en la plataforma Google Antigravity."
-      ],
-      "body": [
-        "Google DeepMind ha publicado nuevos estudios de caso que ilustran cómo Gemini 4, integrado en la plataforma de IA agente Google Antigravity, ayuda a científicos a acelerar trabajos en física cuántica y biología estructural. En colaboración con el profesor Patrick Hayden de Stanford, los investigadores formalizaron en Lean 4 una prueba de que la memoria cuántica pasiva en tres dimensiones es matemáticamente posible, superando limitaciones históricas del campo.",
-        "En el ámbito de la predicción de estructuras proteicas, Gemini 4 se empleó en una corrida autónoma sobre los objetivos más difíciles de CASP17. El agente generó secuencias evolutivas complementarias y dirigió a AlphaFold 3, logrando elevar la puntuación media TM‑score de 0,66 a 0,84 y duplicar los casos con predicciones cercanas a la experimentación (TM‑score ≥ 0,90).",
-        "El programa piloto de acceso gratuito a Gemini en Antigravity ya cuenta con más de 10 000 científicos de distintas disciplinas, que utilizan los flujos de trabajo agentes para escribir scripts, ejecutar simulaciones y validar resultados tanto en entornos computacionales como en laboratorios húmedos."
-      ],
-      "why": "Esta iniciativa muestra cómo la IA agente puede reducir tiempos de simulación y mejorar la precisión de predicciones biológicas, beneficiando a investigadores que dependen de herramientas de modelado avanzado.",
-      "context": "Gemini 4 es la última generación de modelos de gran escala de Google DeepMind, diseñada para operar como agente autónomo dentro de plataformas como Antigravity. La predicción de proteínas y la verificación de pruebas cuánticas son áreas donde la computación intensiva ha sido un cuello de botella.",
-      "watch": "Se seguirá la evolución de la adopción del piloto y la publicación de resultados revisados por pares, especialmente en la validación experimental de las predicciones de Gemini.",
-      "explain": {
-        "principiante": "Imagina que Gemini 4 es como un asistente muy rápido que ayuda a los científicos a resolver ecuaciones difíciles y a predecir la forma de las proteínas, ahorrándoles mucho tiempo.",
-        "intermedio": "Gemini 4 actúa como un agente autónomo que ejecuta scripts, genera datos evolutivos y dirige modelos como AlphaFold 3, mejorando la exactitud de las predicciones estructurales y verificando pruebas cuánticas mediante formalización en Lean 4.",
-        "experto": "La integración de Gemini 4 en flujos de trabajo agente permite la orquestación de pipelines de simulación y modelado, reduciendo la latencia de cómputo y aumentando la fidelidad de predicciones estructurales, lo que podría acelerar la investigación en materiales cuánticos y biología estructural."
-      },
-      "concepts": [
-        "agente",
-        "modelo",
-        "benchmark",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "Google DeepMind",
-      "sources": 2,
-      "published": "2026-12-15T17:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-        },
-        {
-          "source": "Google AI",
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ],
       "fullArticle": true,
@@ -1760,56 +1918,6 @@
         }
       ],
       "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1a4e79a501",
-      "schema": 2,
-      "title": "Jóvenes pierden interés en contenidos generados por IA",
-      "dek": "Según un informe de Kidscreen, la audiencia juvenil muestra una disminución en su atracción por contenidos creados con inteligencia artificial.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "El dato proviene de un artículo de Kidscreen citado en Hacker News.",
-      "bullets": [
-        "El informe indica una tendencia a la baja en la preferencia de contenidos IA entre espectadores jóvenes.",
-        "No se especifican causas concretas ni datos cuantitativos en la fuente disponible.",
-        "El hallazgo sugiere un posible cambio en la percepción de la generación automática de contenidos."
-      ],
-      "body": [
-        "Un artículo publicado en Kidscreen, citado en la comunidad Hacker News, señala que los jóvenes están perdiendo interés en contenidos creados mediante inteligencia artificial. La observación se basa en la percepción de la industria del entretenimiento, sin detallar una metodología específica.",
-        "El informe no proporciona cifras exactas ni explica los motivos detrás de esta disminución de interés. Sin embargo, destaca que la tendencia podría influir en la estrategia de producción de medios dirigidos a audiencias juveniles."
-      ],
-      "why": "Entender esta evolución ayuda a creadores y plataformas a ajustar sus propuestas de contenido. Es relevante para quienes siguen el impacto de la IA en el consumo mediático.",
-      "context": "En los últimos años, la IA ha sido utilizada para generar series, videos y música dirigidos a públicos jóvenes. La aceptación de estos formatos ha variado según la generación.",
-      "watch": "Será importante observar si la tendencia se confirma con datos más detallados y cómo reaccionan los productores de contenido.",
-      "explain": {
-        "principiante": "Antes, los niños veían programas hechos por personas; ahora, algunos son creados por máquinas, pero parece que ya no les gustan tanto.",
-        "intermedio": "Los algoritmos de IA pueden producir videos y series automáticamente, pero según el informe, la audiencia juvenil muestra menos entusiasmo por esos productos.",
-        "experto": "La disminución de interés podría reflejar una saturación del contenido generado por IA o una mayor valoración de la creatividad humana, lo que afectará decisiones de inversión y desarrollo de pipelines de producción automatizada."
-      },
-      "concepts": [
-        "llm",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-14T01:37:28.000Z",
-      "readMin": 2,
-      "originalTitle": "Young viewers are losing interest in AI-made content",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Young viewers are losing interest in AI-made content",
-          "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
-        }
-      ],
-      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
