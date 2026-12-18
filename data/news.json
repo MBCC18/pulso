@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:06:15.934Z",
+  "generatedAt": "2026-12-18T07:09:02.109Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -114,50 +114,50 @@
       }
     },
     {
-      "id": "r59f1bf3e6f",
+      "id": "re86c773126",
       "schema": 2,
-      "title": "Fine‑tuning de Nemotron 3.5 Decision reduce costes de API en agentes de código",
-      "dek": "El modelo ajustado predice cuándo un agente de programación puede pasar a un modelo más eficiente, ahorrando hasta un 44 % del gasto en API sin perder precisión.",
+      "title": "El idioma del prompt reduce el WER de Nemotron 3.5 Transcribe en árabe",
+      "dek": "Un prompt en árabe disminuye el error de transcripción en 11,28 puntos frente a uno en inglés en el conjunto SADA.",
       "cat": "modelos",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información extraída del anuncio oficial de Hugging Face.",
+      "evidence": "confirmado",
+      "evidenceNote": "Los resultados provienen del artículo oficial de Hugging Face con datos experimentales.",
       "bullets": [
-        "El modelo fine‑tuned detecta el momento óptimo para cambiar a un modelo más barato.",
-        "En Terminal‑Bench 2.1 el coste por ejecución bajó de 0,22 $ a 0,08 $, un 65 % menos.",
-        "La tasa de resolución se mantuvo similar, con una ligera caída de 2,95 puntos porcentuales en DeepSWE 1.1."
+        "En el conjunto SADA (6.189 clips) el WER bajó 19,9 % con instrucción en árabe frente a inglés.",
+        "El cambio de idioma del [[prompt|prompt]] explica 9,24 puntos del descenso, al evitar escrituras no árabes.",
+        "Pruebas de traducción cruzada muestran que tanto el idioma como la redacción del prompt influyen en la mejora."
       ],
       "body": [
-        "Hugging Face ha publicado un [[fine-tuning|ajuste fino]] de Nemotron 3.5 Decision para predecir cuándo un agente de código puede delegar la ejecución a un modelo más eficiente. El proceso, llamado Switchyard, envía al modelo el historial de la tarea y decide entre \"READY\" y \"NOT_READY\". Cuando la probabilidad de READY supera un umbral, el agente pasa al modelo eficiente, que continúa con la conversación completa y las mismas herramientas.",
-        "En pruebas con los benchmarks Terminal‑Bench 2.1 y DeepSWE 1.1, la política de handoff redujo el gasto en [[api|API]] en un 44,2 % y 39,0 % respectivamente, manteniendo tasas de solución comparables. En Terminal‑Bench, el coste medio por ejecución cayó de 0,22 $ a 0,08 $, mientras que la tasa de éxito subió de 74,16 % a 78,65 % tras el fine‑tuning.",
-        "El modelo se entrenó con [[lora|LoRA]] (rank 16, alpha 32) sobre los pesos pre‑entrenados, conservando la cabeza de decisión congelada. El conjunto de entrenamiento incluyó 52 260 ejemplos etiquetados como READY o NOT_READY, equilibrados en ambas clases. En validación, la precisión mejoró 10,9 puntos porcentuales respecto al modelo base."
+        "Hugging Face evaluó Nemotron 3.5 Transcribe, un modelo de reconocimiento de voz que sigue instrucciones, usando dos prompts diferentes para transcribir audio en árabe. El conjunto de prueba SADA, con 6.189 clips, mantuvo fijos audio, pesos del modelo y parámetros de decodificación, variando solo la instrucción textual.",
+        "Con la instrucción en inglés que pedía \"Use Arabic script only\", el modelo generó texto en escrituras no árabes en 2.317 clips. Al cambiar la instrucción al árabe, solo 422 clips presentaron salida no árabe y el WER total disminuyó 11,28 puntos. Análisis adicionales con traducciones cruzadas confirmaron que tanto el idioma del prompt como su redacción aportan a la mejora.",
+        "El estudio también comparó los resultados en los seis conjuntos del Open Universal Arabic ASR Leaderboard, observando reducciones de error aunque con hardware distinto. La arquitectura del modelo combina un codificador de audio que produce [[embeddings|embeddings]] y un modelo de lenguaje que genera la transcripción a partir de esos embeddings y la instrucción del usuario."
       ],
-      "why": "Este avance permite a los desarrolladores de agentes de código reducir significativamente los costes operativos sin sacrificar la calidad, lo que favorece la adopción de IA en entornos de desarrollo. También muestra el valor del fine‑tuning específico para tareas de control de flujo en agentes.",
-      "context": "Los agentes de código utilizan modelos grandes para generar y ejecutar instrucciones, pero su uso intensivo de API resulta costoso. Cambiar a modelos más pequeños cuando la tarea lo permite es una estrategia ya explorada por NVIDIA Research.",
-      "watch": "Será importante seguir la evolución de los umbrales READY y la integración de Switchyard con otros modelos y plataformas para validar la escalabilidad del enfoque.",
+      "why": "Entender cómo el idioma del prompt afecta la precisión es clave para desarrollar sistemas de ASR multilingüe. La noticia es relevante para investigadores y desarrolladores que integran modelos de transcripción en aplicaciones con usuarios de diferentes lenguas.",
+      "context": "Los modelos de reconocimiento de voz que siguen instrucciones permiten especificar formato, idioma y estilo de salida. En árabe, la escritura correcta es esencial para la legibilidad y la evaluación de calidad.",
+      "watch": "Se deberá observar si futuras versiones del modelo reducen la dependencia del idioma del prompt y si se confirman estos hallazgos en otros conjuntos de datos y hardware.",
       "explain": {
-        "principiante": "Imagina que tienes un coche potente para subir una colina y, una vez en la cima, cambias a un coche más pequeño que consume menos gasolina. El ajuste fino enseña al agente cuándo hacer ese cambio.",
-        "intermedio": "El modelo fine‑tuned analiza el historial de llamadas a herramientas y decide, en cada paso, si el modelo grande sigue necesario (READY) o si puede delegar a uno más barato (NOT_READY). Usa LoRA para adaptar la atención sin alterar los pesos base.",
-        "experto": "El fine‑tuning con LoRA mejora la detección de puntos de handoff, reduciendo la latencia y el coste de tokenización en entornos de agente‑código. La política unidireccional de Switchyard permite mantener la coherencia del contexto mientras se optimiza el uso de recursos computacionales."
+        "principiante": "Es como pedir a un traductor que escriba en español o en inglés: si le das la orden en español, suele usar mejor las palabras y la ortografía española.",
+        "intermedio": "El modelo recibe una instrucción textual y el audio; al cambiar el idioma de la instrucción, influye en cómo el modelo elige los caracteres iniciales del texto, mejorando la coincidencia con la escritura árabe.",
+        "experto": "El prompt en árabe guía al tokenizador a seleccionar tokens de script árabe desde el primer paso, reduciendo errores de codificación de caracteres y mejorando el WER, especialmente en clips donde el modelo tiende a producir scripts alternativos."
       },
       "concepts": [
-        "fine-tuning",
-        "agente-codigo",
-        "api",
-        "lora"
+        "prompt",
+        "embeddings",
+        "modelo",
+        "leaderboard"
       ],
       "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source": "Hugging Face",
       "sources": 1,
-      "published": "2026-12-17T22:51:03.000Z",
+      "published": "2026-12-18T05:00:13.000Z",
       "readMin": 3,
-      "originalTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "coverage": [
         {
           "source": "Hugging Face",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
         }
       ],
       "fullArticle": true,
@@ -422,6 +422,59 @@
           "source": "Google AI",
           "title": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r59f1bf3e6f",
+      "schema": 2,
+      "title": "Fine‑tuning de Nemotron 3.5 Decision reduce costes de API en agentes de código",
+      "dek": "El modelo ajustado predice cuándo un agente de programación puede pasar a un modelo más eficiente, ahorrando hasta un 44 % del gasto en API sin perder precisión.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información extraída del anuncio oficial de Hugging Face.",
+      "bullets": [
+        "El modelo fine‑tuned detecta el momento óptimo para cambiar a un modelo más barato.",
+        "En Terminal‑Bench 2.1 el coste por ejecución bajó de 0,22 $ a 0,08 $, un 65 % menos.",
+        "La tasa de resolución se mantuvo similar, con una ligera caída de 2,95 puntos porcentuales en DeepSWE 1.1."
+      ],
+      "body": [
+        "Hugging Face ha publicado un [[fine-tuning|ajuste fino]] de Nemotron 3.5 Decision para predecir cuándo un agente de código puede delegar la ejecución a un modelo más eficiente. El proceso, llamado Switchyard, envía al modelo el historial de la tarea y decide entre \"READY\" y \"NOT_READY\". Cuando la probabilidad de READY supera un umbral, el agente pasa al modelo eficiente, que continúa con la conversación completa y las mismas herramientas.",
+        "En pruebas con los benchmarks Terminal‑Bench 2.1 y DeepSWE 1.1, la política de handoff redujo el gasto en [[api|API]] en un 44,2 % y 39,0 % respectivamente, manteniendo tasas de solución comparables. En Terminal‑Bench, el coste medio por ejecución cayó de 0,22 $ a 0,08 $, mientras que la tasa de éxito subió de 74,16 % a 78,65 % tras el fine‑tuning.",
+        "El modelo se entrenó con [[lora|LoRA]] (rank 16, alpha 32) sobre los pesos pre‑entrenados, conservando la cabeza de decisión congelada. El conjunto de entrenamiento incluyó 52 260 ejemplos etiquetados como READY o NOT_READY, equilibrados en ambas clases. En validación, la precisión mejoró 10,9 puntos porcentuales respecto al modelo base."
+      ],
+      "why": "Este avance permite a los desarrolladores de agentes de código reducir significativamente los costes operativos sin sacrificar la calidad, lo que favorece la adopción de IA en entornos de desarrollo. También muestra el valor del fine‑tuning específico para tareas de control de flujo en agentes.",
+      "context": "Los agentes de código utilizan modelos grandes para generar y ejecutar instrucciones, pero su uso intensivo de API resulta costoso. Cambiar a modelos más pequeños cuando la tarea lo permite es una estrategia ya explorada por NVIDIA Research.",
+      "watch": "Será importante seguir la evolución de los umbrales READY y la integración de Switchyard con otros modelos y plataformas para validar la escalabilidad del enfoque.",
+      "explain": {
+        "principiante": "Imagina que tienes un coche potente para subir una colina y, una vez en la cima, cambias a un coche más pequeño que consume menos gasolina. El ajuste fino enseña al agente cuándo hacer ese cambio.",
+        "intermedio": "El modelo fine‑tuned analiza el historial de llamadas a herramientas y decide, en cada paso, si el modelo grande sigue necesario (READY) o si puede delegar a uno más barato (NOT_READY). Usa LoRA para adaptar la atención sin alterar los pesos base.",
+        "experto": "El fine‑tuning con LoRA mejora la detección de puntos de handoff, reduciendo la latencia y el coste de tokenización en entornos de agente‑código. La política unidireccional de Switchyard permite mantener la coherencia del contexto mientras se optimiza el uso de recursos computacionales."
+      },
+      "concepts": [
+        "fine-tuning",
+        "agente-codigo",
+        "api",
+        "lora"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-17T22:51:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
         }
       ],
       "fullArticle": true,
