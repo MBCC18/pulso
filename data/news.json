@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:09:02.109Z",
+  "generatedAt": "2026-12-18T12:59:54.089Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,64 @@
     }
   ],
   "items": [
+    {
+      "id": "r486cd75f8f",
+      "schema": 2,
+      "title": "Google DeepMind lanza Gemini Titanium, modelo de ciberseguridad de frontera",
+      "dek": "El nuevo modelo está disponible para socios aprobados mediante el nivel Fairwind Beacon, con controles de seguridad reforzados.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
+      "bullets": [
+        "Gemini Titanium se ofrece a socios aprobados a través del nivel Fairwind Beacon del programa Fairwind.",
+        "En pruebas preliminares, investigadores descubrieron más de 100 vulnerabilidades de día cero usando el modelo.",
+        "Alcanzó un 92,2 % de éxito pass@1 en el [[benchmark|benchmark]] SEC-bench Pro, superando a modelos anteriores."
+      ],
+      "body": [
+        "Google DeepMind ha presentado Gemini Titanium, un modelo de IA especializado en ciberdefensa. El modelo se distribuye a socios seleccionados mediante el nuevo nivel Fairwind Beacon, que exige una mayor verificación y controles de seguridad dentro del programa Fairwind.",
+        "Durante una fase de pruebas tempranas, cinco grupos de investigación de ciberseguridad trabajaron con Gemini Titanium durante 48 horas y reportaron más de 100 vulnerabilidades de día cero en sistemas críticos de Internet, todas bajo un proceso de divulgación responsable.",
+        "Gemini Titanium muestra un rendimiento destacado en el benchmark SEC-bench Pro, alcanzando un 92,2 % de éxito pass@1, lo que indica su capacidad para descubrir vulnerabilidades complejas en grandes bases de código."
+      ],
+      "why": "El modelo ofrece a organizaciones y equipos de seguridad una herramienta avanzada para detectar y mitigar vulnerabilidades, reduciendo el riesgo de ataques automatizados. Es relevante para profesionales de ciberseguridad y empresas que dependen de la protección de infraestructuras críticas.",
+      "context": "Los ataques asistidos por IA están aumentando, lo que obliga a los defensores a adoptar soluciones basadas en modelos de aprendizaje profundo. Google ha creado el programa Fairwind para ofrecer acceso controlado a estas capacidades.",
+      "watch": "Se seguirá de cerca la ampliación del acceso a Fairwind Beacon y la evolución de las métricas de rendimiento en futuros benchmarks de seguridad.",
+      "explain": {
+        "principiante": "Gemini Titanium es como un asistente muy especializado que ayuda a los expertos a encontrar fallos en programas informáticos antes de que los hackers los exploten.",
+        "intermedio": "Se trata de un modelo de IA entrenado con datos de seguridad que puede identificar vulnerabilidades, validar su explotabilidad y sugerir parches, alcanzando un 92,2 % de éxito en un benchmark de detección de fallos.",
+        "experto": "Gemini Titanium combina entrenamiento con datos de vulnerabilidades y arquitectura de modelo de frontera para ofrecer capacidades de descubrimiento y explotación de zero‑days, integrado en el programa Fairwind Beacon con gobernanza estricta para usos de alto riesgo."
+      },
+      "concepts": [
+        "benchmark",
+        "modelo",
+        "red-teaming",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "sources": 2,
+      "published": "2026-12-16T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        },
+        {
+          "source": "Google AI",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r3bf7f4bcff",
       "schema": 2,
@@ -693,58 +751,6 @@
           "source": "The Verge",
           "title": "You can talk to Muse on Meta’s AI smart glasses now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1b0d3f6ab7",
-      "schema": 2,
-      "title": "Google DeepMind lanza Gemini Live 1 y Gemini Live Duplex 1",
-      "dek": "Los nuevos modelos permiten conversaciones en tiempo real con audio, vídeo y respuesta simultánea, disponibles hoy en Google AI Studio y la app Gemini.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
-      "bullets": [
-        "Gemini Live Duplex 1 habla, escucha y ve al mismo tiempo, eliminando la necesidad de turnos en la conversación.",
-        "Gemini Live 1 mejora el motor de producción para escalar globalmente y está disponible en la app Gemini para móvil.",
-        "Ambos modelos alcanzan los primeros puestos en los índices Speech‑to‑Speech y VoiceEQ y ofrecen descuento del 95 % en tokens en caché."
-      ],
-      "body": [
-        "Google DeepMind ha presentado Gemini Live 1 y Gemini Live Duplex 1, dos modelos diseñados para conversaciones naturales en tiempo real con audio y vídeo. Gemini Live Duplex 1 es un modelo full‑duplex que puede ver, escuchar y hablar simultáneamente, mientras que Gemini Live 1 optimiza la infraestructura para un despliegue a gran escala.",
-        "Los dos modelos se basan en la arquitectura de Gemini 4 Live, ofreciendo voces más cálidas y expresivas y comprensión visual en tiempo real. En pruebas de la Artificial Analysis Speech‑to‑Speech Index, Gemini Live Duplex 1 se sitúa en el primer puesto y Gemini Live 1 en el tercer puesto, liderando también la tabla VoiceEQ de Hume."
-      ],
-      "why": "Este avance permite interacciones más fluidas con asistentes de IA, beneficiando a desarrolladores y usuarios que buscan colaboración en tiempo real sin interrupciones.",
-      "context": "Hasta ahora, la mayoría de los sistemas de IA operan por turnos, obligando al usuario a esperar la respuesta antes de seguir hablando. Los modelos multimodales combinan texto, audio y visión, pero rara vez gestionan los tres flujos simultáneamente.",
-      "watch": "Seguir la evolución de la API Live Interactions y la adopción de los [[benchmark|benchmarks]] Full‑Duplex‑Bench y VoiceEQ para medir el rendimiento en entornos reales.",
-      "explain": {
-        "principiante": "Imagina una conversación donde tú y la IA pueden hablar y mirarse al mismo tiempo, sin esperar a que el otro termine, como dos personas charlando cara a cara.",
-        "intermedio": "Gemini Live Duplex 1 integra audio, vídeo y generación de voz en un único flujo continuo, permitiendo que el modelo escuche, vea y responda simultáneamente, reduciendo la [[latencia|latencia]] de interacción.",
-        "experto": "El modelo full‑duplex combina streaming de audio‑visual y generación de lenguaje en tiempo real, superando benchmarks de interrupción y calidad de voz, y abre la puerta a aplicaciones de colaboración en tiempo real con costos reducidos gracias al caché de tokens."
-      },
-      "concepts": [
-        "modelo",
-        "benchmark",
-        "streaming",
-        "latencia"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "sources": 1,
-      "published": "2026-12-16T20:03:38.000Z",
-      "readMin": 2,
-      "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
         }
       ],
       "fullArticle": true,
