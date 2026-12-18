@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:59:58.059Z",
+  "generatedAt": "2026-12-18T01:06:15.934Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -105,6 +105,112 @@
           "source": "MIT Technology Review",
           "title": "Making data security an advantage in the AI era",
           "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r59f1bf3e6f",
+      "schema": 2,
+      "title": "Fine‑tuning de Nemotron 3.5 Decision reduce costes de API en agentes de código",
+      "dek": "El modelo ajustado predice cuándo un agente de programación puede pasar a un modelo más eficiente, ahorrando hasta un 44 % del gasto en API sin perder precisión.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información extraída del anuncio oficial de Hugging Face.",
+      "bullets": [
+        "El modelo fine‑tuned detecta el momento óptimo para cambiar a un modelo más barato.",
+        "En Terminal‑Bench 2.1 el coste por ejecución bajó de 0,22 $ a 0,08 $, un 65 % menos.",
+        "La tasa de resolución se mantuvo similar, con una ligera caída de 2,95 puntos porcentuales en DeepSWE 1.1."
+      ],
+      "body": [
+        "Hugging Face ha publicado un [[fine-tuning|ajuste fino]] de Nemotron 3.5 Decision para predecir cuándo un agente de código puede delegar la ejecución a un modelo más eficiente. El proceso, llamado Switchyard, envía al modelo el historial de la tarea y decide entre \"READY\" y \"NOT_READY\". Cuando la probabilidad de READY supera un umbral, el agente pasa al modelo eficiente, que continúa con la conversación completa y las mismas herramientas.",
+        "En pruebas con los benchmarks Terminal‑Bench 2.1 y DeepSWE 1.1, la política de handoff redujo el gasto en [[api|API]] en un 44,2 % y 39,0 % respectivamente, manteniendo tasas de solución comparables. En Terminal‑Bench, el coste medio por ejecución cayó de 0,22 $ a 0,08 $, mientras que la tasa de éxito subió de 74,16 % a 78,65 % tras el fine‑tuning.",
+        "El modelo se entrenó con [[lora|LoRA]] (rank 16, alpha 32) sobre los pesos pre‑entrenados, conservando la cabeza de decisión congelada. El conjunto de entrenamiento incluyó 52 260 ejemplos etiquetados como READY o NOT_READY, equilibrados en ambas clases. En validación, la precisión mejoró 10,9 puntos porcentuales respecto al modelo base."
+      ],
+      "why": "Este avance permite a los desarrolladores de agentes de código reducir significativamente los costes operativos sin sacrificar la calidad, lo que favorece la adopción de IA en entornos de desarrollo. También muestra el valor del fine‑tuning específico para tareas de control de flujo en agentes.",
+      "context": "Los agentes de código utilizan modelos grandes para generar y ejecutar instrucciones, pero su uso intensivo de API resulta costoso. Cambiar a modelos más pequeños cuando la tarea lo permite es una estrategia ya explorada por NVIDIA Research.",
+      "watch": "Será importante seguir la evolución de los umbrales READY y la integración de Switchyard con otros modelos y plataformas para validar la escalabilidad del enfoque.",
+      "explain": {
+        "principiante": "Imagina que tienes un coche potente para subir una colina y, una vez en la cima, cambias a un coche más pequeño que consume menos gasolina. El ajuste fino enseña al agente cuándo hacer ese cambio.",
+        "intermedio": "El modelo fine‑tuned analiza el historial de llamadas a herramientas y decide, en cada paso, si el modelo grande sigue necesario (READY) o si puede delegar a uno más barato (NOT_READY). Usa LoRA para adaptar la atención sin alterar los pesos base.",
+        "experto": "El fine‑tuning con LoRA mejora la detección de puntos de handoff, reduciendo la latencia y el coste de tokenización en entornos de agente‑código. La política unidireccional de Switchyard permite mantener la coherencia del contexto mientras se optimiza el uso de recursos computacionales."
+      },
+      "concepts": [
+        "fine-tuning",
+        "agente-codigo",
+        "api",
+        "lora"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-17T22:51:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r826ff95d40",
+      "schema": 2,
+      "title": "Molmo 3 incorpora punteo y segmentación en vLLM",
+      "dek": "Hugging Face describe cómo ha integrado los cabezales de atención para punteo y segmentación de Molmo 3 en la infraestructura de inferencia vLLM.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "Molmo 3 añade cabezales de atención para punteo y segmentación, evitando la salida de coordenadas en texto.",
+        "La integración en vLLM requiere hacks como tokens ficticios y tensores ampliados para pasar datos de ubicación y características visuales.",
+        "Se permite enviar puntos o máscaras mediante formato de token extendido o JSON, facilitando su uso en aplicaciones multimodales."
+      ],
+      "body": [
+        "Hugging Face ha publicado una guía sobre la incorporación de los nuevos cabezales de punteo y segmentación de Molmo 3 dentro del motor de inferencia vLLM. Molmo 3, sucesor de Molmo 2, combina un modelo de lenguaje, un Vision Transformer y un conector, y sustituye la generación de coordenadas en texto por una cabeza de atención que produce puntos y máscaras de forma más eficiente.",
+        "Para adaptar Molmo 3 a la arquitectura de vLLM, los desarrolladores han introducido varios trucos: añaden tokens ficticios como <|PATCH_591|> para transportar IDs de ubicación dentro de la secuencia de tokens, y utilizan tensores bf16 ampliados que codifican información adicional en dígitos base‑256. Estas modificaciones permiten que la información de posición y de características visuales circule a través del pipeline sin romper la caché de vLLM.",
+        "El sistema acepta tanto entradas en formato de token extendido como objetos JSON que describen puntos o máscaras. El pre‑procesador tokeniza estos datos y los incorpora al flujo de inferencia, manteniendo la compatibilidad con la estructura rígida de vLLM mientras se aprovecha su capacidad de caché para imágenes reutilizadas."
+      ],
+      "why": "Esta integración muestra cómo las limitaciones de la infraestructura de inferencia pueden influir en el diseño de modelos multimodales, información relevante para desarrolladores que construyen aplicaciones VLM eficientes.",
+      "context": "Los VLM tradicionales suelen generar coordenadas como texto, lo que resulta ineficiente. Molmo 3 propone una arquitectura basada en atención para mejorar precisión y velocidad. vLLM es una herramienta de [[codigo-abierto|código abierto]] optimizada para la inferencia de grandes modelos.",
+      "watch": "Se observará si los hacks adoptados se convierten en prácticas estándar o si vLLM evoluciona para soportar nativamente estos tipos de cabezales.",
+      "explain": {
+        "principiante": "Imagina que, en vez de escribir las coordenadas de un punto en una hoja, el modelo señala directamente la posición en la imagen, como si apuntara con el dedo.",
+        "intermedio": "Molmo 3 usa una cabeza de atención que genera puntos y máscaras dentro del propio modelo, evitando convertir esas coordenadas a texto. Para que vLLM lo acepte, se introducen tokens especiales y se codifica información extra en tensores.",
+        "experto": "La integración requiere extensiones al tokenizador y al flujo de [[embeddings|embeddings]], usando tensores bf16 con codificación base‑256 para pasar datos de grounding y características visuales sin romper la caché de vLLM, lo que plantea preguntas sobre la modularidad de los frameworks de inferencia."
+      },
+      "concepts": [
+        "grounding",
+        "embeddings",
+        "vlm",
+        "codigo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-17T19:24:18.000Z",
+      "readMin": 3,
+      "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
         }
       ],
       "fullArticle": true,
@@ -1639,219 +1745,6 @@
           "source": "Hugging Face",
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra88f38f77d",
-      "schema": 2,
-      "title": "OpenAI lanza Skydive, la nueva interfaz de ChatGPT que controla el PC 17 veces más rápido",
-      "dek": "La función, basada en el modelo GPT‑6.1 Terra, permite ejecutar acciones en macOS con voz y muestra anotaciones en pantalla, disponible para usuarios Pro y Business Premium.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "La información proviene de un artículo de The Verge y se corrobora con cobertura de TechCrunch.",
-      "bullets": [
-        "Skydive usa GPT‑6.1 Terra y procesa vídeo en tiempo real, logrando 17 × la velocidad anterior.",
-        "En pruebas OSWorld 2.1 completa una tarea en 2 min contra 11 min antes.",
-        "Los usuarios pueden ver anotaciones, detener la IA y se guardan solo transcripciones bajo supervisión."
-      ],
-      "body": [
-        "OpenAI ha actualizado la aplicación de escritorio de ChatGPT para macOS con una nueva interfaz llamada Skydive. El sistema, alimentado por el modelo GPT‑6.1 Terra, controla el ordenador mediante comandos de voz y puede interactuar con aplicaciones, archivos y navegadores a una velocidad 17 veces superior a la versión anterior.",
-        "Skydive recibe una transmisión de vídeo en directo de la pantalla, lo que le permite entender el contexto y responder con mayor rapidez. Además, muestra dibujos, texto y anotaciones superpuestos para guiar al usuario, por ejemplo señalando dónde hacer clic en una herramienta de edición de imágenes.",
-        "En el [[benchmark|benchmark]] OSWorld 2.1, Skydive completó una tarea en aproximadamente dos minutos, frente a los once minutos que necesitaba la versión previa. La función está disponible para usuarios Pro, excluyendo la zona económica europea, Suiza y Reino Unido, y también para clientes Business Premium. Se planea su llegada a Windows según Bloomberg."
-      ],
-      "why": "Esta mejora acelera la interacción con el ordenador, lo que resulta relevante para profesionales que usan IA para automatizar tareas repetitivas. Además, muestra la evolución de los [[agente|agentes]] de IA en entornos de escritorio.",
-      "context": "En los últimos años, varias empresas, entre ellas Anthropic, Perplexity, Google y Microsoft, han introducido funciones de control de ordenadores mediante IA. OpenAI diferencia su propuesta al usar un modelo [[multimodal|multimodal]] que procesa vídeo en tiempo real en lugar de capturas estáticas.",
-      "watch": "Seguir el despliegue de Skydive en Windows y la respuesta de los reguladores europeos a la recopilación de transcripciones bajo condiciones de seguridad.",
-      "explain": {
-        "principiante": "Skydive es como un asistente que, con tu voz, mueve el ratón y escribe por ti, mostrándote en la pantalla dónde está trabajando.",
-        "intermedio": "Utiliza el modelo GPT‑6.1 Terra, que recibe vídeo en directo de tu pantalla y responde a comandos de voz, ejecutando acciones en aplicaciones con anotaciones visuales.",
-        "experto": "Al combinar un LLM multimodal con procesamiento de vídeo en tiempo real, Skydive reduce la latencia de interacción y abre posibilidades para agentes de IA más autónomos, aunque plantea retos de privacidad y cumplimiento normativo en EEZ y UK."
-      },
-      "concepts": [
-        "benchmark",
-        "modelo",
-        "agente",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-14T19:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r91f25bb736",
-      "schema": 2,
-      "title": "IBM presenta Programmatic Inference para mejorar la precisión de los LLM",
-      "dek": "El método combina un generador de programas y un ejecutor para validar y reparar respuestas, aumentando hasta 5,3 puntos en pruebas de instrucción.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado oficial de IBM Research publicado en Hugging Face.",
-      "bullets": [
-        "ProgInf genera un programa Python que incluye comprobaciones y reintentos automáticos para cada solicitud.",
-        "Con Granite 4.1, la técnica mejora en 4,7‑5,3 puntos la puntuación media en siete [[benchmark|benchmarks]] de seguimiento de instrucciones.",
-        "El modelo de 3 B con ProgInf iguala el rendimiento de un modelo directo de 8 B, reduciendo costes de cómputo."
-      ],
-      "body": [
-        "IBM Research ha desarrollado Programmatic Inference (ProgInf), un enfoque que separa la generación de un programa específico para cada petición y su ejecución. El generador, entrenado con un adaptador [[lora|LoRA]] ligero, escribe código Python que combina llamadas al modelo y validaciones, mientras que el ejecutor utiliza el modelo base Granite sin adaptación.",
-        "En pruebas con Granite 4.1 de 3 B y 8 B, ProgInf aumentó la puntuación media en siete benchmarks de instrucción en 4,7 y 5,3 puntos respectivamente. Además, el modelo de 3 B alcanzó el nivel de rendimiento del modelo directo de 8 B, demostrando una mayor eficiencia.",
-        "El proceso se ejecuta en un entorno sandbox limitado, donde el programa generado incluye verificaciones de formato y contenido. Si una comprobación falla, el sistema reintenta la llamada al modelo con retroalimentación, respetando un presupuesto de intentos predefinido."
-      ],
-      "why": "Esta mejora permite a desarrolladores crear aplicaciones de IA más fiables sin depender de revisiones manuales, lo que acelera la integración de LLM en productos comerciales.",
-      "context": "Los LLM a menudo generan respuestas que cumplen el sentido de la petición pero violan requisitos explícitos, como límites de palabras o formatos estructurados. Métodos previos como PAL o Program of Thoughts introducían código para razonamiento, pero no incluían validación automática.",
-      "watch": "Será importante seguir la adopción de ProgInf en otros modelos y observar si la mejora se mantiene en tareas más complejas o en entornos de producción.",
-      "explain": {
-        "principiante": "Imagina que pides a un asistente que escriba una lista y él revisa cada punto para asegurarse de que cumple tus reglas antes de entregártela.",
-        "intermedio": "ProgInf crea un pequeño programa que llama al modelo y, después de cada respuesta, ejecuta comprobaciones en Python; si falla, vuelve a preguntar al modelo con correcciones.",
-        "experto": "Al entrenar solo el generador con LoRA y usar el modelo base como ejecutor, ProgInf separa la lógica de verificación del modelo, reduciendo la carga de entrenamiento y mejorando la robustez en benchmarks de instrucción y tareas estructuradas."
-      },
-      "concepts": [
-        "modelo",
-        "lora",
-        "inferencia",
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-14T21:49:44.000Z",
-      "readMin": 3,
-      "originalTitle": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "link": "https://huggingface.co/blog/ibm-research/programmatic-inference"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r596894ac2d",
-      "schema": 2,
-      "title": "OpenAI y NORAD lanzan actividades navideñas en ChatGPT",
-      "dek": "Tres nuevas experiencias – diseño de elfos, taller de juguetes y creador de historias – están disponibles en la sección Holiday Workshop de NORAD.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "OpenAI y NORAD amplían su colaboración con tres actividades interactivas dentro de ChatGPT.",
-        "Los usuarios pueden diseñar un elfo, personalizar un juguete y crear una historia navideña usando la IA.",
-        "Las actividades se encuentran en el NORAD Holiday Workshop en www.NORADSanta.org."
-      ],
-      "body": [
-        "OpenAI ha anunciado una nueva experiencia dentro de ChatGPT en colaboración con el North American Aerospace Defense Command (NORAD). La iniciativa, que forma parte del tradicional seguimiento de Santa, incluye tres actividades diseñadas para familias durante la época festiva.",
-        "La primera, \"Dress Your Elf\", permite a los usuarios elegir ropa, peinados, colores y accesorios para crear su propio elfo, y generar una página para colorear mediante ChatGPT. La segunda, \"Toy Workshop\", ofrece la personalización de un juguete con detalles como alas o brillo festivo, y una visualización de cómo quedaría. La tercera, \"Story Creator\", invita a rellenar huecos en clásicos como \"The Nutcracker\" y \"A Christmas Carol\", para que la IA continúe la narración y produzca un relato listo para leer en voz alta.",
-        "Todas las actividades están accesibles a través del NORAD Holiday Workshop, disponible en la web de NORAD (www.NORADSanta.org) junto a otras propuestas navideñas."
-      ],
-      "why": "Esta colaboración muestra cómo los [[llm|modelos de lenguaje]] pueden integrarse en experiencias lúdicas y educativas, ampliando el uso de la IA más allá de entornos profesionales.",
-      "context": "OpenAI ha incorporado funcionalidades interactivas en ChatGPT, mientras que NORAD mantiene su tradición anual de seguir el recorrido de Santa, combinando ambas iniciativas para ofrecer contenido festivo.",
-      "watch": "Se observará la adopción de estas actividades por parte de familias y posibles ampliaciones de la colaboración en futuras ediciones.",
-      "explain": {
-        "principiante": "Imagina que ChatGPT es como un asistente que ayuda a los niños a dibujar un elfo, inventar un juguete o contar una historia de Navidad, todo con solo indicar sus ideas.",
-        "intermedio": "La IA de ChatGPT genera imágenes y textos a partir de las elecciones del usuario, combinando generación de contenido visual y narrativo en tiempo real.",
-        "experto": "La integración de capacidades generativas de LLM en una interfaz de usuario dirigida a consumidores demuestra la expansión de [[api|APIs]] de IA en aplicaciones de ocio, con implicaciones para la personalización de contenido y la gestión de derechos de autor."
-      },
-      "concepts": [
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-14T20:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "link": "https://openai.com/index/norad-tracks-santa-2026"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7de49fa4d9",
-      "schema": 2,
-      "title": "Expertos critican la doble postura de Altman y Amodei sobre el ritmo de la IA",
-      "dek": "Michael I. Jordan y Yann LeCun acusan a los directivos de OpenAI y Anthropic de usar la IA para beneficio propio mientras piden frenar su desarrollo.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
-      "bullets": [
-        "Jordan y LeCun denuncian la contradicción entre los avisos de riesgo y el lanzamiento de modelos más potentes.",
-        "Los expertos señalan que los directivos han firmado declaraciones sobre riesgos, pero continúan acelerando el desarrollo.",
-        "Amodei advirtió en 2025 que la IA podría eliminar la mitad de los empleos de oficina y en 2026 pidió reducir el ritmo de mejora."
-      ],
-      "body": [
-        "En la AI Frontiers Summit 2026, celebrada en París, el profesor Michael I. Jordan y el ganador del Premio Turing Yann LeCun criticaron a Sam Altman (OpenAI) y Dario Amodei (Anthropic) por una supuesta disonancia entre sus declaraciones públicas y sus acciones empresariales.",
-        "Según el artículo de Xataka, ambos investigadores, con casi cuatro décadas de experiencia en IA, acusaron a los directivos de aprovechar el trabajo académico sin haberlo construido y de usar la tecnología como herramienta de marketing, mientras advertían sobre sus riesgos.",
-        "Los críticos recordaron que en 2023 los directivos firmaron una declaración sobre la prioridad global del riesgo de extinción por IA y que Amodei, en 2025, pronosticó la pérdida de la mitad de los empleos de oficina, pidiendo en 2026 una reducción del ritmo de desarrollo."
-      ],
-      "why": "Entender la tensión entre la regulación ética y la presión comercial ayuda a quienes siguen la IA a evaluar la credibilidad de los mensajes de los líderes del sector.",
-      "context": "OpenAI y Anthropic son dos de los principales laboratorios que lanzan [[llm|modelos de lenguaje]] cada año, mientras la comunidad académica lleva décadas investigando la IA.",
-      "watch": "Seguir las próximas declaraciones de Altman y Amodei y la posible adopción de medidas regulatorias sobre el ritmo de desarrollo.",
-      "explain": {
-        "principiante": "Es como si un chef dijera que la comida rápida es peligrosa, pero al mismo tiempo abriera más restaurantes de comida rápida.",
-        "intermedio": "Los directivos de empresas de IA advierten sobre los riesgos de sus modelos, pero continúan entrenando versiones más potentes, lo que genera una contradicción entre discurso y práctica.",
-        "experto": "La crítica destaca una posible falta de alineación entre la gobernanza interna de OpenAI y Anthropic y sus declaraciones públicas, lo que podría influir en la percepción regulatoria y en la confianza del mercado."
-      },
-      "concepts": [
-        "modelo",
-        "llm"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-14T19:10:20.000Z",
-      "readMin": 2,
-      "originalTitle": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
-          "link": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei"
         }
       ],
       "fullArticle": true,
