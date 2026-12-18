@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:59:54.089Z",
+  "generatedAt": "2026-12-18T18:58:28.162Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,429 @@
     }
   ],
   "items": [
+    {
+      "id": "r3aeade938f",
+      "schema": 2,
+      "title": "OpenAI lanza GPT‑Live‑1.2 con video full‑duplex",
+      "dek": "El nuevo modelo de voz permite escuchar, hablar y ver simultáneamente, y ya está disponible para usuarios Plus, Pro, Business y Enterprise.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de OpenAI.",
+      "bullets": [
+        "GPT‑Live‑1.2 combina audio full‑duplex con video en tiempo real, permitiendo que ChatGPT escuche, hable y vea a la vez.",
+        "Se activa por defecto en planes de pago y añade 15 voces nuevas, ampliando a 41 voces en 11 idiomas.",
+        "El modelo está disponible en la [[api|API]], con 10 voces nuevas, y supera a otros modelos en 4 de 5 [[benchmark|benchmarks]] de video y voz."
+      ],
+      "body": [
+        "OpenAI ha presentado GPT‑Live‑1.2, la versión más avanzada de su modelo de voz, que incorpora soporte nativo para video full‑duplex. Con esta arquitectura, el modelo puede escuchar, hablar y procesar imágenes de la cámara o pantalla compartida simultáneamente, ofreciendo respuestas en tiempo real.",
+        "El modelo pasa a ser el predeterminado para usuarios Plus, Pro, Business y Enterprise en la aplicación ChatGPT, y también para usuarios Free y Go bajo el nombre GPT‑Live‑1.2 Quip. Se añaden 15 voces nuevas en varios idiomas, alcanzando un total de 41 voces en 11 lenguas.",
+        "Los desarrolladores pueden acceder a GPT‑Live‑1.2 a través de la OpenAI API, con 10 voces adicionales. En pruebas internas, el modelo obtuvo mejores resultados que cualquier otro en 4 de 5 benchmarks de video y en 4 de 5 benchmarks de voz."
+      ],
+      "why": "Esta mejora amplía las posibilidades de interacción [[multimodal|multimodal]], facilitando casos como asistencia paso a paso, traducción visual y apoyo a personas con discapacidad. Es relevante para usuarios y desarrolladores que integran IA en productos de asistencia y experiencias interactivas.",
+      "context": "Los modelos GPT‑Live anteriores introdujeron audio full‑duplex, permitiendo escuchar y hablar al mismo tiempo. La incorporación de video completa la evolución hacia sistemas multimodales que procesan varios canales simultáneamente.",
+      "watch": "Seguir la adopción de la API con video full‑duplex y la disponibilidad de nuevas voces en más idiomas, así como la respuesta del mercado a estas capacidades.",
+      "explain": {
+        "principiante": "Imagina una videollamada en la que la IA no solo te escucha, sino que también mira lo que tienes delante y te ayuda en tiempo real, como si fuera un asistente visual.",
+        "intermedio": "GPT‑Live‑1.2 combina una arquitectura de audio full‑duplex con procesamiento de vídeo, permitiendo que el modelo reciba y analice audio y fotogramas simultáneamente, y genere respuestas habladas al instante.",
+        "experto": "La extensión de la arquitectura full‑duplex a video implica sincronización de flujos de audio y visión, aumentando la carga de inferencia pero mejorando la latencia de interacción. La disponibilidad en la API abre oportunidades para agentes multimodales en entornos de atención al cliente y accesibilidad."
+      },
+      "concepts": [
+        "api",
+        "arquitectura",
+        "benchmark",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-18T08:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "source": "Hacker News",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd7e1ba763c",
+      "schema": 2,
+      "title": "OpenAI lanza la beta de Intelligent UI para respuestas visuales en ChatGPT",
+      "dek": "El nuevo sistema permite que ChatGPT genere interfaces interactivas, combinando HTML y tarjetas predefinidas para respuestas más ricas.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por OpenAI en su blog oficial.",
+      "bullets": [
+        "Intelligent UI introduce un formato de respuesta que incluye interfaces visuales y componentes interactivos.",
+        "Se ha desarrollado un compilador del lado del servidor, un runtime cliente y renderizadores nativos para soportar el nuevo formato.",
+        "La beta está disponible para 50 equipos internos, con aprobación previa de los departamentos de Diseño y Soporte."
+      ],
+      "body": [
+        "OpenAI ha anunciado la beta de Intelligent UI, un sistema que amplía las respuestas de ChatGPT más allá del texto plano. El objetivo es permitir que el modelo genere interfaces específicas para cada respuesta, como diagramas o tarjetas interactivas, sin perder la velocidad característica del chat.",
+        "Para conseguirlo, el equipo ha creado un compilador del lado del servidor, un runtime en el cliente y renderizadores nativos que interpretan el nuevo formato de respuesta. Estas piezas forman la mayor actualización del motor de respuestas de ChatGPT desde su lanzamiento inicial.",
+        "La fase beta se abrirá a 50 equipos internos, previa autorización de los departamentos de Diseño y Soporte. OpenAI espera que este enfoque mejore la usabilidad de respuestas complejas, combinando la flexibilidad del HTML con la pulcritud de tarjetas predefinidas."
+      ],
+      "why": "Esta mejora permite a los usuarios obtener respuestas más comprensibles y accionables, especialmente en tareas que requieren visualizaciones o interacciones. Es relevante para desarrolladores y usuarios avanzados que dependen de ChatGPT para flujos de trabajo complejos.",
+      "context": "Hasta ahora, ChatGPT utilizaba Markdown como formato de respuesta, limitado a texto y formato básico. OpenAI había probado HTML inline y tarjetas preconstruidas, pero cada opción tenía limitaciones de rendimiento o flexibilidad.",
+      "watch": "Se deberá seguir la evolución de la beta, la ampliación a más usuarios y la integración de nuevas tarjetas o componentes interactivos.",
+      "explain": {
+        "principiante": "Imagínate que ChatGPT ya no solo escribe palabras, sino que también puede dibujar diagramas o mostrar botones para que interactúes directamente en la conversación.",
+        "intermedio": "Intelligent UI añade un nuevo formato de respuesta que combina HTML y tarjetas predefinidas, gestionado por un compilador y un runtime que renderizan la interfaz en tiempo real dentro del chat.",
+        "experto": "La arquitectura introduce un compilador server‑side que traduce la salida del [[llm|LLM]] a un DSL visual, un runtime cliente que interpreta el DSL y renderizadores nativos que garantizan latencia mínima, lo que abre la puerta a interfaces [[multimodal|multimodales]] sin sacrificar la eficiencia de token."
+      },
+      "concepts": [
+        "modelo",
+        "llm",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-18T08:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re86c773126",
+      "schema": 2,
+      "title": "El idioma del prompt reduce el WER de Nemotron 3.5 Transcribe en árabe",
+      "dek": "Un prompt en árabe disminuye el error de transcripción en 11,28 puntos frente a uno en inglés en el conjunto SADA.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Los resultados provienen del artículo oficial de Hugging Face con datos experimentales.",
+      "bullets": [
+        "En el conjunto SADA (6.189 clips) el WER bajó 19,9 % con instrucción en árabe frente a inglés.",
+        "El cambio de idioma del [[prompt|prompt]] explica 9,24 puntos del descenso, al evitar escrituras no árabes.",
+        "Pruebas de traducción cruzada muestran que tanto el idioma como la redacción del prompt influyen en la mejora."
+      ],
+      "body": [
+        "Hugging Face evaluó Nemotron 3.5 Transcribe, un modelo de reconocimiento de voz que sigue instrucciones, usando dos prompts diferentes para transcribir audio en árabe. El conjunto de prueba SADA, con 6.189 clips, mantuvo fijos audio, pesos del modelo y parámetros de decodificación, variando solo la instrucción textual.",
+        "Con la instrucción en inglés que pedía \"Use Arabic script only\", el modelo generó texto en escrituras no árabes en 2.317 clips. Al cambiar la instrucción al árabe, solo 422 clips presentaron salida no árabe y el WER total disminuyó 11,28 puntos. Análisis adicionales con traducciones cruzadas confirmaron que tanto el idioma del prompt como su redacción aportan a la mejora.",
+        "El estudio también comparó los resultados en los seis conjuntos del Open Universal Arabic ASR Leaderboard, observando reducciones de error aunque con hardware distinto. La arquitectura del modelo combina un codificador de audio que produce [[embeddings|embeddings]] y un modelo de lenguaje que genera la transcripción a partir de esos embeddings y la instrucción del usuario."
+      ],
+      "why": "Entender cómo el idioma del prompt afecta la precisión es clave para desarrollar sistemas de ASR multilingüe. La noticia es relevante para investigadores y desarrolladores que integran modelos de transcripción en aplicaciones con usuarios de diferentes lenguas.",
+      "context": "Los modelos de reconocimiento de voz que siguen instrucciones permiten especificar formato, idioma y estilo de salida. En árabe, la escritura correcta es esencial para la legibilidad y la evaluación de calidad.",
+      "watch": "Se deberá observar si futuras versiones del modelo reducen la dependencia del idioma del prompt y si se confirman estos hallazgos en otros conjuntos de datos y hardware.",
+      "explain": {
+        "principiante": "Es como pedir a un traductor que escriba en español o en inglés: si le das la orden en español, suele usar mejor las palabras y la ortografía española.",
+        "intermedio": "El modelo recibe una instrucción textual y el audio; al cambiar el idioma de la instrucción, influye en cómo el modelo elige los caracteres iniciales del texto, mejorando la coincidencia con la escritura árabe.",
+        "experto": "El prompt en árabe guía al tokenizador a seleccionar tokens de script árabe desde el primer paso, reduciendo errores de codificación de caracteres y mejorando el WER, especialmente en clips donde el modelo tiende a producir scripts alternativos."
+      },
+      "concepts": [
+        "prompt",
+        "embeddings",
+        "modelo",
+        "leaderboard"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-18T05:00:13.000Z",
+      "readMin": 3,
+      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r73dd2a7b88",
+      "schema": 2,
+      "title": "OpenAI lanza ChatGPT for Marketing, un plugin para campañas integradas",
+      "dek": "El nuevo plugin conecta ChatGPT con herramientas de marketing y permite generar campañas completas a partir de una sola idea, según el anuncio oficial de OpenAI.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI sobre el lanzamiento del plugin.",
+      "bullets": [
+        "El plugin extrae contexto de guías, plantillas y datos de plataformas como Dropbox, Notion o Slack.",
+        "Integra fuentes externas como Ahrefs, SurveyMonkey o Adobe Creative Cloud para investigación y creación de contenidos.",
+        "Permite planificar, diseñar, lanzar y medir campañas desde herramientas como Asana, Figma o HubSpot."
+      ],
+      "body": [
+        "OpenAI ha presentado ChatGPT for Marketing, un plugin que amplía las capacidades de ChatGPT al entorno de marketing. El sistema se conecta a las aplicaciones que los equipos ya utilizan, como Dropbox, Notion, Slack o Adobe Creative Cloud, y extrae guías de marca, investigaciones y campañas anteriores para generar propuestas coherentes y alineadas con la identidad corporativa.",
+        "El plugin aprende el proceso interno del usuario al indicar dónde se almacena la información relevante. Cada interacción incorpora datos de fuentes externas –por ejemplo, búsquedas en Ahrefs, encuestas en SurveyMonkey o análisis de competidores mediante Exa– para ofrecer ideas de audiencia, mensajes y canales. Además, permite crear briefs, diseños, videos y medir resultados mediante integraciones con Asana, Figma, HubSpot o Adobe Customer Journey Analytics.",
+        "La disponibilidad del Marketing plugin depende del plan, la región y la configuración del espacio de trabajo. OpenAI indica que los usuarios deben instalar el plugin, conectar sus herramientas y definir los recursos de marca para que ChatGPT pueda utilizarlos en futuros proyectos."
+      ],
+      "why": "Este lanzamiento facilita a los profesionales del marketing automatizar gran parte del proceso creativo y analítico, reduciendo la carga operativa y potenciando la consistencia de la marca. Es relevante para quienes siguen la IA aplicada a la productividad y la generación de contenidos.",
+      "context": "OpenAI ha venido ampliando la funcionalidad de ChatGPT mediante plugins que permiten su integración con aplicaciones externas. La tendencia actual es combinar [[llm|modelos de lenguaje]] con datos empresariales para ofrecer soluciones específicas de dominio, como el marketing.",
+      "watch": "Será importante observar la adopción del plugin en diferentes planes y regiones, así como la evolución de sus capacidades de integración y privacidad de datos.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que, además de conversar, puede buscar en tus carpetas y herramientas de trabajo para crear una campaña publicitaria completa a partir de una sola idea.",
+        "intermedio": "ChatGPT for Marketing es un plugin que conecta el modelo de lenguaje con [[api|APIs]] de herramientas de marketing, extrayendo contexto como guías de marca y datos de investigación para generar contenidos y planes de campaña.",
+        "experto": "El plugin extiende la arquitectura de ChatGPT mediante llamadas a APIs externas, permitiendo la ingestión de datos estructurados y no estructurados en tiempo real, lo que plantea desafíos de latencia, seguridad y gobernanza de datos en entornos empresariales."
+      },
+      "concepts": [
+        "llm",
+        "api",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-18T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Market beyond your means",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Market beyond your means",
+          "link": "https://openai.com/index/market-beyond-your-means"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2bce7c1a02",
+      "schema": 2,
+      "title": "Hugging Face lanza adaptador LoRA para Qwen4‑35B que reduce tokens y mejora eficiencia",
+      "dek": "El nuevo adaptador de bajo rango permite un 21 % menos de tokens por intento en SWE‑bench Pro Hard, manteniendo la tasa de éxito del modelo base.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "El adaptador Qwen4‑35B‑A3B reduce un 21 % los [[token|tokens]] de salida por intento en el nivel de razonamiento alto.",
+        "La tasa de resolución se mantiene en 69,3 % (avg@3) tanto para el modelo base como para el adaptador.",
+        "Se entrena con [[lora|LoRA]] y [[aprendizaje-refuerzo|aprendizaje por refuerzo]] (GRPO) manteniendo congelado el modelo base."
+      ],
+      "body": [
+        "Hugging Face ha publicado un adaptador de bajo rango (LoRA) para el modelo Qwen4‑35B‑A3B, diseñado para operar en los tres niveles de esfuerzo de razonamiento (bajo, alto y extra‑alto) del agente de codificación Pi. En la prueba SWE‑bench Pro Hard, el adaptador consigue un 21 % menos de tokens generados por intento en el nivel alto, sin perder la tasa de éxito del 69,3 % que alcanza el modelo base.",
+        "Los adaptadores, entrenados mediante aprendizaje por refuerzo dentro de un \"harness\" de agente, utilizan la técnica LoRA para añadir pesos sin modificar el modelo base. El proceso emplea el entrenador AsyncGRPOTrainer de TRL y el conjunto de datos UltraTerminal, que contiene 447 tareas de ingeniería de software y terminales replicadas en los tres niveles de esfuerzo.",
+        "Según el artículo, los beneficios obtenidos en un nivel de razonamiento no se trasladan de forma fiable a los demás, probablemente por cambios en la instrucción del prompt‑sistema que indica el nivel de esfuerzo. La publicación también incluye una comparación con otras metodologías que entrenan simultáneamente varios niveles de razonamiento."
+      ],
+      "why": "Este adaptador permite a los desarrolladores ejecutar modelos más eficientes localmente, reduciendo costes de cómputo y tiempo de respuesta en tareas de programación. Es relevante para quienes siguen la evolución de los LLMs y buscan soluciones de bajo consumo.",
+      "context": "Los adaptadores LoRA son extensiones ligeras que ajustan modelos grandes sin necesidad de re‑entrenar todo el modelo. En IA de código, la eficiencia de tokens y llamadas a herramientas es crucial para la viabilidad práctica.",
+      "watch": "Seguir la disponibilidad del adaptador en formato GGUF y su adopción por la comunidad, así como posibles mejoras en la transferencia entre niveles de razonamiento.",
+      "explain": {
+        "principiante": "Imagina que añades una pequeña pieza a un coche que le permite usar menos gasolina sin cambiar el motor. El adaptador hace lo mismo con el modelo de IA, usando menos palabras para resolver el mismo problema.",
+        "intermedio": "El adaptador LoRA añade un conjunto reducido de pesos entrenados con aprendizaje por refuerzo, manteniendo congelado el modelo base. Así se optimiza la generación de tokens y se mejora la eficiencia en tareas de código.",
+        "experto": "Al entrenar con GRPO en los tres niveles de esfuerzo y usar una penalización lineal de longitud, el adaptador logra reducir la longitud de salida sin afectar la tasa de éxito, lo que sugiere una mejor relación señal‑ruido en la política de generación."
+      },
+      "concepts": [
+        "lora",
+        "aprendizaje-refuerzo",
+        "benchmark",
+        "token"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-18T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r826ff95d40",
+      "schema": 2,
+      "title": "Molmo 3 incorpora punteo y segmentación en vLLM",
+      "dek": "Hugging Face describe cómo ha integrado los cabezales de atención para punteo y segmentación de Molmo 3 en la infraestructura de inferencia vLLM.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
+      "bullets": [
+        "Molmo 3 añade cabezales de atención para punteo y segmentación, evitando la salida de coordenadas en texto.",
+        "La integración en vLLM requiere hacks como tokens ficticios y tensores ampliados para pasar datos de ubicación y características visuales.",
+        "Se permite enviar puntos o máscaras mediante formato de token extendido o JSON, facilitando su uso en aplicaciones multimodales."
+      ],
+      "body": [
+        "Hugging Face ha publicado una guía sobre la incorporación de los nuevos cabezales de punteo y segmentación de Molmo 3 dentro del motor de inferencia vLLM. Molmo 3, sucesor de Molmo 2, combina un modelo de lenguaje, un Vision Transformer y un conector, y sustituye la generación de coordenadas en texto por una cabeza de atención que produce puntos y máscaras de forma más eficiente.",
+        "Para adaptar Molmo 3 a la arquitectura de vLLM, los desarrolladores han introducido varios trucos: añaden tokens ficticios como <|PATCH_591|> para transportar IDs de ubicación dentro de la secuencia de tokens, y utilizan tensores bf16 ampliados que codifican información adicional en dígitos base‑256. Estas modificaciones permiten que la información de posición y de características visuales circule a través del pipeline sin romper la caché de vLLM.",
+        "El sistema acepta tanto entradas en formato de token extendido como objetos JSON que describen puntos o máscaras. El pre‑procesador tokeniza estos datos y los incorpora al flujo de inferencia, manteniendo la compatibilidad con la estructura rígida de vLLM mientras se aprovecha su capacidad de caché para imágenes reutilizadas."
+      ],
+      "why": "Esta integración muestra cómo las limitaciones de la infraestructura de inferencia pueden influir en el diseño de modelos multimodales, información relevante para desarrolladores que construyen aplicaciones VLM eficientes.",
+      "context": "Los VLM tradicionales suelen generar coordenadas como texto, lo que resulta ineficiente. Molmo 3 propone una arquitectura basada en atención para mejorar precisión y velocidad. vLLM es una herramienta de [[codigo-abierto|código abierto]] optimizada para la inferencia de grandes modelos.",
+      "watch": "Se observará si los hacks adoptados se convierten en prácticas estándar o si vLLM evoluciona para soportar nativamente estos tipos de cabezales.",
+      "explain": {
+        "principiante": "Imagina que, en vez de escribir las coordenadas de un punto en una hoja, el modelo señala directamente la posición en la imagen, como si apuntara con el dedo.",
+        "intermedio": "Molmo 3 usa una cabeza de atención que genera puntos y máscaras dentro del propio modelo, evitando convertir esas coordenadas a texto. Para que vLLM lo acepte, se introducen tokens especiales y se codifica información extra en tensores.",
+        "experto": "La integración requiere extensiones al tokenizador y al flujo de [[embeddings|embeddings]], usando tensores bf16 con codificación base‑256 para pasar datos de grounding y características visuales sin romper la caché de vLLM, lo que plantea preguntas sobre la modularidad de los frameworks de inferencia."
+      },
+      "concepts": [
+        "grounding",
+        "embeddings",
+        "vlm",
+        "codigo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-17T19:24:18.000Z",
+      "readMin": 3,
+      "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra86e5ce9a3",
+      "schema": 2,
+      "title": "Una IA genera y reproduce en 3D una llave doméstica",
+      "dek": "El autor usó Claude con Opus 5.5 para modelar una llave a partir de fotos y la imprimió en PLA, aunque la pieza resultó frágil.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
+      "bullets": [
+        "Claude (Opus 5.5) creó un modelo 3D de la llave a partir de cuatro fotos sin escala.",
+        "La impresión en PLA con capas de 0,08 mm y 100 % de relleno produjo una pieza ligera y frágil.",
+        "Con una segunda foto del bombín la IA generó una llave que encajó, pero el material no soportó la fuerza de la cerradura."
+      ],
+      "body": [
+        "El autor del artículo subió cuatro imágenes de una llave antigua a Claude, usando el modelo Opus 5.5 con alto nivel de esfuerzo, y solicitó la recreación en 3D. La IA detectó la forma, extrajo medidas de internet y entregó un archivo STL que luego se imprimió en una impresora doméstica.",
+        "La primera versión era demasiado grande; al añadir una foto del frente con una referencia de escala, la segunda versión se acercó mucho más a la llave original. La pieza se imprimió en PLA con capas de 0,08 mm y un relleno total, tardando siete minutos y pesando 1,95 g.",
+        "Aunque la llave impresa encajó en el bombín tras una tercera iteración, el material PLA se dobló antes de poder abrir la puerta, demostrando que la limitación principal es la resistencia del filamento y no la capacidad de la IA para generar el modelo."
+      ],
+      "why": "Esta prueba muestra que las IA [[multimodal|multimodales]] pueden crear modelos físicos a partir de imágenes, pero también subraya la brecha entre la generación digital y los requisitos de materiales para aplicaciones de seguridad.",
+      "context": "Los modelos multimodales como Claude pueden combinar visión y lenguaje para producir objetos 3D. La impresión 3D doméstica permite materializar esos diseños, aunque la calidad depende del filamento usado.",
+      "watch": "Será relevante observar si aparecen materiales más resistentes y asequibles para imprimir llaves y si las IA incorporan calibraciones automáticas de escala.",
+      "explain": {
+        "principiante": "Imagina que le das a un programa una foto de tu llave y le pides que haga una copia que puedas imprimir en una máquina casera; la copia sale, pero el plástico usado es demasiado débil para abrir la puerta.",
+        "intermedio": "Claude analizó las fotos, estimó dimensiones usando datos de internet y generó un modelo STL. La impresora 3D construyó la pieza capa a capa con PLA, un material barato pero poco resistente a torsiones.",
+        "experto": "El experimento evidencia la capacidad de los LLM multimodales para inferir geometrías a partir de datos visuales limitados, pero también revela la necesidad de integrar calibración de escala y selección de materiales de alta resistencia para aplicaciones de cerrajería."
+      },
+      "concepts": [
+        "ia",
+        "modelo",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-18T18:01:08.000Z",
+      "readMin": 3,
+      "originalTitle": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
+          "link": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re54c613aa5",
+      "schema": 2,
+      "title": "Nuevos skimmers de tarjetas usan WebRTC para evadir detección",
+      "dek": "Más de 100 sitios de e‑commerce comprometidos desde septiembre emplean canales WebRTC y posibles técnicas de IA para robar datos de pago.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Ars Technica basado en reportes de InfoHawk y otras firmas de seguridad.",
+      "bullets": [
+        "InfoHawk detectó skimmers en 64 sitios desde septiembre, incluyendo lowes.com y spectrum.com.",
+        "Los datos se exfiltran mediante canales WebRTC, evitando la inspección de tráfico HTTP tradicional.",
+        "Se sospecha que la IA facilita la búsqueda de vulnerabilidades y la generación de rutas de ataque, aunque no hay evidencia directa."
+      ],
+      "body": [
+        "Según un informe de la firma de seguridad InfoHawk, más de 100 sitios de comercio electrónico han sido infectados con código que roba datos de tarjetas de crédito. Entre los afectados se encuentran lowes.com, spectrum.com y vevor.com, que en noviembre recibieron 77 millones de visitas combinadas.",
+        "Los atacantes modifican archivos de procesamiento de pagos para insertar un cargador que abre un canal cifrado WebRTC hacia un servidor controlado. Este método evita la inspección de herramientas de seguridad que se centran en peticiones HTTP, y el tráfico suele pasar por el relé TURN de Cloudflare, dificultando su detección.",
+        "InfoHawk sugiere que la IA está cambiando la economía de este tipo de ataques, permitiendo buscar puntos débiles a gran escala y probar múltiples rutas de exfiltración. Aunque no se ha confirmado el uso de IA en los casos analizados, la variedad de técnicas observadas respalda la hipótesis."
+      ],
+      "why": "Entender estas técnicas ayuda a profesionales de ciberseguridad a adaptar sus defensas y a usuarios a reconocer la creciente sofisticación de los fraudes online.",
+      "context": "Los skimmers de tarjetas son scripts que capturan datos de pago en sitios vulnerables. Tradicionalmente utilizaban peticiones HTTP, lo que facilitaba su detección mediante análisis de tráfico.",
+      "watch": "Se debe seguir la evolución de los canales WebRTC usados para exfiltración y cualquier evidencia de automatización basada en IA en futuros ataques.",
+      "explain": {
+        "principiante": "Los ladrones han puesto un pequeño programa en páginas de compra que, en lugar de enviar la información por los caminos habituales, la envía por una vía de videollamadas que los filtros de seguridad no revisan.",
+        "intermedio": "Los skimmers modifican scripts de pago para abrir un canal cifrado WebRTC, que permite transmitir datos directamente a un servidor sin pasar por inspecciones HTTP, y pueden estar apoyados por IA para localizar vulnerabilidades rápidamente.",
+        "experto": "El uso de WebRTC y relés TURN de Cloudflare como canal de exfiltración reduce la visibilidad en sistemas de detección basados en inspección de paquetes. La posible integración de IA para automatizar la identificación de puntos de inserción sugiere una mayor escala y rapidez en la generación de ataques dirigidos."
+      },
+      "concepts": [
+        "endpoint"
+      ],
+      "sensitive": false,
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "sources": 1,
+      "published": "2026-12-18T17:23:52.000Z",
+      "readMin": 2,
+      "originalTitle": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r486cd75f8f",
       "schema": 2,
@@ -163,112 +586,6 @@
           "source": "MIT Technology Review",
           "title": "Making data security an advantage in the AI era",
           "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re86c773126",
-      "schema": 2,
-      "title": "El idioma del prompt reduce el WER de Nemotron 3.5 Transcribe en árabe",
-      "dek": "Un prompt en árabe disminuye el error de transcripción en 11,28 puntos frente a uno en inglés en el conjunto SADA.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Los resultados provienen del artículo oficial de Hugging Face con datos experimentales.",
-      "bullets": [
-        "En el conjunto SADA (6.189 clips) el WER bajó 19,9 % con instrucción en árabe frente a inglés.",
-        "El cambio de idioma del [[prompt|prompt]] explica 9,24 puntos del descenso, al evitar escrituras no árabes.",
-        "Pruebas de traducción cruzada muestran que tanto el idioma como la redacción del prompt influyen en la mejora."
-      ],
-      "body": [
-        "Hugging Face evaluó Nemotron 3.5 Transcribe, un modelo de reconocimiento de voz que sigue instrucciones, usando dos prompts diferentes para transcribir audio en árabe. El conjunto de prueba SADA, con 6.189 clips, mantuvo fijos audio, pesos del modelo y parámetros de decodificación, variando solo la instrucción textual.",
-        "Con la instrucción en inglés que pedía \"Use Arabic script only\", el modelo generó texto en escrituras no árabes en 2.317 clips. Al cambiar la instrucción al árabe, solo 422 clips presentaron salida no árabe y el WER total disminuyó 11,28 puntos. Análisis adicionales con traducciones cruzadas confirmaron que tanto el idioma del prompt como su redacción aportan a la mejora.",
-        "El estudio también comparó los resultados en los seis conjuntos del Open Universal Arabic ASR Leaderboard, observando reducciones de error aunque con hardware distinto. La arquitectura del modelo combina un codificador de audio que produce [[embeddings|embeddings]] y un modelo de lenguaje que genera la transcripción a partir de esos embeddings y la instrucción del usuario."
-      ],
-      "why": "Entender cómo el idioma del prompt afecta la precisión es clave para desarrollar sistemas de ASR multilingüe. La noticia es relevante para investigadores y desarrolladores que integran modelos de transcripción en aplicaciones con usuarios de diferentes lenguas.",
-      "context": "Los modelos de reconocimiento de voz que siguen instrucciones permiten especificar formato, idioma y estilo de salida. En árabe, la escritura correcta es esencial para la legibilidad y la evaluación de calidad.",
-      "watch": "Se deberá observar si futuras versiones del modelo reducen la dependencia del idioma del prompt y si se confirman estos hallazgos en otros conjuntos de datos y hardware.",
-      "explain": {
-        "principiante": "Es como pedir a un traductor que escriba en español o en inglés: si le das la orden en español, suele usar mejor las palabras y la ortografía española.",
-        "intermedio": "El modelo recibe una instrucción textual y el audio; al cambiar el idioma de la instrucción, influye en cómo el modelo elige los caracteres iniciales del texto, mejorando la coincidencia con la escritura árabe.",
-        "experto": "El prompt en árabe guía al tokenizador a seleccionar tokens de script árabe desde el primer paso, reduciendo errores de codificación de caracteres y mejorando el WER, especialmente en clips donde el modelo tiende a producir scripts alternativos."
-      },
-      "concepts": [
-        "prompt",
-        "embeddings",
-        "modelo",
-        "leaderboard"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-18T05:00:13.000Z",
-      "readMin": 3,
-      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r826ff95d40",
-      "schema": 2,
-      "title": "Molmo 3 incorpora punteo y segmentación en vLLM",
-      "dek": "Hugging Face describe cómo ha integrado los cabezales de atención para punteo y segmentación de Molmo 3 en la infraestructura de inferencia vLLM.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "Molmo 3 añade cabezales de atención para punteo y segmentación, evitando la salida de coordenadas en texto.",
-        "La integración en vLLM requiere hacks como tokens ficticios y tensores ampliados para pasar datos de ubicación y características visuales.",
-        "Se permite enviar puntos o máscaras mediante formato de token extendido o JSON, facilitando su uso en aplicaciones multimodales."
-      ],
-      "body": [
-        "Hugging Face ha publicado una guía sobre la incorporación de los nuevos cabezales de punteo y segmentación de Molmo 3 dentro del motor de inferencia vLLM. Molmo 3, sucesor de Molmo 2, combina un modelo de lenguaje, un Vision Transformer y un conector, y sustituye la generación de coordenadas en texto por una cabeza de atención que produce puntos y máscaras de forma más eficiente.",
-        "Para adaptar Molmo 3 a la arquitectura de vLLM, los desarrolladores han introducido varios trucos: añaden tokens ficticios como <|PATCH_591|> para transportar IDs de ubicación dentro de la secuencia de tokens, y utilizan tensores bf16 ampliados que codifican información adicional en dígitos base‑256. Estas modificaciones permiten que la información de posición y de características visuales circule a través del pipeline sin romper la caché de vLLM.",
-        "El sistema acepta tanto entradas en formato de token extendido como objetos JSON que describen puntos o máscaras. El pre‑procesador tokeniza estos datos y los incorpora al flujo de inferencia, manteniendo la compatibilidad con la estructura rígida de vLLM mientras se aprovecha su capacidad de caché para imágenes reutilizadas."
-      ],
-      "why": "Esta integración muestra cómo las limitaciones de la infraestructura de inferencia pueden influir en el diseño de modelos multimodales, información relevante para desarrolladores que construyen aplicaciones VLM eficientes.",
-      "context": "Los VLM tradicionales suelen generar coordenadas como texto, lo que resulta ineficiente. Molmo 3 propone una arquitectura basada en atención para mejorar precisión y velocidad. vLLM es una herramienta de [[codigo-abierto|código abierto]] optimizada para la inferencia de grandes modelos.",
-      "watch": "Se observará si los hacks adoptados se convierten en prácticas estándar o si vLLM evoluciona para soportar nativamente estos tipos de cabezales.",
-      "explain": {
-        "principiante": "Imagina que, en vez de escribir las coordenadas de un punto en una hoja, el modelo señala directamente la posición en la imagen, como si apuntara con el dedo.",
-        "intermedio": "Molmo 3 usa una cabeza de atención que genera puntos y máscaras dentro del propio modelo, evitando convertir esas coordenadas a texto. Para que vLLM lo acepte, se introducen tokens especiales y se codifica información extra en tensores.",
-        "experto": "La integración requiere extensiones al tokenizador y al flujo de [[embeddings|embeddings]], usando tensores bf16 con codificación base‑256 para pasar datos de grounding y características visuales sin romper la caché de vLLM, lo que plantea preguntas sobre la modularidad de los frameworks de inferencia."
-      },
-      "concepts": [
-        "grounding",
-        "embeddings",
-        "vlm",
-        "codigo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-17T19:24:18.000Z",
-      "readMin": 3,
-      "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
         }
       ],
       "fullArticle": true,
@@ -635,64 +952,6 @@
           "source": "Google AI",
           "title": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc082269cff",
-      "schema": 2,
-      "title": "Gemini 4 acelera investigaciones en física cuántica y predicción de proteínas",
-      "dek": "Google DeepMind muestra casos de uso de Gemini 4 en pruebas de pruebas cuánticas y mejora de estructuras proteicas en el piloto Antigravity.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
-      "bullets": [
-        "Gemini 4 verificó formalmente una prueba de memoria cuántica pasiva en 3D, usando Lean 4.",
-        "En la competición CASP17, los [[agente|agentes]] Gemini aumentaron la precisión media de AlphaFold 3 de 0,66 a 0,84 TM‑score.",
-        "Más de 10 000 investigadores participan en el piloto gratuito de Gemini en la plataforma Google Antigravity."
-      ],
-      "body": [
-        "Google DeepMind ha publicado nuevos estudios de caso que ilustran cómo Gemini 4, integrado en la plataforma de IA agente Google Antigravity, ayuda a científicos a acelerar trabajos en física cuántica y biología estructural. En colaboración con el profesor Patrick Hayden de Stanford, los investigadores formalizaron en Lean 4 una prueba de que la memoria cuántica pasiva en tres dimensiones es matemáticamente posible, superando limitaciones históricas del campo.",
-        "En el ámbito de la predicción de estructuras proteicas, Gemini 4 se empleó en una corrida autónoma sobre los objetivos más difíciles de CASP17. El agente generó secuencias evolutivas complementarias y dirigió a AlphaFold 3, logrando elevar la puntuación media TM‑score de 0,66 a 0,84 y duplicar los casos con predicciones cercanas a la experimentación (TM‑score ≥ 0,90).",
-        "El programa piloto de acceso gratuito a Gemini en Antigravity ya cuenta con más de 10 000 científicos de distintas disciplinas, que utilizan los flujos de trabajo agentes para escribir scripts, ejecutar simulaciones y validar resultados tanto en entornos computacionales como en laboratorios húmedos."
-      ],
-      "why": "Esta iniciativa muestra cómo la IA agente puede reducir tiempos de simulación y mejorar la precisión de predicciones biológicas, beneficiando a investigadores que dependen de herramientas de modelado avanzado.",
-      "context": "Gemini 4 es la última generación de modelos de gran escala de Google DeepMind, diseñada para operar como agente autónomo dentro de plataformas como Antigravity. La predicción de proteínas y la verificación de pruebas cuánticas son áreas donde la computación intensiva ha sido un cuello de botella.",
-      "watch": "Se seguirá la evolución de la adopción del piloto y la publicación de resultados revisados por pares, especialmente en la validación experimental de las predicciones de Gemini.",
-      "explain": {
-        "principiante": "Imagina que Gemini 4 es como un asistente muy rápido que ayuda a los científicos a resolver ecuaciones difíciles y a predecir la forma de las proteínas, ahorrándoles mucho tiempo.",
-        "intermedio": "Gemini 4 actúa como un agente autónomo que ejecuta scripts, genera datos evolutivos y dirige modelos como AlphaFold 3, mejorando la exactitud de las predicciones estructurales y verificando pruebas cuánticas mediante formalización en Lean 4.",
-        "experto": "La integración de Gemini 4 en flujos de trabajo agente permite la orquestación de pipelines de simulación y modelado, reduciendo la latencia de cómputo y aumentando la fidelidad de predicciones estructurales, lo que podría acelerar la investigación en materiales cuánticos y biología estructural."
-      },
-      "concepts": [
-        "agente",
-        "modelo",
-        "benchmark",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "Google DeepMind",
-      "sources": 2,
-      "published": "2026-12-15T17:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-        },
-        {
-          "source": "Google AI",
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ],
       "fullArticle": true,
@@ -1487,323 +1746,6 @@
           "source": "OpenAI",
           "title": "How Deutsche Telekom turns conversation into connection",
           "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc89a305ded",
-      "schema": 2,
-      "title": "DeepMind lanza Lyria 4, modelo de IA para co‑producción musical",
-      "dek": "El nuevo modelo permite crear, editar y re‑orquestar canciones a partir de grabaciones propias y está disponible en Google Flow Music y la API Gemini.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por DeepMind en su comunicado oficial.",
-      "bullets": [
-        "Lyria 4 genera canciones a partir de un plan estructurado con secciones, tempo y instrumentación antes de producir audio.",
-        "Permite subir stems o melodías tarareadas y modificar partes específicas sin rehacer la pista completa.",
-        "Se despliega en Google Flow Music, Google AI Studio, la [[api|API]] Gemini y la app Gemini para suscriptores Ultra."
-      ],
-      "body": [
-        "DeepMind ha presentado Lyria 4, su último modelo de generación musical, diseñado para actuar como colaborador en el estudio. El modelo analiza la pista de entrada, desglosa la canción en secciones con información de tempo, instrumentos y letras, y elabora un esquema timestamped antes de generar audio.",
-        "Con Lyria 4 los usuarios pueden cargar un stem –por ejemplo, un ritmo de batería o una melodía tarareada– y hacer que el modelo construya una canción completa alrededor de ese material. También es posible reescribir versos, cambiar instrumentos o transformar el género de una pista manteniendo la melodía y la voz.",
-        "El modelo está disponible desde hoy en Google Flow Music, Google AI Studio, la API Gemini y la aplicación Gemini para suscriptores de Google AI Ultra, y en previsualización privada para clientes empresariales a través de la API."
-      ],
-      "why": "Esta herramienta amplía las posibilidades creativas de músicos y productores, reduciendo el tiempo de iteración y facilitando la experimentación sonora. Es relevante para quienes siguen la evolución de la IA generativa en la música.",
-      "context": "Los primeros modelos de IA musical generaban clips a partir de texto sin permitir ajustes finos. Lyria 4 incorpora una fase de planificación estructurada que permite ediciones puntuales, acercándose al flujo de trabajo tradicional de estudio.",
-      "watch": "Se observará la ampliación del acceso a Lyria 4 y la integración de sus capacidades en más productos de Google, así como la respuesta de la comunidad musical.",
-      "explain": {
-        "principiante": "Imagina que tienes una hoja en blanco y un borrador que te ayuda a dibujar una canción paso a paso, corrigiendo solo las partes que no te gustan.",
-        "intermedio": "Lyria 4 primero descompone la canción en secciones con tempo e instrumentación, crea un plan timestamped y luego genera audio, permitiendo editar fragmentos sin rehacer todo.",
-        "experto": "El modelo combina análisis multimodal de audio con generación condicional basada en un esquema estructurado, ofreciendo edición granular de stems y cambios de género mediante [[prompt|prompts]], y se expone vía la API Gemini y plataformas de Google."
-      },
-      "concepts": [
-        "api",
-        "modelo",
-        "prompt",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "sources": 1,
-      "published": "2026-12-15T18:01:30.000Z",
-      "readMin": 3,
-      "originalTitle": "Lyria 4: Evolving music generation into co-production",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Lyria 4: Evolving music generation into co-production",
-          "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r0eed3d618a",
-      "schema": 2,
-      "title": "NVIDIA lanza modelo multimodal Kumo-Labs TLP para predicción en tablas",
-      "dek": "El modelo combina un codificador tabular y un LLM, y está disponible bajo licencia OpenMDW‑1.1 en Hugging Face.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del anuncio oficial de NVIDIA en Hugging Face.",
-      "bullets": [
-        "Kumo-Labs TLP usa el codificador tabular NVIDIA Kumo y el [[llm|LLM]] Nemotron 3 Nano.",
-        "Acepta una tabla y descripciones textuales de columnas y tarea para guiar la predicción.",
-        "El modelo y su código están publicados como [[codigo-abierto|código abierto]] bajo la licencia OpenMDW‑1.1."
-      ],
-      "body": [
-        "NVIDIA ha presentado Kumo-Labs Tabular Language Prediction (TLP), un modelo [[multimodal|multimodal]] que integra el codificador tabular NVIDIA Kumo con el LLM Nemotron 3 Nano. El modelo procesa una tabla junto con descripciones en texto de sus columnas, contenido y objetivo de predicción, combinando esa información con el conocimiento adquirido durante el pre‑entrenamiento del LLM.",
-        "Kumo-Labs TLP se entrenó exclusivamente con datos sintéticos y está disponible a través de la biblioteca oficial de NVIDIA bajo la licencia OpenMDW‑1.1, que permite su uso comercial. El modelo y su código se publican en Hugging Face y GitHub, formando parte de la colección Structured de NVIDIA Kumo.",
-        "Según los autores, el enfoque permite reducir la cantidad de filas de ejemplo necesarias para obtener predicciones precisas, al aprovechar descripciones textuales que aportan contexto adicional que no está presente en la tabla."
-      ],
-      "why": "Este modelo muestra cómo combinar codificadores tabulares y LLMs para mejorar la predicción en datos estructurados, una tendencia relevante para científicos de datos y desarrolladores que trabajan con grandes volúmenes de tablas.",
-      "context": "Los modelos fundacionales tabulares (TFM) han simplificado la ciencia de datos al reducir la necesidad de ingeniería de características. Paralelamente, los LLMs han demostrado capacidad de aprendizaje en contexto con pocos ejemplos, pero su manejo de tablas grandes es limitado.",
-      "watch": "Será importante seguir la adopción del modelo y la disponibilidad de los datos sintéticos y el código para evaluar su rendimiento en casos reales.",
-      "explain": {
-        "principiante": "Imagina que tienes una hoja de cálculo y, además, una descripción escrita de lo que cada columna representa; el modelo usa ambas cosas para decidir, por ejemplo, si una fila indica fraude.",
-        "intermedio": "Kumo-Labs TLP combina un codificador especializado en tablas (TFM) con un LLM mediante un proyector que traduce la representación tabular a tokens del LLM, permitiendo que el LLM procese tablas muy grandes sin superar su ventana de contexto.",
-        "experto": "El modelo emplea LoRA para afinar tanto el TFM como el LLM y proyecta la salida del TFM a un espacio de tokens limitado, manteniendo la eficiencia de la ventana de contexto mientras incorpora conocimiento semántico mediante descripciones textuales."
-      },
-      "concepts": [
-        "modelo",
-        "multimodal",
-        "llm",
-        "codigo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-15T18:00:53.000Z",
-      "readMin": 2,
-      "originalTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4474ad40f1",
-      "schema": 2,
-      "title": "OpenAI muestra que IA puede automatizar exploits de vulnerabilidades",
-      "dek": "El modelo GPT‑6 Cyber logró ejecutar código en todas las pruebas contra una vulnerabilidad de NGINX HTTP/2, superando a los exploits tradicionales.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "OpenAI describe la técnica \"dynamic weird machine programming\" que permite a un modelo adaptar el payload en tiempo real.",
-        "En pruebas contra una vulnerabilidad de NGINX HTTP/2, GPT‑6 Cyber obtuvo ejecución de código en cada intento.",
-        "La empresa recomienda a los defensores incluir pruebas asistidas por IA en la valoración de riesgos y CVSS."
-      ],
-      "body": [
-        "OpenAI ha publicado un informe en el que presenta una nueva técnica de explotación denominada \"dynamic weird machine programming\". Según el documento, un modelo de [[razonamiento|razonamiento]] puede personalizar su carga útil y la estrategia de ataque según el estado del objetivo en tiempo real, algo que antes requería semanas de trabajo humano.",
-        "El equipo probó la técnica contra una vulnerabilidad de heap overflow en NGINX HTTP/2. El modelo GPT‑6 Cyber, guiado por investigadores, logró ejecutar código en todas las ejecuciones, mientras que un exploit convencional falló de forma consistente bajo las mismas condiciones.",
-        "OpenAI advierte que esta capacidad cambia la forma en que se debe evaluar la explotabilidad de las vulnerabilidades. Recomienda a los equipos de seguridad incorporar pruebas asistidas por IA en la priorización de parches y revisar las puntuaciones CVSS cuando la evidencia indique una mayor probabilidad de explotación."
-      ],
-      "why": "Esta evolución afecta a la forma en que se gestionan los riesgos de seguridad, ya que vulnerabilidades antes consideradas difíciles de explotar pueden volverse triviales. Los profesionales de ciberseguridad y los responsables de TI deben adaptar sus procesos de valoración y mitigación.",
-      "context": "Tradicionalmente, crear un exploit fiable requería adaptar el código a múltiples versiones, configuraciones y estados de memoria del objetivo. La IA ha empezado a automatizar partes de este proceso, reduciendo la dependencia de expertos humanos.",
-      "watch": "Será clave observar cómo evolucionan las defensas basadas en IA y si otras empresas adoptan técnicas similares para pruebas de penetración.",
-      "explain": {
-        "principiante": "Imagínate que un robot aprende a abrir una cerradura observando cómo está montada en cada casa y adapta su herramienta al momento; la IA hace lo mismo con los fallos de software.",
-        "intermedio": "El modelo de razonamiento analiza la memoria del servidor en tiempo real y genera instrucciones específicas para aprovechar la vulnerabilidad, ajustando el payload según el estado del heap.",
-        "experto": "Dynamic weird machine programming permite que un [[llm|LLM]] actúe como [[agente|agente]] de explotación, cerrando la brecha entre la generación de primitives y la ejecución fiable, lo que obliga a replantear métricas como CVSS y a integrar IA en pipelines de evaluación de vulnerabilidades."
-      },
-      "concepts": [
-        "modelo",
-        "razonamiento",
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-15T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Dynamic Weird Machine Programming",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Dynamic Weird Machine Programming",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3234257a61",
-      "schema": 2,
-      "title": "OpenAI introduce el concepto de “burbuja de juicio” frente a la superinteligencia",
-      "dek": "En un ensayo, OpenAI reflexiona sobre los límites de delegar decisiones a IA y propone la noción de “burbuja de juicio” como espacio protegido de sobre‑asesoramiento.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "El ensayo es publicado por OpenAI como su propia visión, sin verificación externa.",
-      "bullets": [
-        "Define la “burbuja de juicio” como el margen donde el coste de recibir consejo supera su valor añadido.",
-        "Argumenta que la IA superinteligente puede reducir la burbuja en tareas asíncronas, pero no en decisiones en tiempo real.",
-        "Sugiere que una IA bien diseñada ampliará la burbuja, permitiendo a usuarios sin expertise tomar decisiones informadas."
-      ],
-      "body": [
-        "OpenAI ha publicado un nuevo ensayo en el que plantea que, aunque una IA superinteligente pueda ofrecer un juicio superior, existen límites económicos y cognitivos para delegar todas nuestras decisiones. Introduce el término “burbuja de juicio”, que delimita el espacio donde el coste de la comunicación con el asesor supera cualquier mejora en la calidad de la decisión.",
-        "El texto distingue entre tareas asíncronas, como redactar informes o generar código, donde la IA puede reducir la burbuja al entregar resultados completos, y actividades de alta velocidad que requieren presencia humana, como interacciones en una sala de juicios o la atención a pacientes, donde la burbuja permanece más amplia.",
-        "Finalmente, el ensayo sugiere que una IA bien diseñada puede ampliar la burbuja al proporcionar a los usuarios conocimientos especializados que antes estaban fuera de su alcance, facilitando decisiones más informadas en ámbitos como la medicina o el derecho."
-      ],
-      "why": "Entender la “burbuja de juicio” ayuda a profesionales y usuarios a calibrar cuándo confiar plenamente en una IA y cuándo preservar su propia toma de decisiones. Es relevante para quienes diseñan sistemas de asistencia y para quienes los emplean en entornos críticos.",
-      "context": "El debate sobre la delegación de decisiones a sistemas de IA ha cobrado fuerza con el avance de los modelos de lenguaje grande ([[llm|LLM]]) y [[agente|agentes]] autónomos. OpenAI, como líder en este campo, aporta una perspectiva teórica sobre los límites prácticos de esa delegación.",
-      "watch": "Será importante observar cómo se traducen estas ideas en diseños de productos y políticas de uso responsable de IA en los próximos meses.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que te susurra qué decir en una conversación. Si el asistente habla demasiado, te distrae y pierdes tu propio estilo. La “burbuja de juicio” es el espacio donde decides cuánto escuchar.",
-        "intermedio": "La “burbuja de juicio” representa el punto donde el coste de recibir información de una IA supera el beneficio que aporta a la decisión. En tareas rápidas y en tiempo real, esa burbuja es mayor que en tareas que pueden entregarse como resultados finales.",
-        "experto": "El concepto plantea un marco para equilibrar la latencia de comunicación y la ganancia marginal de la inferencia de LLMs en flujos de trabajo humanos, sugiriendo que la arquitectura de agentes debe modular la granularidad del feedback para evitar sobrecarga cognitiva."
-      },
-      "concepts": [
-        "superinteligencia",
-        "grounding",
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-15T18:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The judgement bubble",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "The judgement bubble",
-          "link": "https://openai.com/index/the-judgement-bubble"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rcfa097ca47",
-      "schema": 2,
-      "title": "Google Flow incorpora agente creativo para videos de 60 s",
-      "dek": "Los suscriptores de Google AI Ultra pueden generar, editar y sincronizar videos completos en un único chat, con acceso anticipado desde hoy.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Google AI en su comunicado oficial.",
-      "bullets": [
-        "El nuevo [[agente|agente]] de Google Flow permite crear videos de hasta 60 s en un solo hilo de conversación.",
-        "Incluye modos Standard y Deep Thinking para planificar, generar, puntuar y editar secuencias múltiples.",
-        "El acceso anticipado está disponible hoy para suscriptores elegibles de Google AI Ultra en la web de escritorio."
-      ],
-      "body": [
-        "Google ha lanzado una versión rediseñada de su agente creativo en Google Flow, orientada a la producción de videos de hasta 60 segundos. El agente guía al usuario desde la planificación de tomas hasta la generación de visuales, voces en off y música, todo dentro de un único chat.",
-        "La herramienta ofrece dos modos de funcionamiento, Standard y Deep Thinking, que permiten gestionar proyectos más extensos y con varios pasos. Los usuarios pueden ajustar clips o textos de forma puntual sin reiniciar el proceso.",
-        "El acceso anticipado comienza hoy para los suscriptores de Google AI Ultra que usen la versión de escritorio en flow.google.com. Los usuarios pueden volver al modo clásico en cualquier momento desde la configuración."
-      ],
-      "why": "Esta mejora facilita la creación de contenido audiovisual sin necesidad de software de edición especializado, lo que interesa a creadores, marketers y pequeñas empresas que buscan producir videos rápidamente.",
-      "context": "Google Flow es una herramienta basada en IA que ya permitía generar contenidos visuales mediante texto. La nueva versión amplía su capacidad a la producción completa de videos cortos.",
-      "watch": "Se espera una ampliación del acceso a principios de 2027 y la incorporación de funcionalidades adicionales según el feedback de los usuarios.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que, con una sola conversación, te ayuda a escribir, dibujar y montar un video de un minuto, sin que tengas que usar varios programas.",
-        "intermedio": "El agente de Google Flow combina generación de texto, imágenes y audio en un flujo continuo, permitiendo planificar tomas, crear visuales, generar voces y sincronizar música dentro de un mismo chat.",
-        "experto": "Al integrar capacidades [[multimodal|multimodales]] y modos de razonamiento profundo, el agente optimiza la cadena de producción de video, reduciendo la latencia entre generación y edición, y abre posibilidades para flujos de trabajo automatizados en marketing y contenido digital."
-      },
-      "concepts": [
-        "agente",
-        "multimodal",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-15T18:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "A more helpful creative agent in Google Flow",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "A more helpful creative agent in Google Flow",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rba2aeecae3",
-      "schema": 2,
-      "title": "Ash-Droid controla brazo robótico desde Jetson Orin Nano",
-      "dek": "El modelo reducido Ash-Droid ejecuta en tiempo real tareas de manipulación en un brazo SO‑101 usando solo un Jetson Orin Nano de 8 GB, sin conexión a la nube.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "Ash-Droid, con 1,51 B parámetros, funciona en un Jetson Orin Nano (8 GB) consumiendo 21 W.",
-        "Realiza decisiones en 230 ms (TensorRT) y completa tareas como entregar una barra o colocar un bolígrafo sin teleoperación.",
-        "El modelo se entrenó en simulación MuJoCo y se adapta a un brazo SO‑101 diferente al usado en la fase de entrenamiento."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha presentado Ash-Droid, una versión optimizada del modelo original π0.5, capaz de ejecutarse íntegramente en un Jetson Orin Nano Super de 8 GB conectado a un brazo robótico SO‑101. El modelo, con 1,51 billones de parámetros, ocupa menos memoria que el original (3,62 B) y permite una [[latencia|latencia]] de 230 ms por decisión cuando se sirve con TensorRT.",
-        "En dos demostraciones, el brazo recoge un bolígrafo y lo coloca en una taza, y entrega una barra de snack a una mano humana en movimiento, usando únicamente la cámara frontal y la cámara del muñón como entrada, junto con una instrucción de texto. No se utilizó teleoperación ni datos de demostración reales; las tareas se generaron en una simulación MuJoCo con un experto scriptado y un modelo de vídeo.",
-        "El consumo energético del sistema es de aproximadamente 21 W, lo que equivale a 5 J por decisión, y la arquitectura permite que el “cerebro” del robot resida en el propio dispositivo sin depender de servidores en la nube. Los resultados comparativos muestran que Ash-Droid es 1,7‑2× más rápido que el modelo original en la misma hardware."
-      ],
-      "why": "Esta demostración muestra que políticas robóticas avanzadas pueden ejecutarse en hardware de borde económico, lo que abre la puerta a una mayor adopción de robots autónomos en pequeñas empresas y laboratorios de investigación.",
-      "context": "Tradicionalmente, entrenar políticas de control para robots requiere grandes conjuntos de datos recopilados manualmente y hardware potente en la nube. La simulación y la reducción de modelos permiten superar esas limitaciones.",
-      "watch": "Se espera la publicación de los checkpoints finamente ajustados para SO‑101 y la evaluación de la tasa de éxito en pruebas más extensas.",
-      "explain": {
-        "principiante": "Imagínate un coche de juguete que aprende a conducir en un videojuego y luego lo pones a circular en la vida real sin necesidad de un control remoto; así funciona Ash-Droid con el brazo robótico.",
-        "intermedio": "Ash-Droid es una red neuronal reducida que, tras entrenarse en simulación, procesa imágenes de dos cámaras y una instrucción de texto para generar movimientos del brazo, todo dentro de un dispositivo Jetson con TensorRT para acelerar la inferencia.",
-        "experto": "La compresión de parámetros de 3,62 B a 1,51 B permite la ejecución en memoria limitada del Orin Nano, mientras que la inferencia con TensorRT reduce la latencia a 230 ms y el consumo a 21 W, demostrando viabilidad de despliegues de políticas multimodales en edge sin dependencia de GPU externas."
-      },
-      "concepts": [
-        "modelo",
-        "latencia",
-        "checkpoint",
-        "hugging-face"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-15T15:47:52.000Z",
-      "readMin": 3,
-      "originalTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
         }
       ],
       "fullArticle": true,
