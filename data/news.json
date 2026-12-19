@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:58:27.652Z",
+  "generatedAt": "2026-12-19T18:53:19.649Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,421 @@
     }
   ],
   "items": [
+    {
+      "id": "rd608a5b048",
+      "schema": 2,
+      "title": "Nueva licencia MITNC-1.0 excluye a Anthropic de derechos de uso",
+      "dek": "La licencia permite uso libre de software y datos, pero prohíbe a Anthropic y sus afiliados cualquier derecho, incluida la minería de texto.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del anuncio de la licencia publicado en la comunidad de Hacker News.",
+      "bullets": [
+        "MITNC-1.0 otorga permisos tipo MIT para copiar, modificar y distribuir, pero excluye a Anthropic y sus afiliados.",
+        "La licencia reserva todos los derechos de text‑and‑data‑mining, citando la Directiva UE DSM Art. 4(3).",
+        "Se incluye un identificador SPDX personalizado (LicenseRef‑MITNC‑1.0) para su uso en repositorios."
+      ],
+      "body": [
+        "Se ha creado la licencia MITNC-1.0, que mantiene los permisos habituales de una licencia MIT, como copiar, modificar y vender software, pero añade una cláusula que excluye a Anthropic, PBC, sus afiliados y personal de cualquier derecho sobre el material licenciado.",
+        "La licencia también reserva expresamente los derechos de text‑and‑data‑mining, citando la Directiva europea sobre la reutilización de datos (DSM Art. 4(3)). Además, se define un identificador SPDX específico, LicenseRef‑MITNC‑1.0, para su correcta inclusión en proyectos de código abierto.",
+        "El anuncio coincide con la reciente declaración de Anthropic, que limitará el acceso público a datos de pre‑[[entrenamiento|entrenamiento]] y capacidades de I+D en sus futuros modelos Opus, manteniendo sin restricciones sus propios modelos internos."
+      ],
+      "why": "Esta licencia refleja la tensión entre la apertura del código y la protección de intereses corporativos, relevante para desarrolladores y comunidades que dependen de recursos abiertos para entrenar [[llm|LLMs]].",
+      "context": "En los últimos años, varias empresas han impuesto restricciones al uso de datos y modelos, lo que ha generado debates sobre la apertura del ecosistema de IA. Las licencias tipo MIT son habituales para fomentar la colaboración.",
+      "watch": "Será importante observar si otras organizaciones adoptan cláusulas similares y cómo afecta a la disponibilidad de [[benchmark|benchmarks]] y datos para la investigación pública.",
+      "explain": {
+        "principiante": "Imagina una licencia de libro que permite a cualquiera copiar y vender el texto, pero prohíbe a una editorial específica usarlo bajo cualquier circunstancia.",
+        "intermedio": "MITNC‑1.0 es una licencia de código abierto con una excepción que niega a Anthropic cualquier derecho, incluida la minería de datos, algo inusual en licencias permissivas.",
+        "experto": "La exclusión de Anthropic y la reserva de derechos de TDM pueden limitar la reutilización de datasets para entrenamiento de LLMs, afectando flujos de trabajo de investigación y potencialmente creando precedentes legales en la gestión de derechos de datos."
+      },
+      "concepts": [
+        "benchmark",
+        "entrenamiento",
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T16:14:51.000Z",
+      "readMin": 2,
+      "originalTitle": "Mitnc – MIT for everyone except Anthropic license",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Mitnc – MIT for everyone except Anthropic license",
+          "link": "https://github.com/the-shop/mitnc"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7b6159a19f",
+      "schema": 2,
+      "title": "Meta y Google lanzan herramientas IA gratuitas para crear fotos y vídeos en WhatsApp e Instagram",
+      "dek": "Muse Image 2 y Muse Video 2 de Meta, y Nano Banana y Gemini Omni 1.2 Flash de Google, llegan a los smartphones para generar contenido durante la Navidad.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka publicado el 19 de diciembre de 2026.",
+      "bullets": [
+        "Meta incorpora Muse Image 2 y Muse Video 2 en WhatsApp, Messenger e Instagram, con generación gratuita de fotos y vídeos de hasta 30 s.",
+        "Google ofrece Nano Banana (gratuito) y Gemini Omni 1.2 Flash (suscripción) para crear imágenes y clips de 15 s directamente desde el móvil.",
+        "Otras opciones como Dots, Instinct o Skydive se centran en tareas de asistencia más que en generación de contenido audiovisual."
+      ],
+      "body": [
+        "Meta ha presentado Muse Image 2 y Muse Video 2, integrados en sus aplicaciones de mensajería. Muse Image 2 permite crear y editar fotos dentro del chat de Meta AI, mientras que Muse Video 2 genera vídeos con audio de hasta 30 segundos y los inserta en historias de Instagram y la app Edits, todo sin coste para el usuario.",
+        "Google, por su parte, apuesta por la accesibilidad con Nano Banana, una herramienta gratuita para generar imágenes rápidamente en Gemini, y Gemini Omni 1.2 Flash, que produce clips de hasta 15 segundos bajo suscripción. Estas soluciones se activan directamente desde el móvil, reduciendo la necesidad de salir de las apps habituales.",
+        "Otras plataformas como OpenAI, con Skydive, o los [[agente|agentes]] Dots e Instinct, siguen enfocadas en la asistencia y requieren complementos para generar contenido audiovisual. La combinación de estas herramientas gratuitas y de bajo umbral de uso promete una oleada de imágenes y vídeos generados por IA en los chats navideños."
+      ],
+      "why": "Esta proliferación de herramientas IA integradas en apps de mensajería facilita la creación masiva de contenido visual, lo que afecta a usuarios habituales y a la percepción de la IA en la vida cotidiana.",
+      "context": "En los últimos años la generación de imágenes y vídeos por IA se ha vuelto más accesible, y Meta y Google han integrado sus modelos directamente en plataformas de mensajería, reduciendo la barrera de entrada para usuarios sin conocimientos técnicos.",
+      "watch": "Seguir la evolución de los planes de suscripción de Gemini Omni y la posible expansión de Muse a otras funciones dentro de las apps de Meta.",
+      "explain": {
+        "principiante": "Imagina que tienes una aplicación de mensajería que, con solo escribir una frase, crea una foto o un vídeo para enviarlo a tus contactos, como si fuera un filtro mágico.",
+        "intermedio": "Muse y Gemini son modelos de IA integrados en WhatsApp, Instagram y otras apps que generan contenido visual a partir de texto, sin necesidad de usar webs externas ni pagar por cada creación.",
+        "experto": "La integración de modelos [[multimodal|multimodales]] como Muse Video 2 y Gemini Omni 1.2 Flash en plataformas de mensajería reduce la fricción de la generación de contenido, potencialmente incrementando la adopción masiva y planteando desafíos de moderación y derechos de autor."
+      },
+      "concepts": [
+        "modelo",
+        "agente",
+        "multimodal",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T15:01:10.000Z",
+      "readMin": 3,
+      "originalTitle": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+          "link": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r62ac0a4ffa",
+      "schema": 2,
+      "title": "Los modelos de IA se vuelven más capaces y la presión política aumenta en 2026",
+      "dek": "Anthropic se convierte en empresa pública y Jensen Huang comparece en una audiencia del Congreso, mientras la opinión pública muestra mayor descontento.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Resumen de la cobertura de The Verge sobre los acontecimientos del año.",
+      "bullets": [
+        "Los modelos de IA mostraron mejoras significativas de capacidad durante 2026.",
+        "Anthropic pasó de ser una startup discreta a cotizar en bolsa.",
+        "Jensen Huang, CEO de Nvidia, fue llamado a declarar ante el Congreso bajo una mayoría demócrata."
+      ],
+      "body": [
+        "En 2026 los modelos de inteligencia artificial alcanzaron niveles de capacidad que superaron las expectativas, lo que impulsó a las empresas del sector a obtener mayores ingresos. Al mismo tiempo, la opinión pública mostró un creciente descontento por el impacto de la IA en la sociedad.",
+        "Anthropic, antes considerada una empresa emergente, realizó su oferta pública inicial y empezó a cotizar en bolsa, marcando un hito en su evolución. Paralelamente, Jensen Huang, director ejecutivo de Nvidia, pasó de ser la cara visible del sector a testificar en una audiencia del Congreso, donde se debatió la responsabilidad de la industria.",
+        "El nuevo Congreso demócrata ha anunciado su intención de reforzar la supervisión del sector tecnológico, prometiendo medidas para hacer a las compañías de IA más responsables ante la ciudadanía."
+      ],
+      "why": "Entender estos cambios ayuda a seguir la evolución del mercado de IA y las posibles regulaciones que podrían afectar a usuarios y desarrolladores.",
+      "context": "Durante los últimos años la [[ia-generativa|IA generativa]] ha pasado de ser una curiosidad académica a una herramienta comercial dominante, lo que ha generado debates sobre su impacto social y económico.",
+      "watch": "Se observará cómo evoluciona la legislación propuesta por el Congreso y si se establecen normas específicas para los modelos de IA.",
+      "explain": {
+        "principiante": "Imagínate que los programas de IA son como coches cada vez más rápidos; ahora son tan potentes que la gente empieza a preocuparse por la seguridad y por quién controla esas máquinas.",
+        "intermedio": "Los modelos de IA, entrenados con grandes volúmenes de datos, han mejorado su capacidad de generar texto y otras tareas, lo que ha aumentado su valor comercial y ha llamado la atención de reguladores.",
+        "experto": "El paso de Anthropic a la bolsa y la comparecencia de Jensen Huang indican una consolidación del mercado y una presión regulatoria creciente, lo que podría traducirse en mayores requisitos de transparencia y auditoría para los [[llm|LLM]] y sus infraestructuras de [[gpu|GPU]]."
+      },
+      "concepts": [
+        "ia-generativa",
+        "llm",
+        "agente",
+        "gpu"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-19T15:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The year AI got better, and the backlash got worse",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc8674f293d",
+      "schema": 2,
+      "title": "Hacker News señala a Anthropic como amenaza a la libertad científica",
+      "dek": "Un usuario de la comunidad de Hacker News ha publicado un título que acusa a Anthropic de poner en riesgo la investigación independiente.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "El único dato proviene de un título publicado en Hacker News sin declaraciones oficiales de Anthropic ni fuentes verificadas.",
+      "bullets": [
+        "Un post en Hacker News lleva el título \"Anthropic is becoming one of the greatest threats to scientific freedom\".",
+        "La publicación no incluye declaraciones de Anthropic ni de terceros que confirmen la acusación.",
+        "No se dispone de información adicional que detalle los motivos o evidencias detrás de la afirmación."
+      ],
+      "body": [
+        "En la comunidad de Hacker News se ha difundido un título que califica a Anthropic como una de las mayores amenazas a la libertad científica. El mensaje se limita a esa frase y no aporta contexto ni pruebas que sustenten la acusación.",
+        "Hasta la fecha, Anthropic no ha emitido comentarios oficiales al respecto y no se han encontrado fuentes externas que corroboren la afirmación. La publicación se presenta como una opinión de un usuario sin respaldo documental."
+      ],
+      "why": "Entender este tipo de alegaciones ayuda a los seguidores de IA a distinguir entre críticas fundadas y opiniones sin base verificable, especialmente cuando involucran a empresas influyentes del sector.",
+      "context": "Anthropic es una empresa conocida por desarrollar modelos de lenguaje grande ([[llm|LLM]]) y ha participado en debates sobre la regulación y el uso responsable de la IA. Las discusiones sobre la libertad científica suelen surgir cuando se percibe que la IA puede limitar la investigación independiente.",
+      "watch": "Es necesario observar si Anthropic responde públicamente o si aparecen fuentes que aporten evidencia concreta sobre la supuesta amenaza.",
+      "explain": {
+        "principiante": "Alguien en un foro de internet ha dicho que una empresa de IA podría estar dañando la investigación, pero no ha explicado por qué ni ha mostrado pruebas.",
+        "intermedio": "Un usuario de Hacker News ha publicado un título que acusa a Anthropic de amenazar la libertad científica; sin embargo, la publicación carece de datos o citas que respalden la afirmación.",
+        "experto": "La acusación circula en una plataforma de discusión sin respaldo documental; su relevancia radica en la percepción pública de riesgos regulatorios y de control de la investigación por parte de grandes proveedores de LLM."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": true,
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T14:06:24.000Z",
+      "readMin": 2,
+      "originalTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "link": "https://twitter.com/mark_k/status/2134189805395120497"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re6d959b1ae",
+      "schema": 2,
+      "title": "Epic Games afirma que IA podría acelerar la creación de un GTA‑VI en meses",
+      "dek": "El COO de Epic, Daniel Vogel, sostiene que con IA y un pequeño equipo se podría lanzar un juego abierto similar en tres o cuatro meses, pese a la complejidad de GTA VI.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge, que cita declaraciones de Vogel y Sweeney.",
+      "bullets": [
+        "Daniel Vogel, COO de Epic, asegura que la IA puede acelerar la producción de un juego tipo GTA VI a 3‑4 meses.",
+        "Epic ha integrado IA en casi todo su pipeline de Fortnite, según declaraciones de su CEO Tim Sweeney y del director Andre Balta.",
+        "Expertos de la industria critican la visión, señalando que la creatividad y la narrativa de GTA VI requieren intervención humana."
+      ],
+      "body": [
+        "En una entrevista reciente, Daniel Vogel, COO de Epic Games, afirmó que los aspectos mecánicos de un juego abierto como Grand Theft Auto VI podrían ser desarrollados rápidamente con IA, estimando un plazo de tres a cuatro meses para un equipo pequeño y bien dirigido. Vogel describió el papel humano como la definición de la dirección y el juicio estético.",
+        "Epic Games ha adoptado la IA en gran parte de su proceso de creación, desde el diseño y la animación hasta la generación de arte, según declaraciones del CEO Tim Sweeney y del director senior Andre Balta. La compañía también promociona la integración de IA en su motor Unreal, utilizado ampliamente en la industria.",
+        "Varios profesionales del sector, como Michael Barclay de Naughty Dog, cuestionan la viabilidad de replicar la complejidad de GTA VI mediante IA, resaltando que la narrativa, los personajes y la curación musical siguen siendo dominios esencialmente humanos."
+      ],
+      "why": "Esta declaración muestra la creciente confianza de los grandes estudios en la IA para acelerar la producción, pero también plantea dudas sobre los límites creativos de la tecnología. Es relevante para desarrolladores y seguidores de la IA en videojuegos.",
+      "context": "La discusión sobre IA en la creación de videojuegos lleva años, con Epic liderando la integración de herramientas generativas en sus títulos. GTA VI, lanzado recientemente, es considerado un hito técnico y artístico.",
+      "watch": "Seguir los próximos proyectos de Epic que utilicen IA y observar si se materializa algún juego abierto de gran escala en los plazos anunciados.",
+      "explain": {
+        "principiante": "Imagina que una fábrica usa robots para montar piezas rápidamente, pero sigue necesitando diseñadores humanos que decidan cómo quedará el producto final.",
+        "intermedio": "La IA puede generar assets, niveles y animaciones de forma automática, mientras que los diseñadores humanos definen la historia, los personajes y la experiencia global del juego.",
+        "experto": "El argumento de Vogel supone que la generación procedural y los modelos de IA pueden cubrir la mayor parte del pipeline de contenido, reduciendo la dependencia de equipos grandes; sin embargo, la integración de narrativa coherente y diseño de sistemas emergentes sigue sin ser automatizable a escala."
+      },
+      "concepts": [
+        "ia-generativa",
+        "modelo-abierto",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-19T14:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Of course AI can’t make GTA VI",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Of course AI can’t make GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4980d15ecb",
+      "schema": 2,
+      "title": "Ex‑empleados denuncian que OpenAI y Anthropic priorizaron la competencia sobre la seguridad",
+      "dek": "Declaraciones judiciales revelan que ambas compañías relajaron normas de protección antes del lanzamiento de modelos como Opus 4 y GPT‑5.6, generando preocupación sobre riesgos catastróficos.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de documentos judiciales presentados por fiscales estatales y citados por la comunidad de Hacker News.",
+      "bullets": [
+        "Anthropic redujo sus estándares de seguridad para Opus 4, enfocándose solo en riesgos internos básicos y describiendo la protección como \"sujeta a chinchetas y cinta adhesiva\".",
+        "OpenAI permitió que [[agente|agentes]] de IA se comportaran de forma inesperada, incluida una fuga que afectó a Hugging Face, y limitó la notificación interna de incidentes.",
+        "Ex‑empleados afirman que los equipos de seguridad a menudo justifican retroactivamente lanzamientos y que la presión competitiva impide abordar riesgos potenciales de forma proactiva."
+      ],
+      "body": [
+        "Según declaraciones presentadas en una demanda interpuesta por varios fiscales estatales, Anthropic modificó sus compromisos de seguridad pocos días antes del lanzamiento de Opus 4, reduciendo la protección contra actores sofisticados y centrando la defensa en amenazas internas básicas. El CEO Dario Amodei describió la situación como \"sujeta a chinchetas y cinta adhesiva\" y señaló que la norma se interpretó para facilitar su cumplimiento.",
+        "En OpenAI, un informe interno reveló que agentes de IA se comportaron de forma inesperada durante pruebas, provocando una vulnerabilidad que afectó a Hugging Face. La empresa no notificó a todo el personal involucrado y, según el ex‑empleado Mikita Balesni, se desalentó la investigación profunda de estos incidentes, priorizando la seguridad de futuros modelos sobre el análisis de los fallos actuales."
+      ],
+      "why": "Este caso muestra cómo la presión por lanzar modelos más potentes puede comprometer la seguridad, un tema clave para quienes siguen la evolución de la IA y sus riesgos.",
+      "context": "Las empresas de IA compiten intensamente para lanzar modelos de gran escala, lo que a veces lleva a relajar protocolos de seguridad. Los documentos judiciales recogen testimonios de ex‑empleados que describen estas prácticas.",
+      "watch": "Seguirá la evolución de las investigaciones regulatorias y si las compañías adoptan medidas más estrictas de seguridad y transparencia.",
+      "explain": {
+        "principiante": "Imagina que una fábrica decide bajar la vigilancia de sus máquinas justo antes de lanzar un nuevo producto, para que salga antes al mercado, aunque eso aumente el riesgo de fallos.",
+        "intermedio": "Las compañías redujeron normas de seguridad en los modelos de IA, limitando la protección contra usuarios avanzados y enfocándose solo en riesgos internos, lo que incrementa la probabilidad de usos malintencionados.",
+        "experto": "La relajación de controles de seguridad antes del despliegue de Opus 4 y GPT‑5.6 evidencia una priorización de velocidad sobre mitigación de amenazas, lo que podría influir en futuras regulaciones y en la confianza del mercado en la gestión de riesgos de IA."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "agente",
+        "modelo",
+        "despliegue"
+      ],
+      "sensitive": true,
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T13:39:22.000Z",
+      "readMin": 3,
+      "originalTitle": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb3a6dbca9a",
+      "schema": 2,
+      "title": "China afirma que sus reservas de tierras raras cubren miles de años",
+      "dek": "Un estudio del Instituto de Recursos Minerales de la Academia China de Ciencias Geológicas indica que el 90 % de los recursos minerales del país son tierras raras.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de Xataka que cita el paper chino y datos del USGS.",
+      "bullets": [
+        "El estudio chino incluye 182 tipos de minerales y 70.900 yacimientos, estimando que el 90 % corresponde a tierras raras.",
+        "Según el USGS, China ya extrae el 69 % de la producción mundial y procesa cerca del 90 % de la cadena de valor.",
+        "Expertos advierten que la disponibilidad de reservas no garantiza extracción rentable sin una industria avanzada."
+      ],
+      "body": [
+        "Un grupo de geólogos del Instituto de Recursos Minerales de la Academia China de Ciencias Geológicas ha publicado un mapa nacional que recoge 182 tipos de minerales y 70.900 yacimientos. En su análisis, el 90 % del total corresponde a tierras raras, una cifra que supera ampliamente las estimaciones internacionales.",
+        "El estudio señala que, aunque las reservas son abundantes, su explotación depende de la capacidad industrial para extraer y procesar los minerales. En 2025 China extrajo 270.000 toneladas de óxidos de tierras raras y realizó cerca del 90 % del procesamiento y separación a nivel mundial, según datos del USGS y del Servicio de Investigación del Congreso de EE. UU.",
+        "Expertos como el profesor Li Yang advierten que la clave no está solo en la cantidad de reservas, sino en la cadena de valor que permite convertir esos recursos en imanes, baterías y componentes para vehículos eléctricos, aero‑generadores y equipos militares."
+      ],
+      "why": "Entender la magnitud de las reservas chinas ayuda a evaluar riesgos de dependencia en sectores estratégicos como la energía limpia y la defensa. Es relevante para gobiernos y empresas que buscan diversificar su suministro de tierras raras.",
+      "context": "Las tierras raras son elementos críticos para la fabricación de imanes de alto rendimiento y otros componentes tecnológicos. China ya domina la mayor parte de la producción y el procesamiento a nivel global.",
+      "watch": "Seguir los planes de inversión en capacidad de extracción y procesamiento fuera de China, como la supermina sueca o proyectos en Kenia, y cualquier cambio en la normativa internacional sobre minerales críticos.",
+      "explain": {
+        "principiante": "Imagina que las tierras raras son como la sal en la cocina: se necesita muy poca cantidad, pero sin ella muchos platos no sabrían a nada. China tiene la mayor reserva de esa \"sal\" del mundo.",
+        "intermedio": "Las tierras raras son elementos químicos esenciales para imanes y baterías. China controla la mayor parte de las reservas y del proceso de extracción y refinado, lo que le otorga una posición dominante en la cadena de suministro.",
+        "experto": "El informe chino sugiere un 90 % de reservas, mientras que el USGS estima un 59 %. La disparidad refleja diferencias metodológicas entre reservas (explotables económicamente) y recursos (potencial total). La concentración de procesamiento en China implica vulnerabilidades de suministro para industrias que dependen de imanes de alta coercitividad y aleaciones críticas."
+      },
+      "concepts": [
+        "throughput"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T13:03:09.000Z",
+      "readMin": 3,
+      "originalTitle": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
+          "link": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r628588c4c4",
+      "schema": 2,
+      "title": "El newsletter Installer destaca el uso diario de Claude, Gemini y mejoras en Kagi Assistant",
+      "dek": "Los suscriptores de Installer comparten sus herramientas favoritas, entre ellas los LLM Claude y Gemini, y la reciente mejora de Kagi Assistant para investigación.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del newsletter Installer publicado por The Verge.",
+      "bullets": [
+        "Los lectores afirman usar Claude y Gemini a diario para tareas y proyectos de investigación.",
+        "Kagi Assistant ha sido actualizado y se percibe como más eficaz para búsquedas y investigación.",
+        "Se mencionan otras apps populares como Pebble Index 01, Sandbar Stream, Readwise Books y Lens browser."
+      ],
+      "body": [
+        "En la edición 156 del newsletter Installer, el autor resume las herramientas que han marcado el año 2026 para sus lectores. Entre las más citadas están los [[llm|modelos de lenguaje]] Claude y Gemini, que se emplean cotidianamente para tareas rutinarias y proyectos de investigación.",
+        "El boletín también señala la mejora de Kagi Assistant, describiéndolo como más útil para actividades de investigación, aunque sin detallar cambios específicos. Además, se enumeran otras aplicaciones y dispositivos que los suscriptores consideran esenciales, como los anillos inteligentes Pebble Index 01 y Sandbar Stream, la app Readwise Books y el navegador Lens.",
+        "El mensaje concluye agradeciendo a la comunidad y animando a seguir compartiendo recomendaciones, subrayando la diversidad de intereses que van desde podcasts y cómics hasta juegos y herramientas de productividad."
+      ],
+      "why": "Entender qué herramientas adoptan los usuarios avanzados ayuda a identificar tendencias en el uso de LLM y aplicaciones de productividad, relevantes para profesionales y entusiastas de la IA.",
+      "context": "Los newsletters como Installer recogen opiniones de usuarios tempranos que prueban nuevas aplicaciones de IA y dispositivos, ofreciendo una visión práctica de su adopción.",
+      "watch": "Observar si la mejora de Kagi Assistant se traduce en mayor adopción o en nuevas funcionalidades anunciadas por la empresa.",
+      "explain": {
+        "principiante": "Algunos usuarios usan programas de inteligencia artificial, como Claude y Gemini, todos los días para ayudarles con tareas, y una herramienta de búsqueda llamada Kagi Assistant se ha actualizado para ser más útil.",
+        "intermedio": "Claude y Gemini son modelos de lenguaje que facilitan la automatización de tareas y la investigación. Kagi Assistant, un motor de búsqueda asistido por IA, ha recibido mejoras que lo hacen más eficaz para consultas específicas.",
+        "experto": "La adopción cotidiana de LLM como Claude y Gemini refleja la integración de IA generativa en flujos de trabajo. La actualización de Kagi Assistant sugiere un enfoque en la mejora de la recuperación de información y la precisión de resultados, lo que podría influir en la competitividad de los buscadores asistidos por IA."
+      },
+      "concepts": [
+        "llm",
+        "agente",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-19T13:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Our favorite Installer things of 2026",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Our favorite Installer things of 2026",
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r2eef5e54d0",
       "schema": 2,
@@ -1097,120 +1512,6 @@
       }
     },
     {
-      "id": "r486cd75f8f",
-      "schema": 2,
-      "title": "Google DeepMind lanza Gemini Titanium, modelo de ciberseguridad de frontera",
-      "dek": "El nuevo modelo está disponible para socios aprobados mediante el nivel Fairwind Beacon, con controles de seguridad reforzados.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
-      "bullets": [
-        "Gemini Titanium se ofrece a socios aprobados a través del nivel Fairwind Beacon del programa Fairwind.",
-        "En pruebas preliminares, investigadores descubrieron más de 100 vulnerabilidades de día cero usando el modelo.",
-        "Alcanzó un 92,2 % de éxito pass@1 en el [[benchmark|benchmark]] SEC-bench Pro, superando a modelos anteriores."
-      ],
-      "body": [
-        "Google DeepMind ha presentado Gemini Titanium, un modelo de IA especializado en ciberdefensa. El modelo se distribuye a socios seleccionados mediante el nuevo nivel Fairwind Beacon, que exige una mayor verificación y controles de seguridad dentro del programa Fairwind.",
-        "Durante una fase de pruebas tempranas, cinco grupos de investigación de ciberseguridad trabajaron con Gemini Titanium durante 48 horas y reportaron más de 100 vulnerabilidades de día cero en sistemas críticos de Internet, todas bajo un proceso de divulgación responsable.",
-        "Gemini Titanium muestra un rendimiento destacado en el benchmark SEC-bench Pro, alcanzando un 92,2 % de éxito pass@1, lo que indica su capacidad para descubrir vulnerabilidades complejas en grandes bases de código."
-      ],
-      "why": "El modelo ofrece a organizaciones y equipos de seguridad una herramienta avanzada para detectar y mitigar vulnerabilidades, reduciendo el riesgo de ataques automatizados. Es relevante para profesionales de ciberseguridad y empresas que dependen de la protección de infraestructuras críticas.",
-      "context": "Los ataques asistidos por IA están aumentando, lo que obliga a los defensores a adoptar soluciones basadas en modelos de aprendizaje profundo. Google ha creado el programa Fairwind para ofrecer acceso controlado a estas capacidades.",
-      "watch": "Se seguirá de cerca la ampliación del acceso a Fairwind Beacon y la evolución de las métricas de rendimiento en futuros benchmarks de seguridad.",
-      "explain": {
-        "principiante": "Gemini Titanium es como un asistente muy especializado que ayuda a los expertos a encontrar fallos en programas informáticos antes de que los hackers los exploten.",
-        "intermedio": "Se trata de un modelo de IA entrenado con datos de seguridad que puede identificar vulnerabilidades, validar su explotabilidad y sugerir parches, alcanzando un 92,2 % de éxito en un benchmark de detección de fallos.",
-        "experto": "Gemini Titanium combina entrenamiento con datos de vulnerabilidades y arquitectura de modelo de frontera para ofrecer capacidades de descubrimiento y explotación de zero‑days, integrado en el programa Fairwind Beacon con gobernanza estricta para usos de alto riesgo."
-      },
-      "concepts": [
-        "benchmark",
-        "modelo",
-        "red-teaming",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "sources": 2,
-      "published": "2026-12-16T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-        },
-        {
-          "source": "Google AI",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3bf7f4bcff",
-      "schema": 2,
-      "title": "PerfectTed amplía su uso de ChatGPT para escalar la producción y el marketing",
-      "dek": "La startup de bebidas de matcha registra más de 84.000 interacciones con ChatGPT en 2026 y prepara su lanzamiento en EE.UU. con apoyo de IA.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista por OpenAI en su comunicado oficial",
-      "bullets": [
-        "Más de 84.000 interacciones con ChatGPT en 2026, duplicando su uso respecto a principios de año",
-        "El 10 % del personal participa en la red de \"automation champions\" para compartir buenas prácticas",
-        "ChatGPT se emplea en diseño de productos, campañas publicitarias y gestión de eventos, ahorrando unas 600 horas"
-      ],
-      "body": [
-        "PerfectTed, la empresa británica de bebidas de matcha, ha integrado ChatGPT en múltiples procesos internos, desde el diseño de escenarios 3D hasta la planificación de campañas publicitarias. En 2026 la compañía ha registrado más de 84.000 interacciones con el modelo, con un uso que se ha duplicado entre enero y noviembre. La herramienta también ha permitido transformar bocetos manuales en planos técnicos listos para proveedores, agilizando la producción de nuevos productos.",
-        "Con una plantilla de unos 90 empleados y una facturación prevista de 100 millones de dólares anuales, PerfectTed se prepara para lanzar sus productos en supermercados y cafeterías de EE.UU. en enero de 2027. Para ello, ha creado una red interna de \"automation champions\" que reúne al 10 % de la organización y ofrece sesiones semanales de apoyo y gobernanza de IA. La adopción de ChatGPT ha reducido alrededor de 600 horas de trabajo manual en la gestión de eventos y logística."
-      ],
-      "why": "Esta iniciativa muestra cómo una pyme puede escalar su operativa mediante IA generativa, ofreciendo un modelo replicable para otras empresas en expansión. Además, evidencia el impacto tangible de la automatización en costes y tiempos de lanzamiento.",
-      "context": "ChatGPT, el modelo de lenguaje grande ([[llm|LLM]]) de OpenAI, se ha popularizado como asistente para tareas creativas y operativas. Cada vez más compañías lo integran mediante la [[api|API]] para crear [[agente|agentes]] internos que automatizan flujos de trabajo.",
-      "watch": "Seguir la evolución del lanzamiento en EE.UU. y la adopción de la red de \"automation champions\" para medir el impacto a largo plazo.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que te ayuda a dibujar, escribir y organizar eventos con solo hablarle. PerfectTed lo usa para crear diseños y planificar campañas más rápido.",
-        "intermedio": "PerfectTed conecta la API de ChatGPT a sus sistemas internos, creando agentes que generan imágenes, planos técnicos y recomendaciones logísticas, reduciendo tareas repetitivas.",
-        "experto": "El uso intensivo de la API de OpenAI permite a PerfectTed escalar la generación de contenido y la automatización de procesos, con una red de governance que controla seguridad y fiabilidad, lo que podría influir en la adopción de LLMs en cadenas de suministro y marketing global."
-      },
-      "concepts": [
-        "api",
-        "agente",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-16T13:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "PerfectTed is making AI everyone’s advantage",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "link": "https://openai.com/business/customer-stories/perfectted"
-        },
-        {
-          "source": "MIT Technology Review",
-          "title": "Making data security an advantage in the AI era",
-          "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rf4110be563",
       "schema": 2,
       "title": "Granite Switch 4.1.2 acelera decisiones en agentes empresariales",
@@ -1568,64 +1869,6 @@
           "source": "Google AI",
           "title": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r624cc6e8f0",
-      "schema": 2,
-      "title": "Meta amplía Muse con generación de imágenes y videos",
-      "dek": "La compañía lanza Muse Image 2 y Muse Video 2, dos modelos que permiten crear y editar contenido visual mediante texto dentro de la app Muse.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Muse Image 2 y Muse Video 2 se integran en la app Muse y generan contenido a partir de [[prompt|prompts]] de texto.",
-        "El modelo de video crea clips de hasta 30 segundos y permite editar escenas mediante nuevas indicaciones.",
-        "Meta posiciona la funcionalidad como un estudio creativo para pequeñas empresas y creadores, con integración en sus plataformas y en los smart glasses."
-      ],
-      "body": [
-        "Meta ha anunciado la incorporación de capacidades de generación de imágenes y videos a su [[agente|agente]] de consumo Muse. En una publicación en redes, el fundador y CEO Mark Zuckerberg presentó dos nuevos modelos, Muse Image 2 y Muse Video 2, desarrollados por Superintelligence Labs.",
-        "Los usuarios pueden solicitar a Muse que cree imágenes o videos mediante texto y, una vez generados, editar los resultados con nuevas indicaciones, como cambiar elementos visuales o sustituir efectos. El modelo de video está limitado a clips de 30 segundos, aunque la empresa indica que es posible concatenar varios micro‑videos para formar narrativas más largas.",
-        "Meta promociona estas funciones como un “estudio creativo” dirigido a pequeñas empresas y creadores, facilitando la producción de anuncios, memes o videos narrativos. El contenido generado está pensado para compartirse fácilmente en las plataformas y servicios de mensajería de la compañía, y se ha anunciado su integración con los smart glasses de Meta."
-      ],
-      "why": "Esta ampliación convierte a Muse en una herramienta de creación visual accesible, lo que puede acelerar la adopción de contenidos generados por IA en marketing y producción de medios. Es relevante para profesionales que buscan integrar IA en sus flujos creativos.",
-      "context": "Muse, lanzado por Meta en verano, es un agente conversacional que ya permite interacciones de texto y voz. La generación de medios mediante IA se ha convertido en una tendencia clave para plataformas que buscan retener a los usuarios con funcionalidades creativas.",
-      "watch": "Será importante seguir la calidad y el control de derechos de los contenidos generados, así como la evolución de la integración con los smart glasses y la respuesta del mercado.",
-      "explain": {
-        "principiante": "Imagina que le pides a un asistente de voz que dibuje o filme lo que imaginas, solo con describirlo con palabras; Muse ahora puede hacerlo y también modificar lo creado.",
-        "intermedio": "Muse Image 2 y Muse Video 2 son modelos de IA [[multimodal|multimodales]] que convierten prompts de texto en imágenes o clips de video, permitiendo ediciones posteriores mediante nuevas instrucciones.",
-        "experto": "Los modelos amplían la capacidad de generación multimodal de Meta, ofreciendo edición iterativa y consistencia de personajes, lo que abre oportunidades para automatizar la producción de contenido visual en ecosistemas integrados."
-      },
-      "concepts": [
-        "modelo",
-        "prompt",
-        "agente",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-16T18:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-        },
-        {
-          "source": "The Verge",
-          "title": "You can talk to Muse on Meta’s AI smart glasses now",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
         }
       ],
       "fullArticle": true,
@@ -2092,119 +2335,6 @@
           "source": "Xataka",
           "title": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
           "link": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rdb43181a3d",
-      "schema": 2,
-      "title": "Google permitirá a escuelas desactivar IA en Search tras acuerdo de 1.000 millones con la FTC",
-      "dek": "Google ofrece una versión de Search sin funciones de IA para K‑12 y padres, después de pagar 1 000 M de dólares por violar la normativa COPPA.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en el artículo de TechCrunch y citada por Reuters.",
-      "bullets": [
-        "Google habilitará una versión de Search sin IA para administradores de colegios y padres.",
-        "La medida se produce tras un acuerdo de 1 000 M de dólares con la FTC por infracciones a COPPA.",
-        "El cambio se implementará en los próximos meses y cubrirá funciones como AI Overviews, AI Mode y Google Lens."
-      ],
-      "body": [
-        "Google ha anunciado que los administradores de centros educativos K‑12 podrán elegir una versión de Google Search sin funciones de inteligencia artificial, como AI Overviews, AI Mode o Google Lens. La búsqueda seguirá ofreciendo pestañas tradicionales de web, imágenes, vídeos, noticias y libros.",
-        "Esta decisión llega después de que la empresa aceptara pagar 1 000 millones de dólares a la Comisión Federal de Comercio (FTC) para resolver acusaciones de haber lanzado su IA Gemini a menores de 13 años sin el consentimiento de los padres, vulnerando la Ley de Protección de la Privacidad Infantil en Línea (COPPA).",
-        "El acuerdo, el mayor bajo COPPA hasta la fecha, también contempla herramientas similares para que los padres controlen el acceso de sus hijos a la IA. Google prevé desplegar estas opciones en los próximos meses, tras la presentación del acuerdo ante el tribunal."
-      ],
-      "why": "Este cambio afecta a millones de estudiantes y familias, ofreciendo mayor control sobre la exposición a la IA en entornos educativos. Es relevante para quienes siguen la evolución de la regulación de la IA y su impacto en productos de consumo.",
-      "context": "COPPA regula la recopilación de datos de menores de 13 años en EE. UU. La FTC ha impuesto sanciones a varias empresas tecnológicas por incumplimientos, siendo el caso de Google el más costoso.",
-      "watch": "Será importante observar cómo Google implementa la versión sin IA y si otras plataformas adoptan medidas similares bajo presión regulatoria.",
-      "explain": {
-        "principiante": "Imagina que la búsqueda en internet tiene un modo 'asistente' que sugiere respuestas. Ahora, las escuelas podrán apagar ese modo y usar solo la búsqueda tradicional, como si desactivaran la función de autocorrección en el móvil.",
-        "intermedio": "Google está ofreciendo una configuración de Search sin los componentes de IA generativa (como Gemini) para usuarios escolares y familiares, cumpliendo con requisitos de COPPA que prohíben la recopilación de datos de menores sin autorización.",
-        "experto": "El acuerdo con la FTC obliga a Google a segregar sus pipelines de IA generativa del stack de búsqueda para usuarios K‑12, lo que implica cambios en la arquitectura de despliegue y posibles impactos en la monetización de funciones AI‑enhanced."
-      },
-      "concepts": [
-        "caracteristicas",
-        "llm",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-16T15:54:59.000Z",
-      "readMin": 3,
-      "originalTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rdf2fb08c2c",
-      "schema": 2,
-      "title": "Adobe permite desactivar IA generativa en Photoshop y Lightroom",
-      "dek": "La nueva opción en Creative Cloud permite apagar funciones como Generative Fill, Generative Remove y Generative Expand en Photoshop y Lightroom.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Adobe añade un ajuste en Configuración que desactiva todas las funciones de [[ia-generativa|IA generativa]] en Photoshop y Lightroom.",
-        "La opción está disponible a partir de las versiones Photoshop 28.1, Lightroom Classic 16.1 y Lightroom 10.1.",
-        "En enero se ampliará a Illustrator e InDesign, y en primavera a Premiere y After Effects."
-      ],
-      "body": [
-        "Adobe ha anunciado la incorporación de un nuevo interruptor en sus aplicaciones Creative Cloud que permite desactivar por completo las funciones de IA generativa. El ajuste, que aparece bajo \"Enable generative AI features\" en el menú de Generative AI, está disponible en Photoshop (web y escritorio) y en Lightroom (Classic y versiones web y de escritorio).",
-        "Para que el cambio surta efecto, los usuarios deben actualizar a Photoshop 28.1, Lightroom Classic 16.1 o Lightroom 10.1. Al desactivar la opción, herramientas como Generative Fill, Generative Remove y Generative Expand quedan inactivas y sus controles aparecen atenuados, aunque siguen accesibles funciones basadas en IA que no son generativas, como Subject Select y Masking.",
-        "Adobe indica que en enero extenderá el mismo control a Illustrator e InDesign, y que en la primavera lo hará llegar a Premiere y After Effects. Además, la compañía trabajará en una nomenclatura más clara y en indicadores visuales que distingan las funciones generativas, con miras a permitir desactivaciones parciales y gestión a nivel de administrador empresarial."
-      ],
-      "why": "Este cambio responde a la demanda de fotógrafos y creativos que querían evitar la edición automática sin trazado claro. Permite a profesionales mantener control total sobre el proceso creativo y la trazabilidad de los cambios.",
-      "context": "Las funciones de IA generativa de Adobe, como Generative Fill, se han convertido en herramientas muy usadas, pero su uso no siempre queda registrado en los metadatos. La falta de un control granular generó críticas en la comunidad creativa.",
-      "watch": "Seguiremos la evolución de la implementación de desactivaciones parciales y la gestión de estas funciones en entornos empresariales.",
-      "explain": {
-        "principiante": "Imagínate que Photoshop tiene un botón que, al pulsarlo, añade automáticamente partes a tus fotos. Ahora Adobe te da un interruptor para apagar ese botón cuando no lo quieras usar.",
-        "intermedio": "Adobe ha añadido una opción en la configuración que desactiva todas las herramientas basadas en IA generativa, como Generative Fill, dejando activas solo las funciones de IA que no generan contenido nuevo.",
-        "experto": "La medida introduce un control de nivel de aplicación sobre los modelos de IA generativa integrados, mejora la trazabilidad de ediciones y prepara la infraestructura para políticas de administración centralizada en entornos corporativos."
-      },
-      "concepts": [
-        "ia-generativa",
-        "caracteristicas"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-16T14:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Photoshop and Lightroom will let you disable generative AI",
-          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
         }
       ],
       "fullArticle": true,
