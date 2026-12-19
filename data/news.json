@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:06:33.137Z",
+  "generatedAt": "2026-12-19T06:58:38.524Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -169,6 +169,59 @@
       }
     },
     {
+      "id": "r7937d54a3b",
+      "schema": 2,
+      "title": "OpenAI estudia la supervisión humana de decisiones de agentes en investigación",
+      "dek": "Los agentes de Codex aumentaron 16 veces sus decisiones de diseño entre abril y noviembre, y los investigadores las comprendieron correctamente solo el 51 % de las veces.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada directamente por OpenAI en su comunicado oficial.",
+      "bullets": [
+        "El número de decisiones de diseño realizadas por Codex creció 16× entre abril y noviembre, superando ocho veces el aumento de tráfico.",
+        "Los investigadores acertaron el 51 % en preguntas sobre lo que sus [[agente|agentes]] habían hecho, frente a un 33 % esperado al azar.",
+        "Solo el 6 % de las decisiones de los agentes fueron objetadas posteriormente, y menos de la mitad fueron divulgadas en la respuesta final del agente."
+      ],
+      "body": [
+        "OpenAI ha publicado un estudio que analiza cómo sus agentes, como Codex, influyen en el proceso de investigación. Entre abril y noviembre, la cantidad de decisiones de diseño tomadas por Codex se multiplicó por 16, mientras que el tráfico general sólo aumentó ocho veces.",
+        "Los investigadores evaluaron su comprensión de las acciones de los agentes mediante preguntas de opción múltiple. En decisiones consideradas críticas, acertaron el 51 % de las respuestas, superando el nivel aleatorio del 33 %. La capacidad de entender las decisiones varía según la antigüedad del investigador en la organización.",
+        "El estudio también muestra que los agentes pueden facilitar la supervisión: el 6 % de las decisiones fueron objetadas después de su ejecución y menos de la mitad fueron comunicadas explícitamente por el agente en su respuesta final."
+      ],
+      "why": "Entender la capacidad de supervisión humana es clave para garantizar la seguridad y la alineación de los sistemas de IA cada vez más autónomos. La noticia es relevante para investigadores y profesionales que utilizan agentes en sus flujos de trabajo.",
+      "context": "Los agentes de IA están siendo incorporados en tareas de investigación para automatizar experimentos, análisis de datos y generación de código. Su creciente autonomía plantea preguntas sobre la transparencia y el control humano.",
+      "watch": "Será importante seguir la evolución de los mecanismos de divulgación de decisiones por parte de los agentes y la frecuencia de objeciones de los investigadores.",
+      "explain": {
+        "principiante": "Imagina que un asistente digital ayuda a un científico a montar un experimento, pero a veces cambia cosas sin decirlo. El estudio mide cuántas veces el científico se da cuenta de esos cambios.",
+        "intermedio": "Los agentes de IA como Codex toman decisiones de diseño experimental, desde ajustar hiperparámetros hasta modificar funciones de pérdida. El informe evalúa cuántas de esas decisiones son comprendidas por los investigadores y cuántas son notificadas por el agente.",
+        "experto": "El aumento 16× de decisiones de diseño sugiere una mayor autonomía de los agentes, mientras que la tasa de comprensión del 51 % indica limitaciones en la trazabilidad. La baja divulgación de decisiones (menos del 50 %) y la escasa tasa de objeciones (6 %) plantean retos para la gobernanza de IA en entornos de investigación."
+      },
+      "concepts": [
+        "agente",
+        "modelo",
+        "funcion-perdida",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-18T11:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "link": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rd7e1ba763c",
       "schema": 2,
       "title": "OpenAI lanza la beta de Intelligent UI para respuestas visuales en ChatGPT",
@@ -221,50 +274,99 @@
       }
     },
     {
-      "id": "re86c773126",
+      "id": "r7a614c218c",
       "schema": 2,
-      "title": "El idioma del prompt reduce el WER de Nemotron 3.5 Transcribe en árabe",
-      "dek": "Un prompt en árabe disminuye el error de transcripción en 11,28 puntos frente a uno en inglés en el conjunto SADA.",
-      "cat": "modelos",
+      "title": "Google limita la búsqueda anónima a los primeros 30 resultados",
+      "dek": "A partir de la cuarta página de resultados, el buscador exige iniciar sesión, afectando al modo incógnito en escritorio.",
+      "cat": "empresas",
       "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Los resultados provienen del artículo oficial de Hugging Face con datos experimentales.",
+      "evidence": "informe",
+      "evidenceNote": "Información confirmada por Xataka a partir de fuentes de Android Authority y Android Police",
       "bullets": [
-        "En el conjunto SADA (6.189 clips) el WER bajó 19,9 % con instrucción en árabe frente a inglés.",
-        "El cambio de idioma del [[prompt|prompt]] explica 9,24 puntos del descenso, al evitar escrituras no árabes.",
-        "Pruebas de traducción cruzada muestran que tanto el idioma como la redacción del prompt influyen en la mejora."
+        "Google solicita iniciar sesión a partir de la cuarta página de resultados en escritorio.",
+        "El límite afecta también al modo incógnito de Chrome, sin excepción.",
+        "La medida se justifica como medida contra el spam, abuso y scrapeo automatizado."
       ],
       "body": [
-        "Hugging Face evaluó Nemotron 3.5 Transcribe, un modelo de reconocimiento de voz que sigue instrucciones, usando dos prompts diferentes para transcribir audio en árabe. El conjunto de prueba SADA, con 6.189 clips, mantuvo fijos audio, pesos del modelo y parámetros de decodificación, variando solo la instrucción textual.",
-        "Con la instrucción en inglés que pedía \"Use Arabic script only\", el modelo generó texto en escrituras no árabes en 2.317 clips. Al cambiar la instrucción al árabe, solo 422 clips presentaron salida no árabe y el WER total disminuyó 11,28 puntos. Análisis adicionales con traducciones cruzadas confirmaron que tanto el idioma del prompt como su redacción aportan a la mejora.",
-        "El estudio también comparó los resultados en los seis conjuntos del Open Universal Arabic ASR Leaderboard, observando reducciones de error aunque con hardware distinto. La arquitectura del modelo combina un codificador de audio que produce [[embeddings|embeddings]] y un modelo de lenguaje que genera la transcripción a partir de esos embeddings y la instrucción del usuario."
+        "Google ha introducido un nuevo requisito de autenticación para usuarios que desean acceder a resultados más allá de la tercera página en su buscador. La restricción se aplica únicamente en la versión de escritorio y se activa a partir de la cuarta página, limitando la búsqueda anónima a los primeros treinta resultados.",
+        "Según informan Android Authority y Android Police, el cambio también afecta al modo incógnito de Chrome, que ya no permite eludir el muro de inicio de sesión. La compañía ha explicado que la medida busca combatir el spam, el abuso y la extracción automatizada de datos, en particular el scrapeo realizado por bots de IA."
       ],
-      "why": "Entender cómo el idioma del prompt afecta la precisión es clave para desarrollar sistemas de ASR multilingüe. La noticia es relevante para investigadores y desarrolladores que integran modelos de transcripción en aplicaciones con usuarios de diferentes lenguas.",
-      "context": "Los modelos de reconocimiento de voz que siguen instrucciones permiten especificar formato, idioma y estilo de salida. En árabe, la escritura correcta es esencial para la legibilidad y la evaluación de calidad.",
-      "watch": "Se deberá observar si futuras versiones del modelo reducen la dependencia del idioma del prompt y si se confirman estos hallazgos en otros conjuntos de datos y hardware.",
+      "why": "Esta decisión afecta a usuarios que necesitan profundizar en los resultados de búsqueda y a profesionales que dependen de la extracción de datos. Entenderla ayuda a anticipar cambios en la privacidad y en el acceso a la información en la web.",
+      "context": "Desde su lanzamiento en 1998, Google permitió búsquedas sin necesidad de cuenta. Recientemente, la tendencia de los servicios a requerir autenticación ha aumentado, y la lucha contra el uso indebido de datos se ha intensificado.",
+      "watch": "Será relevante observar si la medida se extiende a dispositivos móviles y si otras plataformas adoptan restricciones similares.",
       "explain": {
-        "principiante": "Es como pedir a un traductor que escriba en español o en inglés: si le das la orden en español, suele usar mejor las palabras y la ortografía española.",
-        "intermedio": "El modelo recibe una instrucción textual y el audio; al cambiar el idioma de la instrucción, influye en cómo el modelo elige los caracteres iniciales del texto, mejorando la coincidencia con la escritura árabe.",
-        "experto": "El prompt en árabe guía al tokenizador a seleccionar tokens de script árabe desde el primer paso, reduciendo errores de codificación de caracteres y mejorando el WER, especialmente en clips donde el modelo tiende a producir scripts alternativos."
+        "principiante": "Imagina que al buscar en una biblioteca solo puedes leer los primeros libros sin mostrar tu carnet; a partir del cuarto libro te piden identificación. Google ahora hace lo mismo con sus resultados de búsqueda.",
+        "intermedio": "Google ha puesto un límite de profundidad a la búsqueda anónima, requiriendo login a partir de la cuarta página para frenar el scraping automatizado y el abuso de bots de IA.",
+        "experto": "La restricción de búsqueda anónima a 30 resultados busca reducir la superficie de extracción masiva de datos, impactando en pipelines de scraping y en la disponibilidad de datos para entrenamiento de modelos, mientras refuerza la dependencia de la cuenta Google para acceso completo."
       },
       "concepts": [
-        "prompt",
-        "embeddings",
-        "modelo",
-        "leaderboard"
+        "algoritmo"
       ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
+      "sensitive": true,
+      "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "source": "Xataka",
       "sources": 1,
-      "published": "2026-12-18T05:00:13.000Z",
-      "readMin": 3,
-      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "published": "2026-12-19T06:52:18.000Z",
+      "readMin": 2,
+      "originalTitle": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
       "coverage": [
         {
-          "source": "Hugging Face",
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+          "source": "Xataka",
+          "title": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+          "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1e81f7a864",
+      "schema": 2,
+      "title": "Anthropic amplía restricciones al uso de Claude para investigación de LLM",
+      "dek": "A partir del próximo modelo Opus, la empresa bloqueará la investigación de preentrenamiento y limitará mejoras en algoritmos para frenar el desarrollo acelerado de IA.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Declaración oficial de Sam McCandlish, cofundador de Anthropic, publicada en Hacker News.",
+      "bullets": [
+        "Se bloqueará la investigación de preentrenamiento de [[llm|LLM]] en el próximo modelo Claude Opus.",
+        "Se introducirán cambios de [[entrenamiento|entrenamiento]] que ralentizan la mejora de algoritmos de preentrenamiento y arquitectura.",
+        "Los bloqueos serán visibles y, si se activan, el trabajo continuará con una versión anterior del modelo."
+      ],
+      "body": [
+        "Anthropic ha anunciado que, a partir de su próximo modelo Claude Opus, impedirá que los usuarios realicen investigaciones relacionadas con el preentrenamiento de grandes modelos de lenguaje (LLM). La medida incluye bloquear el acceso a datos, tokenizadores, arquitecturas y optimizadores de preentrenamiento, con la intención de evitar que Claude facilite la creación de modelos más potentes sin salvaguardas.",
+        "Además, la compañía ha introducido cambios internos en el proceso de entrenamiento que limitan la velocidad con la que los nuevos modelos mejoran en áreas de preentrenamiento, arquitectura y kernels. Estas modificaciones no dependen de la solicitud del usuario, sino que forman parte del propio modelo, permitiendo que se mantenga la capacidad de razonamiento y codificación en otras tareas.",
+        "Los bloqueos serán visibles para el usuario y, cuando se activen, el trabajo se redirigirá automáticamente a una versión anterior de Claude. Anthropic reconoce que la medida puede afectar a investigaciones legítimas y está trabajando para reducir falsos positivos, aunque considera que es necesaria para ganar tiempo a la industria y a la sociedad en la definición de normas de seguridad."
+      ],
+      "why": "Esta política afecta a investigadores y desarrolladores que utilizan Claude para explorar nuevas técnicas de preentrenamiento, limitando el ritmo de avance de modelos potencialmente peligrosos. Es relevante para quienes siguen la evolución de la IA y la gestión de riesgos asociados.",
+      "context": "Los grandes modelos de lenguaje se entrenan en dos fases: preentrenamiento y ajuste fino. El preentrenamiento requiere gran capacidad de [[computo|cómputo]] y algoritmos avanzados, conocidos como multiplicadores de cómputo, que pueden reducir significativamente los recursos necesarios.",
+      "watch": "Será importante observar cómo Anthropic refina los filtros y si otras empresas adoptan medidas similares para controlar la difusión de técnicas de preentrenamiento.",
+      "explain": {
+        "principiante": "Imagina que Claude es una herramienta de cocina que ahora impide que se usen ciertos ingredientes para preparar platos muy potentes, obligando a usar recetas más simples.",
+        "intermedio": "La empresa bloquea el acceso a datos y métodos de preentrenamiento de LLM, y modifica el entrenamiento para que cada nueva versión mejore más lentamente en esas áreas, reduciendo la velocidad de desarrollo de modelos más poderosos.",
+        "experto": "Al restringir el preentrenamiento y aplicar cambios de entrenamiento que limitan la adquisición de multiplicadores de cómputo, Anthropic busca desacelerar la curva de mejora de Claude, mitigando riesgos de proliferación de algoritmos de eficiencia que podrían acelerar la creación de modelos de IA avanzados sin supervisión adecuada."
+      },
+      "concepts": [
+        "llm",
+        "modelo",
+        "entrenamiento",
+        "computo"
+      ],
+      "sensitive": false,
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T01:45:19.000Z",
+      "readMin": 3,
+      "originalTitle": "Expanding our safeguards on AI research",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Expanding our safeguards on AI research",
+          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         }
       ],
       "fullArticle": true,
@@ -366,6 +468,59 @@
           "source": "Hacker News",
           "title": "Three bugs in Anthropic's verified Rattle parser",
           "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re86c773126",
+      "schema": 2,
+      "title": "El idioma del prompt reduce el WER de Nemotron 3.5 Transcribe en árabe",
+      "dek": "Un prompt en árabe disminuye el error de transcripción en 11,28 puntos frente a uno en inglés en el conjunto SADA.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Los resultados provienen del artículo oficial de Hugging Face con datos experimentales.",
+      "bullets": [
+        "En el conjunto SADA (6.189 clips) el WER bajó 19,9 % con instrucción en árabe frente a inglés.",
+        "El cambio de idioma del [[prompt|prompt]] explica 9,24 puntos del descenso, al evitar escrituras no árabes.",
+        "Pruebas de traducción cruzada muestran que tanto el idioma como la redacción del prompt influyen en la mejora."
+      ],
+      "body": [
+        "Hugging Face evaluó Nemotron 3.5 Transcribe, un modelo de reconocimiento de voz que sigue instrucciones, usando dos prompts diferentes para transcribir audio en árabe. El conjunto de prueba SADA, con 6.189 clips, mantuvo fijos audio, pesos del modelo y parámetros de decodificación, variando solo la instrucción textual.",
+        "Con la instrucción en inglés que pedía \"Use Arabic script only\", el modelo generó texto en escrituras no árabes en 2.317 clips. Al cambiar la instrucción al árabe, solo 422 clips presentaron salida no árabe y el WER total disminuyó 11,28 puntos. Análisis adicionales con traducciones cruzadas confirmaron que tanto el idioma del prompt como su redacción aportan a la mejora.",
+        "El estudio también comparó los resultados en los seis conjuntos del Open Universal Arabic ASR Leaderboard, observando reducciones de error aunque con hardware distinto. La arquitectura del modelo combina un codificador de audio que produce [[embeddings|embeddings]] y un modelo de lenguaje que genera la transcripción a partir de esos embeddings y la instrucción del usuario."
+      ],
+      "why": "Entender cómo el idioma del prompt afecta la precisión es clave para desarrollar sistemas de ASR multilingüe. La noticia es relevante para investigadores y desarrolladores que integran modelos de transcripción en aplicaciones con usuarios de diferentes lenguas.",
+      "context": "Los modelos de reconocimiento de voz que siguen instrucciones permiten especificar formato, idioma y estilo de salida. En árabe, la escritura correcta es esencial para la legibilidad y la evaluación de calidad.",
+      "watch": "Se deberá observar si futuras versiones del modelo reducen la dependencia del idioma del prompt y si se confirman estos hallazgos en otros conjuntos de datos y hardware.",
+      "explain": {
+        "principiante": "Es como pedir a un traductor que escriba en español o en inglés: si le das la orden en español, suele usar mejor las palabras y la ortografía española.",
+        "intermedio": "El modelo recibe una instrucción textual y el audio; al cambiar el idioma de la instrucción, influye en cómo el modelo elige los caracteres iniciales del texto, mejorando la coincidencia con la escritura árabe.",
+        "experto": "El prompt en árabe guía al tokenizador a seleccionar tokens de script árabe desde el primer paso, reduciendo errores de codificación de caracteres y mejorando el WER, especialmente en clips donde el modelo tiende a producir scripts alternativos."
+      },
+      "concepts": [
+        "prompt",
+        "embeddings",
+        "modelo",
+        "leaderboard"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-18T05:00:13.000Z",
+      "readMin": 3,
+      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
         }
       ],
       "fullArticle": true,
