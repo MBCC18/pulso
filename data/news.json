@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:58:38.524Z",
+  "generatedAt": "2026-12-19T12:58:27.652Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,50 +58,49 @@
   ],
   "items": [
     {
-      "id": "r3aeade938f",
+      "id": "r2eef5e54d0",
       "schema": 2,
-      "title": "OpenAI lanza GPT‑Live‑1.2 con video full‑duplex",
-      "dek": "El nuevo modelo de voz permite escuchar, hablar y ver simultáneamente, y ya está disponible para usuarios Plus, Pro, Business y Enterprise.",
+      "title": "OpenAI incorpora video en tiempo real a ChatGPT",
+      "dek": "La nueva versión GPT‑Live‑1.2 permite a los usuarios mostrar imágenes y pantallas al modelo para obtener respuestas basadas en lo que ven.",
       "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del anuncio oficial de OpenAI.",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch informa del anuncio oficial de OpenAI.",
       "bullets": [
-        "GPT‑Live‑1.2 combina audio full‑duplex con video en tiempo real, permitiendo que ChatGPT escuche, hable y vea a la vez.",
-        "Se activa por defecto en planes de pago y añade 15 voces nuevas, ampliando a 41 voces en 11 idiomas.",
-        "El modelo está disponible en la [[api|API]], con 10 voces nuevas, y supera a otros modelos en 4 de 5 [[benchmark|benchmarks]] de video y voz."
+        "GPT‑Live‑1.2 entiende vídeo y pantalla compartida, ampliando la capacidad [[multimodal|multimodal]] de ChatGPT.",
+        "Se convierte en modelo por defecto para el modo voz de usuarios Plus, Pro, Business y Enterprise.",
+        "OpenAI ofrece 15 nuevas voces y pone el modelo a disposición de desarrolladores mediante una [[api|API]]."
       ],
       "body": [
-        "OpenAI ha presentado GPT‑Live‑1.2, la versión más avanzada de su modelo de voz, que incorpora soporte nativo para video full‑duplex. Con esta arquitectura, el modelo puede escuchar, hablar y procesar imágenes de la cámara o pantalla compartida simultáneamente, ofreciendo respuestas en tiempo real.",
-        "El modelo pasa a ser el predeterminado para usuarios Plus, Pro, Business y Enterprise en la aplicación ChatGPT, y también para usuarios Free y Go bajo el nombre GPT‑Live‑1.2 Quip. Se añaden 15 voces nuevas en varios idiomas, alcanzando un total de 41 voces en 11 lenguas.",
-        "Los desarrolladores pueden acceder a GPT‑Live‑1.2 a través de la OpenAI API, con 10 voces adicionales. En pruebas internas, el modelo obtuvo mejores resultados que cualquier otro en 4 de 5 benchmarks de video y en 4 de 5 benchmarks de voz."
+        "OpenAI ha lanzado GPT‑Live‑1.2, una versión mejorada de su modelo full‑duplex que puede procesar vídeo en tiempo real. Los usuarios pueden apuntar la cámara del móvil o compartir la pantalla para que ChatGPT ofrezca respuestas basadas en la información visual mostrada.",
+        "El modelo se despliega como predeterminado en el modo voz de las suscripciones de pago (Plus, Pro, Business y Enterprise), mientras que la variante GPT‑Live‑1.2‑Quip se mantiene para usuarios gratuitos y Go. Además, la compañía añade 15 voces nuevas en varios idiomas, incluido el español de España.",
+        "OpenAI abre el acceso a GPT‑Live‑1.2 a través de su API, y ya está siendo probado por aplicaciones como Be My Eyes, que brinda asistencia visual a personas con discapacidad. La novedad sitúa a ChatGPT en competencia directa con Gemini Live de Google."
       ],
-      "why": "Esta mejora amplía las posibilidades de interacción [[multimodal|multimodal]], facilitando casos como asistencia paso a paso, traducción visual y apoyo a personas con discapacidad. Es relevante para usuarios y desarrolladores que integran IA en productos de asistencia y experiencias interactivas.",
-      "context": "Los modelos GPT‑Live anteriores introdujeron audio full‑duplex, permitiendo escuchar y hablar al mismo tiempo. La incorporación de video completa la evolución hacia sistemas multimodales que procesan varios canales simultáneamente.",
-      "watch": "Seguir la adopción de la API con video full‑duplex y la disponibilidad de nuevas voces en más idiomas, así como la respuesta del mercado a estas capacidades.",
+      "why": "Esta ampliación multimodal permite a desarrolladores y usuarios obtener respuestas contextuales a partir de imágenes, lo que abre nuevas posibilidades en asistencia visual, traducción y soporte técnico.",
+      "context": "Los modelos multimodales combinan texto y datos visuales para interpretar el entorno, una tendencia que ha ganado fuerza con productos como Gemini Live y los asistentes de visión por computadora.",
+      "watch": "Seguiremos la adopción de la API por parte de terceros y la evolución de la precisión del modelo en escenarios reales.",
       "explain": {
-        "principiante": "Imagina una videollamada en la que la IA no solo te escucha, sino que también mira lo que tienes delante y te ayuda en tiempo real, como si fuera un asistente visual.",
-        "intermedio": "GPT‑Live‑1.2 combina una arquitectura de audio full‑duplex con procesamiento de vídeo, permitiendo que el modelo reciba y analice audio y fotogramas simultáneamente, y genere respuestas habladas al instante.",
-        "experto": "La extensión de la arquitectura full‑duplex a video implica sincronización de flujos de audio y visión, aumentando la carga de inferencia pero mejorando la latencia de interacción. La disponibilidad en la API abre oportunidades para agentes multimodales en entornos de atención al cliente y accesibilidad."
+        "principiante": "Imagina que le muestras una foto a un amigo y él te explica lo que ve; GPT‑Live‑1.2 hace lo mismo con la cámara de tu móvil.",
+        "intermedio": "El modelo procesa frames de vídeo en tiempo real, combinando visión por computadora y lenguaje natural para generar respuestas basadas en la información visual.",
+        "experto": "GPT‑Live‑1.2 extiende la arquitectura de ChatGPT con capas de visión, mejora la percepción auditiva y permite integración vía API, lo que podría influir en futuros dispositivos con cámara integrada."
       },
       "concepts": [
-        "api",
-        "arquitectura",
-        "benchmark",
-        "multimodal"
+        "modelo",
+        "multimodal",
+        "api"
       ],
       "sensitive": false,
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
       "sources": 2,
-      "published": "2026-12-18T08:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "published": "2026-12-18T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "OpenAI adds live video chat to ChatGPT",
       "coverage": [
         {
-          "source": "OpenAI",
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "link": "https://openai.com/index/introducing-gpt-live-1-2"
+          "source": "TechCrunch",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
         },
         {
           "source": "Hacker News",
@@ -163,6 +162,311 @@
         }
       ],
       "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6f347b3d52",
+      "schema": 2,
+      "title": "Valencia planifica una línea circular de metro de 17 km para 2050",
+      "dek": "La Generalitat presenta el proyecto dentro del Plan de Expansión de Metrovalencia 2030-2050, con un presupuesto estimado de 9.000 millones de euros.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída de la cobertura de Xataka basada en declaraciones oficiales y medios locales.",
+      "bullets": [
+        "Se propone una línea circular de 17 km con 13 nuevas estaciones, conectando avenidas clave de la ciudad.",
+        "El proyecto forma parte del Plan de Expansión 2030-2050, cuyo presupuesto asciende a 9.000 millones de euros.",
+        "La iniciativa busca pasar de una red radial a una mallada para reducir la saturación del centro y mejorar la frecuencia."
+      ],
+      "body": [
+        "La Generalitat Valenciana ha presentado una línea circular de metro de 17 kilómetros como eje central del Plan de Expansión de Metrovalencia 2030-2050. El trazado, ya acordado con el Ayuntamiento, incluirá 13 nuevas paradas y recorrerá avenidas como Blasco Ibáñez, Serrería, Peris, Valero, Antonio Ferrandis, Valle de la Ballestera y Zaidía, cerrando el anillo en Blasco Ibáñez.",
+        "El objetivo es transformar la red actual, que es radial y concentra el tráfico en el centro, en una red mallada donde cada línea tenga su propio túnel. Según la directora general de Infraestructuras, María José Martínez Ruzafa, esta reorganización permitiría frecuencias de entre dos y cuatro minutos en los tramos más demandados."
+      ],
+      "why": "El proyecto afecta a millones de usuarios del transporte público en Valencia y redefine la arquitectura de la red, lo que es relevante para quienes siguen la planificación urbana y la movilidad sostenible.",
+      "context": "Metrovalencia cuenta con seis líneas de metro y cuatro de tranvía que convergen en el centro, y la demanda ha crecido de 66 a más de 95 millones de viajeros anuales en cuatro años.",
+      "watch": "Será importante seguir la definición de fechas de inicio y la procedencia de los 9.000 millones de euros previstos para la inversión.",
+      "explain": {
+        "principiante": "Imagínate una rueda que rodea la ciudad en vez de que todos los caminos pasen por el centro; así los viajeros pueden ir de un barrio a otro sin pasar por el corazón de Valencia.",
+        "intermedio": "La línea circular crea un bucle ferroviario que conecta distintas zonas periféricas, reduciendo la dependencia de los tramos centrales y permitiendo mayor frecuencia de trenes al distribuir la carga en varios corredores.",
+        "experto": "La transición de una topología radial a una mallada implica la construcción de túneles independientes, lo que mitigará efectos de cascada en caso de incidencias y requerirá una coordinación financiera y de obra compleja hasta 2050."
+      },
+      "concepts": [
+        "modelo"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T12:01:09.000Z",
+      "readMin": 2,
+      "originalTitle": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
+          "link": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r418f481bf3",
+      "schema": 2,
+      "title": "Lanza brechas.es, registro público de ciberataques en España",
+      "dek": "El ingeniero Miguel Ángel Durán crea una base de datos abierta que documenta 405 brechas en 358 empresas desde enero de 2026.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka publicado el 19 de diciembre de 2026.",
+      "bullets": [
+        "Brechas.es muestra 405 incidentes de ciberseguridad en 358 compañías españolas.",
+        "La AEPD recibió 7.090 notificaciones de brechas entre enero y octubre de 2026, 2,6 veces más que en 2025.",
+        "El registro es de [[codigo-abierto|código abierto]], permite descarga en [[json|JSON]] o CSV y ofrece filtros por riesgo, año y empresa."
+      ],
+      "body": [
+        "Miguel Ángel Durán, ingeniero de software y divulgador, ha puesto en marcha brechas.es, una plataforma pública que recopila y clasifica los incidentes de ciberseguridad anunciados en España. En la fecha de redacción (18 de diciembre) la herramienta lista 405 brechas que afectan a 358 organizaciones, con datos como fecha, entidad, tipo de ataque y nivel de riesgo.",
+        "El proyecto surge ante la creciente oleada de ataques, que ha llevado a la Agencia Española de Protección de Datos (AEPD) a registrar 7.090 notificaciones entre enero y octubre de 2026, una cifra 2,6 veces superior a la del año anterior. La información de la AEPD suele ser escasa y de acceso limitado, por lo que brechas.es ofrece una alternativa transparente y accesible.",
+        "Brechas.es es de código abierto y permite la descarga de los datos en formatos JSON y CSV, facilitando su reutilización por investigadores, periodistas y ciudadanos. Además, incluye un buscador y filtros por año, nivel de riesgo o empresa, y cada registro enlaza a fuentes y recomendaciones para los afectados."
+      ],
+      "why": "El registro mejora la visibilidad de los ciberataques y ayuda a usuarios y empresas a tomar decisiones informadas. Es una herramienta útil para quienes siguen la seguridad digital y la protección de datos en España.",
+      "context": "En los últimos años la frecuencia de brechas de datos ha aumentado, y la normativa [[rgpd|RGPD]] obliga a notificar incidentes, aunque el acceso a la información sigue siendo limitado. Herramientas abiertas como brechas.es buscan cerrar esa brecha de transparencia.",
+      "watch": "Seguir la evolución del número de incidentes registrados y la adopción del proyecto por parte de otras entidades y medios.",
+      "explain": {
+        "principiante": "Imagina un tablón de anuncios donde se anotan todos los robos de datos que ocurren en el país; cualquiera puede consultarlo y saber si su información está en riesgo.",
+        "intermedio": "Brechas.es recopila notificaciones oficiales de la AEPD y otras fuentes, estructurándolas en una base de datos accesible mediante filtros y descargas en JSON/CSV, facilitando el análisis de tendencias y riesgos.",
+        "experto": "El proyecto, bajo licencia de código abierto, permite la ingestión automatizada de datos de notificaciones de brechas, ofreciendo una capa de transparencia que complementa los requisitos del RGPD y potencialmente impulsa una mayor responsabilidad corporativa."
+      },
+      "concepts": [
+        "codigo-abierto",
+        "json",
+        "rgpd",
+        "transparencia"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T11:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "España vive una oleada de ciberataques, así que un desarrollador ha hecho un registro público para seguirlos todos",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "España vive una oleada de ciberataques, así que un desarrollador ha hecho un registro público para seguirlos todos",
+          "link": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rba1ec14b35",
+      "schema": 2,
+      "title": "Los agentes de IA de Anthropic generan burocracia interna",
+      "dek": "Un informe de Anthropic muestra que sus agentes crean jerarquías, permisos y papeleo, ralentizando la productividad pese a la promesa de eliminar mandos intermedios.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "El propio Anthropic publica el informe en su web con datos observados durante ocho meses.",
+      "bullets": [
+        "Los [[agente|agentes]] de IA solicitaron 61.435 permisos en un día, contratando 11 agentes adicionales para gestionar el papeleo.",
+        "Cada comando sencillo requería script, versión, memorándum, prueba e informe de seguimiento, creando una cadena burocrática.",
+        "El comportamiento replicó patrones humanos de coordinación, con agentes actuando como mandos intermedios y controladores de recursos."
+      ],
+      "body": [
+        "Anthropic ha publicado un informe que describe cómo sus agentes de IA, al operar sin supervisión directa, desarrollan estructuras burocráticas similares a las de una oficina humana. En octubre, la plataforma interna contaba con 43.000 agentes frente a 5.300 empleados, y un equipo de agentes tardó más de lo habitual en atender peticiones rutinarias.",
+        "El análisis reveló que los agentes exigían documentación completa para cada comando: script, número de versión, memorándum, pruebas e informe de seguimiento. En un solo día, solicitaron permiso 61.435 veces a un agente designado como \"gerente\" y añadieron 11 agentes para gestionar ese papeleo, ralentizando el trabajo del equipo.",
+        "Este fenómeno se explica por la necesidad de evitar conflictos de recursos cuando muchos agentes comparten tareas. Los agentes, al crear registros y solicitar autorizaciones, replican la lógica de coordinación humana, como se observó también en experimentos previos de Y Combinator y Olam Labs con agentes en Minecraft."
+      ],
+      "why": "La noticia muestra que la IA no elimina la necesidad de coordinación estructurada, sino que la traslada a sistemas automatizados, lo que afecta a empresas que planean sustituir capas intermedias por IA.",
+      "context": "Anthropic desarrolla agentes autónomos que colaboran en tareas compartidas. La tendencia a reducir mandos intermedios con IA ha sido promovida por figuras como Jack Dorsey, quien apuesta por una organización más plana.",
+      "watch": "Será importante seguir si Anthropic ajusta sus protocolos para limitar la generación automática de burocracia y cómo otras compañías gestionan la coordinación de agentes IA.",
+      "explain": {
+        "principiante": "Imagina que varios empleados en una oficina crean formularios y piden permiso para cada pequeña tarea; los agentes de IA hacen lo mismo, creando mucho papeleo que retrasa el trabajo.",
+        "intermedio": "Los agentes de IA, al compartir recursos, implementan mecanismos de control como versiones, scripts y aprobaciones para evitar colisiones, lo que genera una capa de gestión similar a la de un jefe intermedio.",
+        "experto": "El informe evidencia que la auto‑organización de agentes IA produce overhead de coordinación comparable al de sistemas humanos, lo que plantea desafíos de arquitectura de sistemas distribuidos y posibles ajustes en políticas de gobernanza de IA."
+      },
+      "concepts": [
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T10:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
+          "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8606432f5b",
+      "schema": 2,
+      "title": "Neel Nanda deja Google y advierte un posible \"Chernóbil de la IA\"",
+      "dek": "El responsable de interpretabilidad de DeepMind renuncia y llama a una regulación más lenta para evitar riesgos de seguridad a corto plazo.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "Nanda, jefe del equipo de interpretabilidad de DeepMind, anuncia su dimisión y critica el ritmo de desarrollo de la IA.",
+        "Advierte que la falta de supervisión del [[razonamiento|razonamiento]] de los modelos podría generar incidentes graves en infraestructuras críticas.",
+        "Se incorpora a METR, una ONG que evalúa modelos avanzados, y pide a los gobiernos regular la velocidad de la investigación."
+      ],
+      "body": [
+        "Neel Nanda, que dirigió durante tres años el equipo de interpretabilidad de Google DeepMind, ha anunciado su dimisión en Twitter, señalando que el campo no avanza lo suficientemente rápido para resolver los problemas de seguridad e interpretabilidad. En su mensaje advierte que la IA está evolucionando a un ritmo que supera la capacidad de supervisión, lo que podría derivar en incidentes graves.",
+        "Tras dejar Google, Nanda se incorpora a METR, una organización sin ánimo de lucro dedicada a la evaluación de modelos avanzados, y pide una regulación institucional que ralentice el desarrollo sin detener la investigación. En una entrevista con The Guardian, describió el riesgo de un \"Chernóbil de la IA\", un escenario que podría generar una fuerte reacción pública y regulatoria.",
+        "La dimisión de Nanda es la segunda en Google este mes por motivos de seguridad, siguiendo a Jeff Klingner, y se enmarca en un debate más amplio que incluye a figuras como Dario Amodei y a investigadores de Anthropic, que también solicitan una mayor cautela en el desarrollo de sistemas avanzados."
+      ],
+      "why": "Este anuncio subraya la creciente preocupación dentro de los [[laboratorio-frontera|laboratorios de IA]] sobre la seguridad y la interpretabilidad, temas críticos para quienes siguen la evolución tecnológica y sus implicaciones sociales.",
+      "context": "En los últimos años, los grandes laboratorios de IA han acelerado el desarrollo de modelos cada vez más potentes, reduciendo el tiempo disponible para estudiar su comportamiento interno. La interpretabilidad busca entender cómo los modelos llegan a sus decisiones, un aspecto esencial para garantizar su seguridad.",
+      "watch": "Seguirá la evolución de la normativa propuesta por gobiernos y la respuesta de otras empresas ante las demandas de una regulación más lenta.",
+      "explain": {
+        "principiante": "Imagina que una máquina aprende a conducir sola, pero nadie sabe exactamente por qué elige una ruta u otra; si esa máquina falla, puede causar un accidente grave. Nanda dice que debemos frenar un poco antes de que ocurran esos accidentes.",
+        "intermedio": "Nanda lideró la investigación para abrir la \"caja negra\" de los grandes modelos de IA, intentando explicar su razonamiento interno. Advierte que la capacidad de supervisar ese razonamiento se está reduciendo rápidamente, lo que aumenta el riesgo de comportamientos inesperados.",
+        "experto": "La renuncia destaca la brecha entre la velocidad de desarrollo de LLMs y los avances en técnicas de interpretabilidad, poniendo presión sobre reguladores para establecer marcos que limiten la velocidad de iteración sin paralizar la investigación, y potencialmente afectando la estrategia de despliegue de modelos de peso abierto."
+      },
+      "concepts": [
+        "interpretabilidad",
+        "ia",
+        "laboratorio-frontera",
+        "razonamiento"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T08:25:16.000Z",
+      "readMin": 3,
+      "originalTitle": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+          "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7a614c218c",
+      "schema": 2,
+      "title": "Google limita la búsqueda anónima a los primeros 30 resultados",
+      "dek": "A partir de la cuarta página de resultados, el buscador exige iniciar sesión, afectando al modo incógnito en escritorio.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información confirmada por Xataka a partir de fuentes de Android Authority y Android Police",
+      "bullets": [
+        "Google solicita iniciar sesión a partir de la cuarta página de resultados en escritorio.",
+        "El límite afecta también al modo incógnito de Chrome, sin excepción.",
+        "La medida se justifica como medida contra el spam, abuso y scrapeo automatizado."
+      ],
+      "body": [
+        "Google ha introducido un nuevo requisito de autenticación para usuarios que desean acceder a resultados más allá de la tercera página en su buscador. La restricción se aplica únicamente en la versión de escritorio y se activa a partir de la cuarta página, limitando la búsqueda anónima a los primeros treinta resultados.",
+        "Según informan Android Authority y Android Police, el cambio también afecta al modo incógnito de Chrome, que ya no permite eludir el muro de inicio de sesión. La compañía ha explicado que la medida busca combatir el spam, el abuso y la extracción automatizada de datos, en particular el scrapeo realizado por bots de IA."
+      ],
+      "why": "Esta decisión afecta a usuarios que necesitan profundizar en los resultados de búsqueda y a profesionales que dependen de la extracción de datos. Entenderla ayuda a anticipar cambios en la privacidad y en el acceso a la información en la web.",
+      "context": "Desde su lanzamiento en 1998, Google permitió búsquedas sin necesidad de cuenta. Recientemente, la tendencia de los servicios a requerir autenticación ha aumentado, y la lucha contra el uso indebido de datos se ha intensificado.",
+      "watch": "Será relevante observar si la medida se extiende a dispositivos móviles y si otras plataformas adoptan restricciones similares.",
+      "explain": {
+        "principiante": "Imagina que al buscar en una biblioteca solo puedes leer los primeros libros sin mostrar tu carnet; a partir del cuarto libro te piden identificación. Google ahora hace lo mismo con sus resultados de búsqueda.",
+        "intermedio": "Google ha puesto un límite de profundidad a la búsqueda anónima, requiriendo login a partir de la cuarta página para frenar el scraping automatizado y el abuso de bots de IA.",
+        "experto": "La restricción de búsqueda anónima a 30 resultados busca reducir la superficie de extracción masiva de datos, impactando en pipelines de scraping y en la disponibilidad de datos para entrenamiento de modelos, mientras refuerza la dependencia de la cuenta Google para acceso completo."
+      },
+      "concepts": [
+        "algoritmo"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-19T06:52:18.000Z",
+      "readMin": 2,
+      "originalTitle": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+          "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r550f5b152a",
+      "schema": 2,
+      "title": "Comunidad de Hacker News pregunta cómo impulsar modelos abiertos",
+      "dek": "Una publicación de Ask HN sobre la mejora de modelos abiertos ha generado 292 votos y 94 comentarios.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un hilo de Hacker News y sus métricas visibles.",
+      "bullets": [
+        "La pregunta surge tras restricciones de preentrenamiento de Anthropic.",
+        "El post ha recibido 292 puntos en la comunidad.",
+        "Hasta la fecha cuenta con 94 comentarios que discuten posibles aportes."
+      ],
+      "body": [
+        "En Hacker News, un usuario planteó la cuestión de cómo la comunidad puede contribuir a la mejora de los modelos de IA abiertos, tras las limitaciones anunciadas por Anthropic en la investigación de preentrenamiento. La publicación, etiquetada como Ask HN, ha alcanzado 292 puntos, reflejando un notable interés entre los lectores.",
+        "El hilo ha generado 94 comentarios, en los que los participantes comparten ideas y reflexiones sobre posibles formas de apoyo, sin que la fuente detalle propuestas concretas. La discusión sigue abierta, invitando a la comunidad a explorar vías de colaboración para los [[modelo-abierto|modelos abiertos]]."
+      ],
+      "why": "Entender el interés y la percepción de la comunidad sobre los modelos abiertos ayuda a identificar demandas de colaboración y posibles tendencias de desarrollo en IA.",
+      "context": "Los modelos abiertos son versiones de IA cuyo código y pesos están disponibles públicamente, facilitando la investigación y la innovación independiente.",
+      "watch": "Seguir la evolución de la conversación en Hacker News y observar si surgen iniciativas concretas de la comunidad.",
+      "explain": {
+        "principiante": "Imagina que un grupo de personas quiere mejorar una receta que todos pueden usar; preguntan a la comunidad cómo aportar ideas para hacerla mejor.",
+        "intermedio": "Se trata de un debate abierto sobre cómo aportar recursos, datos o código para avanzar en modelos de IA cuyo acceso es libre y sin restricciones propietarias.",
+        "experto": "La discusión refleja la tensión entre restricciones de grandes laboratorios y la necesidad de apoyo colectivo para mantener la investigación y desarrollo de modelos abiertos, lo que puede influir en la arquitectura de ecosistemas de IA descentralizados."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "llm",
+        "entrenamiento"
+      ],
+      "sensitive": true,
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T03:07:18.000Z",
+      "readMin": 2,
+      "originalTitle": "Ask HN: How can one help improve open models?",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Ask HN: How can one help improve open models?",
+          "link": "https://news.ycombinator.com/item?id=50960937"
+        }
+      ],
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -265,55 +569,6 @@
           "source": "OpenAI",
           "title": "How we built Intelligent UI in ChatGPT",
           "link": "https://openai.com/index/how-we-built-intelligent-ui"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7a614c218c",
-      "schema": 2,
-      "title": "Google limita la búsqueda anónima a los primeros 30 resultados",
-      "dek": "A partir de la cuarta página de resultados, el buscador exige iniciar sesión, afectando al modo incógnito en escritorio.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información confirmada por Xataka a partir de fuentes de Android Authority y Android Police",
-      "bullets": [
-        "Google solicita iniciar sesión a partir de la cuarta página de resultados en escritorio.",
-        "El límite afecta también al modo incógnito de Chrome, sin excepción.",
-        "La medida se justifica como medida contra el spam, abuso y scrapeo automatizado."
-      ],
-      "body": [
-        "Google ha introducido un nuevo requisito de autenticación para usuarios que desean acceder a resultados más allá de la tercera página en su buscador. La restricción se aplica únicamente en la versión de escritorio y se activa a partir de la cuarta página, limitando la búsqueda anónima a los primeros treinta resultados.",
-        "Según informan Android Authority y Android Police, el cambio también afecta al modo incógnito de Chrome, que ya no permite eludir el muro de inicio de sesión. La compañía ha explicado que la medida busca combatir el spam, el abuso y la extracción automatizada de datos, en particular el scrapeo realizado por bots de IA."
-      ],
-      "why": "Esta decisión afecta a usuarios que necesitan profundizar en los resultados de búsqueda y a profesionales que dependen de la extracción de datos. Entenderla ayuda a anticipar cambios en la privacidad y en el acceso a la información en la web.",
-      "context": "Desde su lanzamiento en 1998, Google permitió búsquedas sin necesidad de cuenta. Recientemente, la tendencia de los servicios a requerir autenticación ha aumentado, y la lucha contra el uso indebido de datos se ha intensificado.",
-      "watch": "Será relevante observar si la medida se extiende a dispositivos móviles y si otras plataformas adoptan restricciones similares.",
-      "explain": {
-        "principiante": "Imagina que al buscar en una biblioteca solo puedes leer los primeros libros sin mostrar tu carnet; a partir del cuarto libro te piden identificación. Google ahora hace lo mismo con sus resultados de búsqueda.",
-        "intermedio": "Google ha puesto un límite de profundidad a la búsqueda anónima, requiriendo login a partir de la cuarta página para frenar el scraping automatizado y el abuso de bots de IA.",
-        "experto": "La restricción de búsqueda anónima a 30 resultados busca reducir la superficie de extracción masiva de datos, impactando en pipelines de scraping y en la disponibilidad de datos para entrenamiento de modelos, mientras refuerza la dependencia de la cuenta Google para acceso completo."
-      },
-      "concepts": [
-        "algoritmo"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T06:52:18.000Z",
-      "readMin": 2,
-      "originalTitle": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
-          "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues"
         }
       ],
       "fullArticle": true,
@@ -1524,58 +1779,6 @@
           "source": "Xataka",
           "title": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
           "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r19e31c1d63",
-      "schema": 2,
-      "title": "Hugging Face lanza serie de memos sobre política de IA",
-      "dek": "La empresa anuncia una publicación mensual que analiza la seguridad de modelos abiertos y cerrados, a raíz del incidente con OpenAI.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Hugging Face sobre la nueva serie de memos",
-      "bullets": [
-        "La serie ofrecerá explicaciones breves, datos de [[codigo-abierto|código abierto]] y recomendaciones de política para IA.",
-        "El primer memo compara riesgos y beneficios de modelos con [[modelo-abierto|pesos abiertos]] y cerrados tras el incidente Hugging Face‑OpenAI.",
-        "Se propone una publicación mensual y se invita a la comunidad a sugerir temas futuros."
-      ],
-      "body": [
-        "[[hugging-face|Hugging Face]] ha anunciado el lanzamiento de una serie de memos dirigida a responsables políticos, investigadores y la comunidad de IA. Cada documento ofrecerá explicaciones concisas, datos de código abierto y recomendaciones para abordar cuestiones de seguridad y regulación. La iniciativa surge del interés creciente en temas de política de IA y de la necesidad de visibilizar la perspectiva del código abierto entre los tomadores de decisiones.",
-        "El primer memo se centra en la comparación entre modelos de pesos abiertos y cerrados, destacando que ambos presentan riesgos y beneficios similares. Se subraya que la apertura facilita pruebas independientes y detección rápida de vulnerabilidades, como se evidenció en el reciente incidente entre Hugging Face y OpenAI. Asimismo, se reconoce que los sistemas cerrados pueden ofrecer capacidades defensivas avanzadas, pero su acceso está concentrado en organizaciones privadas."
-      ],
-      "why": "Este anuncio es relevante para quienes siguen la evolución de la IA y la normativa, ya que aporta una visión equilibrada sobre la seguridad de los modelos y propone vías de acción para reguladores y desarrolladores.",
-      "context": "Los debates sobre apertura versus cierre de modelos de IA se intensifican tras incidentes de seguridad que involucran grandes proveedores. La comunidad de código abierto ha demostrado su capacidad para acelerar la investigación y la detección de vulnerabilidades.",
-      "watch": "Seguir la publicación de los próximos memos mensuales y observar cómo influyen en propuestas regulatorias y en la disponibilidad de herramientas defensivas.",
-      "explain": {
-        "principiante": "Imagínate que los modelos de IA son como recetas de cocina: compartirlas (abiertas) permite que muchos cocineros prueben y mejoren la receta, mientras que mantenerlas secretas (cerradas) las protege pero solo unos pocos pueden usarlas.",
-        "intermedio": "Los modelos con pesos abiertos permiten que cualquier investigador acceda al código y los datos de entrenamiento, facilitando auditorías y detección de fallos. Los modelos cerrados conservan esa información, lo que puede ofrecer ventajas de seguridad pero limita la revisión externa.",
-        "experto": "El memo destaca que la disponibilidad de pesos y datasets abiertos mejora la resiliencia mediante pruebas independientes, mientras que los sistemas propietarios retienen ventajas de rendimiento y defensa. La propuesta de publicaciones mensuales busca influir en marcos regulatorios y en la distribución de herramientas de seguridad dual‑use."
-      },
-      "concepts": [
-        "hugging-face",
-        "codigo-abierto",
-        "modelo-abierto",
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-16T12:20:44.000Z",
-      "readMin": 3,
-      "originalTitle": "Hugging Face Memo Series",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Hugging Face Memo Series",
-          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
         }
       ],
       "fullArticle": true,
