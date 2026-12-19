@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:58:28.162Z",
+  "generatedAt": "2026-12-19T01:06:33.137Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -116,6 +116,59 @@
       }
     },
     {
+      "id": "r2311d667b1",
+      "schema": 2,
+      "title": "Google presenta sus avances de 2026 en modelos Gemini y hardware TPU",
+      "dek": "La compañía destaca mejoras en sus modelos fundacionales, chips especializados y herramientas de seguridad para impulsar la era agente.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Lanzamiento de la última generación de modelos Gemini, con mayor capacidad de ejecución y eficiencia.",
+        "Diseño de nuevos chips [[tpu|TPU]] adaptados a distintas cargas de entrenamiento e inferencia.",
+        "Actualización del Frontier Safety Framework y lanzamiento de herramientas de mitigación de riesgos."
+      ],
+      "body": [
+        "Google AI ha publicado su revisión anual 2026, resaltando los hitos alcanzados en los modelos Gemini, hardware TPU y herramientas de seguridad. Los nuevos Gemini combinan inteligencia de frontera con ejecución rápida, permitiendo equilibrar rendimiento, coste y seguridad según la tarea.",
+        "En el ámbito del hardware, la empresa ha desarrollado variantes de Tensor Processing Units (TPU) específicas para entrenamiento y para inferencia, respondiendo al crecimiento explosivo de su uso en distintas aplicaciones. Estas versiones buscan optimizar la eficiencia energética y la velocidad de procesamiento.",
+        "Paralelamente, Google ha reforzado su enfoque responsable con la actualización del Frontier Safety Framework, que aborda riesgos como la bioseguridad o la pérdida de control, y ha puesto a disposición nuevas herramientas para que desarrolladores y usuarios mantengan la seguridad al día con los avances tecnológicos."
+      ],
+      "why": "Estos avances marcan un paso importante en la disponibilidad de modelos más potentes y seguros, lo que afecta a investigadores, desarrolladores y empresas que dependen de IA para sus productos y servicios.",
+      "context": "Google ha liderado la evolución de modelos fundacionales y hardware especializado durante varios años, y 2026 representa la consolidación de su estrategia de integración completa, desde chips hasta protocolos de seguridad.",
+      "watch": "Seguiremos de cerca la adopción de los nuevos TPUs y la efectividad de las herramientas de seguridad en entornos reales.",
+      "explain": {
+        "principiante": "Google ha creado versiones mejoradas de sus programas de IA y de los chips que los hacen funcionar, al mismo tiempo que ha puesto reglas para que su uso sea seguro.",
+        "intermedio": "Los modelos Gemini son LLM más potentes y eficientes, mientras que los TPUs diseñados para entrenamiento e inferencia reducen costes y aumentan la velocidad. El Frontier Safety Framework regula riesgos emergentes.",
+        "experto": "La nueva generación de Gemini refina la relación entre capacidad multimodal y coste operativo, apoyada por TPUs de arquitectura heterogénea que separan pipelines de entrenamiento e inferencia. La actualización del Frontier Safety Framework incorpora mitigaciones contra amenazas de bioseguridad y pérdida de control, alineándose con los principios de IA responsable de Google."
+      },
+      "concepts": [
+        "modelo-fundacional",
+        "tpu",
+        "modelo",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-18T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rd7e1ba763c",
       "schema": 2,
       "title": "OpenAI lanza la beta de Intelligent UI para respuestas visuales en ChatGPT",
@@ -212,6 +265,159 @@
           "source": "Hugging Face",
           "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2cdcfbd5f1",
+      "schema": 2,
+      "title": "Martin Casado de a16z minimiza el riesgo de ciberataques impulsados por IA",
+      "dek": "El inversor de Andreessen Horowitz afirma que la industria está preparada para defenderse de los hackers basados en IA.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Casado considera la ciberseguridad con IA como un riesgo bajo para la industria.",
+        "Cita ejemplos históricos como el Morris Worm para contextualizar la asimetría de ataques.",
+        "Prevé que la fase actual será similar al Y2K, con vulnerabilidades que se corregirán rápidamente."
+      ],
+      "body": [
+        "En una entrevista con TechCrunch, Martin Casado, socio de Andreessen Horowitz, sostuvo que, pese al auge de ataques impulsados por IA, la ciberseguridad representa un riesgo bajo porque tanto los atacantes como los defensores pueden usar la misma tecnología. Según Casado, la industria está bien preparada y cuenta con numerosos \"runbooks\" para responder a incidentes.",
+        "El inversor recordó episodios como el Morris Worm de 1988 para ilustrar que la asimetría entre atacantes y defensores no es nueva. Comparó la situación actual con la transición del Y2K, donde la detección de vulnerabilidades y su parcheo rápido fueron clave para evitar mayores problemas.",
+        "Casado, con experiencia en sistemas distribuidos y ciberseguridad para el Departamento de Defensa, señaló que los ataques basados en IA son una fase transitoria. Confía en que la respuesta colectiva mejorará la seguridad de los sistemas informáticos a medio plazo."
+      ],
+      "why": "Entender la visión de un inversor influyente ayuda a valorar la evolución de la ciberseguridad frente a la IA. Es relevante para profesionales que gestionan riesgos y siguen la adopción de tecnologías emergentes.",
+      "context": "Los últimos meses han registrado un aumento de incidentes reportados donde se emplean herramientas de IA para vulnerar sistemas. La industria responde con nuevas defensas y procesos de parcheo.",
+      "watch": "Observará cómo evolucionan los protocolos de defensa y si surgen estándares específicos para contrarrestar ataques basados en IA.",
+      "explain": {
+        "principiante": "Imagina que tanto los ladrones como los guardias usan la misma herramienta de alta tecnología; si ambos la dominan, la seguridad mejora.",
+        "intermedio": "La IA permite automatizar tanto la búsqueda de vulnerabilidades como su explotación, pero también facilita la creación de defensas y parches más rápidos.",
+        "experto": "Casado anticipa una fase de maduración donde la simetría de capacidades entre atacantes y defensores impulsados por IA reducirá el riesgo estructural, aunque requerirá inversión en runbooks y actualizaciones continuas."
+      },
+      "concepts": [
+        "agente",
+        "humano-en-bucle"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-18T23:43:27.000Z",
+      "readMin": 2,
+      "originalTitle": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3cb3ef8221",
+      "schema": 2,
+      "title": "Descubren tres fallos en el parser verificado de Rattle de Anthropic",
+      "dek": "El lenguaje Rattle, presentado como vista previa de investigación, muestra inconsistencias entre su especificación formal y el comportamiento real del parser.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de una publicación en la comunidad Hacker News que resume el anuncio de Anthropic.",
+      "bullets": [
+        "El parser de Rattle rechaza archivos válidos cuando aparecen pistas antes de literales de carácter.",
+        "Una supertraza llamada 'spec' interrumpe la declaración de rasgos, provocando errores de análisis.",
+        "Cláusulas de objetivo después de un tipo de retorno impl Copy se interpretan como límites, generando fallos."
+      ],
+      "body": [
+        "Anthropic lanzó ayer una vista previa de investigación del nuevo lenguaje Rattle, inspirado en Rust y con su parser formalmente verificado. Junto al lenguaje, se presentó AnTT, un asistente de pruebas para contratos y demostraciones.",
+        "Un investigador ha identificado tres errores en la sintaxis que hacen que el parser rechace programas que, según la intención de los autores, deberían aceptarse. Los fallos se centran en el manejo de atributos (hints) antes de literales, en la palabra reservada 'spec' usada como supertraza y en la interpretación de cláusulas de objetivo tras un tipo de retorno impl Copy.",
+        "Los ejemplos proporcionados incluyen un archivo que falla al encontrar una pista antes de un literal de carácter y otro que se rompe al usar 'spec' como último límite de un rasgo. Cada caso tiene una variante mínima que sí es aceptada, demostrando que el problema radica en la especificación formal más que en la implementación del parser."
+      ],
+      "why": "Estos fallos ponen de relieve los límites de la verificación formal cuando la especificación no refleja la intención del lenguaje, información relevante para desarrolladores y académicos que siguen la evolución de los compiladores verificados.",
+      "context": "Rattle se propone como un lenguaje con garantías de seguridad mediante pruebas formales. La verificación de parsers busca asegurar que el analizador siga exactamente la gramática definida, pero no garantiza que la gramática sea la deseada por los diseñadores.",
+      "watch": "Será importante observar si Anthropic publica una corrección de la especificación o una nueva versión del parser que solucione estos casos.",
+      "explain": {
+        "principiante": "Imagínate que un traductor de idiomas sigue al pie de la letra un libro de reglas, pero esas reglas tienen errores; aunque el traductor haga lo que dice el libro, el resultado puede ser incorrecto.",
+        "intermedio": "Rattle usa una gramática formal y pruebas para demostrar que su parser coincide con ella. Los bugs aparecen porque la gramática escrita difiere de la intención del lenguaje, provocando rechazos inesperados.",
+        "experto": "Los fallos evidencian la brecha entre la verificación de implementación y la validez semántica de la especificación, lo que sugiere la necesidad de procesos de revisión de gramáticas y pruebas de integración en proyectos de compiladores verificados."
+      },
+      "concepts": [
+        "token"
+      ],
+      "sensitive": false,
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-18T23:17:24.000Z",
+      "readMin": 3,
+      "originalTitle": "Three bugs in Anthropic's verified Rattle parser",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2fe628f83e",
+      "schema": 2,
+      "title": "OpenAI lleva Skydive a Windows y amplía su acceso en ChatGPT",
+      "dek": "La herramienta de control por voz Skydive llega a la app de escritorio para Windows y se abre temporalmente a los planes Plus y Business Standard.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge que resume el anuncio de OpenAI.",
+      "bullets": [
+        "Skydive, el modo de control por voz, está disponible en la aplicación de escritorio de ChatGPT para Windows.",
+        "Hasta el 2 de enero, los usuarios de los planes Plus ($20/mes) y Business Standard podrán usar Skydive gratis una hora semanal.",
+        "El acceso sigue limitado a los planes Pro y Business Premium, que ya lo tenían desde su lanzamiento en macOS."
+      ],
+      "body": [
+        "OpenAI ha anunciado que Skydive, su modo de control por voz para ordenadores, se incorpora a la aplicación de escritorio de ChatGPT para Windows. El lanzamiento sigue al despliegue inicial en macOS realizado a principios de la semana.",
+        "Además, la compañía amplía temporalmente el acceso a Skydive a los planes ChatGPT Plus y Business Standard, permitiendo a estos suscriptores probar la función una hora a la semana sin coste adicional hasta el 2 de enero.",
+        "Skydive permite controlar el ordenador mediante comandos de voz y, según OpenAI, destaca por su rapidez. Para usarlo, el usuario debe autorizar la captura de audio y la visualización de la pantalla, aunque la empresa asegura que no almacena ni imágenes ni audio."
+      ],
+      "why": "Esta ampliación permite a más usuarios experimentar con la interacción por voz, una tendencia creciente en interfaces de IA. Es relevante para quienes siguen la evolución de los [[agente|agentes]] de uso de ordenador y su integración en entornos de productividad.",
+      "context": "OpenAI ha desarrollado Skydive como parte de sus herramientas de computer-use, combinando modelos de lenguaje con capacidades [[multimodal|multimodales]] para interpretar comandos de voz y pantalla. La función se lanzó inicialmente para usuarios Pro y Business Premium en macOS.",
+      "watch": "Será importante observar si OpenAI extiende el acceso a Skydive más allá del periodo promocional y cómo responde la comunidad a cuestiones de privacidad y rendimiento.",
+      "explain": {
+        "principiante": "Skydive es como un asistente que, al oírte, abre programas o escribe en tu ordenador sin que tengas que usar el ratón o el teclado.",
+        "intermedio": "Se trata de un agente de computer-use que interpreta comandos de voz y la información visual de la pantalla, usando un modelo de lenguaje para ejecutar acciones rápidamente.",
+        "experto": "Skydive combina capacidades multimodales y de inferencia en tiempo real, ofreciendo control por voz con latencia mínima; su expansión a Windows y a planes más económicos sugiere una estrategia de adopción masiva antes de una posible monetización completa."
+      },
+      "concepts": [
+        "computer-use",
+        "agente",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-18T23:04:08.000Z",
+      "readMin": 3,
+      "originalTitle": "ChatGPT’s Skydive voice control is now on Windows",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
         }
       ],
       "fullArticle": true,
@@ -1641,111 +1847,6 @@
           "source": "The Verge",
           "title": "Photoshop and Lightroom will let you disable generative AI",
           "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf258e33b5e",
-      "schema": 2,
-      "title": "Hugging Face lanza tokenizers 1.0, hasta 50× más rápido",
-      "dek": "La nueva versión 1.0.0 de la librería tokenizers acelera el procesamiento hasta 50 veces y mantiene la misma tokenización en el 99,99% de los casos.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Comunicado oficial de Hugging Face sobre la versión 1.0.0 de tokenizers.",
-      "bullets": [
-        "Tokenizers 1.0.0 es hasta 50× más rápido que la versión 0.23.",
-        "Mantiene la misma asignación de IDs en el 99,99% de los encodes evaluados.",
-        "Incluye bindings WebAssembly y reducción de tamaño para uso en navegadores y dispositivos edge."
-      ],
-      "body": [
-        "Hugging Face ha anunciado la publicación de tokenizers 1.0.0, una actualización que promete una mejora de rendimiento de hasta 50 veces respecto a la versión estable anterior (0.23). La mejora se basa en una serie de optimizaciones, entre ellas la sustitución del motor de expresiones regulares por splitters SIMD y el uso de tablas de hash perfectas.",
-        "Para validar la compatibilidad, los desarrolladores compararon la nueva versión con 0.23 en los 3.611 tokenizadores más descargados del Hub, que representan 1,4 mil millones de descargas mensuales. El 99,99 % de los encodes generaron los mismos IDs, con diferencias aisladas en scripts poco comunes como Newa o Tamil.",
-        "Además, tokenizers 1.0.0 incorpora bindings para WebAssembly, lo que permite ejecutar la tokenización directamente en el navegador o en dispositivos con recursos limitados. La librería también ofrece una compilación preconstruida para los principales sistemas operativos y arquitecturas."
-      ],
-      "why": "Esta mejora afecta a desarrolladores y equipos de IA que dependen de tokenizers para pre‑procesar datos, reduciendo costes de infraestructura y acelerando tanto la inferencia como el entrenamiento de modelos.",
-      "context": "Tokenizers es una librería de [[codigo-abierto|código abierto]] que se ha convertido en la referencia para la tokenización de texto en modelos de lenguaje. Su rendimiento influye directamente en la velocidad de los pipelines de IA.",
-      "watch": "Seguir los próximos lanzamientos y la adopción de los bindings WebAssembly en proyectos de producción.",
-      "explain": {
-        "principiante": "Imagina que tokenizers es una máquina que corta texto en piezas pequeñas antes de que una IA lo entienda; la nueva versión corta esas piezas mucho más rápido y casi siempre igual que antes.",
-        "intermedio": "La actualización sustituye el motor de expresiones regulares por splitters SIMD que procesan 64 bytes a la vez, y usa tablas de hash perfectas para reducir el tamaño de la librería, manteniendo la consistencia de los IDs en el 99,99 % de los casos.",
-        "experto": "Con una mejora de hasta 50× en throughput y soporte WebAssembly, tokenizers 1.0.0 optimiza tanto la latencia de inferencia como la eficiencia de entrenamiento, facilitando despliegues en edge y navegadores, y estableciendo un nuevo estándar de referencia en tokenización de código abierto."
-      },
-      "concepts": [
-        "tokenizacion",
-        "codigo-abierto",
-        "throughput",
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-16T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "link": "https://huggingface.co/blog/tokenizers-v1-release"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rbab42aca15",
-      "schema": 2,
-      "title": "Deutsche Telekom lanza asistente de traducción en tiempo real con OpenAI",
-      "dek": "El nuevo Magenta AI Assistant traduce conversaciones telefónicas al instante, sin apps adicionales, usando modelos de OpenAI y Codex.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información provista por OpenAI en su comunicado oficial",
-      "bullets": [
-        "El asistente, llamado Magenta AI Assistant, traduce voz en tiempo real durante llamadas móviles.",
-        "Se integra directamente en la red de Deutsche Telekom, sin necesidad de aplicaciones externas.",
-        "El desarrollo se acelera con Codex, que permite crear prototipos en horas en lugar de días."
-      ],
-      "body": [
-        "Deutsche Telekom ha puesto en marcha el Magenta AI Assistant, un servicio que traduce conversaciones telefónicas al instante. El producto, disponible desde diciembre de 2026, se basa en modelos de OpenAI accedidos mediante su [[api|API]] y en prototipos generados con Codex. La integración se realiza a nivel de red, por lo que los usuarios no necesitan instalar ninguna aplicación adicional.",
-        "El equipo de Consumer AI de Deutsche Telekom, liderado por Julia Blankenheim y Khaoula Ben Chabaane, ha trabajado estrechamente con OpenAI para adaptar el modelo a los requisitos de [[latencia|latencia]] y precisión propios de una llamada. Gracias a Codex, los prototipos que antes llevaban días ahora se construyen en horas, lo que acelera la detección de fallos y la incorporación de feedback de usuarios."
-      ],
-      "why": "Este lanzamiento muestra cómo la IA generativa puede mejorar la comunicación multilingüe en infraestructuras de telecomunicaciones, beneficiando a usuarios que necesitan asistencia inmediata en llamadas. Es relevante para profesionales que siguen la integración de IA en servicios de red.",
-      "context": "La traducción automática ha avanzado con modelos de lenguaje grande, pero su uso en tiempo real durante llamadas requiere baja latencia y alta fiabilidad. OpenAI ofrece APIs que permiten a empresas integrar estas capacidades sin desarrollar sus propios modelos.",
-      "watch": "Seguir la evolución de la latencia y la calidad de traducción en entornos de red, y la posible ampliación del servicio a otros tipos de interacción vocal.",
-      "explain": {
-        "principiante": "Imagínate que durante una llamada telefónica, una persona traduce al instante lo que dices a otro idioma, como si fuera un intérprete invisible en la línea.",
-        "intermedio": "El asistente usa un modelo de lenguaje grande de OpenAI para convertir la voz en texto, traducirlo y volver a generar voz, todo en milisegundos, integrado directamente en la infraestructura de la operadora.",
-        "experto": "La integración de la API de OpenAI y Codex permite iterar rápidamente prototipos de bajo nivel, reduciendo ciclos de desarrollo y ajustando parámetros de latencia y calidad de traducción, lo que podría redefinir los estándares de servicios de IA en telecomunicaciones."
-      },
-      "concepts": [
-        "api",
-        "latencia",
-        "modelo",
-        "guardrails"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-16T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "How Deutsche Telekom turns conversation into connection",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
         }
       ],
       "fullArticle": true,
