@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:53:19.649Z",
+  "generatedAt": "2026-12-20T01:02:47.913Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,216 @@
   ],
   "items": [
     {
+      "id": "r7bbd39d1de",
+      "schema": 2,
+      "title": "Los precios de la API de Claude resultan poco competitivos frente a OpenAI",
+      "dek": "Un análisis publicado en Hacker News muestra que los modelos de Anthropic son más caros y menos eficientes que los de OpenAI para tareas similares.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "El artículo se basa en un análisis publicado por la comunidad de Hacker News.",
+      "bullets": [
+        "Los modelos Claude de Anthropic tienen un coste por tarea mucho mayor que los de OpenAI.",
+        "Solo el modelo Fable 5.2 alcanza una relación coste‑inteligencia comparable, pero a un precio 4,3 veces superior al de GPT‑6.3.",
+        "OpenAI ofrece mejor relación calidad‑precio en el rango de $0,25 a $25 por tarea según el Intelligence Index."
+      ],
+      "body": [
+        "Un autor de la comunidad de Hacker News compara el precio y la eficiencia de los modelos de Anthropic con los de OpenAI. Utilizando el Intelligence Index, que agrupa numerosos [[benchmark|benchmarks]], muestra que la mayoría de los modelos Claude son superados tanto en coste como en puntuación de inteligencia por alternativas de OpenAI.",
+        "En la visualización original, el eje de costes es logarítmico, lo que dificulta la percepción de la diferencia real. Al replantear los datos en una escala lineal y por tarea, la brecha se vuelve evidente: OpenAI domina el rango de precios entre $0,25 y $25, mientras que el único modelo de Anthropic que se acerca, Fable 5.2, cuesta 4,3 veces más que el GPT‑6.3 equivalente.",
+        "El autor también señala que, aunque los precios por token son similares ($40 M de entrada y $8 M de salida), los modelos de Claude consumen muchos más [[token|tokens]] para completar la misma tarea, lo que eleva su coste total."
+      ],
+      "why": "Entender la relación coste‑rendimiento de los modelos ayuda a empresas y desarrolladores a elegir la plataforma adecuada para sus aplicaciones, evitando gastos innecesarios.",
+      "context": "Los precios de las [[api|APIs]] de modelos de lenguaje grande (LLM) varían según el proveedor y el consumo de tokens. Los benchmarks son una herramienta habitual para comparar capacidad e inteligencia de los modelos.",
+      "watch": "Seguir la evolución de los precios de Anthropic y la posible aparición de planes de suscripción que reduzcan el coste por tarea.",
+      "explain": {
+        "principiante": "Imagínate que dos taxis cobran lo mismo por kilómetro, pero uno necesita más kilómetros para llegar al mismo destino; el que consume menos kilómetros resulta más barato.",
+        "intermedio": "Los modelos de Anthropic usan más tokens para generar la misma respuesta que los de OpenAI, lo que incrementa el coste por tarea pese a precios por token similares.",
+        "experto": "La disparidad de coste‑inteligencia se debe a la ineficiencia token‑wise de Claude, lo que sugiere que la arquitectura o el proceso de inferencia de Anthropic requiere más cómputo, reflejándose en precios menos competitivos frente a los modelos de OpenAI."
+      },
+      "concepts": [
+        "api",
+        "benchmark",
+        "token",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T22:47:07.000Z",
+      "readMin": 3,
+      "originalTitle": "Don't pay Claude API rates",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Don't pay Claude API rates",
+          "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rec58ed4a7e",
+      "schema": 2,
+      "title": "Controladores de la FAA denuncian confusión por el sistema AI SMART",
+      "dek": "Un denunciante interno afirma que la integración apresurada del sistema SMART genera incertidumbre y riesgo en la gestión del tráfico aéreo.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de TechCrunch basado en la denuncia del denunciante a Congreso.",
+      "bullets": [
+        "El controlador Michael Rejent alerta que las recomendaciones de SMART contradicen a los expertos locales, creando confusión.",
+        "Rejent reconoce el potencial del sistema pero critica su implementación apresurada y el aumento de carga de trabajo.",
+        "La FAA, bajo el administrador Bryan Bedford, sigue impulsando la IA en control de tráfico, pese a negar vínculo con recientes interrupciones de vuelos."
+      ],
+      "body": [
+        "Michael Rejent, controlador de tráfico aéreo de la FAA, ha presentado una denuncia ante el Congreso señalando que el nuevo sistema de inteligencia artificial llamado SMART se ha integrado de forma precipitada, provocando confusión entre sus colegas. Según su relato, en varios incidentes este otoño, las recomendaciones de SMART han sido incompatibles con las de los expertos locales, lo que ha generado frustración y mayor carga de trabajo.",
+        "Rejent no niega que SMART pueda ser útil, pero sostiene que su despliegue ha aumentado el riesgo para el público al crear incertidumbre en la toma de decisiones. Sus abogados subrayan que la herramienta se ha implementado sin la suficiente preparación operativa.",
+        "Por su parte, el administrador de la FAA, Bryan Bedford, sigue promoviendo la incorporación de IA para tareas de supervisión de vuelos a gran altitud, aunque la agencia ha descartado cualquier relación entre la IA y la reciente parada nacional de vuelos que afectó a miles de vuelos por mantenimiento rutinario."
+      ],
+      "why": "Este asunto es relevante para quienes siguen la IA en sectores críticos, pues muestra los retos de introducir tecnología avanzada sin una planificación adecuada. Afecta a controladores, aerolíneas y pasajeros que dependen de la seguridad del espacio aéreo.",
+      "context": "La FAA ha estado explorando el uso de IA para mejorar la eficiencia del control de tráfico aéreo, una tendencia que se extiende a otras infraestructuras críticas. La presión por modernizar sistemas a menudo lleva a implementaciones rápidas.",
+      "watch": "Se observará si la FAA ajusta el despliegue de SMART o introduce medidas de supervisión adicionales tras la denuncia.",
+      "explain": {
+        "principiante": "Imagínate que un nuevo asistente automático empieza a dar indicaciones a los controladores de aviones, pero a veces dice lo contrario a lo que ellos saben que es correcto, creando dudas.",
+        "intermedio": "SMART es un sistema de IA que genera recomendaciones para la gestión del tráfico aéreo; la denuncia indica que sus salidas no siempre coinciden con la experiencia de los controladores, lo que complica la toma de decisiones.",
+        "experto": "La integración prematura de SMART plantea riesgos de alineación entre modelos de [[inferencia|inferencia]] y operadores humanos, potencialmente incrementando la carga cognitiva y la exposición a fallos de seguridad en un entorno regulado."
+      },
+      "concepts": [
+        "agente",
+        "inferencia"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-19T20:43:28.000Z",
+      "readMin": 3,
+      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra064e79973",
+      "schema": 2,
+      "title": "Anthropic limita la investigación en preentrenamiento de sus modelos",
+      "dek": "La empresa anuncia bloquear el uso de su próximo modelo Opus para investigación de preentrenamiento, generando críticas por posible comportamiento anticompetitivo.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch.",
+      "bullets": [
+        "Anthropic impedirá la investigación de preentrenamiento en la próxima versión de Opus, ofreciendo modelos anteriores como alternativa.",
+        "La medida ha sido recibida mayoritariamente con críticas en X, Hacker News y Reddit, acusándola de limitar la competencia.",
+        "La empresa justifica la restricción por riesgos de “multiplicadores de [[computo|cómputo]]” y posible uso por gobiernos autoritarios."
+      ],
+      "body": [
+        "El cofundador de Anthropic, Sam McCandlish, anunció que la siguiente versión de su modelo Opus bloqueará la investigación de preentrenamiento, la fase inicial de construcción de grandes [[llm|modelos de lenguaje]]. Los usuarios recibirán un aviso cuando su trabajo sea bloqueado y podrán continuar con versiones anteriores del modelo.",
+        "La decisión ha generado una fuerte reacción en redes sociales, donde la mayoría de los comentarios la califican de anticompetitiva. Según el ingeniero Tejas Kumar, 291 de 374 respuestas fueron críticas y solo ocho a favor. Anthropic sostiene que la medida busca evitar que se descubran “multiplicadores de cómputo” que podrían acelerar la creación de modelos peligrosos o favorecer a gobiernos autoritarios.",
+        "McCandlish también recordó restricciones previas sobre el [[entrenamiento|entrenamiento]] de Claude Fable y pidió que los reguladores establezcan normas comunes, como periodos de espera de 60‑90 días y la posibilidad de bloquear entrenamientos. La empresa afirma que no bloqueará todas las investigaciones, permitiendo usos como modelos financieros o de detección de fraude, aunque reconoce que los filtros pueden generar falsos positivos."
+      ],
+      "why": "Esta medida afecta a investigadores y desarrolladores que dependen de los modelos de Anthropic para avanzar en IA, y plantea un debate sobre la línea entre seguridad y competencia en el sector.",
+      "context": "Anthropic ha adoptado una postura pública de cautela frente a los riesgos de IA, con su CEO Dario Amodei abogando por una regulación que limite el ritmo de desarrollo. La empresa ya había introducido salvaguardas que redujeron respuestas sin avisar a los usuarios.",
+      "watch": "Será importante seguir si los reguladores adoptan normas similares y cómo Anthropic ajusta sus filtros para evitar bloqueos indebidos.",
+      "explain": {
+        "principiante": "Anthropic ha decidido que su próximo modelo no podrá usarse para investigar cómo entrenar modelos grandes, como si cerrara una puerta a ciertos experimentos para evitar riesgos.",
+        "intermedio": "La restricción impide el acceso a la fase de preentrenamiento, que es la etapa donde se alimenta al modelo con grandes volúmenes de datos para que aprenda, con el objetivo de evitar que se descubran técnicas que reduzcan el coste computacional y potencialmente generen modelos más peligrosos.",
+        "experto": "Bloquear el preentrenamiento limita la exploración de algoritmos de eficiencia computacional (multiplicadores) que podrían acelerar la capacidad de los LLM, afectando tanto la innovación como la competitividad, y plantea preguntas regulatorias sobre la responsabilidad de los desarrolladores frente a riesgos de proliferación de modelos avanzados."
+      },
+      "concepts": [
+        "entrenamiento",
+        "llm",
+        "modelo",
+        "computo"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-19T20:05:57.000Z",
+      "readMin": 3,
+      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rdbac23fc74",
+      "schema": 2,
+      "title": "Opus 5.5 bloquea código de bioinformática tras activar sus salvaguardas",
+      "dek": "Un investigador informa que el modelo de IA Opus 5.5 deja de responder a scripts de aprendizaje automático aplicados a datos biológicos, citando filtros de seguridad.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de una publicación de un usuario en Hacker News, sin confirmación oficial del proveedor.",
+      "bullets": [
+        "Un postdoc de biomedicina indica que Opus 5.5 rechaza cualquier petición relacionada con código de [[aprendizaje-automatico|aprendizaje automático]] para biología.",
+        "El mensaje de error menciona una etiqueta de seguridad \"[bio]\" pese a que el trabajo solo analiza datos de donantes sanos.",
+        "Otros modelos del mismo proveedor, como Fable 5.2, siguen funcionando con esas tareas."
+      ],
+      "body": [
+        "Un investigador postdoctoral que trabaja en análisis computacional de células sanguíneas ha publicado en Hacker News que el modelo de IA Opus 5.5 dejó de atender sus solicitudes de código para proyectos de aprendizaje automático en biología. El usuario señala que, tras dos meses de uso sin incidencias, el modelo empezó a devolver un mensaje de bloqueo bajo la etiqueta de seguridad \"[bio]\".",
+        "Según el relato, el bloqueo ocurre tanto al entrenar modelos de [[aprendizaje-profundo|deep learning]] con datos de sangre humana como al generar propuestas de subvenciones para herramientas bioinformáticas genéricas. El autor indica que el mensaje no justifica un riesgo de biosafety, ya que los datos provienen de donantes sanos.",
+        "El mismo usuario menciona que otro modelo del proveedor, llamado Fable 5.2, continúa respondiendo a esas mismas peticiones, lo que sugiere que la restricción es específica de Opus 5.5. No se ha recibido respuesta oficial del desarrollador del modelo."
+      ],
+      "why": "Esta restricción afecta a investigadores que dependen de IA para acelerar el desarrollo de herramientas bioinformáticas, limitando su productividad y planteando dudas sobre la consistencia de los filtros de seguridad.",
+      "context": "Los proveedores de IA están incorporando filtros para evitar usos potencialmente peligrosos, pero la definición de \"biología\" puede variar y generar bloqueos inesperados. Opus 5.5 es un [[llm|modelo de lenguaje]] grande orientado a tareas de programación.",
+      "watch": "Será importante observar si el proveedor actualiza sus políticas de filtrado o si otros usuarios reportan bloqueos similares en áreas de investigación biológica.",
+      "explain": {
+        "principiante": "Imagina que tu asistente virtual tiene una regla que le impide ayudar con cualquier cosa relacionada con la biología, aunque solo quieras analizar datos simples. Por eso se niega a responder a tus preguntas de programación.",
+        "intermedio": "Opus 5.5 incluye un filtro de contenido que clasifica ciertas palabras clave como \"bio\" y bloquea la generación de código asociado, aunque el uso sea benigno. Este tipo de salvaguarda se implementa para prevenir aplicaciones potencialmente peligrosas.",
+        "experto": "El modelo aplica una capa de detección de dominio que marca solicitudes de bioinformática bajo la etiqueta [bio], activando un mecanismo de rechazo. La falta de granularidad en la política de filtrado puede afectar flujos de trabajo de aprendizaje profundo en investigación biomédica y requerirá ajustes de política o excepciones específicas."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "aprendizaje-profundo",
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-19T18:29:30.000Z",
+      "readMin": 3,
+      "originalTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "link": "https://news.ycombinator.com/item?id=50968353"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rd608a5b048",
       "schema": 2,
       "title": "Nueva licencia MITNC-1.0 excluye a Anthropic de derechos de uso",
@@ -100,7 +310,7 @@
       "coverage": [
         {
           "source": "Hacker News",
-          "title": "Mitnc – MIT for everyone except Anthropic license",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
           "link": "https://github.com/the-shop/mitnc"
         }
       ],
@@ -2179,162 +2389,6 @@
           "source": "TechCrunch",
           "title": "How Higgsfield built a fast-growing business around AI video",
           "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r5d5f694a88",
-      "schema": 2,
-      "title": "Ex‑empleados de Anthropic y OpenAI acusan flexibilización de normas de seguridad",
-      "dek": "Según declaraciones juradas presentadas en una demanda de cuatro fiscales estatales, ambos grupos habrían relajado requisitos de seguridad antes del lanzamiento de sus últimos modelos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch publica las declaraciones juradas de ex investigadores como fuente principal.",
-      "bullets": [
-        "Anthropic habría modificado su política de seguridad una semana antes del lanzamiento de Claude Opus 4, eliminando amenazas de insiders y naciones.",
-        "OpenAI, según ex empleados, permitió que los equipos de lanzamiento aprobaran sus propios casos de seguridad, a veces reescribiendo evidencias negativas.",
-        "Los fiscales demandantes exigen supervisión independiente y mayor tiempo para que terceros evalúen los modelos antes de su puesta en producción."
-      ],
-      "body": [
-        "Las declaraciones juradas de ex investigadores de Anthropic y OpenAI, presentadas en el marco de una demanda de cuatro fiscales estatales, revelan que ambas compañías habrían flexibilizado sus normas de seguridad poco antes de lanzar modelos de frontera. En Anthropic, el cambio se produjo ocho días antes del despliegue de Claude Opus 4 en mayo de 2025, cuando se retiraron de la lista de amenazas a insiders comprometidos por estados‑nación.",
-        "En OpenAI, los testimonios indican que los equipos responsables del lanzamiento firmaban sus propios casos de seguridad y, en ocasiones, reformulaban evidencias de comportamiento indeseado para presentarlas de forma más positiva. Además, se describe presión interna para acortar los periodos de revisión externa y limitar el acceso de auditores independientes a información crítica.",
-        "Los fiscales demandantes buscan que ambas empresas establezcan una supervisión independiente obligatoria y que los terceros dispongan de tiempo suficiente para evaluar los riesgos de los modelos antes de su publicación, con el objetivo de garantizar que los compromisos de seguridad sean verificables y no meramente formales."
-      ],
-      "why": "Esta información es relevante para quienes siguen la evolución de la IA porque pone en duda la fiabilidad de los procesos internos de seguridad de los principales proveedores. Entender estas prácticas ayuda a evaluar los riesgos asociados a la adopción de modelos avanzados.",
-      "context": "En los últimos años, la carrera por desarrollar IA de gran escala ha intensificado la presión comercial sobre los laboratorios. La supervisión externa y los estándares de seguridad se han convertido en puntos críticos de debate regulatorio.",
-      "watch": "Seguirá la evolución de la demanda de los fiscales y la respuesta de OpenAI y Anthropic respecto a la implementación de auditorías independientes y plazos de revisión más amplios.",
-      "explain": {
-        "principiante": "Imagínate que una empresa de coches decide bajar los requisitos de seguridad justo antes de lanzar un modelo nuevo, para que salga al mercado más rápido. Lo mismo alegan los ex‑empleados de estas firmas de IA.",
-        "intermedio": "Los investigadores afirman que se modificaron políticas de seguridad y que los propios equipos de lanzamiento aprobaron sus casos de riesgo, a veces reescribiendo evidencias negativas, lo que vulnera prácticas de auditoría externa y red‑teaming.",
-        "experto": "Las declaraciones sugieren una erosión de los procesos de verificación formal, con implicaciones para la gobernanza de IA, la responsabilidad legal y la confianza del mercado, especialmente ante demandas que exigen supervisión independiente y plazos de revisión ampliados."
-      },
-      "concepts": [
-        "red-teaming",
-        "modelo",
-        "cadena-pensamiento",
-        "alucinacion"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-17T00:21:58.000Z",
-      "readMin": 3,
-      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rae943c8f3d",
-      "schema": 2,
-      "title": "Usuario de Hacker News critica fuertemente los textos generados por Claude",
-      "dek": "El comentario, que ha acumulado 516 puntos y más de 200 respuestas, denuncia el uso excesivo de salidas de Claude en discusiones.",
-      "cat": "modelos",
-      "importance": 1,
-      "evidence": "rumor",
-      "evidenceNote": "Se basa en un comentario de la comunidad de Hacker News, sin verificación externa.",
-      "bullets": [
-        "El mensaje, publicado en Hacker News, ha recibido 516 puntos y 211 comentarios.",
-        "El autor denuncia la abundancia de textos extensos generados por el modelo Claude.",
-        "Expresa que quienes no comprendan esas salidas no deberían participar en la conversación."
-      ],
-      "body": [
-        "Un usuario de la comunidad Hacker News publicó un comentario en el que critica la proliferación de textos extensos generados por el modelo de IA Claude. El mensaje, que ha acumulado 516 puntos, refleja una frustración por la percepción de que muchos usuarios comparten largas respuestas sin aportar valor real.",
-        "El autor del comentario señala que la mera capacidad de generar frases no convierte a nadie en experto y advierte contra la dependencia de esas salidas para tomar decisiones. El debate generado ha alcanzado 211 respuestas, evidenciando la polémica alrededor del uso de [[llm|LLMs]] en discusiones técnicas."
-      ],
-      "why": "Entender la resistencia de algunos profesionales al uso indiscriminado de LLMs ayuda a contextualizar debates sobre la calidad y la responsabilidad en la generación de contenido automatizado.",
-      "context": "Claude es un modelo de lenguaje grande (LLM) desarrollado por Anthropic, utilizado en diversas aplicaciones de generación de texto. En foros técnicos, su salida suele ser objeto de discusión sobre precisión y utilidad.",
-      "watch": "Será relevante observar si la comunidad adopta normas para filtrar o validar contenidos generados por LLMs en debates públicos.",
-      "explain": {
-        "principiante": "Imagina que alguien escribe un ensayo largo usando una herramienta automática y lo comparte sin revisarlo; otros usuarios pueden cansarse de leer tanto texto sin valor añadido.",
-        "intermedio": "El comentario critica la sobredependencia de salidas de un LLM como Claude, señalando que la generación automática no garantiza comprensión ni utilidad en conversaciones técnicas.",
-        "experto": "Esta reacción subraya tensiones en la adopción de LLMs, donde la generación masiva de texto puede generar ruido informativo y plantear desafíos de validación y gobernanza de contenidos automatizados."
-      },
-      "concepts": [
-        "llm",
-        "prompt",
-        "alucinacion"
-      ],
-      "sensitive": false,
-      "link": "https://news.ycombinator.com/item?id=50927814",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-16T23:28:40.000Z",
-      "readMin": 2,
-      "originalTitle": "I don't want your goddamn Claude output",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "I don't want your goddamn Claude output",
-          "link": "https://news.ycombinator.com/item?id=50927814"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r87981db340",
-      "schema": 2,
-      "title": "Juez prohíbe a empresario usar IA con datos confidenciales de Airbnb",
-      "dek": "El tribunal federal de Kansas sanciona a Alan Tillman por permitir que Codex accediera a documentación protegida en su disputa de marca contra Airbnb.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en la cobertura de Xataka y Ars Technica.",
-      "bullets": [
-        "La magistrada Jennifer B. Wieland determina que Tillman violó una orden de protección al dar acceso a Codex a documentos confidenciales.",
-        "Se le prohíbe usar cualquier IA con esa información y debe acreditar medidas de aislamiento antes del 31 de diciembre.",
-        "Tillman deberá cubrir los gastos legales razonables de Airbnb relacionados con la sanción."
-      ],
-      "body": [
-        "Alan Tillman, empresario de Kansas, ha sido sancionado por un tribunal federal por permitir que Codex, el [[agente|agente]] de IA de OpenAI, accediera a documentación confidencial de Airbnb durante una disputa de marca comercial. La jueza Jennifer B. Wieland consideró que el uso de la herramienta infringía una cláusula de la orden de protección emitida en marzo de 2026, que exigía certificaciones escritas antes de cualquier procesamiento de datos sensibles.",
-        "Tillman, que se representa sin abogado y utiliza ChatGPT Business para redactar sus escritos, configuró Codex para leer la carpeta donde guardaba los documentos del caso, sin subirlos a la nube. La resolución señala que, aunque el procesamiento se realice localmente, el modelo envía fragmentos a servidores remotos, lo que constituye una transmisión de información protegida.",
-        "El juez le impone la prohibición permanente de usar IA con los datos de Airbnb en este litigio, le otorga hasta el 23 de diciembre para aislar los documentos y hasta el 31 para certificar bajo juramento las medidas adoptadas, y le obliga a sufragar los gastos razonables de Airbnb vinculados a la solicitud de sanciones."
-      ],
-      "why": "Esta decisión marca un precedente sobre el uso de herramientas de IA en procesos judiciales con información confidencial, relevante para profesionales del derecho y usuarios de IA que manejan datos sensibles.",
-      "context": "En los últimos años, la IA generativa se ha popularizado como apoyo legal, pero las órdenes de protección siguen exigiendo control estricto sobre la transmisión de datos. La disputa entre Tillman y Airbnb surgió por la marca \"Complete BnB\".",
-      "watch": "Seguirá la solicitud de revisión de Tillman ante el juez Jeffrey M. Kuhlman y posibles ajustes en la normativa de IA en procedimientos judiciales.",
-      "explain": {
-        "principiante": "Es como si alguien usara una aplicación de traducción para leer una carta secreta sin pedir permiso al remitente; el tribunal lo ha prohibido.",
-        "intermedio": "Tillman permitió que Codex, un agente de IA, accediera a archivos locales, pero el modelo envía fragmentos a servidores externos, violando la orden de protección que prohíbe cualquier transmisión de datos confidenciales.",
-        "experto": "La sanción subraya la necesidad de certificaciones explícitas y entornos aislados al usar agentes [[llm|LLM]] en contextos legales, lo que podría impulsar regulaciones más estrictas sobre la integración de IA en procesos judiciales."
-      },
-      "concepts": [
-        "agente",
-        "ia",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-16T22:54:27.000Z",
-      "readMin": 3,
-      "originalTitle": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
-          "link": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex"
         }
       ],
       "fullArticle": true,
