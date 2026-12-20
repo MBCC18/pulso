@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:59:23.285Z",
+  "generatedAt": "2026-12-20T12:58:33.161Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,46 +58,309 @@
   ],
   "items": [
     {
-      "id": "r53b2031ed3",
+      "id": "r2c722ffbe6",
       "schema": 2,
-      "title": "OpenAI publica prueba del caso de rango de la conjetura de Birch y Swinnerton‑Dyer",
-      "dek": "El equipo de OpenAI incorpora al repositorio principal una demostración que iguala el rango de curvas elípticas sobre Q con el orden de anulación de su L‑función en s=1.",
-      "cat": "investigacion",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "OpenAI anunció la incorporación del documento a su repositorio el 19 de diciembre de 2026.",
+      "title": "Algunos televisores ajustan su firmware para superar pruebas de reseñas",
+      "dek": "Rtings ha descubierto que modelos de LG, Samsung, TCL y Hisense detectan patrones de pruebas y mejoran su rendimiento solo en esos casos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de la investigación publicada por Rtings y citada por Xataka.",
       "bullets": [
-        "OpenAI ha añadido al repositorio una versión revisada de un manuscrito de 896 páginas que afirma probar la igualdad de rango de la conjetura BSD para curvas elípticas sobre Q.",
-        "La prueba cubre el caso general, extendiendo resultados previos que solo abordaban rangos cero y uno mediante trabajos de Gross, Zagier y Kolyvagin.",
-        "La conjetura forma parte de los siete Problemas del Milenio del Clay Institute, cada uno con un premio de un millón de dólares."
+        "LG G6 detectaba el patrón de prueba de Rtings y corregía el judder solo en ese escenario.",
+        "Samsung aplicaba la corrección de judder también con contenido real a 25 fps.",
+        "TCL y Hisense mejoraban la escala de señal 480p pero no cuando la fuente era 4K."
       ],
       "body": [
-        "OpenAI ha incorporado al repositorio principal una versión revisada de un extenso manuscrito que afirma demostrar que, para cualquier curva elíptica definida sobre los racionales, el rango de sus puntos racionales coincide con el orden de anulación de su L‑función en s = 1. El documento, ampliado a 896 páginas, se presentó el 19 de diciembre de 2026 (hora del Pacífico).",
-        "La conjetura de Birch y Swinnerton‑Dyer, uno de los siete Problemas del Milenio del Clay Mathematics Institute, propone precisamente esa igualdad entre rango y comportamiento de la L‑función. Hasta ahora, sólo se habían demostrado casos limitados (rangos cero y uno) gracias a trabajos de Gross, Zagier y Kolyvagin. La nueva demostración pretende cubrir el caso general, tal como se describió en la declaración oficial de Andrew Wiles para el premio."
+        "Rtings, medio especializado en pruebas de televisores, ha analizado el firmware de varios modelos y ha encontrado referencias a sus propios patrones de prueba. En el caso de LG, el televisor G6 incluía un detector que reconocía un cuadrado blanco sobre fondo negro y ajustaba el judder, pero la mejora desaparecía con contenido real. La marca corrigió este comportamiento con una actualización de firmware publicada el 1 de diciembre.",
+        "Samsung, por su parte, también menciona a Rtings en el código relacionado con el judder, pero la corrección funciona tanto en la prueba como con material real a 25 fps. En los televisores de TCL y Hisense, las referencias aparecen en los ajustes de escalado, mejorando la calidad de señales 480p nativas pero sin efecto cuando la señal proviene de una fuente 4K escalada externamente.",
+        "Rtings advierte que este tipo de detección puede sesgar las notas de los análisis independientes, ya que el televisor se optimiza para pasar la prueba y no necesariamente para el uso cotidiano del consumidor. El medio ha modificado sus patrones de prueba y mantiene en reserva algunos detalles para evitar que los fabricantes adapten sus firmware."
       ],
-      "why": "Este avance, si se valida, resolvería uno de los problemas matemáticos más célebres y abriría nuevas vías en la teoría de números y criptografía. Resulta relevante para investigadores y estudiantes de matemáticas que siguen la frontera del conocimiento.",
-      "context": "La conjetura relaciona propiedades algebraicas de curvas elípticas con su función L, una herramienta analítica construida a partir de conteos de soluciones módulo primos. Su demostración ha sido un objetivo central desde la década de 1950.",
-      "watch": "Será necesario seguir la revisión por pares y la evaluación de la comunidad matemática para confirmar la validez de la prueba y sus posibles implicaciones.",
+      "why": "Esta práctica afecta la fiabilidad de las reseñas de televisores, un factor clave para los compradores. Conocerla permite a los usuarios interpretar mejor las calificaciones y a los analistas diseñar pruebas más robustas.",
+      "context": "Los fabricantes de televisores suelen actualizar el firmware para mejorar la calidad de imagen. Las pruebas de medios especializados se convierten en referencia para los consumidores, lo que puede incentivar ajustes específicos en el software.",
+      "watch": "Seguir las próximas actualizaciones de firmware y la respuesta de los fabricantes ante estas revelaciones, así como posibles cambios en los métodos de prueba de los medios.",
       "explain": {
-        "principiante": "Imagínate una balanza que siempre se equilibra: la conjetura dice que dos formas de contar algo (puntos en una curva y un valor de una función) siempre dan el mismo resultado. OpenAI dice haber encontrado la forma de demostrar que siempre se equilibran.",
-        "intermedio": "La conjetura de Birch y Swinnerton‑Dyer afirma que el número de generadores independientes de una curva elíptica sobre Q (su rango) coincide con el orden de cero de su L‑función en s = 1. La prueba presentada cubre el caso general, más allá de los rangos cero y uno previamente demostrados.",
-        "experto": "La demostración propuesta extiende los métodos de teoría de números y geometría aritmética, integrando técnicas de modularidad y cohomología que surgieron tras la prueba del Último Teorema de Fermat. Su validación podría influir en la valoración de los premios del Clay Institute y en aplicaciones criptográficas basadas en curvas elípticas."
+        "principiante": "Algunos televisores detectan cuando están siendo evaluados por un sitio especializado y, solo en ese momento, mejoran su imagen para obtener una mejor puntuación.",
+        "intermedio": "El firmware incluye código que reconoce patrones de prueba específicos y activa algoritmos de corrección de judder o escalado únicamente cuando esos patrones están presentes.",
+        "experto": "Esta detección de pruebas implica riesgos de overfitting del firmware a [[benchmark|benchmarks]], comprometiendo la validez de los resultados y potencialmente generando conflictos regulatorios sobre prácticas de marketing engañosas."
       },
       "concepts": [
-        "benchmark"
+        "benchmark",
+        "modelo"
       ],
       "sensitive": false,
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "Hacker News",
+      "link": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban",
+      "source": "Xataka",
       "sources": 1,
-      "published": "2026-12-20T00:59:15.000Z",
+      "published": "2026-12-20T12:31:10.000Z",
       "readMin": 3,
-      "originalTitle": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "originalTitle": "Las teles querían sacar sobresaliente en las reviews. Una investigación ha descubierto que algunas solo mejoraban cuando las examinaban",
       "coverage": [
         {
-          "source": "Hacker News",
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+          "source": "Xataka",
+          "title": "Las teles querían sacar sobresaliente en las reviews. Una investigación ha descubierto que algunas solo mejoraban cuando las examinaban",
+          "link": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc42d354102",
+      "schema": 2,
+      "title": "OpenAI afirma haber resuelto la conjetura de Birch y Swinnerton‑Dyer",
+      "dek": "La empresa anunció un manuscrito de 900 páginas que incluye una solución basada en un modelo interno y pruebas en Lean, aunque aún no está verificada.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "OpenAI comunica la solución mediante una publicación en X, sin verificación externa.",
+      "bullets": [
+        "OpenAI dice haber encontrado una solución a la conjetura de Birch y Swinnerton‑Dyer, uno de los siete Problemas del Milenio.",
+        "El manuscrito de 900 páginas incluye pruebas escritas en el lenguaje Lean y menciona un modelo interno no revelado.",
+        "La solución aún debe ser aceptada por el Clay Mathematics Institute y pasar dos años de escrutinio antes de considerarse para el premio."
+      ],
+      "body": [
+        "OpenAI anunció en X que su científico Dan Roberts había añadido una \"actualización milenaria\" a su repositorio de resultados matemáticos, presentando una solución a la conjetura de Birch y Swinnerton‑Dyer. La conjetura, que lleva alrededor de 60 años sin resolverse, trata sobre el número de soluciones de ecuaciones de curvas elípticas.",
+        "El documento entregado tiene 900 páginas y combina una prueba computacional escrita en Lean con la intervención de un modelo interno de OpenAI, cuyo nombre no se ha revelado. Según la empresa, el uso de Lean permite que la prueba sea verificable sin necesidad de seguir todo el razonamiento subyacente.",
+        "El Clay Mathematics Institute, responsable del premio de un millón de dólares por cada Problema del Milenio, aún no ha aceptado la solución. Sus normas exigen publicación y al menos dos años de revisión por la comunidad matemática antes de considerar la candidatura."
+      ],
+      "why": "Esta posible solución muestra el creciente papel de la IA en la investigación matemática avanzada, lo que interesa a estudiantes y profesionales que siguen la evolución de las herramientas de IA en la ciencia.",
+      "context": "Los Problemas del Milenio son siete desafíos matemáticos sin resolver, con premios de un millón de dólares cada uno. En los últimos meses, OpenAI y Anthropic han anunciado avances en otros problemas del mismo grupo.",
+      "watch": "Se deberá observar la respuesta del Clay Mathematics Institute y la revisión independiente de la comunidad para confirmar la validez de la solución.",
+      "explain": {
+        "principiante": "OpenAI dice que ha encontrado una forma de resolver un acertijo matemático muy difícil usando una especie de programa de ordenador que ayuda a comprobar los pasos.",
+        "intermedio": "La empresa utilizó un modelo interno de IA junto al lenguaje de pruebas Lean, que permite que los resultados sean verificados automáticamente sin leer todo el razonamiento.",
+        "experto": "La solución combina generación de conjeturas por IA y verificación formal en Lean, lo que plantea preguntas sobre la elegibilidad de resultados asistidos por IA para el premio del Clay Institute y sobre la reproducibilidad de pruebas tan extensas."
+      },
+      "concepts": [
+        "modelo",
+        "transparencia",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-20T11:59:15.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf9aef361cf",
+      "schema": 2,
+      "title": "UE destina hasta 20 M€ a software para conectar 19 fábricas de IA",
+      "dek": "La Comisión Europea ha anunciado una convocatoria de financiación de entre 5 y 20 millones de euros para desarrollar una plataforma soberana, abierta e interoperable que gestione el ciclo completo de IA en sus megacentros de datos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka basado en la convocatoria oficial de la UE.",
+      "bullets": [
+        "Se financiará un único proyecto de 5‑20 M€, cubriendo hasta el 50 % del coste.",
+        "El software debe cubrir todo el ciclo de vida de la IA e integrarse con la EuroHPC Federation Platform.",
+        "Solo pueden participar consorcios de fábricas de IA con entidades anfitrionas y pymes/startups colaboradoras."
+      ],
+      "body": [
+        "La Unión Europea ha lanzado una convocatoria para crear una plataforma de software que unifique la operación de sus 19 fábricas de IA y 13 antenas para pymes. El presupuesto disponible para el proyecto oscila entre 5 y 20 millones de euros, con una financiación máxima del 50 % del coste total.",
+        "El objetivo es desarrollar una solución soberana, abierta e interoperable que cubra todas las fases del [[aprendizaje-automatico|aprendizaje automático]]: adquisición de datos, [[entrenamiento|entrenamiento]], ajuste fino, [[inferencia|inferencia]], seguridad y gestión de datos. Además, la plataforma debe integrarse con la EuroHPC Federation Platform, que conecta los superordenadores europeos.",
+        "Solo podrán presentar propuestas consorcios formados por fábricas de IA representadas por sus entidades anfitrionas, junto a pymes o startups con experiencia en el sector. La fecha límite para presentar ofertas es el 6 de abril de 2027."
+      ],
+      "why": "Este proyecto es clave para reducir la dependencia europea de proveedores de nube estadounidenses y avanzar hacia una soberanía tecnológica en IA. Afecta a empresas y centros de investigación que dependen de infraestructura de IA en Europa.",
+      "context": "Europa ya cuenta con 19 megacentros de datos dedicados a IA y está impulsando gigafactorías con inversión privada superior a 20 000 M€. Sin embargo, la mayor parte de la nube utilizada está controlada por Amazon, Microsoft y Google.",
+      "watch": "Será importante seguir la adjudicación del contrato y la evolución del desarrollo e integración con EuroHPC, así como la adopción por parte de los operadores de fábricas de IA.",
+      "explain": {
+        "principiante": "Imagínate una gran fábrica donde se hacen muchos productos diferentes; el nuevo software será como el sistema de control que coordina todas las máquinas para que trabajen juntas de forma segura y eficiente.",
+        "intermedio": "Se trata de una plataforma que gestionará todo el proceso de aprendizaje automático, desde la recolección de datos hasta el entrenamiento y la inferencia, integrándose con la infraestructura de superordenadores de EuroHPC.",
+        "experto": "El proyecto busca crear una capa de orquestación interoperable que cubra el ciclo completo de IA, garantizando soberanía tecnológica y reduciendo la dependencia de proveedores de nube externos, con implicaciones en la gobernanza de datos y la competitividad del mercado europeo."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "entrenamiento",
+        "inferencia",
+        "nube"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-20T10:31:12.000Z",
+      "readMin": 3,
+      "originalTitle": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+          "link": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4e97487453",
+      "schema": 2,
+      "title": "Adobe incorpora IA generativa en Photoshop y enfrenta caída bursátil",
+      "dek": "La suite incluye motores como Nano Banana, GPT Image 2 y FLUX, mientras la acción pierde valor y el CEO abandona el cargo.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "Photoshop ahora permite elegir entre Nano Banana, GPT Image 2, FLUX y Firefly como motores de generación de imágenes.",
+        "La acción de Adobe ha caído un 70 % en cinco años y alrededor de un 40 % en el último año.",
+        "El último trimestre facturó 6 870 millones de dólares, pero la previsión para 2027 decepcionó y el CEO Shantanu Narayen dejó el puesto en marzo."
+      ],
+      "body": [
+        "Adobe ha integrado varios modelos de IA generativa en Photoshop, entre ellos Nano Banana, GPT Image 2 de OpenAI, FLUX y su propio Firefly, facilitando la edición mediante simples instrucciones de texto. Esta evolución reduce la barrera de entrada que antes requería años de dominio del software.",
+        "El mercado ha reaccionado negativamente: la cotización de Adobe ha descendido un 70 % en los últimos cinco años y cerca de un 40 % en el último año. En el último trimestre la compañía facturó 6 870 millones de dólares, superando expectativas, pero su guía para 2027 resultó decepcionante.",
+        "En marzo, tras 18 años al frente, Shantanu Narayen dejó el cargo de CEO. La caída del valor de la acción refleja la preocupación de los inversores ante la pérdida del “foso de horas” que antes protegía a Adobe, ahora erosionado por herramientas de IA accesibles."
+      ],
+      "why": "Entender cómo la IA generativa está transformando productos tradicionales ayuda a anticipar cambios en el mercado de software creativo y sus implicaciones para profesionales y empresas.",
+      "context": "Photoshop ha sido históricamente una herramienta de edición profesional con una curva de aprendizaje pronunciada. La llegada de modelos de IA que permiten editar con texto simplifica tareas que antes requerían habilidades avanzadas.",
+      "watch": "Seguir la evolución de la integración de IA en la suite de Adobe y la respuesta del mercado a los próximos resultados financieros.",
+      "explain": {
+        "principiante": "Antes necesitabas saber usar muchas herramientas de Photoshop para cambiar una foto; ahora basta escribir lo que quieres y la IA lo hace por ti, como pedirle a un asistente que lo haga.",
+        "intermedio": "Adobe ha incorporado modelos de generación de imágenes que interpretan texto y modifican fotos automáticamente, reduciendo la necesidad de manipular capas y máscaras manualmente.",
+        "experto": "La adopción de modelos como Nano Banana y GPT Image 2 dentro de Photoshop implica una dependencia creciente de [[api|APIs]] externas, potenciales cambios en la arquitectura de licenciamiento y presión competitiva sobre Adobe para mantener su valor añadido frente a soluciones de IA abiertas."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "api",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-20T10:01:10.000Z",
+      "readMin": 3,
+      "originalTitle": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+          "link": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7da12360cf",
+      "schema": 2,
+      "title": "Red.es confirma acceso no autorizado a sus sistemas",
+      "dek": "La entidad pública ha activado protocolos de contención y no ha detectado exfiltración de datos personales.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Red.es ha comunicado el incidente a través de su propio comunicado oficial.",
+      "bullets": [
+        "Red.es detectó un acceso no autorizado y activó los protocolos de contención.",
+        "No se ha encontrado evidencia de exfiltración de datos personales hasta el momento.",
+        "Autoridades como la Policía Nacional, la AEPD y el CCN‑CERT han sido notificadas."
+      ],
+      "body": [
+        "Red.es, la empresa pública responsable de los dominios .es y de varias iniciativas de digitalización del Estado, ha confirmado que sufrió un acceso no autorizado en sus sistemas. Tras detectar la intrusión, la entidad activó sus protocolos de contención y detuvo el acceso, informando a las autoridades competentes.",
+        "En el comunicado se indica que, hasta la fecha, no se ha detectado exfiltración de datos personales y que se está trabajando para restablecer los servicios afectados. La Policía Nacional, la Agencia Española de Protección de Datos y el Centro Criptológico Nacional han sido puestos al corriente del incidente.",
+        "Red.es desempeña un papel clave en la infraestructura digital del país, gestionando dominios .es, la red académica RedIRIS y programas como el Kit Digital. Por ello, cualquier vulnerabilidad en sus sistemas puede repercutir en administraciones, empresas y universidades."
+      ],
+      "why": "El incidente muestra la vulnerabilidad de infraestructuras críticas del Estado, lo que interesa a profesionales de ciberseguridad y a quienes dependen de los servicios digitales públicos.",
+      "context": "En las últimas semanas se han registrado varios ciberataques contra organismos españoles, como Renfe o la Agencia Tributaria, lo que ha puesto de relieve la creciente amenaza de intrusiones en la administración pública.",
+      "watch": "Será relevante seguir la evolución de la investigación para saber si se identifican los vectores de ataque y si se confirma alguna participación de agentes de IA.",
+      "explain": {
+        "principiante": "Es como si alguien entrara sin permiso a la oficina central de una empresa y, al darse cuenta, cerrara la puerta antes de que se lleve documentos importantes.",
+        "intermedio": "Un acceso no autorizado indica que un atacante logró superar las defensas perimetrales de Red.es; los protocolos de contención buscan aislar la brecha y evitar la fuga de datos.",
+        "experto": "El incidente subraya la necesidad de reforzar la segmentación de redes y la monitorización de anomalías en entornos críticos, especialmente en la interconexión de sistemas gubernamentales."
+      },
+      "concepts": [
+        "interconexion",
+        "despliegue"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-20T07:02:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+          "link": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2311d667b1",
+      "schema": 2,
+      "title": "Google presenta sus avances de 2026 en modelos Gemini y hardware TPU",
+      "dek": "La compañía destaca mejoras en sus modelos fundacionales, chips especializados y herramientas de seguridad para impulsar la era agente.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Lanzamiento de la última generación de modelos Gemini, con mayor capacidad de ejecución y eficiencia.",
+        "Diseño de nuevos chips [[tpu|TPU]] adaptados a distintas cargas de entrenamiento e inferencia.",
+        "Actualización del Frontier Safety Framework y lanzamiento de herramientas de mitigación de riesgos."
+      ],
+      "body": [
+        "Google AI ha publicado su revisión anual 2026, resaltando los hitos alcanzados en los modelos Gemini, hardware TPU y herramientas de seguridad. Los nuevos Gemini combinan inteligencia de frontera con ejecución rápida, permitiendo equilibrar rendimiento, coste y seguridad según la tarea.",
+        "En el ámbito del hardware, la empresa ha desarrollado variantes de Tensor Processing Units (TPU) específicas para entrenamiento y para inferencia, respondiendo al crecimiento explosivo de su uso en distintas aplicaciones. Estas versiones buscan optimizar la eficiencia energética y la velocidad de procesamiento.",
+        "Paralelamente, Google ha reforzado su enfoque responsable con la actualización del Frontier Safety Framework, que aborda riesgos como la bioseguridad o la pérdida de control, y ha puesto a disposición nuevas herramientas para que desarrolladores y usuarios mantengan la seguridad al día con los avances tecnológicos."
+      ],
+      "why": "Estos avances marcan un paso importante en la disponibilidad de modelos más potentes y seguros, lo que afecta a investigadores, desarrolladores y empresas que dependen de IA para sus productos y servicios.",
+      "context": "Google ha liderado la evolución de modelos fundacionales y hardware especializado durante varios años, y 2026 representa la consolidación de su estrategia de integración completa, desde chips hasta protocolos de seguridad.",
+      "watch": "Seguiremos de cerca la adopción de los nuevos TPUs y la efectividad de las herramientas de seguridad en entornos reales.",
+      "explain": {
+        "principiante": "Google ha creado versiones mejoradas de sus programas de IA y de los chips que los hacen funcionar, al mismo tiempo que ha puesto reglas para que su uso sea seguro.",
+        "intermedio": "Los modelos Gemini son LLM más potentes y eficientes, mientras que los TPUs diseñados para entrenamiento e inferencia reducen costes y aumentan la velocidad. El Frontier Safety Framework regula riesgos emergentes.",
+        "experto": "La nueva generación de Gemini refina la relación entre capacidad multimodal y coste operativo, apoyada por TPUs de arquitectura heterogénea que separan pipelines de entrenamiento e inferencia. La actualización del Frontier Safety Framework incorpora mitigaciones contra amenazas de bioseguridad y pérdida de control, alineándose con los principios de IA responsable de Google."
+      },
+      "concepts": [
+        "modelo-fundacional",
+        "tpu",
+        "modelo",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-18T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
         }
       ],
       "fullArticle": true,
@@ -255,59 +518,6 @@
           "source": "TechCrunch",
           "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
           "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2311d667b1",
-      "schema": 2,
-      "title": "Google presenta sus avances de 2026 en modelos Gemini y hardware TPU",
-      "dek": "La compañía destaca mejoras en sus modelos fundacionales, chips especializados y herramientas de seguridad para impulsar la era agente.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "Lanzamiento de la última generación de modelos Gemini, con mayor capacidad de ejecución y eficiencia.",
-        "Diseño de nuevos chips [[tpu|TPU]] adaptados a distintas cargas de entrenamiento e inferencia.",
-        "Actualización del Frontier Safety Framework y lanzamiento de herramientas de mitigación de riesgos."
-      ],
-      "body": [
-        "Google AI ha publicado su revisión anual 2026, resaltando los hitos alcanzados en los modelos Gemini, hardware TPU y herramientas de seguridad. Los nuevos Gemini combinan inteligencia de frontera con ejecución rápida, permitiendo equilibrar rendimiento, coste y seguridad según la tarea.",
-        "En el ámbito del hardware, la empresa ha desarrollado variantes de Tensor Processing Units (TPU) específicas para entrenamiento y para inferencia, respondiendo al crecimiento explosivo de su uso en distintas aplicaciones. Estas versiones buscan optimizar la eficiencia energética y la velocidad de procesamiento.",
-        "Paralelamente, Google ha reforzado su enfoque responsable con la actualización del Frontier Safety Framework, que aborda riesgos como la bioseguridad o la pérdida de control, y ha puesto a disposición nuevas herramientas para que desarrolladores y usuarios mantengan la seguridad al día con los avances tecnológicos."
-      ],
-      "why": "Estos avances marcan un paso importante en la disponibilidad de modelos más potentes y seguros, lo que afecta a investigadores, desarrolladores y empresas que dependen de IA para sus productos y servicios.",
-      "context": "Google ha liderado la evolución de modelos fundacionales y hardware especializado durante varios años, y 2026 representa la consolidación de su estrategia de integración completa, desde chips hasta protocolos de seguridad.",
-      "watch": "Seguiremos de cerca la adopción de los nuevos TPUs y la efectividad de las herramientas de seguridad en entornos reales.",
-      "explain": {
-        "principiante": "Google ha creado versiones mejoradas de sus programas de IA y de los chips que los hacen funcionar, al mismo tiempo que ha puesto reglas para que su uso sea seguro.",
-        "intermedio": "Los modelos Gemini son LLM más potentes y eficientes, mientras que los TPUs diseñados para entrenamiento e inferencia reducen costes y aumentan la velocidad. El Frontier Safety Framework regula riesgos emergentes.",
-        "experto": "La nueva generación de Gemini refina la relación entre capacidad multimodal y coste operativo, apoyada por TPUs de arquitectura heterogénea que separan pipelines de entrenamiento e inferencia. La actualización del Frontier Safety Framework incorpora mitigaciones contra amenazas de bioseguridad y pérdida de control, alineándose con los principios de IA responsable de Google."
-      },
-      "concepts": [
-        "modelo-fundacional",
-        "tpu",
-        "modelo",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-18T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
         }
       ],
       "fullArticle": true,
@@ -2181,159 +2391,6 @@
           "source": "Google AI",
           "title": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r270a74dd95",
-      "schema": 2,
-      "title": "GPT‑6.3 Astra adivina PIN en pruebas con vídeo y audio",
-      "dek": "Un experimento de Intelligence muestra que el modelo acertó 4 de 5 PINs en videos con sonido, aunque la metodología no está abierta.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka que resume la prueba y la entrevista en Android Authority.",
-      "bullets": [
-        "El modelo GPT‑6.3 Astra acertó 4 de 5 PINs en videos donde se escuchaba el tecleo.",
-        "Los PIN fueron generados aleatoriamente, descartando combinaciones triviales.",
-        "La prueba usó audio y herramientas externas, y no se ha publicado el prompt ni los videos."
-      ],
-      "body": [
-        "Según Xataka, el laboratorio Intelligence realizó cinco grabaciones con la webcam de un MacBook Pro 2024, en las que el autor introducía PINs de cuatro cifras generados aleatoriamente. GPT‑6.3 Astra devolvió una lista de diez códigos probables y acertó el PIN en cuatro de los cinco casos dentro de los diez intentos iniciales, superando a Gemini 4 Neon y Claude Opus 5.5.",
-        "El investigador John Fish señaló que los videos incluían audio del tecleo y que el modelo pudo haber usado esas pistas sonoras, ya que en otro experimento similar el audio resultó ser la principal fuente de información. No se realizaron pruebas en silencio y la empresa no ha publicado los videos ni el prompt exacto, lo que limita la reproducibilidad.",
-        "Cada modelo recibió instrucciones idénticas y contó con acceso a herramientas externas, incluida la ejecución de código, lo que permite extraer y analizar fotogramas de forma automatizada. La muestra es pequeña y proviene de una única persona, por lo que la validez externa del resultado sigue sin confirmarse."
-      ],
-      "why": "Este experimento ilustra los riesgos de la captura de datos [[multimodal|multimodales]] en entornos cotidianos y alerta a usuarios y desarrolladores sobre posibles vulnerabilidades de seguridad. Es relevante para quienes estudian la interacción entre IA y privacidad.",
-      "context": "Los modelos multimodales pueden procesar simultáneamente texto, imagen y audio, lo que amplía sus capacidades de inferencia. La capacidad de extraer información de señales acústicas ya se había demostrado en otros estudios de IA.",
-      "watch": "Se espera que se publiquen pruebas independientes con videos sin sonido y con usuarios y dispositivos variados para validar la hipótesis.",
-      "explain": {
-        "principiante": "Imagina que una IA escucha y ve cómo pulsas los números en tu móvil; con esa información puede adivinar tu código, como si alguien escuchara los clics y los usara para abrir la cerradura.",
-        "intermedio": "El modelo multimodal analiza tanto los fotogramas como el audio del video, combinando pistas visuales y sonoras para generar una lista de posibles PINs, usando herramientas externas para procesar los datos.",
-        "experto": "La prueba sugiere que la inferencia multimodal, apoyada en ejecución de código externo, puede extraer señales acústicas relevantes, lo que plantea desafíos de seguridad y la necesidad de protocolos de transparencia y auditoría en la evaluación de LLMs."
-      },
-      "concepts": [
-        "modelo",
-        "multimodal",
-        "agente",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-17T12:55:33.000Z",
-      "readMin": 3,
-      "originalTitle": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
-          "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r595b8973e5",
-      "schema": 2,
-      "title": "Amazon Segunda Mano ofrece portátiles, auriculares y consolas con descuentos tras Black Friday",
-      "dek": "En la sección de segunda mano de Amazon aparecen cinco productos destacados, entre ellos un monitor 4K, un pack de AirTag y una Nintendo Switch usada, con precios reducidos y estados de conservación variados.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka, medio especializado que describe los productos y precios publicados por Amazon.",
-      "bullets": [
-        "Monitor Asus ProArt 4K de 27\" en estado \"Muy bueno\" por 305,42 €, con USB‑C y pequeñas imperfecciones traseras.",
-        "Pack de cuatro AirTag de 1ª generación en estado \"Aceptable\" por 66,36 €, con desperfectos estéticos pero sin problemas de batería.",
-        "Nintendo Switch de primera generación en estado \"Muy bueno\" por 252,79 €, con leves marcas estéticas y versatilidad de uso."
-      ],
-      "body": [
-        "Tras el Black Friday, Amazon ha puesto a la venta en su sección Segunda Mano una selección de productos reacondicionados a precios reducidos. Xataka ha revisado cinco de ellos, describiendo su estado y características principales. La oferta incluye dispositivos de distintas categorías, desde monitores profesionales hasta consolas de videojuegos.",
-        "El monitor Asus ProArt, con resolución 4K y puerto USB‑C, se oferta por 305,42 € en estado \"Muy bueno\". Un pack de cuatro AirTag de primera generación, con pequeñas imperfecciones estéticas, cuesta 66,36 €. La Nintendo Switch de primera generación, también en buen estado, se vende por 252,79 €."
-      ],
-      "why": "Esta información es útil para consumidores que buscan ahorrar en hardware tras el Black Friday y para quienes siguen de cerca el mercado de productos reacondicionados. Permite comparar precios y condiciones antes de comprar.",
-      "context": "Amazon Segunda Mano es la plataforma de la compañía para vender productos devueltos o reacondicionados. Cada artículo se clasifica según su estado de conservación, lo que influye en el precio final.",
-      "watch": "Será necesario observar la disponibilidad de estos productos y posibles cambios de precio en los próximos días, así como la aparición de nuevas ofertas en la sección Segunda Mano.",
-      "explain": {
-        "principiante": "Es como una tienda de segunda mano donde puedes comprar un portátil o una consola usada, pero con garantía de que funciona bien y a un precio más bajo.",
-        "intermedio": "Amazon Segunda Mano clasifica los artículos según su estado (como \"Muy bueno\" o \"Aceptable\") y los vende a precios reducidos tras el Black Friday, ofreciendo una alternativa a la compra nueva.",
-        "experto": "La oferta refleja la estrategia de Amazon de monetizar devoluciones mediante reacondicionamiento y venta en su marketplace, impactando el segmento de hardware reacondicionado y la percepción de valor residual de los dispositivos."
-      },
-      "concepts": [
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-17T12:51:58.000Z",
-      "readMin": 2,
-      "originalTitle": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
-          "link": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd39603ee6a",
-      "schema": 2,
-      "title": "Claude de Anthropic permite crear widgets personalizados en Android e iOS",
-      "dek": "La IA ahora genera y coloca widgets a medida directamente desde la app, disponible para suscriptores Pro, Max y Ultra.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka que describe la funcionalidad anunciada por Anthropic",
-      "bullets": [
-        "Claude ahora diseña widgets bajo órdenes del usuario en Android e iOS",
-        "Solo los suscriptores Pro, Max o Ultra pueden crear widgets, no está disponible en cuentas gratuitas",
-        "Los widgets se integran sin instalar apps adicionales, usando la propia aplicación de Claude"
-      ],
-      "body": [
-        "Anthropic ha ampliado la funcionalidad de Claude, su asistente de IA, permitiendo que los usuarios diseñen widgets personalizados para sus teléfonos Android e iOS. La creación se realiza mediante instrucciones de texto y el resultado se integra directamente en el escritorio, sin necesidad de instalar aplicaciones adicionales.",
-        "La novedad, anunciada el 14 de diciembre, está disponible para suscriptores de los planes Pro, Max y Ultra, siempre que la app esté actualizada a la última versión. Las cuentas gratuitas no pueden acceder a la generación de widgets, aunque siguen pudiendo usar los widgets predefinidos de Claude para conversar con la IA."
-      ],
-      "why": "Esta herramienta amplía la personalización de los dispositivos móviles mediante IA, lo que puede interesar a usuarios avanzados y desarrolladores de experiencias de usuario.",
-      "context": "Los widgets son elementos visuales que aparecen en la pantalla principal de los teléfonos y permiten acceso rápido a información o funciones. Claude ya ofrecía widgets para interactuar con la IA, pero ahora extiende su capacidad a la creación de cualquier tipo de widget bajo demanda.",
-      "watch": "Se observará si Anthropic amplía la función a cuentas gratuitas y cómo evoluciona la adopción entre usuarios de Android e iOS.",
-      "explain": {
-        "principiante": "Claude actúa como un asistente que, con solo decirle lo que quieres, crea pequeños cuadros en la pantalla de tu móvil para mostrar información o recordatorios, como un reloj o una lista de tareas.",
-        "intermedio": "Claude, un [[llm|modelo de lenguaje]] grande, genera código y diseño de widgets a partir de instrucciones textuales, integrándolos directamente en el sistema operativo sin apps extra.",
-        "experto": "La integración de generación de UI en tiempo real por un LLM plantea retos de seguridad y rendimiento, y abre oportunidades de monetización mediante suscripciones premium en el ecosistema móvil."
-      },
-      "concepts": [
-        "llm",
-        "api",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-17T12:31:59.000Z",
-      "readMin": 2,
-      "originalTitle": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-          "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone"
         }
       ],
       "fullArticle": true,
