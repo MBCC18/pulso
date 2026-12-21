@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:13:19.794Z",
+  "generatedAt": "2026-12-21T19:02:49.814Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,387 @@
     }
   ],
   "items": [
+    {
+      "id": "r6c6bf9729b",
+      "schema": 2,
+      "title": "OpenAI lanza el programa Voyager con el modelo GPT‑Ada",
+      "dek": "GPT‑Ada muestra avances en diseño de chips y software, superando a versiones anteriores y ofreciendo acceso a socios mediante el nuevo programa Voyager.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI sobre Voyager y GPT‑Ada.",
+      "bullets": [
+        "GPT‑Ada ha generado un video completo a partir de un único prompt, demostrando capacidad creativa y de diseño.",
+        "En pruebas de diseño de CPU RISC‑V de 64 bits, el 90 % de los diseños cumplieron los requisitos y superaron al núcleo de referencia.",
+        "El modelo también ha optimizado software interno, como un motor JavaScript creado en dos días por un ingeniero."
+      ],
+      "body": [
+        "OpenAI ha presentado Voyager, un programa que permite a empresas y centros de investigación acceder a sus capacidades emergentes, empezando por el modelo GPT‑Ada. La iniciativa busca colaborar estrechamente con socios para desarrollar aplicaciones novedosas y acelerar la mejora de los modelos. OpenAI destaca que GPT‑Ada ya ha superado a versiones anteriores en tareas de diseño de silicio y desarrollo de software.",
+        "En el ámbito del diseño de chips, GPT‑Ada recibió una especificación escrita para crear un núcleo RISC‑V de 64 bits, con el objetivo de superar a un núcleo de referencia fuera de orden y respetar límites de área. El modelo generó el código RTL y, tras validar con herramientas EDA y simuladores, el 90 % de los diseños cumplieron los criterios y mostraron mejor rendimiento que el núcleo de referencia. Además, el modelo ha demostrado habilidades en la optimización de software, como la creación de un motor JavaScript en dos días, y ha sido usado para producir un video completo a partir de un solo prompt.",
+        "OpenAI invita a organizaciones interesadas a unirse a Voyager para explorar estas capacidades y co‑desarrollar soluciones específicas. La compañía afirma que la experiencia obtenida con los socios se incorporará rápidamente a los modelos disponibles para todos, manteniendo un enfoque en la seguridad y la rapidez de despliegue."
+      ],
+      "why": "El anuncio muestra un salto significativo en la capacidad de los LLM para tareas de ingeniería complejas, lo que puede acelerar el desarrollo de hardware y software. Los lectores interesados en IA aplicada verán nuevas oportunidades de colaboración y adopción de modelos avanzados.",
+      "context": "Los modelos de lenguaje grande han evolucionado de generar texto a asistir en tareas técnicas, como diseño de circuitos y generación de código. OpenAI ya había demostrado mejoras en chips personalizados y GPUs con versiones anteriores.",
+      "watch": "Seguir los próximos casos de uso de Voyager y la disponibilidad comercial de GPT‑Ada, así como la evolución de sus métricas de rendimiento en diseño de hardware.",
+      "explain": {
+        "principiante": "GPT‑Ada es como un asistente muy inteligente que, con una sola instrucción, puede crear desde un video hasta diseños de chips, ahorrando tiempo y esfuerzo a los ingenieros.",
+        "intermedio": "El modelo recibe una especificación y genera código RTL para un núcleo RISC‑V, que luego se verifica con herramientas de simulación, superando a diseños tradicionales en velocidad y eficiencia.",
+        "experto": "GPT‑Ada combina razonamiento de alto nivel y eficiencia de [[token|tokens]] para producir diseños de hardware optimizados, lo que sugiere una reducción de ciclos de desarrollo y potenciales ventajas competitivas en la cadena de suministro de semiconductores."
+      },
+      "concepts": [
+        "benchmark",
+        "modelo",
+        "throughput",
+        "token"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-21T13:58:01.000Z",
+      "readMin": 3,
+      "originalTitle": "Introducing OpenAI Voyager",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Introducing OpenAI Voyager",
+          "link": "https://openai.com/index/voyager"
+        },
+        {
+          "source": "Hacker News",
+          "title": "OpenAI Voyager",
+          "link": "https://openai.com/index/voyager/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r161319e6b5",
+      "schema": 2,
+      "title": "GPT‑Ada acelera avances en cosmología y simulación del Modelo Estándar",
+      "dek": "Dos preprints describen cómo el modelo de OpenAI, disponible en el programa Voyager, ayuda a simplificar la expansión acelerada en M‑theory y a definir una simulación del Modelo Estándar en una rejilla espacial.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI y de los preprints citados.",
+      "bullets": [
+        "GPT‑Ada permitió crear el modelo más simple de expansión acelerada en M‑theory, con cálculos de gran precisión.",
+        "El modelo ayuda a validar la estabilidad de dimensiones extra mediante pruebas numéricas de equilibrio de fuerzas.",
+        "En otro estudio, GPT‑Ada colaboró en una definición de la simulación del Modelo Estándar en una rejilla espacial con tiempo continuo."
+      ],
+      "body": [
+        "OpenAI ha puesto a disposición de la comunidad científica GPT‑Ada, el primer modelo del programa Voyager, y dos grupos de físicos han publicado preprints donde describen sus usos. En el primero, De Luca, Silverstein y Torroba emplearon GPT‑Ada para combinar ideas de M‑theory y obtener el modelo más sencillo hasta la fecha que describe una expansión acelerada del universo, facilitando cálculos precisos de la energía y la fuerza de Casimir.",
+        "El segundo preprint, liderado por Nathaniel Craig, muestra cómo GPT‑Ada colaboró en la construcción de una formulación del Modelo Estándar sobre una rejilla espacial con tiempo continuo. La propuesta incluye reglas que evitan la aparición de partículas no deseadas, manteniendo las leyes de fuerza requeridas y abriendo la puerta a simulaciones en tiempo real tanto en ordenadores clásicos como cuánticos."
+      ],
+      "why": "Estos avances demuestran el potencial de los [[llm|LLM]] para acelerar la investigación teórica, ofreciendo herramientas que simplifican cálculos complejos y facilitan nuevas aproximaciones en física fundamental.",
+      "context": "Los modelos de IA generativa se están incorporando cada vez más en la investigación científica, ayudando a explorar teorías complejas como M‑theory y a superar limitaciones en la simulación de partículas.",
+      "watch": "Se seguirá la evolución de las implementaciones de GPT‑Ada en otras áreas de la física y la posible integración de sus resultados en plataformas de cálculo de alto rendimiento.",
+      "explain": {
+        "principiante": "Imagina que GPT‑Ada es como un asistente que ayuda a los científicos a resolver ecuaciones muy difíciles, haciendo más rápido el trabajo de encontrar soluciones.",
+        "intermedio": "GPT‑Ada, un modelo de lenguaje grande, se utilizó para combinar y refinar teorías de M‑theory y para diseñar reglas que eviten errores en simulaciones de partículas, facilitando cálculos precisos.",
+        "experto": "El modelo actúa como un co‑autor que sugiere formulaciones matemáticas y verifica la consistencia de los parámetros, lo que permite generar modelos más simples de expansión cósmica y definir una discretización del Modelo Estándar con tiempo continuo, potencialmente optimizando simulaciones en hardware clásico y cuántico."
+      },
+      "concepts": [
+        "modelo",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-21T06:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics"
+        },
+        {
+          "source": "Hacker News",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9d5c7c324c",
+      "schema": 2,
+      "title": "Amazon abre su catálogo a Instinct, pero el pago se realiza con Alexa",
+      "dek": "El asistente Instinct podrá buscar productos en Amazon, aunque la compra final se delega a Alexa mediante el protocolo MCP.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch informa sobre el anuncio oficial de Amazon y el blog de la compañía.",
+      "bullets": [
+        "Instinct podrá navegar el inventario de Amazon y ofrecer recomendaciones personalizadas.",
+        "Al llegar al momento de comprar, la conversación se transfiere a Alexa para completar la transacción.",
+        "El servicio se lanza en EE.UU. a través de iMessage y RCS, sin necesidad de iniciar sesión en Amazon."
+      ],
+      "body": [
+        "Amazon ha firmado un acuerdo con el desarrollador de [[agente|agentes]] Instinct para que su asistente pueda explorar el catálogo de la tienda online. Según el comunicado de la compañía, Instinct ofrecerá \"asistencia de compra\" combinando el conocimiento del usuario con los cientos de millones de productos disponibles.",
+        "Cuando el usuario decide comprar, Instinct cede la interacción a Alexa, que gestiona el proceso de checkout. La integración se habilita mediante el Shopping Model Context Protocol ([[mcp|MCP]]) de Amazon y no requiere que el usuario vincule su cuenta ni inicie sesión.",
+        "El lanzamiento está limitado a usuarios de Instinct en EE.UU. que accedan mediante iMessage o RCS en dispositivos iOS y Android. Además, los vendedores que paguen por promocionar sus productos podrán aparecer en la experiencia de Instinct."
+      ],
+      "why": "Esta iniciativa muestra cómo los grandes retailers están adoptando la \"comercio agente\" sin ceder el control del checkout. Es relevante para desarrolladores de IA y comerciantes que buscan integrar sus catálogos en agentes externos.",
+      "context": "Los agentes de IA están empezando a ofrecer funciones de compra, pero la mayoría de plataformas requieren que el proceso de pago se realice dentro de su propio ecosistema. Amazon ha sido cautelosa con terceros, como se vio con el bloqueo a Muse de Meta.",
+      "watch": "Será importante observar si Amazon amplía el acceso a Instinct fuera de EE.UU. y si permite que otros agentes utilicen el MCP sin pasar por Alexa.",
+      "explain": {
+        "principiante": "Imagina que le pides a un asistente virtual que busque un regalo en una tienda online; cuando decide comprar, el asistente pasa la conversación a otro que se encarga de pagar.",
+        "intermedio": "Instinct usa el protocolo MCP de Amazon para consultar el catálogo y ofrecer recomendaciones, pero delega la fase de checkout a Alexa, que gestiona la autenticación y el pago.",
+        "experto": "La integración muestra una arquitectura híbrida donde el agente externo accede a la capa de catálogo mediante MCP, mientras Amazon retiene la capa de transacción mediante Alexa, preservando datos de usuario y control de ingresos."
+      },
+      "concepts": [
+        "agente",
+        "mcp"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-21T14:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra1a890e0b6",
+      "schema": 2,
+      "title": "DFlash2 acelera LFM3 hasta 4,5× en portátiles y móviles",
+      "dek": "Hugging Face lanza los drafters DFlash2 para LFM3‑1.7B y LFM3‑VL‑2B, reduciendo el tiempo de generación en ordenadores y smartphones sin perder calidad.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Comunicado oficial de Hugging Face sobre los nuevos drafters DFlash2",
+      "bullets": [
+        "Los drafters DFlash2, con 338,8 M parámetros, generan bloques de 15‑34 tokens en una pasada.",
+        "En Apple M5 Max el modelo 1.7B alcanza 1.353 tps, 3,4× más rápido que sin drafter.",
+        "En Samsung Galaxy S26 Ultra el mismo modelo llega a 178 tps, 4,5× la velocidad base."
+      ],
+      "body": [
+        "[[hugging-face|Hugging Face]] ha puesto a disposición la familia de drafters LFM3‑DFlash2, compuesta por LFM3‑1.7B‑DFlash2 y LFM3‑VL‑2B‑DFlash2. Estos modelos de decodificación especulativa están optimizados para versiones de 4 bits de LFM3, orientados a dispositivos edge como portátiles y teléfonos. Utilizan árboles de candidatos que el modelo objetivo verifica en una única pasada, manteniendo la distribución de salida idéntica al modelo sin drafter.",
+        "Los resultados de referencia, medidos con el motor de inferencia lfm3‑metal, muestran mejoras de 3,0‑4,5 veces en velocidad de generación. En el Apple M5 Max, LFM3‑1.7B genera 1.353 tokens por segundo, mientras que en el Galaxy S26 Ultra alcanza 178 tokens por segundo con un árbol de 34 nodos. Ambas plataformas conservan la calidad del modelo original, tanto en texto como en visión."
+      ],
+      "why": "Esta mejora permite ejecutar modelos LLM de gran capacidad en dispositivos con recursos limitados, ampliando su accesibilidad para desarrolladores y usuarios finales. Es relevante para quienes siguen la evolución de la IA en el edge y buscan soluciones de inferencia más eficientes.",
+      "context": "La decodificación especulativa permite que un modelo pequeño prediga varios tokens que luego son validados por un modelo grande, reduciendo el número de pasadas de inferencia. DFlash2 extiende esta técnica al validar árboles completos de candidatos en una sola pasada, optimizando el uso de NPUs y GPUs en dispositivos móviles.",
+      "watch": "Seguir la integración de DFlash2 en aplicaciones reales y la evolución de los benchmarks de velocidad y consumo energético en futuros chips edge.",
+      "explain": {
+        "principiante": "Imagina que antes cada palabra la escribe un autor y luego la revisa otro; ahora el autor escribe varias palabras a la vez y el revisor las comprueba todas juntas, ahorrando tiempo.",
+        "intermedio": "DFlash2 usa un modelo pequeño que propone varios tokens simultáneamente y un modelo grande que verifica todo el árbol de propuestas en una sola pasada, manteniendo la misma distribución de salida que sin el drafter.",
+        "experto": "La arquitectura de árbol de candidatos permite que la verificación del modelo objetivo sea O(1) por bloque, reduciendo la latencia en hardware con limitaciones de ancho de banda como NPUs. La compatibilidad con pesos de 4 bits y la validación en diferentes chips (Apple M5, Snapdragon) facilitan la adopción en entornos edge."
+      },
+      "concepts": [
+        "decodificacion-especulativa",
+        "npu",
+        "modelo",
+        "hugging-face"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-21T18:12:39.000Z",
+      "readMin": 3,
+      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd7185ea5b9",
+      "schema": 2,
+      "title": "Isaac Sim de NVIDIA soporta APIs nativas de Microduck para simulación y control en Jetson Orin Nano",
+      "dek": "La integración permite desarrollar y probar aplicaciones para el robot Microduck tanto en simulación como en hardware real usando los mismos comandos y modelos de lenguaje y visión locales.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por Hugging Face como comunicado oficial de la integración.",
+      "bullets": [
+        "Isaac Sim 6.2 incorpora las [[api|APIs]] de Microduck, facilitando el mismo flujo de comandos en simulación y robot físico.",
+        "El [[agente|agente]] Hermes, basado en Nemotron 3.5 Bolt y Cosmos 3 Edge, se ejecuta en Jetson Orin Nano para comprensión de texto y visión‑lenguaje.",
+        "El entorno hardware‑in‑the‑loop permite validar la aplicación en Jetson mientras Isaac Sim reproduce el robot y su entorno."
+      ],
+      "body": [
+        "NVIDIA ha ampliado Isaac Sim 6.2 para incluir las APIs nativas de Microduck, el robot de Pollen. Con esta compatibilidad, los desarrolladores pueden enviar órdenes de movimiento, recibir imágenes de cámara y lecturas de sensores mediante la misma interfaz, ya sea que el robot esté simulado o sea el dispositivo físico.",
+        "El tutorial asociado muestra cómo un agente Hermes, alimentado por el modelo de lenguaje Nemotron 3.5 Bolt y el modelo visión‑lenguaje Cosmos 3 Edge, interpreta peticiones en texto y observaciones visuales para controlar Microduck. Ambos modelos se ejecutan localmente en una Jetson Orin Nano, mientras la simulación corre en una workstation con [[gpu|GPU]] y el motor Newton Physics.",
+        "El flujo hardware‑in‑the‑loop conecta la Jetson Orin Nano, que ejecuta el controlador Pollen y el agente, con Isaac Sim a través de WebRTC y TCP. Esto permite probar la aplicación en el hardware de destino, repetir escenarios y comparar métricas de rendimiento bajo condiciones controladas."
+      ],
+      "why": "Esta integración simplifica el desarrollo de aplicaciones robóticas, reduciendo la brecha entre simulación y despliegue real. Es relevante para ingenieros y equipos que trabajan con robots móviles y agentes de IA.",
+      "context": "Isaac Sim es la plataforma de simulación de NVIDIA para robots y entornos físicos. Microduck es un robot móvil de Pollen que ya dispone de APIs para control remoto. La combinación permite un ciclo de desarrollo continuo entre simulación y hardware.",
+      "watch": "Seguir la disponibilidad de versiones actualizadas de los modelos Nemotron y Cosmos en Jetson, y la posible ampliación a otros robots o plataformas de simulación.",
+      "explain": {
+        "principiante": "Imagina que tienes un coche de juguete que puedes manejar tanto en una pista real como en un videojuego, usando el mismo mando. Así, los programadores pueden probar su software en la pantalla antes de usarlo en el robot real.",
+        "intermedio": "Isaac Sim ahora entiende las mismas llamadas de programación que el robot Microduck real. Un agente de IA en la Jetson interpreta texto y visión, y envía órdenes al simulador o al robot mediante esas APIs, cerrando el bucle de prueba y ejecución.",
+        "experto": "La integración expone las APIs de Microduck en Isaac Sim, permitiendo un flujo de trabajo HIL donde Nemotron 3.5 Bolt y Cosmos 3 Edge se ejecutan en Jetson Orin Nano, reduciendo latencias de inferencia y facilitando la validación de políticas de control bajo Newton Physics."
+      },
+      "concepts": [
+        "api",
+        "gpu",
+        "vlm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "sources": 1,
+      "published": "2026-12-21T17:08:49.000Z",
+      "readMin": 3,
+      "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "coverage": [
+        {
+          "source": "Hugging Face",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf63c4d8b71",
+      "schema": 2,
+      "title": "OpenAI lanza GPT‑Ada para crear mundos 3D en desarrollo de videojuegos",
+      "dek": "El modelo, disponible en el programa Voyager, permite a estudios generar entornos y personajes editables en Unreal Engine en semanas.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "GPT‑Ada, el primer modelo del programa Voyager, genera entornos 3D, personajes y animaciones editables.",
+        "OpenAI y los estudios Native Foreign y Amersia crearon un juego basado en la película CRITTERZ en dos semanas.",
+        "Un equipo interno de OpenAI construyó un prototipo completo en Unreal Engine usando GPT‑Ada y herramientas personalizadas."
+      ],
+      "body": [
+        "OpenAI ha puesto a disposición de empresas seleccionadas su nuevo modelo GPT‑Ada a través del programa Voyager. El modelo combina comprensión de vídeo, modelado 3D y animación para producir mundos tridimensionales totalmente editables, reduciendo el tiempo y coste de prototipado en la industria del videojuego.",
+        "Para demostrar su potencial, OpenAI colaboró con los estudios de animación Native Foreign y Amersia, transformando el material de la película CRITTERZ en un juego jugable. Con GPT‑Ada se recrearon personajes y entornos, generando geometría, texturas, materiales y animaciones coherentes con el estilo original.",
+        "Paralelamente, un pequeño equipo interno de OpenAI desarrolló un juego desde cero en Unreal Engine, creando cientos de objetos modelados y probando múltiples prototipos en dos semanas, gracias a herramientas personalizadas basadas en Codex."
+      ],
+      "why": "Esta capacidad acelera la experimentación creativa y permite a estudios de videojuegos y cine desarrollar productos simultáneamente, ampliando las posibilidades de narrativas interactivas.",
+      "context": "El desarrollo de videojuegos suele requerir largas fases de modelado y animación, lo que limita la rapidez de iteración. Los modelos [[multimodal|multimodales]] de IA están empezando a ofrecer soluciones que automatizan gran parte de ese trabajo.",
+      "watch": "Se seguirá de cerca la adopción de GPT‑Ada en estudios externos y la evolución de las herramientas de control artístico que OpenAI está creando.",
+      "explain": {
+        "principiante": "Imagina que tienes una caja de LEGO que, al describir lo que quieres, construye automáticamente la pieza y la coloca donde la necesitas, sin que tengas que montar cada bloque a mano.",
+        "intermedio": "GPT‑Ada combina visión por computadora y generación de contenido 3D, creando mallas, texturas y animaciones a partir de imágenes y vídeos, y permite a los artistas ajustar los resultados mediante herramientas de código.",
+        "experto": "El modelo multimodal de OpenAI extiende la generación de contenido a pipelines de producción completa, integrándose con Unreal Engine y Codex para ofrecer prototipado rápido, lo que podría redefinir flujos de trabajo y reducir la dependencia de recursos de modelado tradicionales."
+      },
+      "concepts": [
+        "modelo",
+        "multimodal",
+        "api",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-21T05:44:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The next generation of game development",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "The next generation of game development",
+          "link": "https://openai.com/index/next-generation-game-development"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r26f65af845",
+      "schema": 2,
+      "title": "Neel Nanda deja Google y se une a METR para evaluar la seguridad de IA",
+      "dek": "El exlíder del equipo de interpretabilidad de DeepMind renuncia por la velocidad del desarrollo y pasará a auditar laboratorios de IA desde METR.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en la cobertura de TechCrunch.",
+      "bullets": [
+        "Neel Nanda, responsable del equipo de interpretabilidad de DeepMind, renunció por considerar que la IA avanza demasiado rápido.",
+        "Se incorpora a METR, empresa independiente que realiza auditorías de seguridad en laboratorios como Anthropic y OpenAI.",
+        "Nanda pide a los gobiernos que impongan límites al desarrollo de IA de frontera, citando iniciativas como el proyecto de ley SB 27 de California."
+      ],
+      "body": [
+        "Neel Nanda, quien dirigía el equipo de DeepMind dedicado a entender el comportamiento de los modelos, anunció su dimisión a finales de la semana pasada. En su comunicado, advirtió que la IA está avanzando a un ritmo que supera la capacidad de supervisión y pidió a los gobiernos que obliguen a los laboratorios a frenar el desarrollo de tecnologías de frontera.",
+        "Tras dejar Google, Nanda se incorpora a METR, una firma que colabora con laboratorios líderes como Anthropic y OpenAI para realizar auditorías de seguridad. En su web indica que formará parte de equipos que evaluarán la alineación de los modelos y su potencial de comportamiento no deseado.",
+        "El exempleado también señaló que prácticas como la cadena‑pensamiento, que permite observar el razonamiento interno de los modelos, ofrecen apenas entre seis y doce meses de margen de seguridad. Advierte que la interpretabilidad profunda aún no está preparada para afrontar la amenaza de la auto‑mejora recursiva (RSI) y apoya leyes como la SB 27 de California, que busca limitar el cómputo y establecer retrasos antes de usar nuevos modelos."
+      ],
+      "why": "La salida de un experto de DeepMind subraya la creciente preocupación por la velocidad del desarrollo de IA y la necesidad de mecanismos de auditoría externa. Es relevante para investigadores, reguladores y empresas que dependen de modelos seguros.",
+      "context": "En los últimos años, la comunidad de IA ha intensificado los debates sobre la alineación y la seguridad de modelos cada vez más potentes. La cadena‑pensamiento y la interpretabilidad son técnicas emergentes para supervisar el comportamiento interno de los sistemas.",
+      "watch": "Seguir la evolución de la legislación SB 27 y la expansión de METR en auditorías de laboratorios de IA.",
+      "explain": {
+        "principiante": "Es como si un piloto dejara su avión porque siente que el avión está volando demasiado rápido y sin control, y ahora ayuda a inspeccionar otros aviones para asegurarse de que sean seguros.",
+        "intermedio": "Nanda, experto en interpretar cómo piensan los modelos, cree que la velocidad de desarrollo supera la capacidad de supervisión y pasa a una empresa que evalúa la alineación y riesgos de los sistemas de IA.",
+        "experto": "La renuncia destaca la brecha entre la velocidad de avance de los LLM y las herramientas de interpretabilidad como la cadena‑pensamiento, reforzando la presión regulatoria para imponer límites de cómputo y lag times, como propone la SB 27."
+      },
+      "concepts": [
+        "cadena-pensamiento",
+        "interpretabilidad",
+        "seguridad-ia",
+        "agi"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-21T18:13:37.000Z",
+      "readMin": 3,
+      "originalTitle": "Another AI employee leaves Google over frontier pacing concerns",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r1cac9f6540",
       "schema": 2,
@@ -1616,59 +1997,6 @@
       }
     },
     {
-      "id": "r2311d667b1",
-      "schema": 2,
-      "title": "Google presenta sus avances de 2026 en modelos Gemini y hardware TPU",
-      "dek": "La compañía destaca mejoras en sus modelos fundacionales, chips especializados y herramientas de seguridad para impulsar la era agente.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "Lanzamiento de la última generación de modelos Gemini, con mayor capacidad de ejecución y eficiencia.",
-        "Diseño de nuevos chips [[tpu|TPU]] adaptados a distintas cargas de entrenamiento e inferencia.",
-        "Actualización del Frontier Safety Framework y lanzamiento de herramientas de mitigación de riesgos."
-      ],
-      "body": [
-        "Google AI ha publicado su revisión anual 2026, resaltando los hitos alcanzados en los modelos Gemini, hardware TPU y herramientas de seguridad. Los nuevos Gemini combinan inteligencia de frontera con ejecución rápida, permitiendo equilibrar rendimiento, coste y seguridad según la tarea.",
-        "En el ámbito del hardware, la empresa ha desarrollado variantes de Tensor Processing Units (TPU) específicas para entrenamiento y para inferencia, respondiendo al crecimiento explosivo de su uso en distintas aplicaciones. Estas versiones buscan optimizar la eficiencia energética y la velocidad de procesamiento.",
-        "Paralelamente, Google ha reforzado su enfoque responsable con la actualización del Frontier Safety Framework, que aborda riesgos como la bioseguridad o la pérdida de control, y ha puesto a disposición nuevas herramientas para que desarrolladores y usuarios mantengan la seguridad al día con los avances tecnológicos."
-      ],
-      "why": "Estos avances marcan un paso importante en la disponibilidad de modelos más potentes y seguros, lo que afecta a investigadores, desarrolladores y empresas que dependen de IA para sus productos y servicios.",
-      "context": "Google ha liderado la evolución de modelos fundacionales y hardware especializado durante varios años, y 2026 representa la consolidación de su estrategia de integración completa, desde chips hasta protocolos de seguridad.",
-      "watch": "Seguiremos de cerca la adopción de los nuevos TPUs y la efectividad de las herramientas de seguridad en entornos reales.",
-      "explain": {
-        "principiante": "Google ha creado versiones mejoradas de sus programas de IA y de los chips que los hacen funcionar, al mismo tiempo que ha puesto reglas para que su uso sea seguro.",
-        "intermedio": "Los modelos Gemini son LLM más potentes y eficientes, mientras que los TPUs diseñados para entrenamiento e inferencia reducen costes y aumentan la velocidad. El Frontier Safety Framework regula riesgos emergentes.",
-        "experto": "La nueva generación de Gemini refina la relación entre capacidad multimodal y coste operativo, apoyada por TPUs de arquitectura heterogénea que separan pipelines de entrenamiento e inferencia. La actualización del Frontier Safety Framework incorpora mitigaciones contra amenazas de bioseguridad y pérdida de control, alineándose con los principios de IA responsable de Google."
-      },
-      "concepts": [
-        "modelo-fundacional",
-        "tpu",
-        "modelo",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-18T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r7bbd39d1de",
       "schema": 2,
       "title": "Los precios de la API de Claude resultan poco competitivos frente a OpenAI",
@@ -2241,63 +2569,6 @@
       }
     },
     {
-      "id": "r2eef5e54d0",
-      "schema": 2,
-      "title": "OpenAI incorpora video en tiempo real a ChatGPT",
-      "dek": "La nueva versión GPT‑Live‑1.2 permite a los usuarios mostrar imágenes y pantallas al modelo para obtener respuestas basadas en lo que ven.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch informa del anuncio oficial de OpenAI.",
-      "bullets": [
-        "GPT‑Live‑1.2 entiende vídeo y pantalla compartida, ampliando la capacidad [[multimodal|multimodal]] de ChatGPT.",
-        "Se convierte en modelo por defecto para el modo voz de usuarios Plus, Pro, Business y Enterprise.",
-        "OpenAI ofrece 15 nuevas voces y pone el modelo a disposición de desarrolladores mediante una [[api|API]]."
-      ],
-      "body": [
-        "OpenAI ha lanzado GPT‑Live‑1.2, una versión mejorada de su modelo full‑duplex que puede procesar vídeo en tiempo real. Los usuarios pueden apuntar la cámara del móvil o compartir la pantalla para que ChatGPT ofrezca respuestas basadas en la información visual mostrada.",
-        "El modelo se despliega como predeterminado en el modo voz de las suscripciones de pago (Plus, Pro, Business y Enterprise), mientras que la variante GPT‑Live‑1.2‑Quip se mantiene para usuarios gratuitos y Go. Además, la compañía añade 15 voces nuevas en varios idiomas, incluido el español de España.",
-        "OpenAI abre el acceso a GPT‑Live‑1.2 a través de su API, y ya está siendo probado por aplicaciones como Be My Eyes, que brinda asistencia visual a personas con discapacidad. La novedad sitúa a ChatGPT en competencia directa con Gemini Live de Google."
-      ],
-      "why": "Esta ampliación multimodal permite a desarrolladores y usuarios obtener respuestas contextuales a partir de imágenes, lo que abre nuevas posibilidades en asistencia visual, traducción y soporte técnico.",
-      "context": "Los modelos multimodales combinan texto y datos visuales para interpretar el entorno, una tendencia que ha ganado fuerza con productos como Gemini Live y los asistentes de visión por computadora.",
-      "watch": "Seguiremos la adopción de la API por parte de terceros y la evolución de la precisión del modelo en escenarios reales.",
-      "explain": {
-        "principiante": "Imagina que le muestras una foto a un amigo y él te explica lo que ve; GPT‑Live‑1.2 hace lo mismo con la cámara de tu móvil.",
-        "intermedio": "El modelo procesa frames de vídeo en tiempo real, combinando visión por computadora y lenguaje natural para generar respuestas basadas en la información visual.",
-        "experto": "GPT‑Live‑1.2 extiende la arquitectura de ChatGPT con capas de visión, mejora la percepción auditiva y permite integración vía API, lo que podría influir en futuros dispositivos con cámara integrada."
-      },
-      "concepts": [
-        "modelo",
-        "multimodal",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-18T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI adds live video chat to ChatGPT",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-        },
-        {
-          "source": "Hacker News",
-          "title": "GPT‑Live‑1.2 with full-duplex video",
-          "link": "https://openai.com/index/introducing-gpt-live-1-2/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r6f347b3d52",
       "schema": 2,
       "title": "Valencia planifica una línea circular de metro de 17 km para 2050",
@@ -2800,108 +3071,6 @@
           "source": "The Verge",
           "title": "ChatGPT’s Skydive voice control is now on Windows",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra86e5ce9a3",
-      "schema": 2,
-      "title": "Una IA genera y reproduce en 3D una llave doméstica",
-      "dek": "El autor usó Claude con Opus 5.5 para modelar una llave a partir de fotos y la imprimió en PLA, aunque la pieza resultó frágil.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
-      "bullets": [
-        "Claude (Opus 5.5) creó un modelo 3D de la llave a partir de cuatro fotos sin escala.",
-        "La impresión en PLA con capas de 0,08 mm y 100 % de relleno produjo una pieza ligera y frágil.",
-        "Con una segunda foto del bombín la IA generó una llave que encajó, pero el material no soportó la fuerza de la cerradura."
-      ],
-      "body": [
-        "El autor del artículo subió cuatro imágenes de una llave antigua a Claude, usando el modelo Opus 5.5 con alto nivel de esfuerzo, y solicitó la recreación en 3D. La IA detectó la forma, extrajo medidas de internet y entregó un archivo STL que luego se imprimió en una impresora doméstica.",
-        "La primera versión era demasiado grande; al añadir una foto del frente con una referencia de escala, la segunda versión se acercó mucho más a la llave original. La pieza se imprimió en PLA con capas de 0,08 mm y un relleno total, tardando siete minutos y pesando 1,95 g.",
-        "Aunque la llave impresa encajó en el bombín tras una tercera iteración, el material PLA se dobló antes de poder abrir la puerta, demostrando que la limitación principal es la resistencia del filamento y no la capacidad de la IA para generar el modelo."
-      ],
-      "why": "Esta prueba muestra que las IA [[multimodal|multimodales]] pueden crear modelos físicos a partir de imágenes, pero también subraya la brecha entre la generación digital y los requisitos de materiales para aplicaciones de seguridad.",
-      "context": "Los modelos multimodales como Claude pueden combinar visión y lenguaje para producir objetos 3D. La impresión 3D doméstica permite materializar esos diseños, aunque la calidad depende del filamento usado.",
-      "watch": "Será relevante observar si aparecen materiales más resistentes y asequibles para imprimir llaves y si las IA incorporan calibraciones automáticas de escala.",
-      "explain": {
-        "principiante": "Imagina que le das a un programa una foto de tu llave y le pides que haga una copia que puedas imprimir en una máquina casera; la copia sale, pero el plástico usado es demasiado débil para abrir la puerta.",
-        "intermedio": "Claude analizó las fotos, estimó dimensiones usando datos de internet y generó un modelo STL. La impresora 3D construyó la pieza capa a capa con PLA, un material barato pero poco resistente a torsiones.",
-        "experto": "El experimento evidencia la capacidad de los LLM multimodales para inferir geometrías a partir de datos visuales limitados, pero también revela la necesidad de integrar calibración de escala y selección de materiales de alta resistencia para aplicaciones de cerrajería."
-      },
-      "concepts": [
-        "ia",
-        "modelo",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-18T18:01:08.000Z",
-      "readMin": 3,
-      "originalTitle": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
-          "link": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re54c613aa5",
-      "schema": 2,
-      "title": "Nuevos skimmers de tarjetas usan WebRTC para evadir detección",
-      "dek": "Más de 100 sitios de e‑commerce comprometidos desde septiembre emplean canales WebRTC y posibles técnicas de IA para robar datos de pago.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Ars Technica basado en reportes de InfoHawk y otras firmas de seguridad.",
-      "bullets": [
-        "InfoHawk detectó skimmers en 64 sitios desde septiembre, incluyendo lowes.com y spectrum.com.",
-        "Los datos se exfiltran mediante canales WebRTC, evitando la inspección de tráfico HTTP tradicional.",
-        "Se sospecha que la IA facilita la búsqueda de vulnerabilidades y la generación de rutas de ataque, aunque no hay evidencia directa."
-      ],
-      "body": [
-        "Según un informe de la firma de seguridad InfoHawk, más de 100 sitios de comercio electrónico han sido infectados con código que roba datos de tarjetas de crédito. Entre los afectados se encuentran lowes.com, spectrum.com y vevor.com, que en noviembre recibieron 77 millones de visitas combinadas.",
-        "Los atacantes modifican archivos de procesamiento de pagos para insertar un cargador que abre un canal cifrado WebRTC hacia un servidor controlado. Este método evita la inspección de herramientas de seguridad que se centran en peticiones HTTP, y el tráfico suele pasar por el relé TURN de Cloudflare, dificultando su detección.",
-        "InfoHawk sugiere que la IA está cambiando la economía de este tipo de ataques, permitiendo buscar puntos débiles a gran escala y probar múltiples rutas de exfiltración. Aunque no se ha confirmado el uso de IA en los casos analizados, la variedad de técnicas observadas respalda la hipótesis."
-      ],
-      "why": "Entender estas técnicas ayuda a profesionales de ciberseguridad a adaptar sus defensas y a usuarios a reconocer la creciente sofisticación de los fraudes online.",
-      "context": "Los skimmers de tarjetas son scripts que capturan datos de pago en sitios vulnerables. Tradicionalmente utilizaban peticiones HTTP, lo que facilitaba su detección mediante análisis de tráfico.",
-      "watch": "Se debe seguir la evolución de los canales WebRTC usados para exfiltración y cualquier evidencia de automatización basada en IA en futuros ataques.",
-      "explain": {
-        "principiante": "Los ladrones han puesto un pequeño programa en páginas de compra que, en lugar de enviar la información por los caminos habituales, la envía por una vía de videollamadas que los filtros de seguridad no revisan.",
-        "intermedio": "Los skimmers modifican scripts de pago para abrir un canal cifrado WebRTC, que permite transmitir datos directamente a un servidor sin pasar por inspecciones HTTP, y pueden estar apoyados por IA para localizar vulnerabilidades rápidamente.",
-        "experto": "El uso de WebRTC y relés TURN de Cloudflare como canal de exfiltración reduce la visibilidad en sistemas de detección basados en inspección de paquetes. La posible integración de IA para automatizar la identificación de puntos de inserción sugiere una mayor escala y rapidez en la generación de ataques dirigidos."
-      },
-      "concepts": [
-        "endpoint"
-      ],
-      "sensitive": false,
-      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "source": "Ars Technica",
-      "sources": 1,
-      "published": "2026-12-18T17:23:52.000Z",
-      "readMin": 2,
-      "originalTitle": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "coverage": [
-        {
-          "source": "Ars Technica",
-          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
       "fullArticle": true,
