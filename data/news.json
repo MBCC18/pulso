@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:58:59.846Z",
+  "generatedAt": "2026-12-21T01:39:29.760Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,267 @@
     }
   ],
   "items": [
+    {
+      "id": "r53b50c02e2",
+      "schema": 2,
+      "title": "Las apps de astrología superan a las de citas en descargas en India",
+      "dek": "Entre enero y noviembre de 2024, las aplicaciones de astrología registraron más de 190 millones de descargas, mientras que las de citas cayeron un 15 %. El impulso proviene de la incorporación de IA.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos citados por TechCrunch a partir de un informe de Sensor Tower.",
+      "bullets": [
+        "Descargas de apps de astrología en India superaron los 190 M, duplicándose respecto al año anterior.",
+        "Astro99 y Reva, ambas con IA, representaron más del 50 % del crecimiento del sector en el tercer trimestre.",
+        "Las apps de citas perdieron un 15 % de descargas, aunque mantuvieron mayores ingresos por compras dentro de la app."
+      ],
+      "body": [
+        "Según un informe de Sensor Tower citado por TechCrunch, entre enero y noviembre de 2024 las aplicaciones de astrología en India acumularon más de 190 millones de descargas, un aumento superior al 100 % interanual. En el mismo periodo, las descargas de apps de citas descendieron un 15 % hasta 171 millones, permitiendo que las de astrología las superaran por primera vez en junio.",
+        "El crecimiento está liderado por dos aplicaciones impulsadas por IA: Astro99, que cambió su enfoque a la [[ia|inteligencia artificial]] en 2023, y Reva, lanzada en 2024 por Mohalla Tech. Juntas, estas apps aportaron más de la mitad del incremento de descargas del sector en el tercer trimestre.",
+        "A pesar del auge de las apps de astrología, los ingresos por compras dentro de la app siguen siendo mayores en el segmento de citas, con 40 millones de dólares frente a los 544 000 dólares de astrología. Los ingresos de astrología se basan en gran medida en consultas pagadas por minuto y recargas de monederos, datos que Sensor Tower no incluye en sus estimaciones."
+      ],
+      "why": "Este cambio muestra cómo la IA está abriendo nuevos nichos de consumo en mercados emergentes, afectando a desarrolladores y anunciantes que antes se centraban en apps de citas.",
+      "context": "India lidera el mercado mundial de apps de astrología, representando el 67 % de las descargas globales. La incorporación de IA a estas apps permite lecturas más personalizadas y rápidas, similar a otras tendencias de IA en consumo.",
+      "watch": "Será relevante observar si el crecimiento de Astro99 y Reva se mantiene y cómo evolucionan los modelos de monetización frente a la competencia de apps de citas.",
+      "explain": {
+        "principiante": "Imagina que una aplicación de horóscopo ahora tiene un robot que escribe tu lectura en segundos, como si fuera un asistente que conoce tus preguntas.",
+        "intermedio": "Las apps han integrado modelos de IA que analizan datos de usuarios y generan predicciones personalizadas, lo que aumenta la rapidez y la precisión percibida de las lecturas.",
+        "experto": "El uso de IA en astrología impulsa la adquisición pagada de usuarios y diversifica los flujos de ingresos, mientras plantea retos de privacidad y moderación de contenido en un sector altamente sensible."
+      },
+      "concepts": [
+        "ia",
+        "valoracion"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-21T01:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra7de0e012d",
+      "schema": 2,
+      "title": "Denis Villeneuve afirma que 'Dune Part Three' no usa IA",
+      "dek": "El director asegura que, aunque la película incluye imágenes generadas por ordenador, no se ha empleado inteligencia artificial en su producción.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch basado en declaraciones al Los Angeles Times.",
+      "bullets": [
+        "Villeneuve confirma que la película usa CGI pero no IA.",
+        "El director no juzga a cineastas que empleen IA siempre que sea una herramienta creativa.",
+        "Advierte que sustituir la creatividad humana por IA plantea problemas de proceso y originalidad."
+      ],
+      "body": [
+        "Denis Villeneuve, director de \"Dune Part Three\", declaró al Los Angeles Times que la película no incorpora inteligencia artificial, aunque sí emplea imágenes generadas por ordenador. La entrevista, citada por TechCrunch, subraya que la IA no forma parte del proceso creativo de la cinta.",
+        "Villeneuve también comentó que no critica a los cineastas que utilizan IA, siempre que la tecnología se mantenga como una herramienta que amplíe la creatividad humana. Señala que, si la IA reemplaza la creatividad, surgen cuestiones éticas y artísticas.",
+        "El director añadió que la IA carece de aprendizaje, conocimiento y experiencia vital, describiéndola como una mera repetición de lo ya hecho. Estas reflexiones se producen mientras la película abre el fin de semana con una gran recaudación de taquilla."
+      ],
+      "why": "Entender la postura de un director de gran relevancia ayuda a contextualizar el debate sobre el uso de IA en la industria cinematográfica y sus implicaciones creativas.",
+      "context": "En los últimos años, la IA ha empezado a utilizarse en la generación de imágenes y guiones, lo que genera controversia sobre su impacto en la autoría y la calidad artística.",
+      "watch": "Será relevante observar si futuros proyectos de Villeneuve o de otros directores adoptan IA como herramienta o la rechazan por completo.",
+      "explain": {
+        "principiante": "Villeneuve dice que, aunque su película tiene efectos especiales creados por ordenador, no ha usado programas de IA para crear esas imágenes.",
+        "intermedio": "El director diferencia entre CGI, que es generación de imágenes por ordenador, y IA, que produce contenido a partir de algoritmos entrenados, y advierte que la IA no aporta experiencia humana.",
+        "experto": "Villeneuve critica la sustitución de la creatividad humana por modelos generativos, señalando la falta de aprendizaje contextual y la posible erosión de la autoría en la producción audiovisual."
+      },
+      "concepts": [
+        "guardrails",
+        "prompt",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-20T21:48:42.000Z",
+      "readMin": 2,
+      "originalTitle": "‘Dune’ director says ‘there’s no AI in the film’",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb58f6db9e0",
+      "schema": 2,
+      "title": "El Senado de EE.UU. aprueba nuevas restricciones a la exportación de chips de IA",
+      "dek": "La medida busca impedir que los chips más avanzados lleguen a China, Irán y otros países considerados adversarios.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por TechCrunch basada en fuentes de CNBC.",
+      "bullets": [
+        "El Senado aprueba por unanimidad un proyecto que amplía los controles de exportación de chips de IA.",
+        "El texto incorpora disposiciones del AI Overwatch Act, Chip Security Act y Match Act, previamente rechazadas en otro proyecto.",
+        "Se prohíbe la venta de chips y equipos de fabricación a China, Irán y otros países de preocupación, y se exige rastrear su ubicación."
+      ],
+      "body": [
+        "El Senado de Estados Unidos ha aprobado por unanimidad un paquete de controles a la exportación de chips de inteligencia artificial, según informa TechCrunch citando a CNBC. La iniciativa incorpora partes del AI Overwatch Act, el Chip Security Act y el Match Act, que ya habían sido incluidos en un proyecto de gasto de defensa que no se aprobó.",
+        "El proyecto de ley pretende bloquear la exportación de los chips de IA más potentes a países considerados adversarios, como China e Irán, y prohibir la venta de equipos de fabricación de semiconductores a compañías de esas naciones. Además, obliga a las empresas a registrar la ubicación de sus chips avanzados para evitar su uso indebido.",
+        "La senadora Elizabeth Warren, futura presidenta del Comité Bancario del Senado, calificó la medida como un paso crítico para que la tecnología estadounidense no caiga en manos de rivales. Con la aprobación en el Senado, el texto pasará a la Cámara de Representantes, donde se espera su debate a principios de la próxima semana."
+      ],
+      "why": "Esta normativa afecta a la cadena de suministro de hardware de IA y a las empresas que fabrican o venden chips avanzados. Los profesionales y estudiantes de IA deben conocer las restricciones que podrían limitar el acceso a equipos críticos.",
+      "context": "Estados Unidos ha intensificado su control sobre tecnologías estratégicas tras acusaciones de que China accede a chips de IA de alto rendimiento. Las leyes anteriores buscaban equilibrar la competitividad tecnológica con la seguridad nacional.",
+      "watch": "Seguir la evolución del proyecto en la Cámara y la posible respuesta de China o de la industria de semiconductores.",
+      "explain": {
+        "principiante": "Imagina que los chips de IA son como piezas de un motor muy potente; el Senado ha decidido que solo ciertos usuarios pueden tenerlas, para que no caigan en manos equivocadas.",
+        "intermedio": "La legislación amplía los límites a la exportación de unidades de procesamiento gráfico ([[gpu|GPU]]) y otros componentes críticos, obligando a las empresas a registrar dónde se encuentran esos chips y a prohibir su venta a países sancionados.",
+        "experto": "Al integrar disposiciones del AI Overwatch Act y el Chip Security Act, la norma refuerza la vigilancia de la cadena de suministro de hardware de IA, imponiendo requisitos de trazabilidad y restringiendo la transferencia de tecnologías de alto nivel a jurisdicciones de riesgo, lo que podría impactar la estrategia de mercado de fabricantes como Nvidia y los flujos de inversión en I+D."
+      },
+      "concepts": [
+        "gpu",
+        "entrenamiento",
+        "inferencia"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-20T21:05:06.000Z",
+      "readMin": 3,
+      "originalTitle": "US Senate passes new chip export controls",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "US Senate passes new chip export controls",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra0e914825c",
+      "schema": 2,
+      "title": "Vulnerabilidad en Gemini permite ver títulos de chats de otros usuarios",
+      "dek": "Un investigador descubrió que, mediante la API Punctual, era posible suscribirse a actualizaciones de chats ajenos en Gemini; Google corrigió el fallo a finales de noviembre.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un informe de seguridad publicado por el investigador en Hacker News.",
+      "bullets": [
+        "El investigador utilizó la [[api|API]] Punctual de Gemini para registrar una suscripción (watch) sin autenticación.",
+        "La suscripción devolvía títulos de chats de otros usuarios, aunque el cliente estaba sin cookies ni [[token|token]] OAuth.",
+        "Google marcó el problema como corregido el 19 de noviembre y confirmó que ya no se reciben eventos externos."
+      ],
+      "body": [
+        "Un investigador de seguridad probó la aplicación Gemini de Google realizando comprobaciones de IDOR y descubrió que la API Punctual permitía registrar una suscripción a cambios de chats sin necesidad de estar autenticado. La petición devolvía, entre otros datos, el título generado por Gemini para cada conversación, aunque el cliente estaba desconectado.",
+        "El flujo consistía en cuatro peticiones HTTP: dos para iniciar la sesión de Punctual y abrir un WebChannel, y dos más para registrar la suscripción y recibir los eventos. Al omitir el filtro de cuenta, el watch devolvía títulos de conversaciones ajenas, demostrando que la propiedad \"owner\" de los objetos estaba marcada como pública.",
+        "Google reconoció el fallo y lo corrigió el 19 de noviembre. En pruebas repetidas el 28 de noviembre, el mismo script no recibió eventos de chats externos, indicando que la vulnerabilidad quedó mitigada."
+      ],
+      "why": "Esta vulnerabilidad expone información sensible de usuarios de Gemini, aunque no permite acceder al contenido completo de los chats. Es relevante para usuarios y desarrolladores que confían en la privacidad de los datos en aplicaciones de IA.",
+      "context": "Gemini es la plataforma de chat basada en IA de Google que utiliza la API Punctual para notificar al navegador sobre cambios en conversaciones en curso. Las suscripciones (watch) permiten recibir actualizaciones en tiempo real.",
+      "watch": "Será importante monitorizar futuras actualizaciones de la API Punctual para confirmar que no reaparecen vulnerabilidades similares.",
+      "explain": {
+        "principiante": "Imagina que una aplicación de mensajería envía notificaciones de nuevos mensajes a tu móvil. Un fallo hizo que cualquiera pudiera suscribirse a esas notificaciones sin estar registrado, viendo solo los títulos de los chats.",
+        "intermedio": "La API Punctual permite registrar \"watches\" que escuchan cambios en objetos. Un error en la gestión de permisos marcó algunos objetos como públicos, permitiendo que usuarios no autenticados recibieran sus títulos mediante una petición IDOR.",
+        "experto": "El bug radicó en la asignación del atributo \"owner\" a \"is_public\" en los eventos de Punctual, lo que anuló las verificaciones de acceso basadas en tokens de sesión. La corrección implicó reforzar la validación de la propiedad de propietario antes de emitir eventos."
+      },
+      "concepts": [
+        "json",
+        "token",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-20T19:52:05.000Z",
+      "readMin": 3,
+      "originalTitle": "I got a live feed of everyone's Gemini chat titles",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rdc955f0de4",
+      "schema": 2,
+      "title": "3FS lanza un sistema de archivos distribuido para entrenar y servir IA",
+      "dek": "El Fire‑Flyer File System ofrece hasta 4,7 TiB/s de lectura y 3,2 TiB/s de escritura en un clúster de 240 nodos, optimizando el KVCache de grandes modelos de lenguaje.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por la comunidad de Hacker News y el repositorio del proyecto.",
+      "bullets": [
+        "Soporta codificación de borrado y un cliente KVCache que accede directamente al API de fragmentos.",
+        "Un [[cluster|clúster]] de 240 nodos alcanza 0,96 TiB/s de lectura promedio y picos de 4,67 TiB/s.",
+        "En despliegues de LLM, 3FS mantiene 95‑98 % de aciertos en KVCache con latencias medianas de 14,7 ms."
+      ],
+      "body": [
+        "El Fire‑Flyer File System (3FS) es un sistema de archivos distribuido orientado a cargas de [[entrenamiento|entrenamiento]] e [[inferencia|inferencia]] de IA. La rama vnext incorpora codificación de borrado y un cliente KVCache dedicado, que sustituye al almacenamiento de KVCache como ficheros normales por accesos directos al API de fragmentos.",
+        "En una instalación de producción con 240 nodos, cada uno equipado con 96 núcleos, 12 × 96 GB de RAM DDR5 y 20 SSD PCIe 5.0 × 4, 3FS entrega un ancho de banda de lectura medio de 0,96 TiB/s (pico 4,67 TiB/s) y de escritura medio de 0,25 TiB/s (pico 3,23 TiB/s). Los picos de escritura aparecen cada 20 minutos durante los checkpoints, alcanzando 3 TiB/s durante unos segundos.",
+        "En un despliegue de servicio de LLM con 300 nodos y 100 PiB de KVCache, el sistema mantiene una lectura media de 6,3 TiB/s (pico 10,8 TiB/s) y una escritura media de 530 GiB/s (pico 858 GiB/s), con una [[latencia|latencia]] mediana de 14,7 ms y tasas de acierto del KVCache superiores al 95 %."
+      ],
+      "why": "Para los equipos que entrenan o sirven modelos de gran escala, 3FS promete reducir cuellos de botella de I/O y mejorar la eficiencia del KVCache, lo que se traduce en menores tiempos de entrenamiento y respuesta en inferencia.",
+      "context": "Los modelos de lenguaje grande requieren acceso rápido a datos y a cachés de tokens para evitar recomputaciones. Los sistemas de archivos tradicionales suelen limitar el rendimiento en entornos de alta concurrencia.",
+      "watch": "Será relevante seguir la adopción de 3FS en otras infraestructuras y la evolución de su soporte para hardware distinto a los requisitos actuales.",
+      "explain": {
+        "principiante": "Imagina un almacén donde los trabajadores pueden coger y devolver cajas muy rápido; 3FS es ese almacén optimizado para que los programas de IA encuentren sus datos sin esperas.",
+        "intermedio": "3FS combina discos SSD de alta velocidad y redes RDMA para ofrecer un acceso simultáneo a gran escala, añadiendo codificación de borrado y un cliente KVCache que evita cálculos repetidos en modelos de lenguaje.",
+        "experto": "Al integrar EC y un cliente KVCache que opera sobre el API de fragmentos, 3FS reduce la sobrecarga de I/O y mejora la consistencia de caché en despliegues de LLM, lo que puede influir en la arquitectura de pipelines de entrenamiento y en la planificación de recursos de clúster."
+      },
+      "concepts": [
+        "cluster",
+        "entrenamiento",
+        "inferencia",
+        "latencia"
+      ],
+      "sensitive": false,
+      "link": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-20T18:22:56.000Z",
+      "readMin": 3,
+      "originalTitle": "3FS: High Performance Distributed Filesystem",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "link": "https://github.com/deepseek-ai/3fs"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "rc7ac172ba5",
       "schema": 2,
@@ -2085,164 +2346,6 @@
       }
     },
     {
-      "id": "r73dd2a7b88",
-      "schema": 2,
-      "title": "OpenAI lanza ChatGPT for Marketing, un plugin para campañas integradas",
-      "dek": "El nuevo plugin conecta ChatGPT con herramientas de marketing y permite generar campañas completas a partir de una sola idea, según el anuncio oficial de OpenAI.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI sobre el lanzamiento del plugin.",
-      "bullets": [
-        "El plugin extrae contexto de guías, plantillas y datos de plataformas como Dropbox, Notion o Slack.",
-        "Integra fuentes externas como Ahrefs, SurveyMonkey o Adobe Creative Cloud para investigación y creación de contenidos.",
-        "Permite planificar, diseñar, lanzar y medir campañas desde herramientas como Asana, Figma o HubSpot."
-      ],
-      "body": [
-        "OpenAI ha presentado ChatGPT for Marketing, un plugin que amplía las capacidades de ChatGPT al entorno de marketing. El sistema se conecta a las aplicaciones que los equipos ya utilizan, como Dropbox, Notion, Slack o Adobe Creative Cloud, y extrae guías de marca, investigaciones y campañas anteriores para generar propuestas coherentes y alineadas con la identidad corporativa.",
-        "El plugin aprende el proceso interno del usuario al indicar dónde se almacena la información relevante. Cada interacción incorpora datos de fuentes externas –por ejemplo, búsquedas en Ahrefs, encuestas en SurveyMonkey o análisis de competidores mediante Exa– para ofrecer ideas de audiencia, mensajes y canales. Además, permite crear briefs, diseños, videos y medir resultados mediante integraciones con Asana, Figma, HubSpot o Adobe Customer Journey Analytics.",
-        "La disponibilidad del Marketing plugin depende del plan, la región y la configuración del espacio de trabajo. OpenAI indica que los usuarios deben instalar el plugin, conectar sus herramientas y definir los recursos de marca para que ChatGPT pueda utilizarlos en futuros proyectos."
-      ],
-      "why": "Este lanzamiento facilita a los profesionales del marketing automatizar gran parte del proceso creativo y analítico, reduciendo la carga operativa y potenciando la consistencia de la marca. Es relevante para quienes siguen la IA aplicada a la productividad y la generación de contenidos.",
-      "context": "OpenAI ha venido ampliando la funcionalidad de ChatGPT mediante plugins que permiten su integración con aplicaciones externas. La tendencia actual es combinar [[llm|modelos de lenguaje]] con datos empresariales para ofrecer soluciones específicas de dominio, como el marketing.",
-      "watch": "Será importante observar la adopción del plugin en diferentes planes y regiones, así como la evolución de sus capacidades de integración y privacidad de datos.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que, además de conversar, puede buscar en tus carpetas y herramientas de trabajo para crear una campaña publicitaria completa a partir de una sola idea.",
-        "intermedio": "ChatGPT for Marketing es un plugin que conecta el modelo de lenguaje con [[api|APIs]] de herramientas de marketing, extrayendo contexto como guías de marca y datos de investigación para generar contenidos y planes de campaña.",
-        "experto": "El plugin extiende la arquitectura de ChatGPT mediante llamadas a APIs externas, permitiendo la ingestión de datos estructurados y no estructurados en tiempo real, lo que plantea desafíos de latencia, seguridad y gobernanza de datos en entornos empresariales."
-      },
-      "concepts": [
-        "llm",
-        "api",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-18T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Market beyond your means",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Market beyond your means",
-          "link": "https://openai.com/index/market-beyond-your-means"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2bce7c1a02",
-      "schema": 2,
-      "title": "Hugging Face lanza adaptador LoRA para Qwen4‑35B que reduce tokens y mejora eficiencia",
-      "dek": "El nuevo adaptador de bajo rango permite un 21 % menos de tokens por intento en SWE‑bench Pro Hard, manteniendo la tasa de éxito del modelo base.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "El adaptador Qwen4‑35B‑A3B reduce un 21 % los [[token|tokens]] de salida por intento en el nivel de razonamiento alto.",
-        "La tasa de resolución se mantiene en 69,3 % (avg@3) tanto para el modelo base como para el adaptador.",
-        "Se entrena con [[lora|LoRA]] y [[aprendizaje-refuerzo|aprendizaje por refuerzo]] (GRPO) manteniendo congelado el modelo base."
-      ],
-      "body": [
-        "Hugging Face ha publicado un adaptador de bajo rango (LoRA) para el modelo Qwen4‑35B‑A3B, diseñado para operar en los tres niveles de esfuerzo de razonamiento (bajo, alto y extra‑alto) del agente de codificación Pi. En la prueba SWE‑bench Pro Hard, el adaptador consigue un 21 % menos de tokens generados por intento en el nivel alto, sin perder la tasa de éxito del 69,3 % que alcanza el modelo base.",
-        "Los adaptadores, entrenados mediante aprendizaje por refuerzo dentro de un \"harness\" de agente, utilizan la técnica LoRA para añadir pesos sin modificar el modelo base. El proceso emplea el entrenador AsyncGRPOTrainer de TRL y el conjunto de datos UltraTerminal, que contiene 447 tareas de ingeniería de software y terminales replicadas en los tres niveles de esfuerzo.",
-        "Según el artículo, los beneficios obtenidos en un nivel de razonamiento no se trasladan de forma fiable a los demás, probablemente por cambios en la instrucción del prompt‑sistema que indica el nivel de esfuerzo. La publicación también incluye una comparación con otras metodologías que entrenan simultáneamente varios niveles de razonamiento."
-      ],
-      "why": "Este adaptador permite a los desarrolladores ejecutar modelos más eficientes localmente, reduciendo costes de cómputo y tiempo de respuesta en tareas de programación. Es relevante para quienes siguen la evolución de los LLMs y buscan soluciones de bajo consumo.",
-      "context": "Los adaptadores LoRA son extensiones ligeras que ajustan modelos grandes sin necesidad de re‑entrenar todo el modelo. En IA de código, la eficiencia de tokens y llamadas a herramientas es crucial para la viabilidad práctica.",
-      "watch": "Seguir la disponibilidad del adaptador en formato GGUF y su adopción por la comunidad, así como posibles mejoras en la transferencia entre niveles de razonamiento.",
-      "explain": {
-        "principiante": "Imagina que añades una pequeña pieza a un coche que le permite usar menos gasolina sin cambiar el motor. El adaptador hace lo mismo con el modelo de IA, usando menos palabras para resolver el mismo problema.",
-        "intermedio": "El adaptador LoRA añade un conjunto reducido de pesos entrenados con aprendizaje por refuerzo, manteniendo congelado el modelo base. Así se optimiza la generación de tokens y se mejora la eficiencia en tareas de código.",
-        "experto": "Al entrenar con GRPO en los tres niveles de esfuerzo y usar una penalización lineal de longitud, el adaptador logra reducir la longitud de salida sin afectar la tasa de éxito, lo que sugiere una mejor relación señal‑ruido en la política de generación."
-      },
-      "concepts": [
-        "lora",
-        "aprendizaje-refuerzo",
-        "benchmark",
-        "token"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-18T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "link": "https://huggingface.co/blog/qwen4-harness-adapters"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r826ff95d40",
-      "schema": 2,
-      "title": "Molmo 3 incorpora punteo y segmentación en vLLM",
-      "dek": "Hugging Face describe cómo ha integrado los cabezales de atención para punteo y segmentación de Molmo 3 en la infraestructura de inferencia vLLM.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por Hugging Face en su blog oficial.",
-      "bullets": [
-        "Molmo 3 añade cabezales de atención para punteo y segmentación, evitando la salida de coordenadas en texto.",
-        "La integración en vLLM requiere hacks como tokens ficticios y tensores ampliados para pasar datos de ubicación y características visuales.",
-        "Se permite enviar puntos o máscaras mediante formato de token extendido o JSON, facilitando su uso en aplicaciones multimodales."
-      ],
-      "body": [
-        "Hugging Face ha publicado una guía sobre la incorporación de los nuevos cabezales de punteo y segmentación de Molmo 3 dentro del motor de inferencia vLLM. Molmo 3, sucesor de Molmo 2, combina un modelo de lenguaje, un Vision Transformer y un conector, y sustituye la generación de coordenadas en texto por una cabeza de atención que produce puntos y máscaras de forma más eficiente.",
-        "Para adaptar Molmo 3 a la arquitectura de vLLM, los desarrolladores han introducido varios trucos: añaden tokens ficticios como <|PATCH_591|> para transportar IDs de ubicación dentro de la secuencia de tokens, y utilizan tensores bf16 ampliados que codifican información adicional en dígitos base‑256. Estas modificaciones permiten que la información de posición y de características visuales circule a través del pipeline sin romper la caché de vLLM.",
-        "El sistema acepta tanto entradas en formato de token extendido como objetos JSON que describen puntos o máscaras. El pre‑procesador tokeniza estos datos y los incorpora al flujo de inferencia, manteniendo la compatibilidad con la estructura rígida de vLLM mientras se aprovecha su capacidad de caché para imágenes reutilizadas."
-      ],
-      "why": "Esta integración muestra cómo las limitaciones de la infraestructura de inferencia pueden influir en el diseño de modelos multimodales, información relevante para desarrolladores que construyen aplicaciones VLM eficientes.",
-      "context": "Los VLM tradicionales suelen generar coordenadas como texto, lo que resulta ineficiente. Molmo 3 propone una arquitectura basada en atención para mejorar precisión y velocidad. vLLM es una herramienta de [[codigo-abierto|código abierto]] optimizada para la inferencia de grandes modelos.",
-      "watch": "Se observará si los hacks adoptados se convierten en prácticas estándar o si vLLM evoluciona para soportar nativamente estos tipos de cabezales.",
-      "explain": {
-        "principiante": "Imagina que, en vez de escribir las coordenadas de un punto en una hoja, el modelo señala directamente la posición en la imagen, como si apuntara con el dedo.",
-        "intermedio": "Molmo 3 usa una cabeza de atención que genera puntos y máscaras dentro del propio modelo, evitando convertir esas coordenadas a texto. Para que vLLM lo acepte, se introducen tokens especiales y se codifica información extra en tensores.",
-        "experto": "La integración requiere extensiones al tokenizador y al flujo de [[embeddings|embeddings]], usando tensores bf16 con codificación base‑256 para pasar datos de grounding y características visuales sin romper la caché de vLLM, lo que plantea preguntas sobre la modularidad de los frameworks de inferencia."
-      },
-      "concepts": [
-        "grounding",
-        "embeddings",
-        "vlm",
-        "codigo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-17T19:24:18.000Z",
-      "readMin": 3,
-      "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "ra86e5ce9a3",
       "schema": 2,
       "title": "Una IA genera y reproduce en 3D una llave doméstica",
@@ -2336,59 +2439,6 @@
           "source": "Ars Technica",
           "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
           "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r59f1bf3e6f",
-      "schema": 2,
-      "title": "Fine‑tuning de Nemotron 3.5 Decision reduce costes de API en agentes de código",
-      "dek": "El modelo ajustado predice cuándo un agente de programación puede pasar a un modelo más eficiente, ahorrando hasta un 44 % del gasto en API sin perder precisión.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información extraída del anuncio oficial de Hugging Face.",
-      "bullets": [
-        "El modelo fine‑tuned detecta el momento óptimo para cambiar a un modelo más barato.",
-        "En Terminal‑Bench 2.1 el coste por ejecución bajó de 0,22 $ a 0,08 $, un 65 % menos.",
-        "La tasa de resolución se mantuvo similar, con una ligera caída de 2,95 puntos porcentuales en DeepSWE 1.1."
-      ],
-      "body": [
-        "Hugging Face ha publicado un [[fine-tuning|ajuste fino]] de Nemotron 3.5 Decision para predecir cuándo un agente de código puede delegar la ejecución a un modelo más eficiente. El proceso, llamado Switchyard, envía al modelo el historial de la tarea y decide entre \"READY\" y \"NOT_READY\". Cuando la probabilidad de READY supera un umbral, el agente pasa al modelo eficiente, que continúa con la conversación completa y las mismas herramientas.",
-        "En pruebas con los benchmarks Terminal‑Bench 2.1 y DeepSWE 1.1, la política de handoff redujo el gasto en [[api|API]] en un 44,2 % y 39,0 % respectivamente, manteniendo tasas de solución comparables. En Terminal‑Bench, el coste medio por ejecución cayó de 0,22 $ a 0,08 $, mientras que la tasa de éxito subió de 74,16 % a 78,65 % tras el fine‑tuning.",
-        "El modelo se entrenó con [[lora|LoRA]] (rank 16, alpha 32) sobre los pesos pre‑entrenados, conservando la cabeza de decisión congelada. El conjunto de entrenamiento incluyó 52 260 ejemplos etiquetados como READY o NOT_READY, equilibrados en ambas clases. En validación, la precisión mejoró 10,9 puntos porcentuales respecto al modelo base."
-      ],
-      "why": "Este avance permite a los desarrolladores de agentes de código reducir significativamente los costes operativos sin sacrificar la calidad, lo que favorece la adopción de IA en entornos de desarrollo. También muestra el valor del fine‑tuning específico para tareas de control de flujo en agentes.",
-      "context": "Los agentes de código utilizan modelos grandes para generar y ejecutar instrucciones, pero su uso intensivo de API resulta costoso. Cambiar a modelos más pequeños cuando la tarea lo permite es una estrategia ya explorada por NVIDIA Research.",
-      "watch": "Será importante seguir la evolución de los umbrales READY y la integración de Switchyard con otros modelos y plataformas para validar la escalabilidad del enfoque.",
-      "explain": {
-        "principiante": "Imagina que tienes un coche potente para subir una colina y, una vez en la cima, cambias a un coche más pequeño que consume menos gasolina. El ajuste fino enseña al agente cuándo hacer ese cambio.",
-        "intermedio": "El modelo fine‑tuned analiza el historial de llamadas a herramientas y decide, en cada paso, si el modelo grande sigue necesario (READY) o si puede delegar a uno más barato (NOT_READY). Usa LoRA para adaptar la atención sin alterar los pesos base.",
-        "experto": "El fine‑tuning con LoRA mejora la detección de puntos de handoff, reduciendo la latencia y el coste de tokenización en entornos de agente‑código. La política unidireccional de Switchyard permite mantener la coherencia del contexto mientras se optimiza el uso de recursos computacionales."
-      },
-      "concepts": [
-        "fine-tuning",
-        "agente-codigo",
-        "api",
-        "lora"
-      ],
-      "sensitive": false,
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face",
-      "sources": 1,
-      "published": "2026-12-17T22:51:03.000Z",
-      "readMin": 3,
-      "originalTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "coverage": [
-        {
-          "source": "Hugging Face",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
         }
       ],
       "fullArticle": true,
