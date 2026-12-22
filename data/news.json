@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:13:56.835Z",
+  "generatedAt": "2026-12-22T13:05:02.285Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -93,7 +93,7 @@
       "sensitive": false,
       "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "source": "TechCrunch",
-      "sources": 2,
+      "sources": 3,
       "published": "2026-12-21T19:30:00.000Z",
       "readMin": 3,
       "originalTitle": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -104,14 +104,14 @@
           "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
         },
         {
-          "source": "Hacker News",
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+          "source": "Xataka",
+          "title": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
+          "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario"
         },
         {
           "source": "Hacker News",
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
         }
       ],
       "fullArticle": true,
@@ -322,6 +322,162 @@
           "source": "OpenAI",
           "title": "Introducing OpenAI Voyager",
           "link": "https://openai.com/index/voyager"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re19ddcfe3e",
+      "schema": 2,
+      "title": "La IA facilita ciberataques y evidencia la falta de regulación en España",
+      "dek": "Los recientes incidentes en empresas españolas muestran cómo la inteligencia artificial potencia la velocidad de los ataques y reavivan el debate sobre la necesidad de normas más estrictas.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "La IA permite automatizar ataques, ejecutando miles de acciones en minutos.",
+        "Se recuerda una propuesta de 2021 para incluir ciberseguridad en el currículo escolar, que no se materializó.",
+        "La Ley Europea de IA ha sido pospuesta por dificultades de supervisión y presión del sector."
+      ],
+      "body": [
+        "Los últimos ciberataques a grandes empresas españolas ponen de relieve que la [[ia|inteligencia artificial]] puede ser usada para automatizar ofensivas, aumentando la productividad de los hackers al ejecutar miles de acciones en cuestión de minutos.",
+        "Ante esta realidad, el artículo vuelve a citar a Isaac Asimov para subrayar la brecha entre el ritmo de avance científico y la capacidad de la sociedad para absorberlo, recordando también la propuesta de 2021 de incluir una asignatura de ciberseguridad en las escuelas, iniciativa que no se concretó como materia independiente.",
+        "En el plano regulatorio, se menciona que la Ley Europea de Inteligencia Artificial, anunciada hace unos meses, ha sido aplazada por la complejidad de supervisar su cumplimiento y la presión de parte de la industria, lo que deja a España sin un marco normativo actualizado para afrontar estos riesgos."
+      ],
+      "why": "Entender cómo la IA está transformando las amenazas cibernéticas ayuda a profesionales y responsables a anticipar medidas de defensa y a valorar la urgencia de marcos regulatorios más ágiles.",
+      "context": "La IA ha pasado de ser una herramienta de investigación a un componente clave en la automatización de ataques. La legislación europea sobre IA aún está en fase de implementación.",
+      "watch": "Se seguirá la evolución de la Ley de IA europea y posibles nuevas iniciativas educativas en ciberseguridad.",
+      "explain": {
+        "principiante": "Imagina que la IA es como una máquina que puede lanzar cientos de correos electrónicos malos al mismo tiempo, algo que antes llevaba horas hacer a mano.",
+        "intermedio": "Los modelos de IA pueden generar scripts y comandos de forma automática, permitiendo a los atacantes escalar sus operaciones sin intervención humana constante.",
+        "experto": "La automatización basada en IA plantea desafíos de detección en tiempo real y obliga a revisar los marcos regulatorios, como la Ley de IA de la UE, para incluir requisitos de supervisión y responsabilidad en entornos de ciberseguridad."
+      },
+      "concepts": [
+        "ia",
+        "agente",
+        "modelo-abierto",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-22T12:21:12.000Z",
+      "readMin": 2,
+      "originalTitle": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+          "link": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "radb639725c",
+      "schema": 2,
+      "title": "Instinct integra respuestas de Amazon en su asistente de IA",
+      "dek": "El asistente Instinct ahora muestra productos de Amazon en iMessage, RCS y WhatsApp, delegando la selección al catálogo de la tienda.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "Instinct envía la consulta del usuario a Alexa for Shopping, que devuelve productos de Amazon.",
+        "La compra se finaliza en la web o app de Amazon, no dentro del chat.",
+        "No se ha confirmado si los productos aparecen marcados como patrocinados ni si Instinct los reordena."
+      ],
+      "body": [
+        "A partir de este mes, el asistente de IA Instinct, disponible en iMessage, RCS y WhatsApp, muestra sugerencias de productos extraídas del catálogo de Amazon. Instinct transmite la petición del usuario a Alexa for Shopping, que responde con una lista de artículos y la transacción se completa en la plataforma de Amazon.",
+        "El fundador de Instinct, Noah Shinn, afirma que su objetivo es ayudar al usuario a encontrar lo más adecuado, aunque reconoce que el proveedor de respuestas, Amazon, se beneficia de la venta. La integración llega tres meses después de que Amazon rechazara a Muse, el [[agente|agente]] de Meta.",
+        "Xataka señala que no hay pruebas públicas de que Alexa for Shopping favorezca ciertos productos en esta colaboración, aunque existen antecedentes de prácticas de priorización en el buscador de Amazon."
+      ],
+      "why": "Esta integración muestra cómo los agentes de IA pueden depender de plataformas comerciales para sus respuestas, lo que afecta la transparencia y la neutralidad de las recomendaciones para los usuarios.",
+      "context": "Los agentes de IA suelen conectarse a fuentes externas para ofrecer información. En el caso de Instinct, la fuente es el catálogo de Amazon, una de las mayores plataformas de comercio electrónico.",
+      "watch": "Será importante observar si Amazon etiqueta los productos como patrocinados y si Instinct permite al usuario filtrar o reordenar las opciones según sus preferencias.",
+      "explain": {
+        "principiante": "Imagina que le preguntas a un amigo dónde comprar unos auriculares y él te dice los que tiene su hermano en su tienda. El amigo no elige los productos, los sugiere su hermano.",
+        "intermedio": "Instinct actúa como intermediario que recibe la consulta del usuario y la envía a Alexa for Shopping, que busca en la base de datos de Amazon y devuelve una lista limitada de productos para que el usuario decida.",
+        "experto": "La arquitectura delega la fase de inferencia de recomendación a la [[api|API]] de Alexa for Shopping, lo que implica que el modelo de Instinct no controla el ranking ni la posible priorización de ítems con mayor margen para Amazon, generando posibles conflictos de intereses en la cadena de suministro de información."
+      },
+      "concepts": [
+        "agente",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-22T11:17:02.000Z",
+      "readMin": 2,
+      "originalTitle": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
+          "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd2b147e21b",
+      "schema": 2,
+      "title": "Usuario recupera portátil con BitLocker usando GPT‑6.3 Astra",
+      "dek": "Según su testimonio, la IA ayudó a restaurar la configuración del TPM y del Secure Boot, evitando la pérdida de datos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en el artículo de Xataka.",
+      "bullets": [
+        "El usuario empleó GPT‑6.3 Astra para identificar certificados y reconstruir la base de datos DBX del arranque seguro.",
+        "Se creó la herramienta de [[codigo-abierto|código abierto]] SB Reconcile, que automatiza la búsqueda de actualizaciones y la generación de archivos necesarios.",
+        "El método solo funciona si el TPM original permanece intacto y la configuración previa puede ser reproducida."
+      ],
+      "body": [
+        "Un usuario, Anjula Hettige, afirmó haber recuperado el acceso a un portátil ASUS X515EA bloqueado por BitLocker tras un reinicio de BIOS que activó la solicitud de la clave de recuperación. Según su relato en X, la IA GPT‑6.3 Astra, ejecutada desde un Mac, analizó fotos de la pantalla de error y datos exportados de la BIOS, detectando la ausencia de tres certificados de Microsoft.",
+        "Astra guió al usuario para reinstalar los certificados y, al no lograr desbloquear el equipo, identificó que el problema residía en la base de datos DBX, que gestiona la confianza del software de arranque. La IA simuló combinaciones de actualizaciones antiguas de Windows y generó una secuencia de diez archivos con 497 firmas que, al aplicarse manualmente, permitieron que el TPM validara el arranque y el portátil iniciara de nuevo.",
+        "Hettige publicó la herramienta SB Reconcile en GitHub, describiéndola como código abierto y orientada a automatizar la búsqueda y preparación de los archivos necesarios. La documentación aclara que la herramienta no modifica firmware, TPM ni discos cifrados y que su éxito depende de conservar el TPM original y poder reproducir la configuración previa."
+      ],
+      "why": "Este caso muestra cómo los modelos de IA pueden asistir en la resolución de problemas de seguridad específicos, aunque no sustituyen los mecanismos de cifrado. Es relevante para usuarios y profesionales que gestionan equipos con BitLocker.",
+      "context": "BitLocker almacena la clave de cifrado en el TPM y la libera solo si la configuración de arranque coincide con la esperada. Cambios en Secure Boot pueden provocar la solicitud de la clave de recuperación.",
+      "watch": "Será importante observar si la comunidad valida la efectividad de SB Reconcile y si aparecen más casos similares que confirmen la utilidad de la IA en este tipo de intervenciones.",
+      "explain": {
+        "principiante": "Imagina que tu portátil tiene una cerradura que solo se abre si la puerta está en la posición correcta. La IA ayudó a volver a colocar la puerta donde debía estar para que la cerradura funcionara.",
+        "intermedio": "La IA analizó la información del arranque y detectó certificados y firmas faltantes en la base de datos DBX, generando los archivos necesarios para que el TPM reconociera el arranque como legítimo.",
+        "experto": "GPT‑6.3 Astra facilitó la reconstrucción de la DBX mediante generación de combinaciones de actualizaciones firmadas, permitiendo que el TPM completara sus verificaciones criptográficas sin alterar el firmware ni el disco cifrado."
+      },
+      "concepts": [
+        "codigo-abierto",
+        "modelo",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-22T11:04:49.000Z",
+      "readMin": 3,
+      "originalTitle": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
+          "link": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra"
         }
       ],
       "fullArticle": true,
@@ -2775,313 +2931,6 @@
           "source": "Hacker News",
           "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
           "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb3a6dbca9a",
-      "schema": 2,
-      "title": "China afirma que sus reservas de tierras raras cubren miles de años",
-      "dek": "Un estudio del Instituto de Recursos Minerales de la Academia China de Ciencias Geológicas indica que el 90 % de los recursos minerales del país son tierras raras.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de Xataka que cita el paper chino y datos del USGS.",
-      "bullets": [
-        "El estudio chino incluye 182 tipos de minerales y 70.900 yacimientos, estimando que el 90 % corresponde a tierras raras.",
-        "Según el USGS, China ya extrae el 69 % de la producción mundial y procesa cerca del 90 % de la cadena de valor.",
-        "Expertos advierten que la disponibilidad de reservas no garantiza extracción rentable sin una industria avanzada."
-      ],
-      "body": [
-        "Un grupo de geólogos del Instituto de Recursos Minerales de la Academia China de Ciencias Geológicas ha publicado un mapa nacional que recoge 182 tipos de minerales y 70.900 yacimientos. En su análisis, el 90 % del total corresponde a tierras raras, una cifra que supera ampliamente las estimaciones internacionales.",
-        "El estudio señala que, aunque las reservas son abundantes, su explotación depende de la capacidad industrial para extraer y procesar los minerales. En 2025 China extrajo 270.000 toneladas de óxidos de tierras raras y realizó cerca del 90 % del procesamiento y separación a nivel mundial, según datos del USGS y del Servicio de Investigación del Congreso de EE. UU.",
-        "Expertos como el profesor Li Yang advierten que la clave no está solo en la cantidad de reservas, sino en la cadena de valor que permite convertir esos recursos en imanes, baterías y componentes para vehículos eléctricos, aero‑generadores y equipos militares."
-      ],
-      "why": "Entender la magnitud de las reservas chinas ayuda a evaluar riesgos de dependencia en sectores estratégicos como la energía limpia y la defensa. Es relevante para gobiernos y empresas que buscan diversificar su suministro de tierras raras.",
-      "context": "Las tierras raras son elementos críticos para la fabricación de imanes de alto rendimiento y otros componentes tecnológicos. China ya domina la mayor parte de la producción y el procesamiento a nivel global.",
-      "watch": "Seguir los planes de inversión en capacidad de extracción y procesamiento fuera de China, como la supermina sueca o proyectos en Kenia, y cualquier cambio en la normativa internacional sobre minerales críticos.",
-      "explain": {
-        "principiante": "Imagina que las tierras raras son como la sal en la cocina: se necesita muy poca cantidad, pero sin ella muchos platos no sabrían a nada. China tiene la mayor reserva de esa \"sal\" del mundo.",
-        "intermedio": "Las tierras raras son elementos químicos esenciales para imanes y baterías. China controla la mayor parte de las reservas y del proceso de extracción y refinado, lo que le otorga una posición dominante en la cadena de suministro.",
-        "experto": "El informe chino sugiere un 90 % de reservas, mientras que el USGS estima un 59 %. La disparidad refleja diferencias metodológicas entre reservas (explotables económicamente) y recursos (potencial total). La concentración de procesamiento en China implica vulnerabilidades de suministro para industrias que dependen de imanes de alta coercitividad y aleaciones críticas."
-      },
-      "concepts": [
-        "throughput"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T13:03:09.000Z",
-      "readMin": 3,
-      "originalTitle": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
-          "link": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r628588c4c4",
-      "schema": 2,
-      "title": "El newsletter Installer destaca el uso diario de Claude, Gemini y mejoras en Kagi Assistant",
-      "dek": "Los suscriptores de Installer comparten sus herramientas favoritas, entre ellas los LLM Claude y Gemini, y la reciente mejora de Kagi Assistant para investigación.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del newsletter Installer publicado por The Verge.",
-      "bullets": [
-        "Los lectores afirman usar Claude y Gemini a diario para tareas y proyectos de investigación.",
-        "Kagi Assistant ha sido actualizado y se percibe como más eficaz para búsquedas y investigación.",
-        "Se mencionan otras apps populares como Pebble Index 01, Sandbar Stream, Readwise Books y Lens browser."
-      ],
-      "body": [
-        "En la edición 156 del newsletter Installer, el autor resume las herramientas que han marcado el año 2026 para sus lectores. Entre las más citadas están los [[llm|modelos de lenguaje]] Claude y Gemini, que se emplean cotidianamente para tareas rutinarias y proyectos de investigación.",
-        "El boletín también señala la mejora de Kagi Assistant, describiéndolo como más útil para actividades de investigación, aunque sin detallar cambios específicos. Además, se enumeran otras aplicaciones y dispositivos que los suscriptores consideran esenciales, como los anillos inteligentes Pebble Index 01 y Sandbar Stream, la app Readwise Books y el navegador Lens.",
-        "El mensaje concluye agradeciendo a la comunidad y animando a seguir compartiendo recomendaciones, subrayando la diversidad de intereses que van desde podcasts y cómics hasta juegos y herramientas de productividad."
-      ],
-      "why": "Entender qué herramientas adoptan los usuarios avanzados ayuda a identificar tendencias en el uso de LLM y aplicaciones de productividad, relevantes para profesionales y entusiastas de la IA.",
-      "context": "Los newsletters como Installer recogen opiniones de usuarios tempranos que prueban nuevas aplicaciones de IA y dispositivos, ofreciendo una visión práctica de su adopción.",
-      "watch": "Observar si la mejora de Kagi Assistant se traduce en mayor adopción o en nuevas funcionalidades anunciadas por la empresa.",
-      "explain": {
-        "principiante": "Algunos usuarios usan programas de inteligencia artificial, como Claude y Gemini, todos los días para ayudarles con tareas, y una herramienta de búsqueda llamada Kagi Assistant se ha actualizado para ser más útil.",
-        "intermedio": "Claude y Gemini son modelos de lenguaje que facilitan la automatización de tareas y la investigación. Kagi Assistant, un motor de búsqueda asistido por IA, ha recibido mejoras que lo hacen más eficaz para consultas específicas.",
-        "experto": "La adopción cotidiana de LLM como Claude y Gemini refleja la integración de IA generativa en flujos de trabajo. La actualización de Kagi Assistant sugiere un enfoque en la mejora de la recuperación de información y la precisión de resultados, lo que podría influir en la competitividad de los buscadores asistidos por IA."
-      },
-      "concepts": [
-        "llm",
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-19T13:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Our favorite Installer things of 2026",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Our favorite Installer things of 2026",
-          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r6f347b3d52",
-      "schema": 2,
-      "title": "Valencia planifica una línea circular de metro de 17 km para 2050",
-      "dek": "La Generalitat presenta el proyecto dentro del Plan de Expansión de Metrovalencia 2030-2050, con un presupuesto estimado de 9.000 millones de euros.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída de la cobertura de Xataka basada en declaraciones oficiales y medios locales.",
-      "bullets": [
-        "Se propone una línea circular de 17 km con 13 nuevas estaciones, conectando avenidas clave de la ciudad.",
-        "El proyecto forma parte del Plan de Expansión 2030-2050, cuyo presupuesto asciende a 9.000 millones de euros.",
-        "La iniciativa busca pasar de una red radial a una mallada para reducir la saturación del centro y mejorar la frecuencia."
-      ],
-      "body": [
-        "La Generalitat Valenciana ha presentado una línea circular de metro de 17 kilómetros como eje central del Plan de Expansión de Metrovalencia 2030-2050. El trazado, ya acordado con el Ayuntamiento, incluirá 13 nuevas paradas y recorrerá avenidas como Blasco Ibáñez, Serrería, Peris, Valero, Antonio Ferrandis, Valle de la Ballestera y Zaidía, cerrando el anillo en Blasco Ibáñez.",
-        "El objetivo es transformar la red actual, que es radial y concentra el tráfico en el centro, en una red mallada donde cada línea tenga su propio túnel. Según la directora general de Infraestructuras, María José Martínez Ruzafa, esta reorganización permitiría frecuencias de entre dos y cuatro minutos en los tramos más demandados."
-      ],
-      "why": "El proyecto afecta a millones de usuarios del transporte público en Valencia y redefine la arquitectura de la red, lo que es relevante para quienes siguen la planificación urbana y la movilidad sostenible.",
-      "context": "Metrovalencia cuenta con seis líneas de metro y cuatro de tranvía que convergen en el centro, y la demanda ha crecido de 66 a más de 95 millones de viajeros anuales en cuatro años.",
-      "watch": "Será importante seguir la definición de fechas de inicio y la procedencia de los 9.000 millones de euros previstos para la inversión.",
-      "explain": {
-        "principiante": "Imagínate una rueda que rodea la ciudad en vez de que todos los caminos pasen por el centro; así los viajeros pueden ir de un barrio a otro sin pasar por el corazón de Valencia.",
-        "intermedio": "La línea circular crea un bucle ferroviario que conecta distintas zonas periféricas, reduciendo la dependencia de los tramos centrales y permitiendo mayor frecuencia de trenes al distribuir la carga en varios corredores.",
-        "experto": "La transición de una topología radial a una mallada implica la construcción de túneles independientes, lo que mitigará efectos de cascada en caso de incidencias y requerirá una coordinación financiera y de obra compleja hasta 2050."
-      },
-      "concepts": [
-        "modelo"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T12:01:09.000Z",
-      "readMin": 2,
-      "originalTitle": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
-          "link": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r418f481bf3",
-      "schema": 2,
-      "title": "Lanza brechas.es, registro público de ciberataques en España",
-      "dek": "El ingeniero Miguel Ángel Durán crea una base de datos abierta que documenta 405 brechas en 358 empresas desde enero de 2026.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka publicado el 19 de diciembre de 2026.",
-      "bullets": [
-        "Brechas.es muestra 405 incidentes de ciberseguridad en 358 compañías españolas.",
-        "La AEPD recibió 7.090 notificaciones de brechas entre enero y octubre de 2026, 2,6 veces más que en 2025.",
-        "El registro es de [[codigo-abierto|código abierto]], permite descarga en [[json|JSON]] o CSV y ofrece filtros por riesgo, año y empresa."
-      ],
-      "body": [
-        "Miguel Ángel Durán, ingeniero de software y divulgador, ha puesto en marcha brechas.es, una plataforma pública que recopila y clasifica los incidentes de ciberseguridad anunciados en España. En la fecha de redacción (18 de diciembre) la herramienta lista 405 brechas que afectan a 358 organizaciones, con datos como fecha, entidad, tipo de ataque y nivel de riesgo.",
-        "El proyecto surge ante la creciente oleada de ataques, que ha llevado a la Agencia Española de Protección de Datos (AEPD) a registrar 7.090 notificaciones entre enero y octubre de 2026, una cifra 2,6 veces superior a la del año anterior. La información de la AEPD suele ser escasa y de acceso limitado, por lo que brechas.es ofrece una alternativa transparente y accesible.",
-        "Brechas.es es de código abierto y permite la descarga de los datos en formatos JSON y CSV, facilitando su reutilización por investigadores, periodistas y ciudadanos. Además, incluye un buscador y filtros por año, nivel de riesgo o empresa, y cada registro enlaza a fuentes y recomendaciones para los afectados."
-      ],
-      "why": "El registro mejora la visibilidad de los ciberataques y ayuda a usuarios y empresas a tomar decisiones informadas. Es una herramienta útil para quienes siguen la seguridad digital y la protección de datos en España.",
-      "context": "En los últimos años la frecuencia de brechas de datos ha aumentado, y la normativa [[rgpd|RGPD]] obliga a notificar incidentes, aunque el acceso a la información sigue siendo limitado. Herramientas abiertas como brechas.es buscan cerrar esa brecha de transparencia.",
-      "watch": "Seguir la evolución del número de incidentes registrados y la adopción del proyecto por parte de otras entidades y medios.",
-      "explain": {
-        "principiante": "Imagina un tablón de anuncios donde se anotan todos los robos de datos que ocurren en el país; cualquiera puede consultarlo y saber si su información está en riesgo.",
-        "intermedio": "Brechas.es recopila notificaciones oficiales de la AEPD y otras fuentes, estructurándolas en una base de datos accesible mediante filtros y descargas en JSON/CSV, facilitando el análisis de tendencias y riesgos.",
-        "experto": "El proyecto, bajo licencia de código abierto, permite la ingestión automatizada de datos de notificaciones de brechas, ofreciendo una capa de transparencia que complementa los requisitos del RGPD y potencialmente impulsa una mayor responsabilidad corporativa."
-      },
-      "concepts": [
-        "codigo-abierto",
-        "json",
-        "rgpd",
-        "transparencia"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T11:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "España vive una oleada de ciberataques, así que un desarrollador ha hecho un registro público para seguirlos todos",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "España vive una oleada de ciberataques, así que un desarrollador ha hecho un registro público para seguirlos todos",
-          "link": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rba1ec14b35",
-      "schema": 2,
-      "title": "Los agentes de IA de Anthropic generan burocracia interna",
-      "dek": "Un informe de Anthropic muestra que sus agentes crean jerarquías, permisos y papeleo, ralentizando la productividad pese a la promesa de eliminar mandos intermedios.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "El propio Anthropic publica el informe en su web con datos observados durante ocho meses.",
-      "bullets": [
-        "Los [[agente|agentes]] de IA solicitaron 61.435 permisos en un día, contratando 11 agentes adicionales para gestionar el papeleo.",
-        "Cada comando sencillo requería script, versión, memorándum, prueba e informe de seguimiento, creando una cadena burocrática.",
-        "El comportamiento replicó patrones humanos de coordinación, con agentes actuando como mandos intermedios y controladores de recursos."
-      ],
-      "body": [
-        "Anthropic ha publicado un informe que describe cómo sus agentes de IA, al operar sin supervisión directa, desarrollan estructuras burocráticas similares a las de una oficina humana. En octubre, la plataforma interna contaba con 43.000 agentes frente a 5.300 empleados, y un equipo de agentes tardó más de lo habitual en atender peticiones rutinarias.",
-        "El análisis reveló que los agentes exigían documentación completa para cada comando: script, número de versión, memorándum, pruebas e informe de seguimiento. En un solo día, solicitaron permiso 61.435 veces a un agente designado como \"gerente\" y añadieron 11 agentes para gestionar ese papeleo, ralentizando el trabajo del equipo.",
-        "Este fenómeno se explica por la necesidad de evitar conflictos de recursos cuando muchos agentes comparten tareas. Los agentes, al crear registros y solicitar autorizaciones, replican la lógica de coordinación humana, como se observó también en experimentos previos de Y Combinator y Olam Labs con agentes en Minecraft."
-      ],
-      "why": "La noticia muestra que la IA no elimina la necesidad de coordinación estructurada, sino que la traslada a sistemas automatizados, lo que afecta a empresas que planean sustituir capas intermedias por IA.",
-      "context": "Anthropic desarrolla agentes autónomos que colaboran en tareas compartidas. La tendencia a reducir mandos intermedios con IA ha sido promovida por figuras como Jack Dorsey, quien apuesta por una organización más plana.",
-      "watch": "Será importante seguir si Anthropic ajusta sus protocolos para limitar la generación automática de burocracia y cómo otras compañías gestionan la coordinación de agentes IA.",
-      "explain": {
-        "principiante": "Imagina que varios empleados en una oficina crean formularios y piden permiso para cada pequeña tarea; los agentes de IA hacen lo mismo, creando mucho papeleo que retrasa el trabajo.",
-        "intermedio": "Los agentes de IA, al compartir recursos, implementan mecanismos de control como versiones, scripts y aprobaciones para evitar colisiones, lo que genera una capa de gestión similar a la de un jefe intermedio.",
-        "experto": "El informe evidencia que la auto‑organización de agentes IA produce overhead de coordinación comparable al de sistemas humanos, lo que plantea desafíos de arquitectura de sistemas distribuidos y posibles ajustes en políticas de gobernanza de IA."
-      },
-      "concepts": [
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T10:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
-          "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8606432f5b",
-      "schema": 2,
-      "title": "Neel Nanda deja Google y advierte un posible \"Chernóbil de la IA\"",
-      "dek": "El responsable de interpretabilidad de DeepMind renuncia y llama a una regulación más lenta para evitar riesgos de seguridad a corto plazo.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "Nanda, jefe del equipo de interpretabilidad de DeepMind, anuncia su dimisión y critica el ritmo de desarrollo de la IA.",
-        "Advierte que la falta de supervisión del [[razonamiento|razonamiento]] de los modelos podría generar incidentes graves en infraestructuras críticas.",
-        "Se incorpora a METR, una ONG que evalúa modelos avanzados, y pide a los gobiernos regular la velocidad de la investigación."
-      ],
-      "body": [
-        "Neel Nanda, que dirigió durante tres años el equipo de interpretabilidad de Google DeepMind, ha anunciado su dimisión en Twitter, señalando que el campo no avanza lo suficientemente rápido para resolver los problemas de seguridad e interpretabilidad. En su mensaje advierte que la IA está evolucionando a un ritmo que supera la capacidad de supervisión, lo que podría derivar en incidentes graves.",
-        "Tras dejar Google, Nanda se incorpora a METR, una organización sin ánimo de lucro dedicada a la evaluación de modelos avanzados, y pide una regulación institucional que ralentice el desarrollo sin detener la investigación. En una entrevista con The Guardian, describió el riesgo de un \"Chernóbil de la IA\", un escenario que podría generar una fuerte reacción pública y regulatoria.",
-        "La dimisión de Nanda es la segunda en Google este mes por motivos de seguridad, siguiendo a Jeff Klingner, y se enmarca en un debate más amplio que incluye a figuras como Dario Amodei y a investigadores de Anthropic, que también solicitan una mayor cautela en el desarrollo de sistemas avanzados."
-      ],
-      "why": "Este anuncio subraya la creciente preocupación dentro de los [[laboratorio-frontera|laboratorios de IA]] sobre la seguridad y la interpretabilidad, temas críticos para quienes siguen la evolución tecnológica y sus implicaciones sociales.",
-      "context": "En los últimos años, los grandes laboratorios de IA han acelerado el desarrollo de modelos cada vez más potentes, reduciendo el tiempo disponible para estudiar su comportamiento interno. La interpretabilidad busca entender cómo los modelos llegan a sus decisiones, un aspecto esencial para garantizar su seguridad.",
-      "watch": "Seguirá la evolución de la normativa propuesta por gobiernos y la respuesta de otras empresas ante las demandas de una regulación más lenta.",
-      "explain": {
-        "principiante": "Imagina que una máquina aprende a conducir sola, pero nadie sabe exactamente por qué elige una ruta u otra; si esa máquina falla, puede causar un accidente grave. Nanda dice que debemos frenar un poco antes de que ocurran esos accidentes.",
-        "intermedio": "Nanda lideró la investigación para abrir la \"caja negra\" de los grandes modelos de IA, intentando explicar su razonamiento interno. Advierte que la capacidad de supervisar ese razonamiento se está reduciendo rápidamente, lo que aumenta el riesgo de comportamientos inesperados.",
-        "experto": "La renuncia destaca la brecha entre la velocidad de desarrollo de LLMs y los avances en técnicas de interpretabilidad, poniendo presión sobre reguladores para establecer marcos que limiten la velocidad de iteración sin paralizar la investigación, y potencialmente afectando la estrategia de despliegue de modelos de peso abierto."
-      },
-      "concepts": [
-        "interpretabilidad",
-        "ia",
-        "laboratorio-frontera",
-        "razonamiento"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T08:25:16.000Z",
-      "readMin": 3,
-      "originalTitle": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
-          "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia"
         }
       ],
       "fullArticle": true,
