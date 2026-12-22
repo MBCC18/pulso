@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:02:49.814Z",
+  "generatedAt": "2026-12-22T01:08:08.268Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -172,53 +172,55 @@
       }
     },
     {
-      "id": "r9d5c7c324c",
+      "id": "r03f0f5320e",
       "schema": 2,
-      "title": "Amazon abre su catálogo a Instinct, pero el pago se realiza con Alexa",
-      "dek": "El asistente Instinct podrá buscar productos en Amazon, aunque la compra final se delega a Alexa mediante el protocolo MCP.",
-      "cat": "empresas",
+      "title": "Anthropic actualiza Sonnet y Opus a la versión 5.6 con funciones 3D",
+      "dek": "Los nuevos modelos mejoran habilidades de negocio y añaden el artefacto “3D Build”, manteniendo los precios actuales.",
+      "cat": "modelos",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "TechCrunch informa sobre el anuncio oficial de Amazon y el blog de la compañía.",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
       "bullets": [
-        "Instinct podrá navegar el inventario de Amazon y ofrecer recomendaciones personalizadas.",
-        "Al llegar al momento de comprar, la conversación se transfiere a Alexa para completar la transacción.",
-        "El servicio se lanza en EE.UU. a través de iMessage y RCS, sin necesidad de iniciar sesión en Amazon."
+        "Sonnet 5.6 y Opus 5.6 superan a sus predecesores en pruebas de codificación y tareas legales.",
+        "Incluyen un artefacto “3D Build” que permite generar, editar y exportar modelos 3D desde Claude.",
+        "Los precios de uso permanecen sin cambios y se añaden salvaguardas para ciberseguridad, biología y criptografía."
       ],
       "body": [
-        "Amazon ha firmado un acuerdo con el desarrollador de [[agente|agentes]] Instinct para que su asistente pueda explorar el catálogo de la tienda online. Según el comunicado de la compañía, Instinct ofrecerá \"asistencia de compra\" combinando el conocimiento del usuario con los cientos de millones de productos disponibles.",
-        "Cuando el usuario decide comprar, Instinct cede la interacción a Alexa, que gestiona el proceso de checkout. La integración se habilita mediante el Shopping Model Context Protocol ([[mcp|MCP]]) de Amazon y no requiere que el usuario vincule su cuenta ni inicie sesión.",
-        "El lanzamiento está limitado a usuarios de Instinct en EE.UU. que accedan mediante iMessage o RCS en dispositivos iOS y Android. Además, los vendedores que paguen por promocionar sus productos podrán aparecer en la experiencia de Instinct."
+        "Anthropic ha lanzado la versión 5.6 de sus [[llm|modelos de lenguaje]] Sonnet y Opus, tres meses después de la actualización 5.5. Ambos modelos se centran en habilidades empresariales, como programación y trabajo legal, y obtienen puntuaciones notablemente superiores en los [[benchmark|benchmarks]] correspondientes.",
+        "La novedad principal es el artefacto “3D Build”, que permite a Claude crear modelos 3D editables y exportables a programas CAD. Unity Technologies probó la versión preliminar de Opus 5.6 para generar un modelo en tiempo real de sus oficinas de Montreal, demostrando la capacidad de combinar fuentes de datos y optimizar el código generado.",
+        "Además de la funcionalidad 3D, Anthropic ha reforzado las salvaguardas en áreas sensibles como ciberseguridad, biología, criptografía e incluso en el pre‑entrenamiento de LLM. Los precios de uso de Sonnet y Opus se mantienen sin variaciones, lo que facilita la adopción de estas mejoras por parte de los usuarios actuales."
       ],
-      "why": "Esta iniciativa muestra cómo los grandes retailers están adoptando la \"comercio agente\" sin ceder el control del checkout. Es relevante para desarrolladores de IA y comerciantes que buscan integrar sus catálogos en agentes externos.",
-      "context": "Los agentes de IA están empezando a ofrecer funciones de compra, pero la mayoría de plataformas requieren que el proceso de pago se realice dentro de su propio ecosistema. Amazon ha sido cautelosa con terceros, como se vio con el bloqueo a Muse de Meta.",
-      "watch": "Será importante observar si Amazon amplía el acceso a Instinct fuera de EE.UU. y si permite que otros agentes utilicen el MCP sin pasar por Alexa.",
+      "why": "Esta actualización muestra cómo los LLM pueden ampliar su alcance a tareas de diseño físico, lo que afecta a desarrolladores, ingenieros y empresas de CAD. Los usuarios de IA empresarial deben conocer las nuevas capacidades y los riesgos asociados.",
+      "context": "Anthropic ha posicionado sus modelos Claude como competidores de OpenAI, enfocándose en seguridad y aplicaciones empresariales. La incorporación de artefactos [[multimodal|multimodales]] sigue la tendencia de integrar texto, código y ahora geometría 3D en un mismo flujo.",
+      "watch": "Será importante seguir la adopción del artefacto 3D Build y comparar su rendimiento con software CAD especializado, así como observar posibles ajustes de precios o nuevas salvaguardas.",
       "explain": {
-        "principiante": "Imagina que le pides a un asistente virtual que busque un regalo en una tienda online; cuando decide comprar, el asistente pasa la conversación a otro que se encarga de pagar.",
-        "intermedio": "Instinct usa el protocolo MCP de Amazon para consultar el catálogo y ofrecer recomendaciones, pero delega la fase de checkout a Alexa, que gestiona la autenticación y el pago.",
-        "experto": "La integración muestra una arquitectura híbrida donde el agente externo accede a la capa de catálogo mediante MCP, mientras Amazon retiene la capa de transacción mediante Alexa, preservando datos de usuario y control de ingresos."
+        "principiante": "Imagina que puedes pedirle a un asistente virtual que dibuje un objeto en 3D, como si fuera un LEGO digital, y luego lo exporte para imprimirlo en casa.",
+        "intermedio": "Los modelos Sonnet y Opus ahora incluyen un artefacto llamado “3D Build”, que permite generar representaciones tridimensionales a partir de texto, integrando capacidades multimodales dentro del LLM.",
+        "experto": "La integración del artefacto 3D Build en Claude 5.6 amplía el espectro de salida del modelo, facilitando pipelines de diseño CAD automatizado y potencialmente desplazando soluciones SaaS tradicionales, mientras que las salvaguardas reforzadas mitigan riesgos en dominios críticos."
       },
       "concepts": [
-        "agente",
-        "mcp"
+        "benchmark",
+        "llm",
+        "modelo",
+        "multimodal"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "source": "TechCrunch",
       "sources": 2,
-      "published": "2026-12-21T14:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "published": "2026-12-21T19:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "coverage": [
         {
           "source": "TechCrunch",
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
         },
         {
-          "source": "The Verge",
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+          "source": "Hacker News",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "fullArticle": true,
@@ -333,6 +335,58 @@
       }
     },
     {
+      "id": "r7bf8937b38",
+      "schema": 2,
+      "title": "Google AI publica 70 trucos y prompts para aprovechar Gemini y otras herramientas",
+      "dek": "La compañía reúne en un solo documento consejos para usar Gemini, Search, Meet y más, incluyendo funciones de traducción, generación de videos y automatización de tareas.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de Google AI",
+      "bullets": [
+        "Google muestra cómo usar Gemini para crear currículos, generar videos y traducir en tiempo real en Meet.",
+        "Se añaden funciones de voz en Workspace, citas automáticas en Sheets y soporte Markdown en Docs y Drive.",
+        "Se introducen [[skill|Skills]] en Chrome y notebooks en la app Gemini para reutilizar [[prompt|prompts]] y organizar proyectos."
+      ],
+      "body": [
+        "Google AI ha publicado un compendio de 70 consejos, prompts y casos de uso centrados en Gemini, Search, Meet y otras herramientas de la compañía. El objetivo es ayudar a usuarios a planificar viajes, crear aplicaciones simples y automatizar tareas cotidianas mediante la IA de última generación. Cada punto incluye un prompt concreto y una breve guía de ejecución.",
+        "Entre las novedades destacan la traducción simultánea en tiempo real en Google Meet para 63 idiomas, la generación de videos más largos con Gemini Omni 1.2 en Google Vids y la capacidad de rellenar hasta 3.000 celdas de Google Sheets con citas web mediante la función =AI. También se presentan Skills en Chrome, que permiten ejecutar prompts guardados con un solo clic, y la integración de Markdown en Google Docs y Drive para coautoría de contenidos técnicos."
+      ],
+      "why": "Estos recursos facilitan la adopción de la IA generativa en entornos profesionales y personales, mostrando aplicaciones prácticas que pueden mejorar la productividad. Es relevante para usuarios que ya emplean los productos de Google y desean aprovechar al máximo sus capacidades de IA.",
+      "context": "Gemini es el modelo de lenguaje grande ([[llm|LLM]]) de Google que alimenta funciones de IA en Search, Meet y otras aplicaciones. En 2026 la compañía ha ampliado su integración, ofreciendo herramientas de voz, traducción y generación de contenido multimedia.",
+      "watch": "Seguir la evolución de las funciones de Gemini, especialmente la disponibilidad de Skills en Chrome y la ampliación de los límites de generación de video en Google Vids.",
+      "explain": {
+        "principiante": "Imagina que Gemini es como un asistente digital que, con solo decirle lo que necesitas, escribe tu currículum, traduce conversaciones o crea videos, sin que tengas que aprender a programar.",
+        "intermedio": "Gemini, el LLM de Google, permite generar texto, traducir en tiempo real y crear contenido multimedia mediante prompts estructurados; las nuevas funciones añaden integración directa en Sheets, Docs y Chrome mediante comandos de voz y Skills.",
+        "experto": "El anuncio amplía la operatividad de Gemini a través de APIs internas como =AI en Sheets y Skills en Chrome, reforzando su ecosistema [[multimodal|multimodal]] y potenciando flujos de trabajo de inferencia en tiempo real, lo que podría influir en la adopción empresarial de soluciones LLM integradas."
+      },
+      "concepts": [
+        "prompt",
+        "skill",
+        "llm",
+        "multimodal"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-21T16:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "70 of our most helpful tips and prompts of 2026",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rf63c4d8b71",
       "schema": 2,
       "title": "OpenAI lanza GPT‑Ada para crear mundos 3D en desarrollo de videojuegos",
@@ -377,6 +431,112 @@
           "source": "OpenAI",
           "title": "The next generation of game development",
           "link": "https://openai.com/index/next-generation-game-development"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r93b81fb35a",
+      "schema": 2,
+      "title": "Opus 5.6 presenta limitaciones al generar tokenizadores",
+      "dek": "Según la discusión en Hacker News, la versión 5.6 del modelo Opus no logra crear un tokenizador funcional, lo que afecta su capacidad de procesamiento de texto.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de una publicación de la comunidad en Hacker News, sin confirmación oficial del desarrollador.",
+      "bullets": [
+        "Los usuarios reportan que Opus 5.6 no genera tokenizadores operativos.",
+        "Esta falla impide dividir el texto en unidades manejables para el modelo.",
+        "El problema se ha comentado en más de 140 respuestas en Hacker News."
+      ],
+      "body": [
+        "En la comunidad de Hacker News se ha señalado que la versión 5.6 del modelo Opus no es capaz de producir un tokenizador funcional. Los comentarios indican que, a diferencia de versiones anteriores, el modelo no genera los componentes necesarios para segmentar texto antes de la inferencia.",
+        "Los usuarios que probaron la versión describen la situación como una limitación técnica que impide el uso típico del modelo en tareas de procesamiento de lenguaje natural. Hasta el momento no se ha publicado una respuesta oficial del equipo detrás de Opus, y la discusión sigue abierta en la plataforma."
+      ],
+      "why": "Este problema afecta a desarrolladores y investigadores que dependen de Opus para proyectos de NLP, ya que sin tokenizador el modelo no puede procesar datos de entrada. Entender la limitación ayuda a planificar alternativas o esperar una corrección.",
+      "context": "Los tokenizadores son componentes esenciales que convierten texto en unidades numéricas que los [[llm|modelos de lenguaje]] pueden interpretar. En versiones anteriores, Opus incluía un tokenizador integrado, lo que facilitaba su uso directo.",
+      "watch": "Es necesario seguir las comunicaciones oficiales de los creadores de Opus para confirmar si se lanzará una actualización que solucione el problema.",
+      "explain": {
+        "principiante": "Imagina que el modelo es una máquina que necesita cortar una cuerda en trozos antes de usarla; el tokenizador sería la tijera que corta la cuerda. En esta versión la tijera no funciona.",
+        "intermedio": "El tokenizador segmenta el texto en tokens, unidades que el modelo procesa. Sin él, el modelo no puede convertir palabras en vectores de entrada, impidiendo la inferencia.",
+        "experto": "La ausencia de un tokenizador en Opus 5.6 sugiere una regresión en la cadena de pre‑procesamiento, lo que compromete la compatibilidad con pipelines existentes y podría retrasar su adopción en entornos productivos."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-21T23:34:20.000Z",
+      "readMin": 2,
+      "originalTitle": "Opus 5.6 can't write a tokenizer",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Opus 5.6 can't write a tokenizer",
+          "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9d5c7c324c",
+      "schema": 2,
+      "title": "Amazon abre su catálogo a Instinct, pero el pago se realiza con Alexa",
+      "dek": "El asistente Instinct podrá buscar productos en Amazon, aunque la compra final se delega a Alexa mediante el protocolo MCP.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch informa sobre el anuncio oficial de Amazon y el blog de la compañía.",
+      "bullets": [
+        "Instinct podrá navegar el inventario de Amazon y ofrecer recomendaciones personalizadas.",
+        "Al llegar al momento de comprar, la conversación se transfiere a Alexa para completar la transacción.",
+        "El servicio se lanza en EE.UU. a través de iMessage y RCS, sin necesidad de iniciar sesión en Amazon."
+      ],
+      "body": [
+        "Amazon ha firmado un acuerdo con el desarrollador de [[agente|agentes]] Instinct para que su asistente pueda explorar el catálogo de la tienda online. Según el comunicado de la compañía, Instinct ofrecerá \"asistencia de compra\" combinando el conocimiento del usuario con los cientos de millones de productos disponibles.",
+        "Cuando el usuario decide comprar, Instinct cede la interacción a Alexa, que gestiona el proceso de checkout. La integración se habilita mediante el Shopping Model Context Protocol ([[mcp|MCP]]) de Amazon y no requiere que el usuario vincule su cuenta ni inicie sesión.",
+        "El lanzamiento está limitado a usuarios de Instinct en EE.UU. que accedan mediante iMessage o RCS en dispositivos iOS y Android. Además, los vendedores que paguen por promocionar sus productos podrán aparecer en la experiencia de Instinct."
+      ],
+      "why": "Esta iniciativa muestra cómo los grandes retailers están adoptando la \"comercio agente\" sin ceder el control del checkout. Es relevante para desarrolladores de IA y comerciantes que buscan integrar sus catálogos en agentes externos.",
+      "context": "Los agentes de IA están empezando a ofrecer funciones de compra, pero la mayoría de plataformas requieren que el proceso de pago se realice dentro de su propio ecosistema. Amazon ha sido cautelosa con terceros, como se vio con el bloqueo a Muse de Meta.",
+      "watch": "Será importante observar si Amazon amplía el acceso a Instinct fuera de EE.UU. y si permite que otros agentes utilicen el MCP sin pasar por Alexa.",
+      "explain": {
+        "principiante": "Imagina que le pides a un asistente virtual que busque un regalo en una tienda online; cuando decide comprar, el asistente pasa la conversación a otro que se encarga de pagar.",
+        "intermedio": "Instinct usa el protocolo MCP de Amazon para consultar el catálogo y ofrecer recomendaciones, pero delega la fase de checkout a Alexa, que gestiona la autenticación y el pago.",
+        "experto": "La integración muestra una arquitectura híbrida donde el agente externo accede a la capa de catálogo mediante MCP, mientras Amazon retiene la capa de transacción mediante Alexa, preservando datos de usuario y control de ingresos."
+      },
+      "concepts": [
+        "agente",
+        "mcp"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-21T14:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
         }
       ],
       "fullArticle": true,
@@ -2918,159 +3078,6 @@
           "source": "Hacker News",
           "title": "Expanding our safeguards on AI research",
           "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2cdcfbd5f1",
-      "schema": 2,
-      "title": "Martin Casado de a16z minimiza el riesgo de ciberataques impulsados por IA",
-      "dek": "El inversor de Andreessen Horowitz afirma que la industria está preparada para defenderse de los hackers basados en IA.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Casado considera la ciberseguridad con IA como un riesgo bajo para la industria.",
-        "Cita ejemplos históricos como el Morris Worm para contextualizar la asimetría de ataques.",
-        "Prevé que la fase actual será similar al Y2K, con vulnerabilidades que se corregirán rápidamente."
-      ],
-      "body": [
-        "En una entrevista con TechCrunch, Martin Casado, socio de Andreessen Horowitz, sostuvo que, pese al auge de ataques impulsados por IA, la ciberseguridad representa un riesgo bajo porque tanto los atacantes como los defensores pueden usar la misma tecnología. Según Casado, la industria está bien preparada y cuenta con numerosos \"runbooks\" para responder a incidentes.",
-        "El inversor recordó episodios como el Morris Worm de 1988 para ilustrar que la asimetría entre atacantes y defensores no es nueva. Comparó la situación actual con la transición del Y2K, donde la detección de vulnerabilidades y su parcheo rápido fueron clave para evitar mayores problemas.",
-        "Casado, con experiencia en sistemas distribuidos y ciberseguridad para el Departamento de Defensa, señaló que los ataques basados en IA son una fase transitoria. Confía en que la respuesta colectiva mejorará la seguridad de los sistemas informáticos a medio plazo."
-      ],
-      "why": "Entender la visión de un inversor influyente ayuda a valorar la evolución de la ciberseguridad frente a la IA. Es relevante para profesionales que gestionan riesgos y siguen la adopción de tecnologías emergentes.",
-      "context": "Los últimos meses han registrado un aumento de incidentes reportados donde se emplean herramientas de IA para vulnerar sistemas. La industria responde con nuevas defensas y procesos de parcheo.",
-      "watch": "Observará cómo evolucionan los protocolos de defensa y si surgen estándares específicos para contrarrestar ataques basados en IA.",
-      "explain": {
-        "principiante": "Imagina que tanto los ladrones como los guardias usan la misma herramienta de alta tecnología; si ambos la dominan, la seguridad mejora.",
-        "intermedio": "La IA permite automatizar tanto la búsqueda de vulnerabilidades como su explotación, pero también facilita la creación de defensas y parches más rápidos.",
-        "experto": "Casado anticipa una fase de maduración donde la simetría de capacidades entre atacantes y defensores impulsados por IA reducirá el riesgo estructural, aunque requerirá inversión en runbooks y actualizaciones continuas."
-      },
-      "concepts": [
-        "agente",
-        "humano-en-bucle"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-18T23:43:27.000Z",
-      "readMin": 2,
-      "originalTitle": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3cb3ef8221",
-      "schema": 2,
-      "title": "Descubren tres fallos en el parser verificado de Rattle de Anthropic",
-      "dek": "El lenguaje Rattle, presentado como vista previa de investigación, muestra inconsistencias entre su especificación formal y el comportamiento real del parser.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de una publicación en la comunidad Hacker News que resume el anuncio de Anthropic.",
-      "bullets": [
-        "El parser de Rattle rechaza archivos válidos cuando aparecen pistas antes de literales de carácter.",
-        "Una supertraza llamada 'spec' interrumpe la declaración de rasgos, provocando errores de análisis.",
-        "Cláusulas de objetivo después de un tipo de retorno impl Copy se interpretan como límites, generando fallos."
-      ],
-      "body": [
-        "Anthropic lanzó ayer una vista previa de investigación del nuevo lenguaje Rattle, inspirado en Rust y con su parser formalmente verificado. Junto al lenguaje, se presentó AnTT, un asistente de pruebas para contratos y demostraciones.",
-        "Un investigador ha identificado tres errores en la sintaxis que hacen que el parser rechace programas que, según la intención de los autores, deberían aceptarse. Los fallos se centran en el manejo de atributos (hints) antes de literales, en la palabra reservada 'spec' usada como supertraza y en la interpretación de cláusulas de objetivo tras un tipo de retorno impl Copy.",
-        "Los ejemplos proporcionados incluyen un archivo que falla al encontrar una pista antes de un literal de carácter y otro que se rompe al usar 'spec' como último límite de un rasgo. Cada caso tiene una variante mínima que sí es aceptada, demostrando que el problema radica en la especificación formal más que en la implementación del parser."
-      ],
-      "why": "Estos fallos ponen de relieve los límites de la verificación formal cuando la especificación no refleja la intención del lenguaje, información relevante para desarrolladores y académicos que siguen la evolución de los compiladores verificados.",
-      "context": "Rattle se propone como un lenguaje con garantías de seguridad mediante pruebas formales. La verificación de parsers busca asegurar que el analizador siga exactamente la gramática definida, pero no garantiza que la gramática sea la deseada por los diseñadores.",
-      "watch": "Será importante observar si Anthropic publica una corrección de la especificación o una nueva versión del parser que solucione estos casos.",
-      "explain": {
-        "principiante": "Imagínate que un traductor de idiomas sigue al pie de la letra un libro de reglas, pero esas reglas tienen errores; aunque el traductor haga lo que dice el libro, el resultado puede ser incorrecto.",
-        "intermedio": "Rattle usa una gramática formal y pruebas para demostrar que su parser coincide con ella. Los bugs aparecen porque la gramática escrita difiere de la intención del lenguaje, provocando rechazos inesperados.",
-        "experto": "Los fallos evidencian la brecha entre la verificación de implementación y la validez semántica de la especificación, lo que sugiere la necesidad de procesos de revisión de gramáticas y pruebas de integración en proyectos de compiladores verificados."
-      },
-      "concepts": [
-        "token"
-      ],
-      "sensitive": false,
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-18T23:17:24.000Z",
-      "readMin": 3,
-      "originalTitle": "Three bugs in Anthropic's verified Rattle parser",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2fe628f83e",
-      "schema": 2,
-      "title": "OpenAI lleva Skydive a Windows y amplía su acceso en ChatGPT",
-      "dek": "La herramienta de control por voz Skydive llega a la app de escritorio para Windows y se abre temporalmente a los planes Plus y Business Standard.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de The Verge que resume el anuncio de OpenAI.",
-      "bullets": [
-        "Skydive, el modo de control por voz, está disponible en la aplicación de escritorio de ChatGPT para Windows.",
-        "Hasta el 2 de enero, los usuarios de los planes Plus ($20/mes) y Business Standard podrán usar Skydive gratis una hora semanal.",
-        "El acceso sigue limitado a los planes Pro y Business Premium, que ya lo tenían desde su lanzamiento en macOS."
-      ],
-      "body": [
-        "OpenAI ha anunciado que Skydive, su modo de control por voz para ordenadores, se incorpora a la aplicación de escritorio de ChatGPT para Windows. El lanzamiento sigue al despliegue inicial en macOS realizado a principios de la semana.",
-        "Además, la compañía amplía temporalmente el acceso a Skydive a los planes ChatGPT Plus y Business Standard, permitiendo a estos suscriptores probar la función una hora a la semana sin coste adicional hasta el 2 de enero.",
-        "Skydive permite controlar el ordenador mediante comandos de voz y, según OpenAI, destaca por su rapidez. Para usarlo, el usuario debe autorizar la captura de audio y la visualización de la pantalla, aunque la empresa asegura que no almacena ni imágenes ni audio."
-      ],
-      "why": "Esta ampliación permite a más usuarios experimentar con la interacción por voz, una tendencia creciente en interfaces de IA. Es relevante para quienes siguen la evolución de los [[agente|agentes]] de uso de ordenador y su integración en entornos de productividad.",
-      "context": "OpenAI ha desarrollado Skydive como parte de sus herramientas de computer-use, combinando modelos de lenguaje con capacidades [[multimodal|multimodales]] para interpretar comandos de voz y pantalla. La función se lanzó inicialmente para usuarios Pro y Business Premium en macOS.",
-      "watch": "Será importante observar si OpenAI extiende el acceso a Skydive más allá del periodo promocional y cómo responde la comunidad a cuestiones de privacidad y rendimiento.",
-      "explain": {
-        "principiante": "Skydive es como un asistente que, al oírte, abre programas o escribe en tu ordenador sin que tengas que usar el ratón o el teclado.",
-        "intermedio": "Se trata de un agente de computer-use que interpreta comandos de voz y la información visual de la pantalla, usando un modelo de lenguaje para ejecutar acciones rápidamente.",
-        "experto": "Skydive combina capacidades multimodales y de inferencia en tiempo real, ofreciendo control por voz con latencia mínima; su expansión a Windows y a planes más económicos sugiere una estrategia de adopción masiva antes de una posible monetización completa."
-      },
-      "concepts": [
-        "computer-use",
-        "agente",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-18T23:04:08.000Z",
-      "readMin": 3,
-      "originalTitle": "ChatGPT’s Skydive voice control is now on Windows",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
         }
       ],
       "fullArticle": true,
