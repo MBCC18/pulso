@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:08:08.268Z",
+  "generatedAt": "2026-12-22T07:13:56.835Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,120 +58,6 @@
   ],
   "items": [
     {
-      "id": "r6c6bf9729b",
-      "schema": 2,
-      "title": "OpenAI lanza el programa Voyager con el modelo GPT‑Ada",
-      "dek": "GPT‑Ada muestra avances en diseño de chips y software, superando a versiones anteriores y ofreciendo acceso a socios mediante el nuevo programa Voyager.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI sobre Voyager y GPT‑Ada.",
-      "bullets": [
-        "GPT‑Ada ha generado un video completo a partir de un único prompt, demostrando capacidad creativa y de diseño.",
-        "En pruebas de diseño de CPU RISC‑V de 64 bits, el 90 % de los diseños cumplieron los requisitos y superaron al núcleo de referencia.",
-        "El modelo también ha optimizado software interno, como un motor JavaScript creado en dos días por un ingeniero."
-      ],
-      "body": [
-        "OpenAI ha presentado Voyager, un programa que permite a empresas y centros de investigación acceder a sus capacidades emergentes, empezando por el modelo GPT‑Ada. La iniciativa busca colaborar estrechamente con socios para desarrollar aplicaciones novedosas y acelerar la mejora de los modelos. OpenAI destaca que GPT‑Ada ya ha superado a versiones anteriores en tareas de diseño de silicio y desarrollo de software.",
-        "En el ámbito del diseño de chips, GPT‑Ada recibió una especificación escrita para crear un núcleo RISC‑V de 64 bits, con el objetivo de superar a un núcleo de referencia fuera de orden y respetar límites de área. El modelo generó el código RTL y, tras validar con herramientas EDA y simuladores, el 90 % de los diseños cumplieron los criterios y mostraron mejor rendimiento que el núcleo de referencia. Además, el modelo ha demostrado habilidades en la optimización de software, como la creación de un motor JavaScript en dos días, y ha sido usado para producir un video completo a partir de un solo prompt.",
-        "OpenAI invita a organizaciones interesadas a unirse a Voyager para explorar estas capacidades y co‑desarrollar soluciones específicas. La compañía afirma que la experiencia obtenida con los socios se incorporará rápidamente a los modelos disponibles para todos, manteniendo un enfoque en la seguridad y la rapidez de despliegue."
-      ],
-      "why": "El anuncio muestra un salto significativo en la capacidad de los LLM para tareas de ingeniería complejas, lo que puede acelerar el desarrollo de hardware y software. Los lectores interesados en IA aplicada verán nuevas oportunidades de colaboración y adopción de modelos avanzados.",
-      "context": "Los modelos de lenguaje grande han evolucionado de generar texto a asistir en tareas técnicas, como diseño de circuitos y generación de código. OpenAI ya había demostrado mejoras en chips personalizados y GPUs con versiones anteriores.",
-      "watch": "Seguir los próximos casos de uso de Voyager y la disponibilidad comercial de GPT‑Ada, así como la evolución de sus métricas de rendimiento en diseño de hardware.",
-      "explain": {
-        "principiante": "GPT‑Ada es como un asistente muy inteligente que, con una sola instrucción, puede crear desde un video hasta diseños de chips, ahorrando tiempo y esfuerzo a los ingenieros.",
-        "intermedio": "El modelo recibe una especificación y genera código RTL para un núcleo RISC‑V, que luego se verifica con herramientas de simulación, superando a diseños tradicionales en velocidad y eficiencia.",
-        "experto": "GPT‑Ada combina razonamiento de alto nivel y eficiencia de [[token|tokens]] para producir diseños de hardware optimizados, lo que sugiere una reducción de ciclos de desarrollo y potenciales ventajas competitivas en la cadena de suministro de semiconductores."
-      },
-      "concepts": [
-        "benchmark",
-        "modelo",
-        "throughput",
-        "token"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-21T13:58:01.000Z",
-      "readMin": 3,
-      "originalTitle": "Introducing OpenAI Voyager",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Introducing OpenAI Voyager",
-          "link": "https://openai.com/index/voyager"
-        },
-        {
-          "source": "Hacker News",
-          "title": "OpenAI Voyager",
-          "link": "https://openai.com/index/voyager/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r161319e6b5",
-      "schema": 2,
-      "title": "GPT‑Ada acelera avances en cosmología y simulación del Modelo Estándar",
-      "dek": "Dos preprints describen cómo el modelo de OpenAI, disponible en el programa Voyager, ayuda a simplificar la expansión acelerada en M‑theory y a definir una simulación del Modelo Estándar en una rejilla espacial.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI y de los preprints citados.",
-      "bullets": [
-        "GPT‑Ada permitió crear el modelo más simple de expansión acelerada en M‑theory, con cálculos de gran precisión.",
-        "El modelo ayuda a validar la estabilidad de dimensiones extra mediante pruebas numéricas de equilibrio de fuerzas.",
-        "En otro estudio, GPT‑Ada colaboró en una definición de la simulación del Modelo Estándar en una rejilla espacial con tiempo continuo."
-      ],
-      "body": [
-        "OpenAI ha puesto a disposición de la comunidad científica GPT‑Ada, el primer modelo del programa Voyager, y dos grupos de físicos han publicado preprints donde describen sus usos. En el primero, De Luca, Silverstein y Torroba emplearon GPT‑Ada para combinar ideas de M‑theory y obtener el modelo más sencillo hasta la fecha que describe una expansión acelerada del universo, facilitando cálculos precisos de la energía y la fuerza de Casimir.",
-        "El segundo preprint, liderado por Nathaniel Craig, muestra cómo GPT‑Ada colaboró en la construcción de una formulación del Modelo Estándar sobre una rejilla espacial con tiempo continuo. La propuesta incluye reglas que evitan la aparición de partículas no deseadas, manteniendo las leyes de fuerza requeridas y abriendo la puerta a simulaciones en tiempo real tanto en ordenadores clásicos como cuánticos."
-      ],
-      "why": "Estos avances demuestran el potencial de los [[llm|LLM]] para acelerar la investigación teórica, ofreciendo herramientas que simplifican cálculos complejos y facilitan nuevas aproximaciones en física fundamental.",
-      "context": "Los modelos de IA generativa se están incorporando cada vez más en la investigación científica, ayudando a explorar teorías complejas como M‑theory y a superar limitaciones en la simulación de partículas.",
-      "watch": "Se seguirá la evolución de las implementaciones de GPT‑Ada en otras áreas de la física y la posible integración de sus resultados en plataformas de cálculo de alto rendimiento.",
-      "explain": {
-        "principiante": "Imagina que GPT‑Ada es como un asistente que ayuda a los científicos a resolver ecuaciones muy difíciles, haciendo más rápido el trabajo de encontrar soluciones.",
-        "intermedio": "GPT‑Ada, un modelo de lenguaje grande, se utilizó para combinar y refinar teorías de M‑theory y para diseñar reglas que eviten errores en simulaciones de partículas, facilitando cálculos precisos.",
-        "experto": "El modelo actúa como un co‑autor que sugiere formulaciones matemáticas y verifica la consistencia de los parámetros, lo que permite generar modelos más simples de expansión cósmica y definir una discretización del Modelo Estándar con tiempo continuo, potencialmente optimizando simulaciones en hardware clásico y cuántico."
-      },
-      "concepts": [
-        "modelo",
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "sources": 2,
-      "published": "2026-12-21T06:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "link": "https://openai.com/index/gpt-ada-physics"
-        },
-        {
-          "source": "Hacker News",
-          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "link": "https://openai.com/index/gpt-ada-physics/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r03f0f5320e",
       "schema": 2,
       "title": "Anthropic actualiza Sonnet y Opus a la versión 5.6 con funciones 3D",
@@ -216,6 +102,11 @@
           "source": "TechCrunch",
           "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
           "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
         },
         {
           "source": "Hacker News",
@@ -378,6 +269,272 @@
           "source": "Google AI",
           "title": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6c6bf9729b",
+      "schema": 2,
+      "title": "OpenAI lanza el programa Voyager con el modelo GPT‑Ada",
+      "dek": "GPT‑Ada muestra avances en diseño de chips y software, superando a versiones anteriores y ofreciendo acceso a socios mediante el nuevo programa Voyager.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI sobre Voyager y GPT‑Ada.",
+      "bullets": [
+        "GPT‑Ada ha generado un video completo a partir de un único prompt, demostrando capacidad creativa y de diseño.",
+        "En pruebas de diseño de CPU RISC‑V de 64 bits, el 90 % de los diseños cumplieron los requisitos y superaron al núcleo de referencia.",
+        "El modelo también ha optimizado software interno, como un motor JavaScript creado en dos días por un ingeniero."
+      ],
+      "body": [
+        "OpenAI ha presentado Voyager, un programa que permite a empresas y centros de investigación acceder a sus capacidades emergentes, empezando por el modelo GPT‑Ada. La iniciativa busca colaborar estrechamente con socios para desarrollar aplicaciones novedosas y acelerar la mejora de los modelos. OpenAI destaca que GPT‑Ada ya ha superado a versiones anteriores en tareas de diseño de silicio y desarrollo de software.",
+        "En el ámbito del diseño de chips, GPT‑Ada recibió una especificación escrita para crear un núcleo RISC‑V de 64 bits, con el objetivo de superar a un núcleo de referencia fuera de orden y respetar límites de área. El modelo generó el código RTL y, tras validar con herramientas EDA y simuladores, el 90 % de los diseños cumplieron los criterios y mostraron mejor rendimiento que el núcleo de referencia. Además, el modelo ha demostrado habilidades en la optimización de software, como la creación de un motor JavaScript en dos días, y ha sido usado para producir un video completo a partir de un solo prompt.",
+        "OpenAI invita a organizaciones interesadas a unirse a Voyager para explorar estas capacidades y co‑desarrollar soluciones específicas. La compañía afirma que la experiencia obtenida con los socios se incorporará rápidamente a los modelos disponibles para todos, manteniendo un enfoque en la seguridad y la rapidez de despliegue."
+      ],
+      "why": "El anuncio muestra un salto significativo en la capacidad de los LLM para tareas de ingeniería complejas, lo que puede acelerar el desarrollo de hardware y software. Los lectores interesados en IA aplicada verán nuevas oportunidades de colaboración y adopción de modelos avanzados.",
+      "context": "Los modelos de lenguaje grande han evolucionado de generar texto a asistir en tareas técnicas, como diseño de circuitos y generación de código. OpenAI ya había demostrado mejoras en chips personalizados y GPUs con versiones anteriores.",
+      "watch": "Seguir los próximos casos de uso de Voyager y la disponibilidad comercial de GPT‑Ada, así como la evolución de sus métricas de rendimiento en diseño de hardware.",
+      "explain": {
+        "principiante": "GPT‑Ada es como un asistente muy inteligente que, con una sola instrucción, puede crear desde un video hasta diseños de chips, ahorrando tiempo y esfuerzo a los ingenieros.",
+        "intermedio": "El modelo recibe una especificación y genera código RTL para un núcleo RISC‑V, que luego se verifica con herramientas de simulación, superando a diseños tradicionales en velocidad y eficiencia.",
+        "experto": "GPT‑Ada combina razonamiento de alto nivel y eficiencia de [[token|tokens]] para producir diseños de hardware optimizados, lo que sugiere una reducción de ciclos de desarrollo y potenciales ventajas competitivas en la cadena de suministro de semiconductores."
+      },
+      "concepts": [
+        "benchmark",
+        "modelo",
+        "throughput",
+        "token"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-21T13:58:01.000Z",
+      "readMin": 3,
+      "originalTitle": "Introducing OpenAI Voyager",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Introducing OpenAI Voyager",
+          "link": "https://openai.com/index/voyager"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbeabcd4d73",
+      "schema": 2,
+      "title": "Los filtros de seguridad de Opus 5.6 impiden consultas genealógicas",
+      "dek": "Un usuario reportó que el modelo de Anthropic bloqueó una petición para obtener información sobre su árbol genealógico, según un post en Hacker News.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída de una publicación y comentarios en Hacker News.",
+      "bullets": [
+        "Un gist con una consulta sobre árbol genealógico fue bloqueado por Opus 5.6.",
+        "El mensaje de la herramienta indica que sus salvaguardas impidieron la respuesta.",
+        "El caso se difundió en Hacker News, generando debate sobre los límites de la moderación."
+      ],
+      "body": [
+        "Un usuario compartió en Hacker News un fragmento de código que intentaba obtener datos para su árbol genealógico mediante Opus 5.6 de Anthropic. Al ejecutar el script, el modelo devolvió un mensaje indicando que sus salvaguardas habían bloqueado la respuesta.",
+        "El post, que obtuvo 248 puntos y 43 comentarios, señala que la restricción se activó pese a que la solicitud no contenía contenido explícito ni sensible, lo que ha suscitado preguntas sobre el alcance de los filtros de seguridad implementados por Anthropic."
+      ],
+      "why": "Este incidente muestra cómo las políticas de moderación pueden afectar usos legítimos de los [[llm|LLM]], algo relevante para desarrolladores y usuarios que integran estos modelos en aplicaciones personales.",
+      "context": "Anthropic ha incorporado filtros de contenido en sus modelos para evitar respuestas que infrinjan normas de uso. Estas salvaguardas se aplican de forma automática durante la inferencia.",
+      "watch": "Observar si Anthropic ajusta sus filtros o publica directrices específicas para consultas de tipo genealogía.",
+      "explain": {
+        "principiante": "Imagina que le pides a un asistente virtual que te ayude a armar tu árbol familiar y, por precaución, el asistente se niega a responder aunque la pregunta sea inocente.",
+        "intermedio": "Opus 5.6 incluye un sistema de moderación que analiza la solicitud antes de generar texto; en este caso, el filtro interpretó la petición como potencialmente problemática y la bloqueó.",
+        "experto": "El bloqueo sugiere que los umbrales de detección de contenido sensible en Opus 5.6 son conservadores, lo que podría limitar casos de uso legítimos y requerir ajustes en las políticas de filtrado o en la configuración de la [[api|API]]."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-22T02:25:42.000Z",
+      "readMin": 2,
+      "originalTitle": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "link": "https://news.ycombinator.com/item?id=51000903"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r139e0500ae",
+      "schema": 2,
+      "title": "DeepSeek rebaja precios y presiona a Anthropic a impulsar regulaciones",
+      "dek": "Los modelos de DeepSeek, más baratos por token, estarían obligando a Anthropic a buscar normas que limiten a los competidores abiertos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de una publicación en Hacker News sin confirmación oficial.",
+      "bullets": [
+        "El modelo DeepSeek v4.1 Flash 1214 ofrece rendimiento similar a Claude Sonnet 5.5 a un coste por token mucho menor.",
+        "Anthropic, cuyo modelo es seis veces más caro, habría iniciado lobby para que se regulen todos los modelos frontera.",
+        "Se citan iniciativas legislativas en EE. UU., como la ASSURE Act de California, que podrían encarecer el desarrollo de IA abierta."
+      ],
+      "body": [
+        "Según un hilo de Hacker News, el modelo v4.1 Flash 1214 de DeepSeek alcanza una capacidad comparable a Claude Sonnet 5.5 de Anthropic, pero con precios de [[api|API]] significativamente inferiores. El autor del post destaca que, al reducir el coste por token, los usuarios pueden elegir modelos menos potentes sin perder eficiencia económica.",
+        "Ante esta presión de precios, se afirma que Anthropic estaría impulsando regulaciones que obliguen a todos los desarrolladores de modelos frontera a someterse a revisiones gubernamentales, periodos de espera y posibles bloqueos de entrenamientos. La empresa habría apoyado la legislación californiana ASSURE Act, que propone reguladores internos en las compañías de IA.",
+        "El mismo mensaje señala que, si se aprueban estas normas, el alto coste de cumplimiento favorecería a proveedores con grandes recursos financieros, como Anthropic, mientras que los [[modelo-abierto|modelos abiertos]] y de bajo coste tendrían dificultades para competir en un entorno fuertemente regulado."
+      ],
+      "why": "Entender esta dinámica ayuda a quienes siguen la IA a anticipar cómo la política de precios y la regulación pueden remodelar el mercado, favoreciendo a los actores con mayor capacidad económica.",
+      "context": "Los precios de los modelos de IA se calculan por token y varían según la eficiencia y la política comercial del proveedor. En los últimos años, varios gobiernos han comenzado a proponer leyes para controlar el desarrollo de modelos frontera por motivos de seguridad.",
+      "watch": "Seguir la evolución de la ASSURE Act y de otras iniciativas regulatorias en EE. UU. que puedan afectar a los modelos abiertos y sus precios.",
+      "explain": {
+        "principiante": "Imagina que dos chefs pueden cocinar el mismo plato, pero uno cobra mucho menos por cada ingrediente. Eso hace que la gente elija al chef barato, obligando al otro a pedir que se establezcan reglas para que todos cocinen bajo las mismas normas.",
+        "intermedio": "Los modelos de IA se facturan por token, la unidad de texto procesada. Cuando un proveedor ofrece un modelo con menor coste‑token y rendimiento similar, los usuarios migran, lo que puede forzar a los competidores más caros a buscar protección regulatoria.",
+        "experto": "La presión de precios de DeepSeek expone la vulnerabilidad de los modelos frontera ante la elasticidad de la demanda basada en coste‑token. La respuesta de Anthropic, mediante lobby para legislación como la ASSURE Act, busca crear barreras de cumplimiento que aumenten los costes operacionales de los actores de código abierto, consolidando su posición de mercado."
+      },
+      "concepts": [
+        "modelo-frontera",
+        "modelo-abierto",
+        "api",
+        "coste-token"
+      ],
+      "sensitive": false,
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-22T02:18:16.000Z",
+      "readMin": 3,
+      "originalTitle": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r05b5b6349a",
+      "schema": 2,
+      "title": "Kimi lanza el modelo K3.2 Flash, más rápido y económico",
+      "dek": "El nuevo modelo ofrece 1 millón de tokens de contexto, entrada multimodal y precios reducidos para usos de alto volumen.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de Kimi sobre el modelo K3.2 Flash.",
+      "bullets": [
+        "K3.2 Flash dispone de una [[ventana-contexto|ventana de contexto]] de 1 M de [[token|tokens]] y soporta entradas de imagen y vídeo.",
+        "El modelo está optimizado para chips Huawei Ascend 950DT y T‑Head Zhenwu M890, mejorando la eficiencia sin perder calidad.",
+        "El precio anunciado es 0,30 USD por millón de tokens de entrada y 1,20 USD por millón de tokens de salida, con caché a 0,006 USD."
+      ],
+      "body": [
+        "Kimi ha presentado K3.2 Flash, una versión más ligera de su familia de modelos, diseñada para ofrecer mayor velocidad y menor coste en tareas cotidianas. El modelo cuenta con una ventana de contexto de un millón de tokens y admite entradas [[multimodal|multimodales]] de imagen y vídeo, manteniendo un buen desempeño en codificación, razonamiento y tareas de agente.",
+        "K3.2 Flash está adaptado a los chips Huawei Ascend 950DT y T‑Head Zhenwu M890, lo que permite generar tokens de forma eficiente sin degradar la calidad. La empresa ha indicado que el modelo estará disponible en sus productos Kimi Work, Kimi Code, Kimi.ai y la app móvil, con acceso a la API y la apertura de pesos prevista para las próximas semanas.",
+        "En cuanto a la tarificación, Kimi ha anunciado un coste de 0,30 USD por millón de tokens de entrada y 1,20 USD por millón de tokens de salida, mientras que el uso de caché reduce el precio a 0,006 USD por millón de tokens, lo que lo hace atractivo para flujos de trabajo de gran volumen y aplicaciones con requisitos de latencia baja."
+      ],
+      "why": "Este modelo permite a desarrolladores y empresas reducir costes y latencia en aplicaciones que requieren procesamiento multimodal y gran cantidad de tokens, ampliando el abanico de usos prácticos de la IA generativa.",
+      "context": "Kimi ya había lanzado el modelo K3, que recibió críticas por su consumo de recursos. La demanda de versiones más ligeras y rápidas ha impulsado la creación de K3.2 Flash.",
+      "watch": "Se debe seguir la apertura de los pesos del modelo y la disponibilidad de la API, así como la adopción en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina un traductor que ahora puede leer fotos y vídeos además de texto, y lo hace más rápido y barato que antes.",
+        "intermedio": "K3.2 Flash es un modelo de lenguaje grande con una ventana de contexto de 1 M de tokens y capacidad multimodal, optimizado para chips específicos que mejoran la eficiencia de inferencia.",
+        "experto": "La optimización para Ascend 950DT y Zhenwu M890 reduce la latencia y el coste por token, mientras que la política de precios y la futura apertura de pesos favorecen su integración en pipelines de alto volumen y en arquitecturas de subagentes."
+      },
+      "concepts": [
+        "modelo",
+        "multimodal",
+        "token",
+        "ventana-contexto"
+      ],
+      "sensitive": true,
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-22T02:10:43.000Z",
+      "readMin": 3,
+      "originalTitle": "Kimi K3.2 Flash",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Kimi K3.2 Flash",
+          "link": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r161319e6b5",
+      "schema": 2,
+      "title": "GPT‑Ada acelera avances en cosmología y simulación del Modelo Estándar",
+      "dek": "Dos preprints describen cómo el modelo de OpenAI, disponible en el programa Voyager, ayuda a simplificar la expansión acelerada en M‑theory y a definir una simulación del Modelo Estándar en una rejilla espacial.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI y de los preprints citados.",
+      "bullets": [
+        "GPT‑Ada permitió crear el modelo más simple de expansión acelerada en M‑theory, con cálculos de gran precisión.",
+        "El modelo ayuda a validar la estabilidad de dimensiones extra mediante pruebas numéricas de equilibrio de fuerzas.",
+        "En otro estudio, GPT‑Ada colaboró en una definición de la simulación del Modelo Estándar en una rejilla espacial con tiempo continuo."
+      ],
+      "body": [
+        "OpenAI ha puesto a disposición de la comunidad científica GPT‑Ada, el primer modelo del programa Voyager, y dos grupos de físicos han publicado preprints donde describen sus usos. En el primero, De Luca, Silverstein y Torroba emplearon GPT‑Ada para combinar ideas de M‑theory y obtener el modelo más sencillo hasta la fecha que describe una expansión acelerada del universo, facilitando cálculos precisos de la energía y la fuerza de Casimir.",
+        "El segundo preprint, liderado por Nathaniel Craig, muestra cómo GPT‑Ada colaboró en la construcción de una formulación del Modelo Estándar sobre una rejilla espacial con tiempo continuo. La propuesta incluye reglas que evitan la aparición de partículas no deseadas, manteniendo las leyes de fuerza requeridas y abriendo la puerta a simulaciones en tiempo real tanto en ordenadores clásicos como cuánticos."
+      ],
+      "why": "Estos avances demuestran el potencial de los [[llm|LLM]] para acelerar la investigación teórica, ofreciendo herramientas que simplifican cálculos complejos y facilitan nuevas aproximaciones en física fundamental.",
+      "context": "Los modelos de IA generativa se están incorporando cada vez más en la investigación científica, ayudando a explorar teorías complejas como M‑theory y a superar limitaciones en la simulación de partículas.",
+      "watch": "Se seguirá la evolución de las implementaciones de GPT‑Ada en otras áreas de la física y la posible integración de sus resultados en plataformas de cálculo de alto rendimiento.",
+      "explain": {
+        "principiante": "Imagina que GPT‑Ada es como un asistente que ayuda a los científicos a resolver ecuaciones muy difíciles, haciendo más rápido el trabajo de encontrar soluciones.",
+        "intermedio": "GPT‑Ada, un modelo de lenguaje grande, se utilizó para combinar y refinar teorías de M‑theory y para diseñar reglas que eviten errores en simulaciones de partículas, facilitando cálculos precisos.",
+        "experto": "El modelo actúa como un co‑autor que sugiere formulaciones matemáticas y verifica la consistencia de los parámetros, lo que permite generar modelos más simples de expansión cósmica y definir una discretización del Modelo Estándar con tiempo continuo, potencialmente optimizando simulaciones en hardware clásico y cuántico."
+      },
+      "concepts": [
+        "modelo",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "sources": 2,
+      "published": "2026-12-21T06:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics"
+        },
+        {
+          "source": "Hacker News",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics/"
         }
       ],
       "fullArticle": true,
@@ -2925,159 +3082,6 @@
           "source": "Xataka",
           "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
           "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7a614c218c",
-      "schema": 2,
-      "title": "Google limita la búsqueda anónima a los primeros 30 resultados",
-      "dek": "A partir de la cuarta página de resultados, el buscador exige iniciar sesión, afectando al modo incógnito en escritorio.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información confirmada por Xataka a partir de fuentes de Android Authority y Android Police",
-      "bullets": [
-        "Google solicita iniciar sesión a partir de la cuarta página de resultados en escritorio.",
-        "El límite afecta también al modo incógnito de Chrome, sin excepción.",
-        "La medida se justifica como medida contra el spam, abuso y scrapeo automatizado."
-      ],
-      "body": [
-        "Google ha introducido un nuevo requisito de autenticación para usuarios que desean acceder a resultados más allá de la tercera página en su buscador. La restricción se aplica únicamente en la versión de escritorio y se activa a partir de la cuarta página, limitando la búsqueda anónima a los primeros treinta resultados.",
-        "Según informan Android Authority y Android Police, el cambio también afecta al modo incógnito de Chrome, que ya no permite eludir el muro de inicio de sesión. La compañía ha explicado que la medida busca combatir el spam, el abuso y la extracción automatizada de datos, en particular el scrapeo realizado por bots de IA."
-      ],
-      "why": "Esta decisión afecta a usuarios que necesitan profundizar en los resultados de búsqueda y a profesionales que dependen de la extracción de datos. Entenderla ayuda a anticipar cambios en la privacidad y en el acceso a la información en la web.",
-      "context": "Desde su lanzamiento en 1998, Google permitió búsquedas sin necesidad de cuenta. Recientemente, la tendencia de los servicios a requerir autenticación ha aumentado, y la lucha contra el uso indebido de datos se ha intensificado.",
-      "watch": "Será relevante observar si la medida se extiende a dispositivos móviles y si otras plataformas adoptan restricciones similares.",
-      "explain": {
-        "principiante": "Imagina que al buscar en una biblioteca solo puedes leer los primeros libros sin mostrar tu carnet; a partir del cuarto libro te piden identificación. Google ahora hace lo mismo con sus resultados de búsqueda.",
-        "intermedio": "Google ha puesto un límite de profundidad a la búsqueda anónima, requiriendo login a partir de la cuarta página para frenar el scraping automatizado y el abuso de bots de IA.",
-        "experto": "La restricción de búsqueda anónima a 30 resultados busca reducir la superficie de extracción masiva de datos, impactando en pipelines de scraping y en la disponibilidad de datos para entrenamiento de modelos, mientras refuerza la dependencia de la cuenta Google para acceso completo."
-      },
-      "concepts": [
-        "algoritmo"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T06:52:18.000Z",
-      "readMin": 2,
-      "originalTitle": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
-          "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r550f5b152a",
-      "schema": 2,
-      "title": "Comunidad de Hacker News pregunta cómo impulsar modelos abiertos",
-      "dek": "Una publicación de Ask HN sobre la mejora de modelos abiertos ha generado 292 votos y 94 comentarios.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un hilo de Hacker News y sus métricas visibles.",
-      "bullets": [
-        "La pregunta surge tras restricciones de preentrenamiento de Anthropic.",
-        "El post ha recibido 292 puntos en la comunidad.",
-        "Hasta la fecha cuenta con 94 comentarios que discuten posibles aportes."
-      ],
-      "body": [
-        "En Hacker News, un usuario planteó la cuestión de cómo la comunidad puede contribuir a la mejora de los modelos de IA abiertos, tras las limitaciones anunciadas por Anthropic en la investigación de preentrenamiento. La publicación, etiquetada como Ask HN, ha alcanzado 292 puntos, reflejando un notable interés entre los lectores.",
-        "El hilo ha generado 94 comentarios, en los que los participantes comparten ideas y reflexiones sobre posibles formas de apoyo, sin que la fuente detalle propuestas concretas. La discusión sigue abierta, invitando a la comunidad a explorar vías de colaboración para los [[modelo-abierto|modelos abiertos]]."
-      ],
-      "why": "Entender el interés y la percepción de la comunidad sobre los modelos abiertos ayuda a identificar demandas de colaboración y posibles tendencias de desarrollo en IA.",
-      "context": "Los modelos abiertos son versiones de IA cuyo código y pesos están disponibles públicamente, facilitando la investigación y la innovación independiente.",
-      "watch": "Seguir la evolución de la conversación en Hacker News y observar si surgen iniciativas concretas de la comunidad.",
-      "explain": {
-        "principiante": "Imagina que un grupo de personas quiere mejorar una receta que todos pueden usar; preguntan a la comunidad cómo aportar ideas para hacerla mejor.",
-        "intermedio": "Se trata de un debate abierto sobre cómo aportar recursos, datos o código para avanzar en modelos de IA cuyo acceso es libre y sin restricciones propietarias.",
-        "experto": "La discusión refleja la tensión entre restricciones de grandes laboratorios y la necesidad de apoyo colectivo para mantener la investigación y desarrollo de modelos abiertos, lo que puede influir en la arquitectura de ecosistemas de IA descentralizados."
-      },
-      "concepts": [
-        "modelo-abierto",
-        "llm",
-        "entrenamiento"
-      ],
-      "sensitive": true,
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-19T03:07:18.000Z",
-      "readMin": 2,
-      "originalTitle": "Ask HN: How can one help improve open models?",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Ask HN: How can one help improve open models?",
-          "link": "https://news.ycombinator.com/item?id=50960937"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1e81f7a864",
-      "schema": 2,
-      "title": "Anthropic amplía restricciones al uso de Claude para investigación de LLM",
-      "dek": "A partir del próximo modelo Opus, la empresa bloqueará la investigación de preentrenamiento y limitará mejoras en algoritmos para frenar el desarrollo acelerado de IA.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Declaración oficial de Sam McCandlish, cofundador de Anthropic, publicada en Hacker News.",
-      "bullets": [
-        "Se bloqueará la investigación de preentrenamiento de [[llm|LLM]] en el próximo modelo Claude Opus.",
-        "Se introducirán cambios de [[entrenamiento|entrenamiento]] que ralentizan la mejora de algoritmos de preentrenamiento y arquitectura.",
-        "Los bloqueos serán visibles y, si se activan, el trabajo continuará con una versión anterior del modelo."
-      ],
-      "body": [
-        "Anthropic ha anunciado que, a partir de su próximo modelo Claude Opus, impedirá que los usuarios realicen investigaciones relacionadas con el preentrenamiento de grandes modelos de lenguaje (LLM). La medida incluye bloquear el acceso a datos, tokenizadores, arquitecturas y optimizadores de preentrenamiento, con la intención de evitar que Claude facilite la creación de modelos más potentes sin salvaguardas.",
-        "Además, la compañía ha introducido cambios internos en el proceso de entrenamiento que limitan la velocidad con la que los nuevos modelos mejoran en áreas de preentrenamiento, arquitectura y kernels. Estas modificaciones no dependen de la solicitud del usuario, sino que forman parte del propio modelo, permitiendo que se mantenga la capacidad de razonamiento y codificación en otras tareas.",
-        "Los bloqueos serán visibles para el usuario y, cuando se activen, el trabajo se redirigirá automáticamente a una versión anterior de Claude. Anthropic reconoce que la medida puede afectar a investigaciones legítimas y está trabajando para reducir falsos positivos, aunque considera que es necesaria para ganar tiempo a la industria y a la sociedad en la definición de normas de seguridad."
-      ],
-      "why": "Esta política afecta a investigadores y desarrolladores que utilizan Claude para explorar nuevas técnicas de preentrenamiento, limitando el ritmo de avance de modelos potencialmente peligrosos. Es relevante para quienes siguen la evolución de la IA y la gestión de riesgos asociados.",
-      "context": "Los grandes modelos de lenguaje se entrenan en dos fases: preentrenamiento y ajuste fino. El preentrenamiento requiere gran capacidad de [[computo|cómputo]] y algoritmos avanzados, conocidos como multiplicadores de cómputo, que pueden reducir significativamente los recursos necesarios.",
-      "watch": "Será importante observar cómo Anthropic refina los filtros y si otras empresas adoptan medidas similares para controlar la difusión de técnicas de preentrenamiento.",
-      "explain": {
-        "principiante": "Imagina que Claude es una herramienta de cocina que ahora impide que se usen ciertos ingredientes para preparar platos muy potentes, obligando a usar recetas más simples.",
-        "intermedio": "La empresa bloquea el acceso a datos y métodos de preentrenamiento de LLM, y modifica el entrenamiento para que cada nueva versión mejore más lentamente en esas áreas, reduciendo la velocidad de desarrollo de modelos más poderosos.",
-        "experto": "Al restringir el preentrenamiento y aplicar cambios de entrenamiento que limitan la adquisición de multiplicadores de cómputo, Anthropic busca desacelerar la curva de mejora de Claude, mitigando riesgos de proliferación de algoritmos de eficiencia que podrían acelerar la creación de modelos de IA avanzados sin supervisión adecuada."
-      },
-      "concepts": [
-        "llm",
-        "modelo",
-        "entrenamiento",
-        "computo"
-      ],
-      "sensitive": false,
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-19T01:45:19.000Z",
-      "readMin": 3,
-      "originalTitle": "Expanding our safeguards on AI research",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Expanding our safeguards on AI research",
-          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         }
       ],
       "fullArticle": true,
