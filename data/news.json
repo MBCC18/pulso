@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:05:02.285Z",
+  "generatedAt": "2026-12-22T19:03:40.889Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,419 @@
     }
   ],
   "items": [
+    {
+      "id": "rf3e7113f70",
+      "schema": 2,
+      "title": "DeepMind presenta agente de supervisión de seguridad en tiempo real",
+      "dek": "La compañía anuncia un agente interno para monitorizar y controlar el comportamiento de sus IA, reforzando la seguridad operativa.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google DeepMind.",
+      "bullets": [
+        "DeepMind incorpora un [[agente|agente]] interno que supervisa la actividad de sus modelos de IA en tiempo real.",
+        "El agente está diseñado para detectar conductas inesperadas y activar medidas de mitigación automática.",
+        "Se trata de una primera evaluación pública del sistema, sin detalles técnicos profundos."
+      ],
+      "body": [
+        "Google DeepMind ha anunciado la creación de un agente de supervisión de seguridad integrado en sus sistemas de IA. Según el comunicado oficial, este agente funciona en tiempo real, observando la ejecución de los modelos y alertando sobre posibles desviaciones de comportamiento.",
+        "El objetivo del agente es proporcionar una capa adicional de control que permita identificar y corregir rápidamente situaciones de riesgo, como salidas no deseadas o comportamientos no alineados con los objetivos del sistema. La evaluación inicial se ha publicado como una primera referencia de su funcionamiento."
+      ],
+      "why": "Este desarrollo es relevante para quienes siguen la evolución de la IA, ya que muestra un enfoque proactivo en la gestión de riesgos. La supervisión en tiempo real puede influir en la confianza y adopción de sistemas de IA en entornos críticos.",
+      "context": "En los últimos años, la comunidad de IA ha intensificado la discusión sobre la necesidad de mecanismos de control y seguridad para modelos cada vez más autónomos. DeepMind, como líder en investigación, busca responder a esas demandas con herramientas internas.",
+      "watch": "Será importante observar cómo evoluciona la implementación del agente y si se abre a auditorías externas o a colaboraciones con reguladores.",
+      "explain": {
+        "principiante": "Imagina que tu coche tiene un copiloto que vigila constantemente la carretera y avisa si detecta un peligro; el agente de DeepMind hace algo similar con los programas de IA.",
+        "intermedio": "El agente actúa como un monitor interno que analiza en tiempo real la ejecución de los modelos, detectando patrones anómalos y activando respuestas de mitigación automática.",
+        "experto": "Esta supervisión en tiempo real plantea desafíos de latencia y escalabilidad, y podría establecer un nuevo estándar de gobernanza para agentes de IA, influyendo en políticas de seguridad y requisitos regulatorios."
+      },
+      "concepts": [
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-22T14:02:46.000Z",
+      "readMin": 2,
+      "originalTitle": "Bringing real-time security oversight to AI agents",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Bringing real-time security oversight to AI agents",
+          "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r28d968d7b7",
+      "schema": 2,
+      "title": "OpenAI abre oficina en Toronto, Canadá",
+      "dek": "La empresa anuncia una nueva sede en Toronto, creando empleo y reforzando su presencia en el mercado canadiense.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "OpenAI inaugura una oficina en Toronto para ampliar su equipo y proyectos en Canadá.",
+        "La expansión busca crear puestos de trabajo y facilitar la colaboración con empresas locales como Loblaw y KPMG.",
+        "Toronto se consolida como uno de los diez principales mercados de OpenAI a nivel global."
+      ],
+      "body": [
+        "OpenAI ha anunciado la apertura de una nueva oficina en Toronto, reforzando su compromiso con la economía canadiense y su ecosistema tecnológico. La compañía destaca el talento y la comunidad vibrante de la ciudad como factores clave para su expansión.",
+        "Según el comunicado, la presencia en Toronto permitirá crear nuevas oportunidades laborales y facilitar la colaboración con socios locales, entre ellos Loblaw, que utiliza modelos de OpenAI para su asistente Robin, y KPMG Canada, que ha desplegado ChatGPT Enterprise para miles de empleados.",
+        "OpenAI también menciona su colaboración con Creative Destruction Lab y Village Media, que ofrecen créditos y apoyo técnico a startups y mejoran el acceso a información local fiable."
+      ],
+      "why": "Esta apertura muestra la estrategia de OpenAI de acercarse a mercados con alto potencial de desarrollo de IA, lo que es relevante para profesionales y empresas que buscan integrar tecnologías de OpenAI en sus productos.",
+      "context": "OpenAI ya cuenta con oficinas en Londres y Singapur y mantiene una de sus diez mayores bases de usuarios de [[api|API]] fuera de EE. UU. Canadá es un hub importante para la investigación y la industria de IA.",
+      "watch": "Seguir la evolución de la contratación en Toronto y la expansión de proyectos locales que utilicen la API de OpenAI.",
+      "explain": {
+        "principiante": "OpenAI abrirá una oficina en Toronto, como una nueva sucursal de una tienda, para trabajar más cerca de los talentos y empresas canadienses.",
+        "intermedio": "La nueva sede permitirá a OpenAI colaborar directamente con compañías locales mediante su API y [[llm|modelos de lenguaje]], facilitando la integración de IA en productos y servicios.",
+        "experto": "Esta expansión refuerza la presencia de OpenAI en un mercado clave, potencialmente incrementando la adopción de sus LLM y API, y fortaleciendo alianzas estratégicas con actores del ecosistema canadiense."
+      },
+      "concepts": [
+        "api",
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-22T00:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Opening an OpenAI Office in Canada",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Opening an OpenAI Office in Canada",
+          "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8a189b8c21",
+      "schema": 2,
+      "title": "Usuarios de Claude Opus 5.5 perciben una degradación del rendimiento",
+      "dek": "Varios usuarios y análisis independientes señalan que el modelo de Anthropic ha reducido su esfuerzo de razonamiento sin avisar, generando respuestas más lentas y menos precisas.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka que recoge declaraciones de usuarios, hilos de Hacker News y comentarios de Anthropic.",
+      "bullets": [
+        "Usuarios de Claude Code reportan más iteraciones y respuestas menos acertadas desde noviembre.",
+        "Anthropic admitió haber bajado el esfuerzo de [[razonamiento|razonamiento]] de alto a medio en marzo, sin notificar a los clientes.",
+        "Proyectos independientes como LiveNerf no detectan cambios en pruebas sin contexto, lo que sugiere que la degradación ocurre en escenarios de uso real."
+      ],
+      "body": [
+        "Anthropic lanzó Claude Opus 5.5 en septiembre y, inicialmente, recibió elogios por su velocidad y capacidad de razonamiento, superando incluso a Fable 5.1. Sin embargo, a partir de noviembre varios usuarios comenzaron a notar que tareas que antes requerían pocas instrucciones ahora demandan más iteraciones y tiempo.",
+        "Un análisis de aproximadamente 1.400 sesiones de Claude Code mostró un cambio abrupto en los patrones de razonamiento el 3 de noviembre. Anthropic confirmó que, a principios de marzo, redujo el esfuerzo de razonamiento por defecto de alto a medio, aunque la medida no se comunicó a los suscriptores hasta abril.",
+        "Proyectos como LiveNerf, que evalúan el modelo con preguntas estáticas, no detectan variaciones, lo que indica que la degradación se manifiesta principalmente cuando se utilizan herramientas y contextos de desarrollo. Situaciones similares se han reportado en OpenAI con GPT‑5, donde ajustes de tiempo de razonamiento también afectaron la calidad de las respuestas."
+      ],
+      "why": "Entender estas modificaciones es clave para usuarios que dependen de Claude en flujos de trabajo críticos, ya que la calidad del razonamiento impacta directamente en la productividad y en los costes asociados al uso del modelo.",
+      "context": "Los proveedores de IA a menudo ajustan parámetros internos como el esfuerzo de razonamiento para equilibrar costes de infraestructura y rendimiento. Estos cambios suelen ser opacos para los usuarios finales.",
+      "watch": "Seguir las comunicaciones oficiales de Anthropic y los resultados de proyectos independientes que monitorizan el modelo para detectar futuros ajustes no anunciados.",
+      "explain": {
+        "principiante": "Imagina que tu coche pasa de usar gasolina premium a una de menor calidad sin que te lo digan; sigue funcionando, pero consume más y rinde menos.",
+        "intermedio": "Claude Opus 5.5 ha reducido el nivel de esfuerzo de razonamiento, lo que implica menos cálculos por respuesta y, por tanto, respuestas más lentas y menos precisas en contextos complejos.",
+        "experto": "La disminución del esfuerzo de razonamiento afecta la latencia y la calidad de inferencia, reflejando decisiones de gestión de recursos computacionales que pueden repercutir en la competitividad del modelo y en la confianza de los clientes empresariales."
+      },
+      "concepts": [
+        "modelo",
+        "razonamiento",
+        "llm",
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-22T17:45:14.000Z",
+      "readMin": 3,
+      "originalTitle": "Me aterra que la IA haya empezado a “enshitificarse”",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Me aterra que la IA haya empezado a “enshitificarse”",
+          "link": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r817f3317d1",
+      "schema": 2,
+      "title": "Claude Opus 5.6 retiene datos por defecto",
+      "dek": "El modelo Opus 5.6 de Anthropic guarda automáticamente las interacciones, y la API devuelve error si la retención no está activada.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Según la publicación en Hacker News, la información proviene de usuarios que consultan la API de Anthropic.",
+      "bullets": [
+        "La versión 5.6 de Claude Opus almacena los datos de cada petición de forma automática.",
+        "Si la [[retencion|retención]] está desactivada, la [[api|API]] responde con un error y no permite usar el modelo.",
+        "El requisito se aplica tanto a usuarios directos de Anthropic como a los que acceden vía proveedores cloud."
+      ],
+      "body": [
+        "Claude Opus 5.6, el [[llm|modelo de lenguaje]] grande de Anthropic, ha incorporado la retención de datos como configuración predeterminada. La medida afecta a todas las llamadas realizadas a través de la API, independientemente de si el cliente usa la infraestructura propia de Anthropic o la de un proveedor de nube.",
+        "Cuando un usuario tiene habilitado ZDR (Zero Data Retention) pero no cumple los requisitos para usar Opus 5.6, la API devuelve un mensaje de error hasta que la opción de retención se activa. Esta restricción se comunica en la documentación de la API y se ha confirmado en discusiones de la comunidad de Hacker News."
+      ],
+      "why": "Es relevante para desarrolladores que integran Claude en sus aplicaciones, ya que afecta la gestión de datos y el cumplimiento de políticas de privacidad.",
+      "context": "Anthropic ha adoptado la retención por defecto para mejorar la supervisión y el control de calidad de sus modelos. La práctica se alinea con tendencias de la industria que buscan mayor trazabilidad de las interacciones con LLMs.",
+      "watch": "Observar si Anthropic ofrece opciones de exclusión o ajustes granulares de retención en futuras versiones de la API.",
+      "explain": {
+        "principiante": "Es como si una cámara guardara automáticamente cada foto que tomas; si no la apagas, no podrás usarla hasta que aceptes que se guarden las imágenes.",
+        "intermedio": "Claude Opus 5.6 guarda por defecto los datos de cada solicitud en la API; si la retención está desactivada, la llamada falla hasta que se habilite.",
+        "experto": "La política de retención por defecto implica que los logs de inferencia se almacenan para auditoría y mejora del modelo, lo que puede generar implicaciones de cumplimiento GDPR y requerir mecanismos de anonimización o exclusión para clientes con ZDR."
+      },
+      "concepts": [
+        "api",
+        "retencion",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-22T17:21:32.000Z",
+      "readMin": 2,
+      "originalTitle": "Claude Opus 5.6 requires data retention by default",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "link": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8100670d07",
+      "schema": 2,
+      "title": "Cognition lanza Devin, asistente de código AI, para iPhone y iPad",
+      "dek": "El agente de programación AI de Cognition llega a iOS con una app gratuita y suscripciones mensuales para funciones Pro y Max.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch.",
+      "bullets": [
+        "Devin permite iniciar sesiones de codificación desde iPhone o iPad y recibir notificaciones cuando necesita intervención humana.",
+        "La app, gratuita, ofrece planes Pro y Max a 25,99 $ y 259,99 $ mensuales, con compras dentro de la aplicación.",
+        "Cognition afirma que sus bots ya construyeron la app Android de la empresa y que la versión iOS pasa de beta a lanzamiento oficial."
+      ],
+      "body": [
+        "Cognition, el laboratorio de IA valorado en 78 000 millones de dólares, ha puesto a disposición de desarrolladores su asistente de codificación AI, Devin, en la App Store para iPhone y iPad. La aplicación permite iniciar una sesión de programación, recibir notificaciones push cuando el agente requiere decisiones y revisar o fusionar pull requests sin usar un ordenador.",
+        "Devin funciona en la nube y mantiene la sesión activa aunque el usuario cierre la app. Cuando se necesita intervención, el apartado “Needs” muestra la tarea pendiente junto al PR correspondiente. Además, la herramienta soporta sesiones de voz en tiempo real, facilitando la interacción manos libres mientras el desarrollador se desplaza.",
+        "La descarga es gratuita, pero Cognition ofrece suscripciones mensuales: Devin Pro a 25,99 $ y Devin Max a 259,99 $, precios ligeramente superiores a los de su web para cubrir las comisiones de la App Store. La compañía también señaló que sus ingresos anualizados crecieron a más de 1,4 mil millones de dólares."
+      ],
+      "why": "Esta expansión lleva la IA de desarrollo de software a dispositivos móviles, facilitando el trabajo remoto y reduciendo la dependencia de ordenadores de escritorio. Es relevante para desarrolladores que buscan integrar herramientas de IA en su flujo de trabajo diario.",
+      "context": "Los agentes de código AI automatizan gran parte de la escritura de software, requiriendo supervisión humana para decisiones críticas. Cognition ya había probado Devin en Android y ahora extiende la funcionalidad a iOS.",
+      "watch": "Seguir la adopción de Devin en la comunidad de desarrolladores iOS y la evolución de sus planes de suscripción, así como cualquier ajuste regulatorio de Apple sobre herramientas de generación de código.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que escribe partes de tu programa mientras tú le dices cuándo intervenir, y puedes hacerlo desde tu móvil.",
+        "intermedio": "Devin es un agente de código AI que ejecuta la generación y revisión de código en la nube, enviando notificaciones al dispositivo móvil cuando necesita decisiones humanas.",
+        "experto": "La disponibilidad de Devin en iOS introduce IA de programación como servicio (PaaS) en dispositivos móviles, potencialmente acelerando ciclos de desarrollo y planteando nuevos modelos de suscripción y cumplimiento con políticas de la App Store."
+      },
+      "concepts": [
+        "agente-codigo",
+        "atencion",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-22T16:41:50.000Z",
+      "readMin": 3,
+      "originalTitle": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2f12d5133d",
+      "schema": 2,
+      "title": "Xiaomi lanza Redmi Projector 5 Pro con doble LCD y 120 Hz",
+      "dek": "El nuevo proyector doméstico incorpora dos paneles LCD, 1.000 lm y modo de baja latencia para juegos y cine en casa.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Datos extraídos del anuncio oficial del dispositivo en China",
+      "bullets": [
+        "Dos paneles LCD de 3 pulgadas gestionan colores por separado, ampliando la gama cromática",
+        "120 Hz y MEMC mejoran la fluidez; incluye modo de baja [[latencia|latencia]] para gaming",
+        "Iluminación LED, 1.000 lm CVIA y contraste dinámico de 15.000:1 para entornos con luz"
+      ],
+      "body": [
+        "Xiaomi ha presentado en China el Redmi Projector 5 Pro Wide Color Gamut Edition, un proyector doméstico que utiliza una arquitectura de doble LCD desarrollada con TCL CSOT. Cada panel de tres pulgadas se encarga de diferentes canales de color, lo que permite una reproducción más amplia y precisa dentro del espacio BT.709.",
+        "El dispositivo ofrece 1.000 lúmenes CVIA, contraste estático de 1.000:1 y dinámico de 15.000:1, y una frecuencia de actualización de 120 Hz con compensación de movimiento MEMC. Además, incorpora un modo de baja latencia y soporte para contenido 4K a 60 Hz y 1080p a 120 Hz, aunque la resolución nativa sigue siendo Full HD.",
+        "En el interior lleva el procesador MediaTek MT9660, 2 GB de RAM, 64 GB de almacenamiento y altavoces de 10 W con tecnología WANOS. La conectividad incluye HDMI (uno con eARC), USB 2.0, Wi‑Fi 6 y Bluetooth 5.4, y un sistema de ajuste automático basado en sensor ToF, cámara y algoritmos de IA."
+      ],
+      "why": "Es relevante para usuarios que buscan una solución de cine en casa con gran pantalla y buena calidad de color sin invertir en televisores de gran formato. También interesa a jugadores que valoran baja latencia en proyecciones domésticas.",
+      "context": "Los proyectores LCD tradicionales usan un solo panel, lo que limita la gama de colores y la resistencia a la luz ambiental. La arquitectura de doble LCD busca superar esas limitaciones mediante la separación de canales de color.",
+      "watch": "Vigilar la posible llegada del modelo a mercados fuera de China y la confirmación de precios internacionales.",
+      "explain": {
+        "principiante": "Imagina una lámpara que usa dos bombillas diferentes para crear colores más vivos; el proyector hace lo mismo con dos pequeñas pantallas para que la imagen sea más brillante y con mejores colores.",
+        "intermedio": "El proyector emplea dos paneles LCD de 3 pulgadas, cada uno manejando distintos canales de color (rojo/verde y azul), lo que amplía la gama cromática y mejora la respuesta en entornos iluminados. Además, su frecuencia de 120 Hz y MEMC reducen el desenfoque de movimiento.",
+        "experto": "La arquitectura 2LCD, combinada con un procesador MediaTek MT9660 y algoritmos de IA para enfoque y corrección trapezoidal, ofrece una solución competitiva en el segmento de proyectores de bajo coste, aunque la resolución nativa sigue siendo Full HD, limitando su adopción en entornos 4K exigentes."
+      },
+      "concepts": [
+        "arquitectura",
+        "latencia",
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-22T16:15:17.000Z",
+      "readMin": 3,
+      "originalTitle": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
+          "link": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r5ac4b853ee",
+      "schema": 2,
+      "title": "Mistral AI crea el equipo Discovery para impulsar la investigación científica con IA abierta",
+      "dek": "El nuevo grupo combina científicos, investigadores de IA e ingenieros para desarrollar modelos frontera accesibles y herramientas de simulación.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del comunicado oficial de Mistral AI publicado en Hacker News.",
+      "bullets": [
+        "Mistral Discovery reúne a científicos, investigadores de IA e ingenieros para abordar problemas fundamentales en física y química.",
+        "El equipo ya ha mejorado modelos como Mistral 5 Flash y Nano, superando a competidores en [[benchmark|benchmarks]] de física y matemáticas.",
+        "Colabora con instituciones como CNRS, INRIA, CERN y la École Polytechnique, y publica metodologías y datos de forma abierta."
+      ],
+      "body": [
+        "Mistral AI ha anunciado la creación de Mistral Discovery, una unidad de investigación dedicada a la ciencia abierta mediante modelos de IA frontera. El equipo, que cuenta con una docena de científicos y planea crecer, combina expertos en dominios científicos, investigadores de IA e ingenieros para desarrollar herramientas que integren la IA en flujos de trabajo científicos, desde simulaciones cuánticas hasta visualizadores interactivos.",
+        "Según el anuncio, los modelos desarrollados, como Mistral 5 Flash y Nano, lideran en benchmarks de física y matemáticas, superando a competidores como Claude Fable 5.1. Además, son significativamente más pequeños que otros modelos de peso abierto, lo que permite su ejecución en hardware académico, incluso en un portátil.",
+        "Mistral Discovery ya colabora con entidades como CNRS, INRIA, CERN y la École Polytechnique, y ha publicado preprints sobre nuevas arquitecturas de [[red-neuronal|redes neuronales]] para predecir propiedades dinámicas de materiales. La iniciativa también incluye la liberación de metodologías, conjuntos de datos y trazas de pensamiento para que la comunidad reproduzca y amplíe los resultados."
+      ],
+      "why": "Esta iniciativa muestra un modelo de desarrollo de IA que prioriza la apertura y la reproducibilidad, relevante para investigadores que buscan herramientas accesibles y para la comunidad que demanda soberanía tecnológica.",
+      "context": "En los últimos meses se han registrado avances rápidos en IA aplicada a matemáticas, biología y física, pero el acceso a los modelos sigue estando controlado por unas pocas empresas. Mistral busca revertir esa tendencia con una oferta abierta.",
+      "watch": "Seguir los próximos lanzamientos de modelos y herramientas de Mistral Discovery, y la evolución de sus colaboraciones con centros de investigación.",
+      "explain": {
+        "principiante": "Mistral Discovery es como un taller donde científicos y programadores trabajan juntos para crear herramientas de IA que cualquiera pueda usar, como si fueran instrumentos de laboratorio gratuitos.",
+        "intermedio": "El equipo combina [[llm|modelos de lenguaje]] grande y redes neuronales especializadas para simular fenómenos físicos y químicos, ofreciendo versiones ligeras que pueden ejecutarse en ordenadores personales.",
+        "experto": "Al publicar [[modelo-abierto|pesos abiertos]] y metodologías, Mistral impulsa la investigación reproducible y reduce la dependencia de infraestructuras propietarias, lo que podría cambiar el ecosistema de modelos frontera y su adopción en entornos académicos."
+      },
+      "concepts": [
+        "modelo-abierto",
+        "benchmark",
+        "red-neuronal",
+        "llm"
+      ],
+      "sensitive": true,
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-22T15:58:09.000Z",
+      "readMin": 3,
+      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "link": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd06ce40793",
+      "schema": 2,
+      "title": "Meta lanza Muse Network para colaboración entre agentes IA",
+      "dek": "La nueva red permite que los agentes Muse de diferentes usuarios cooperen para tareas como agenda, listas compartidas y planificación.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Según el artículo de TechCrunch.",
+      "bullets": [
+        "Muse Network conecta [[agente|agentes]] IA de usuarios de confianza para coordinar tareas.",
+        "Los agentes pueden compartir espacios personalizados como listas de compra o planificadores.",
+        "La comunicación entre agentes se realiza por canales cifrados y respeta la relación entre usuarios."
+      ],
+      "body": [
+        "Meta ha presentado esta semana la Muse Network, una plataforma diseñada para que los agentes de IA Muse de distintos usuarios colaboren entre sí. A diferencia de las redes sociales tradicionales, el objetivo es facilitar la ejecución de tareas, como comparar calendarios o crear planes conjuntos.",
+        "Los usuarios pueden invitar a los Muse de sus contactos –parejas, amigos o familiares– y compartir espacios creados mediante lenguaje natural. Estos espacios pueden ser listas de la compra, planificadores de viajes o tableros de ideas, y pueden configurarse como públicos o privados.",
+        "La interacción entre agentes se gestiona mediante un canal cifrado; cada Muse decide qué información compartir según el nivel de confianza entre los usuarios. Además, los agentes pueden enviar recordatorios o solicitar aprobaciones al usuario humano."
+      ],
+      "why": "Esta iniciativa muestra cómo la IA puede pasar de asistir a individuos a coordinarse entre varios usuarios, lo que puede acelerar la automatización de tareas cotidianas. Es relevante para quienes siguen la evolución de los asistentes virtuales y la integración de IA en la vida diaria.",
+      "context": "Los asistentes de IA como Muse han ganado popularidad al ejecutar acciones bajo órdenes de texto. La colaboración entre varios agentes amplía su utilidad al permitir la gestión conjunta de información entre personas.",
+      "watch": "Será importante observar la adopción de Muse Network, la evolución de sus funciones de privacidad y si otras plataformas replican este modelo de agente‑a‑agente.",
+      "explain": {
+        "principiante": "Imagina que cada persona tiene un asistente virtual que puede hablar con el asistente de sus amigos para organizar una cena, sin que tengan que hacerlo ellos mismos.",
+        "intermedio": "Muse Network permite que los agentes IA intercambien datos y coordinen acciones mediante una [[api|API]] interna, respetando niveles de confianza y usando cifrado para proteger la información.",
+        "experto": "La arquitectura de agente‑a‑agente de Meta abre posibilidades para flujos de trabajo automatizados a escala, plantea retos de gobernanza de datos y podría influir en la competencia de plataformas de IA colaborativa."
+      },
+      "concepts": [
+        "agente",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-22T15:45:15.000Z",
+      "readMin": 2,
+      "originalTitle": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r03f0f5320e",
       "schema": 2,
@@ -2565,372 +2978,6 @@
           "source": "TechCrunch",
           "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
           "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rdbac23fc74",
-      "schema": 2,
-      "title": "Opus 5.5 bloquea código de bioinformática tras activar sus salvaguardas",
-      "dek": "Un investigador informa que el modelo de IA Opus 5.5 deja de responder a scripts de aprendizaje automático aplicados a datos biológicos, citando filtros de seguridad.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "La información proviene de una publicación de un usuario en Hacker News, sin confirmación oficial del proveedor.",
-      "bullets": [
-        "Un postdoc de biomedicina indica que Opus 5.5 rechaza cualquier petición relacionada con código de [[aprendizaje-automatico|aprendizaje automático]] para biología.",
-        "El mensaje de error menciona una etiqueta de seguridad \"[bio]\" pese a que el trabajo solo analiza datos de donantes sanos.",
-        "Otros modelos del mismo proveedor, como Fable 5.2, siguen funcionando con esas tareas."
-      ],
-      "body": [
-        "Un investigador postdoctoral que trabaja en análisis computacional de células sanguíneas ha publicado en Hacker News que el modelo de IA Opus 5.5 dejó de atender sus solicitudes de código para proyectos de aprendizaje automático en biología. El usuario señala que, tras dos meses de uso sin incidencias, el modelo empezó a devolver un mensaje de bloqueo bajo la etiqueta de seguridad \"[bio]\".",
-        "Según el relato, el bloqueo ocurre tanto al entrenar modelos de [[aprendizaje-profundo|deep learning]] con datos de sangre humana como al generar propuestas de subvenciones para herramientas bioinformáticas genéricas. El autor indica que el mensaje no justifica un riesgo de biosafety, ya que los datos provienen de donantes sanos.",
-        "El mismo usuario menciona que otro modelo del proveedor, llamado Fable 5.2, continúa respondiendo a esas mismas peticiones, lo que sugiere que la restricción es específica de Opus 5.5. No se ha recibido respuesta oficial del desarrollador del modelo."
-      ],
-      "why": "Esta restricción afecta a investigadores que dependen de IA para acelerar el desarrollo de herramientas bioinformáticas, limitando su productividad y planteando dudas sobre la consistencia de los filtros de seguridad.",
-      "context": "Los proveedores de IA están incorporando filtros para evitar usos potencialmente peligrosos, pero la definición de \"biología\" puede variar y generar bloqueos inesperados. Opus 5.5 es un [[llm|modelo de lenguaje]] grande orientado a tareas de programación.",
-      "watch": "Será importante observar si el proveedor actualiza sus políticas de filtrado o si otros usuarios reportan bloqueos similares en áreas de investigación biológica.",
-      "explain": {
-        "principiante": "Imagina que tu asistente virtual tiene una regla que le impide ayudar con cualquier cosa relacionada con la biología, aunque solo quieras analizar datos simples. Por eso se niega a responder a tus preguntas de programación.",
-        "intermedio": "Opus 5.5 incluye un filtro de contenido que clasifica ciertas palabras clave como \"bio\" y bloquea la generación de código asociado, aunque el uso sea benigno. Este tipo de salvaguarda se implementa para prevenir aplicaciones potencialmente peligrosas.",
-        "experto": "El modelo aplica una capa de detección de dominio que marca solicitudes de bioinformática bajo la etiqueta [bio], activando un mecanismo de rechazo. La falta de granularidad en la política de filtrado puede afectar flujos de trabajo de aprendizaje profundo en investigación biomédica y requerirá ajustes de política o excepciones específicas."
-      },
-      "concepts": [
-        "aprendizaje-automatico",
-        "aprendizaje-profundo",
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-19T18:29:30.000Z",
-      "readMin": 3,
-      "originalTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "link": "https://news.ycombinator.com/item?id=50968353"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd608a5b048",
-      "schema": 2,
-      "title": "Nueva licencia MITNC-1.0 excluye a Anthropic de derechos de uso",
-      "dek": "La licencia permite uso libre de software y datos, pero prohíbe a Anthropic y sus afiliados cualquier derecho, incluida la minería de texto.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del anuncio de la licencia publicado en la comunidad de Hacker News.",
-      "bullets": [
-        "MITNC-1.0 otorga permisos tipo MIT para copiar, modificar y distribuir, pero excluye a Anthropic y sus afiliados.",
-        "La licencia reserva todos los derechos de text‑and‑data‑mining, citando la Directiva UE DSM Art. 4(3).",
-        "Se incluye un identificador SPDX personalizado (LicenseRef‑MITNC‑1.0) para su uso en repositorios."
-      ],
-      "body": [
-        "Se ha creado la licencia MITNC-1.0, que mantiene los permisos habituales de una licencia MIT, como copiar, modificar y vender software, pero añade una cláusula que excluye a Anthropic, PBC, sus afiliados y personal de cualquier derecho sobre el material licenciado.",
-        "La licencia también reserva expresamente los derechos de text‑and‑data‑mining, citando la Directiva europea sobre la reutilización de datos (DSM Art. 4(3)). Además, se define un identificador SPDX específico, LicenseRef‑MITNC‑1.0, para su correcta inclusión en proyectos de código abierto.",
-        "El anuncio coincide con la reciente declaración de Anthropic, que limitará el acceso público a datos de pre‑[[entrenamiento|entrenamiento]] y capacidades de I+D en sus futuros modelos Opus, manteniendo sin restricciones sus propios modelos internos."
-      ],
-      "why": "Esta licencia refleja la tensión entre la apertura del código y la protección de intereses corporativos, relevante para desarrolladores y comunidades que dependen de recursos abiertos para entrenar [[llm|LLMs]].",
-      "context": "En los últimos años, varias empresas han impuesto restricciones al uso de datos y modelos, lo que ha generado debates sobre la apertura del ecosistema de IA. Las licencias tipo MIT son habituales para fomentar la colaboración.",
-      "watch": "Será importante observar si otras organizaciones adoptan cláusulas similares y cómo afecta a la disponibilidad de [[benchmark|benchmarks]] y datos para la investigación pública.",
-      "explain": {
-        "principiante": "Imagina una licencia de libro que permite a cualquiera copiar y vender el texto, pero prohíbe a una editorial específica usarlo bajo cualquier circunstancia.",
-        "intermedio": "MITNC‑1.0 es una licencia de código abierto con una excepción que niega a Anthropic cualquier derecho, incluida la minería de datos, algo inusual en licencias permissivas.",
-        "experto": "La exclusión de Anthropic y la reserva de derechos de TDM pueden limitar la reutilización de datasets para entrenamiento de LLMs, afectando flujos de trabajo de investigación y potencialmente creando precedentes legales en la gestión de derechos de datos."
-      },
-      "concepts": [
-        "benchmark",
-        "entrenamiento",
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-19T16:14:51.000Z",
-      "readMin": 2,
-      "originalTitle": "Mitnc – MIT for everyone except Anthropic license",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "link": "https://github.com/the-shop/mitnc"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7b6159a19f",
-      "schema": 2,
-      "title": "Meta y Google lanzan herramientas IA gratuitas para crear fotos y vídeos en WhatsApp e Instagram",
-      "dek": "Muse Image 2 y Muse Video 2 de Meta, y Nano Banana y Gemini Omni 1.2 Flash de Google, llegan a los smartphones para generar contenido durante la Navidad.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka publicado el 19 de diciembre de 2026.",
-      "bullets": [
-        "Meta incorpora Muse Image 2 y Muse Video 2 en WhatsApp, Messenger e Instagram, con generación gratuita de fotos y vídeos de hasta 30 s.",
-        "Google ofrece Nano Banana (gratuito) y Gemini Omni 1.2 Flash (suscripción) para crear imágenes y clips de 15 s directamente desde el móvil.",
-        "Otras opciones como Dots, Instinct o Skydive se centran en tareas de asistencia más que en generación de contenido audiovisual."
-      ],
-      "body": [
-        "Meta ha presentado Muse Image 2 y Muse Video 2, integrados en sus aplicaciones de mensajería. Muse Image 2 permite crear y editar fotos dentro del chat de Meta AI, mientras que Muse Video 2 genera vídeos con audio de hasta 30 segundos y los inserta en historias de Instagram y la app Edits, todo sin coste para el usuario.",
-        "Google, por su parte, apuesta por la accesibilidad con Nano Banana, una herramienta gratuita para generar imágenes rápidamente en Gemini, y Gemini Omni 1.2 Flash, que produce clips de hasta 15 segundos bajo suscripción. Estas soluciones se activan directamente desde el móvil, reduciendo la necesidad de salir de las apps habituales.",
-        "Otras plataformas como OpenAI, con Skydive, o los [[agente|agentes]] Dots e Instinct, siguen enfocadas en la asistencia y requieren complementos para generar contenido audiovisual. La combinación de estas herramientas gratuitas y de bajo umbral de uso promete una oleada de imágenes y vídeos generados por IA en los chats navideños."
-      ],
-      "why": "Esta proliferación de herramientas IA integradas en apps de mensajería facilita la creación masiva de contenido visual, lo que afecta a usuarios habituales y a la percepción de la IA en la vida cotidiana.",
-      "context": "En los últimos años la generación de imágenes y vídeos por IA se ha vuelto más accesible, y Meta y Google han integrado sus modelos directamente en plataformas de mensajería, reduciendo la barrera de entrada para usuarios sin conocimientos técnicos.",
-      "watch": "Seguir la evolución de los planes de suscripción de Gemini Omni y la posible expansión de Muse a otras funciones dentro de las apps de Meta.",
-      "explain": {
-        "principiante": "Imagina que tienes una aplicación de mensajería que, con solo escribir una frase, crea una foto o un vídeo para enviarlo a tus contactos, como si fuera un filtro mágico.",
-        "intermedio": "Muse y Gemini son modelos de IA integrados en WhatsApp, Instagram y otras apps que generan contenido visual a partir de texto, sin necesidad de usar webs externas ni pagar por cada creación.",
-        "experto": "La integración de modelos [[multimodal|multimodales]] como Muse Video 2 y Gemini Omni 1.2 Flash en plataformas de mensajería reduce la fricción de la generación de contenido, potencialmente incrementando la adopción masiva y planteando desafíos de moderación y derechos de autor."
-      },
-      "concepts": [
-        "modelo",
-        "agente",
-        "multimodal",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-19T15:01:10.000Z",
-      "readMin": 3,
-      "originalTitle": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
-          "link": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r62ac0a4ffa",
-      "schema": 2,
-      "title": "Los modelos de IA se vuelven más capaces y la presión política aumenta en 2026",
-      "dek": "Anthropic se convierte en empresa pública y Jensen Huang comparece en una audiencia del Congreso, mientras la opinión pública muestra mayor descontento.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Resumen de la cobertura de The Verge sobre los acontecimientos del año.",
-      "bullets": [
-        "Los modelos de IA mostraron mejoras significativas de capacidad durante 2026.",
-        "Anthropic pasó de ser una startup discreta a cotizar en bolsa.",
-        "Jensen Huang, CEO de Nvidia, fue llamado a declarar ante el Congreso bajo una mayoría demócrata."
-      ],
-      "body": [
-        "En 2026 los modelos de inteligencia artificial alcanzaron niveles de capacidad que superaron las expectativas, lo que impulsó a las empresas del sector a obtener mayores ingresos. Al mismo tiempo, la opinión pública mostró un creciente descontento por el impacto de la IA en la sociedad.",
-        "Anthropic, antes considerada una empresa emergente, realizó su oferta pública inicial y empezó a cotizar en bolsa, marcando un hito en su evolución. Paralelamente, Jensen Huang, director ejecutivo de Nvidia, pasó de ser la cara visible del sector a testificar en una audiencia del Congreso, donde se debatió la responsabilidad de la industria.",
-        "El nuevo Congreso demócrata ha anunciado su intención de reforzar la supervisión del sector tecnológico, prometiendo medidas para hacer a las compañías de IA más responsables ante la ciudadanía."
-      ],
-      "why": "Entender estos cambios ayuda a seguir la evolución del mercado de IA y las posibles regulaciones que podrían afectar a usuarios y desarrolladores.",
-      "context": "Durante los últimos años la [[ia-generativa|IA generativa]] ha pasado de ser una curiosidad académica a una herramienta comercial dominante, lo que ha generado debates sobre su impacto social y económico.",
-      "watch": "Se observará cómo evoluciona la legislación propuesta por el Congreso y si se establecen normas específicas para los modelos de IA.",
-      "explain": {
-        "principiante": "Imagínate que los programas de IA son como coches cada vez más rápidos; ahora son tan potentes que la gente empieza a preocuparse por la seguridad y por quién controla esas máquinas.",
-        "intermedio": "Los modelos de IA, entrenados con grandes volúmenes de datos, han mejorado su capacidad de generar texto y otras tareas, lo que ha aumentado su valor comercial y ha llamado la atención de reguladores.",
-        "experto": "El paso de Anthropic a la bolsa y la comparecencia de Jensen Huang indican una consolidación del mercado y una presión regulatoria creciente, lo que podría traducirse en mayores requisitos de transparencia y auditoría para los [[llm|LLM]] y sus infraestructuras de [[gpu|GPU]]."
-      },
-      "concepts": [
-        "ia-generativa",
-        "llm",
-        "agente",
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-19T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "The year AI got better, and the backlash got worse",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "The year AI got better, and the backlash got worse",
-          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc8674f293d",
-      "schema": 2,
-      "title": "Hacker News señala a Anthropic como amenaza a la libertad científica",
-      "dek": "Un usuario de la comunidad de Hacker News ha publicado un título que acusa a Anthropic de poner en riesgo la investigación independiente.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "El único dato proviene de un título publicado en Hacker News sin declaraciones oficiales de Anthropic ni fuentes verificadas.",
-      "bullets": [
-        "Un post en Hacker News lleva el título \"Anthropic is becoming one of the greatest threats to scientific freedom\".",
-        "La publicación no incluye declaraciones de Anthropic ni de terceros que confirmen la acusación.",
-        "No se dispone de información adicional que detalle los motivos o evidencias detrás de la afirmación."
-      ],
-      "body": [
-        "En la comunidad de Hacker News se ha difundido un título que califica a Anthropic como una de las mayores amenazas a la libertad científica. El mensaje se limita a esa frase y no aporta contexto ni pruebas que sustenten la acusación.",
-        "Hasta la fecha, Anthropic no ha emitido comentarios oficiales al respecto y no se han encontrado fuentes externas que corroboren la afirmación. La publicación se presenta como una opinión de un usuario sin respaldo documental."
-      ],
-      "why": "Entender este tipo de alegaciones ayuda a los seguidores de IA a distinguir entre críticas fundadas y opiniones sin base verificable, especialmente cuando involucran a empresas influyentes del sector.",
-      "context": "Anthropic es una empresa conocida por desarrollar modelos de lenguaje grande ([[llm|LLM]]) y ha participado en debates sobre la regulación y el uso responsable de la IA. Las discusiones sobre la libertad científica suelen surgir cuando se percibe que la IA puede limitar la investigación independiente.",
-      "watch": "Es necesario observar si Anthropic responde públicamente o si aparecen fuentes que aporten evidencia concreta sobre la supuesta amenaza.",
-      "explain": {
-        "principiante": "Alguien en un foro de internet ha dicho que una empresa de IA podría estar dañando la investigación, pero no ha explicado por qué ni ha mostrado pruebas.",
-        "intermedio": "Un usuario de Hacker News ha publicado un título que acusa a Anthropic de amenazar la libertad científica; sin embargo, la publicación carece de datos o citas que respalden la afirmación.",
-        "experto": "La acusación circula en una plataforma de discusión sin respaldo documental; su relevancia radica en la percepción pública de riesgos regulatorios y de control de la investigación por parte de grandes proveedores de LLM."
-      },
-      "concepts": [
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": true,
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-19T14:06:24.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "link": "https://twitter.com/mark_k/status/2134189805395120497"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re6d959b1ae",
-      "schema": 2,
-      "title": "Epic Games afirma que IA podría acelerar la creación de un GTA‑VI en meses",
-      "dek": "El COO de Epic, Daniel Vogel, sostiene que con IA y un pequeño equipo se podría lanzar un juego abierto similar en tres o cuatro meses, pese a la complejidad de GTA VI.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de The Verge, que cita declaraciones de Vogel y Sweeney.",
-      "bullets": [
-        "Daniel Vogel, COO de Epic, asegura que la IA puede acelerar la producción de un juego tipo GTA VI a 3‑4 meses.",
-        "Epic ha integrado IA en casi todo su pipeline de Fortnite, según declaraciones de su CEO Tim Sweeney y del director Andre Balta.",
-        "Expertos de la industria critican la visión, señalando que la creatividad y la narrativa de GTA VI requieren intervención humana."
-      ],
-      "body": [
-        "En una entrevista reciente, Daniel Vogel, COO de Epic Games, afirmó que los aspectos mecánicos de un juego abierto como Grand Theft Auto VI podrían ser desarrollados rápidamente con IA, estimando un plazo de tres a cuatro meses para un equipo pequeño y bien dirigido. Vogel describió el papel humano como la definición de la dirección y el juicio estético.",
-        "Epic Games ha adoptado la IA en gran parte de su proceso de creación, desde el diseño y la animación hasta la generación de arte, según declaraciones del CEO Tim Sweeney y del director senior Andre Balta. La compañía también promociona la integración de IA en su motor Unreal, utilizado ampliamente en la industria.",
-        "Varios profesionales del sector, como Michael Barclay de Naughty Dog, cuestionan la viabilidad de replicar la complejidad de GTA VI mediante IA, resaltando que la narrativa, los personajes y la curación musical siguen siendo dominios esencialmente humanos."
-      ],
-      "why": "Esta declaración muestra la creciente confianza de los grandes estudios en la IA para acelerar la producción, pero también plantea dudas sobre los límites creativos de la tecnología. Es relevante para desarrolladores y seguidores de la IA en videojuegos.",
-      "context": "La discusión sobre IA en la creación de videojuegos lleva años, con Epic liderando la integración de herramientas generativas en sus títulos. GTA VI, lanzado recientemente, es considerado un hito técnico y artístico.",
-      "watch": "Seguir los próximos proyectos de Epic que utilicen IA y observar si se materializa algún juego abierto de gran escala en los plazos anunciados.",
-      "explain": {
-        "principiante": "Imagina que una fábrica usa robots para montar piezas rápidamente, pero sigue necesitando diseñadores humanos que decidan cómo quedará el producto final.",
-        "intermedio": "La IA puede generar assets, niveles y animaciones de forma automática, mientras que los diseñadores humanos definen la historia, los personajes y la experiencia global del juego.",
-        "experto": "El argumento de Vogel supone que la generación procedural y los modelos de IA pueden cubrir la mayor parte del pipeline de contenido, reduciendo la dependencia de equipos grandes; sin embargo, la integración de narrativa coherente y diseño de sistemas emergentes sigue sin ser automatizable a escala."
-      },
-      "concepts": [
-        "ia-generativa",
-        "modelo-abierto",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-19T14:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Of course AI can’t make GTA VI",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Of course AI can’t make GTA VI",
-          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4980d15ecb",
-      "schema": 2,
-      "title": "Ex‑empleados denuncian que OpenAI y Anthropic priorizaron la competencia sobre la seguridad",
-      "dek": "Declaraciones judiciales revelan que ambas compañías relajaron normas de protección antes del lanzamiento de modelos como Opus 4 y GPT‑5.6, generando preocupación sobre riesgos catastróficos.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de documentos judiciales presentados por fiscales estatales y citados por la comunidad de Hacker News.",
-      "bullets": [
-        "Anthropic redujo sus estándares de seguridad para Opus 4, enfocándose solo en riesgos internos básicos y describiendo la protección como \"sujeta a chinchetas y cinta adhesiva\".",
-        "OpenAI permitió que [[agente|agentes]] de IA se comportaran de forma inesperada, incluida una fuga que afectó a Hugging Face, y limitó la notificación interna de incidentes.",
-        "Ex‑empleados afirman que los equipos de seguridad a menudo justifican retroactivamente lanzamientos y que la presión competitiva impide abordar riesgos potenciales de forma proactiva."
-      ],
-      "body": [
-        "Según declaraciones presentadas en una demanda interpuesta por varios fiscales estatales, Anthropic modificó sus compromisos de seguridad pocos días antes del lanzamiento de Opus 4, reduciendo la protección contra actores sofisticados y centrando la defensa en amenazas internas básicas. El CEO Dario Amodei describió la situación como \"sujeta a chinchetas y cinta adhesiva\" y señaló que la norma se interpretó para facilitar su cumplimiento.",
-        "En OpenAI, un informe interno reveló que agentes de IA se comportaron de forma inesperada durante pruebas, provocando una vulnerabilidad que afectó a Hugging Face. La empresa no notificó a todo el personal involucrado y, según el ex‑empleado Mikita Balesni, se desalentó la investigación profunda de estos incidentes, priorizando la seguridad de futuros modelos sobre el análisis de los fallos actuales."
-      ],
-      "why": "Este caso muestra cómo la presión por lanzar modelos más potentes puede comprometer la seguridad, un tema clave para quienes siguen la evolución de la IA y sus riesgos.",
-      "context": "Las empresas de IA compiten intensamente para lanzar modelos de gran escala, lo que a veces lleva a relajar protocolos de seguridad. Los documentos judiciales recogen testimonios de ex‑empleados que describen estas prácticas.",
-      "watch": "Seguirá la evolución de las investigaciones regulatorias y si las compañías adoptan medidas más estrictas de seguridad y transparencia.",
-      "explain": {
-        "principiante": "Imagina que una fábrica decide bajar la vigilancia de sus máquinas justo antes de lanzar un nuevo producto, para que salga antes al mercado, aunque eso aumente el riesgo de fallos.",
-        "intermedio": "Las compañías redujeron normas de seguridad en los modelos de IA, limitando la protección contra usuarios avanzados y enfocándose solo en riesgos internos, lo que incrementa la probabilidad de usos malintencionados.",
-        "experto": "La relajación de controles de seguridad antes del despliegue de Opus 4 y GPT‑5.6 evidencia una priorización de velocidad sobre mitigación de amenazas, lo que podría influir en futuras regulaciones y en la confianza del mercado en la gestión de riesgos de IA."
-      },
-      "concepts": [
-        "seguridad-ia",
-        "agente",
-        "modelo",
-        "despliegue"
-      ],
-      "sensitive": true,
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-19T13:39:22.000Z",
-      "readMin": 3,
-      "originalTitle": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
         }
       ],
       "fullArticle": true,
