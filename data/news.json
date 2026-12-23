@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:15:26.338Z",
+  "generatedAt": "2026-12-23T07:15:30.501Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -202,6 +202,160 @@
           "source": "OpenAI",
           "title": "An update on OpenAI’s approach to safety cases",
           "link": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1f2a872a86",
+      "schema": 2,
+      "title": "Cloudflare elimina la afirmación de que no entrena LLMs con datos de clientes",
+      "dek": "La página de Responsible AI de Cloudflare quitó la frase que aseguraba que sus modelos no se entrenan con la información de los usuarios.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Se basa en capturas de pantalla de la página web archivadas en archive.org.",
+      "bullets": [
+        "El 8 de diciembre la sección Responsible AI indicaba que Cloudflare no entrenaba [[llm|LLMs]] con datos de clientes.",
+        "Una semana después, el 15 de diciembre, la frase desapareció de la página sin explicación oficial.",
+        "No se ha publicado información sobre qué modelos sí utilizan datos de usuarios ni bajo qué condiciones."
+      ],
+      "body": [
+        "El 8 de diciembre la página de Responsible AI de Cloudflare contenía un párrafo que aseguraba que la empresa no entrenaba grandes modelos de lenguaje con los datos de sus clientes, evitando así preocupaciones sobre su uso. La captura archivada muestra el texto exacto. Una semana después, el 15 de diciembre, la misma página había sido modificada y la frase había sido eliminada, según otra captura de archive.org. No se ha emitido comunicado oficial que explique el cambio ni se ha detallado qué modelos, si los hay, sí utilizan datos de usuarios. La comunidad de Hacker News ha señalado la ausencia de información y ha preguntado qué LLMs podrían estar entrenándose con esos datos.",
+        "Hasta la fecha, Cloudflare no ha aclarado si sigue manteniendo la política de no [[entrenamiento|entrenar]] LLMs con datos de clientes o si ha adoptado una práctica distinta. La falta de transparencia genera incertidumbre entre los usuarios que confían en la empresa para proteger la privacidad de su información. La empresa sigue ofreciendo servicios de seguridad y rendimiento, pero el cambio en la política de datos plantea dudas sobre la gestión de la información en sus productos de IA."
+      ],
+      "why": "Esta modificación afecta a clientes que confían en la promesa de privacidad de Cloudflare y a profesionales que evalúan riesgos de uso de datos en servicios de IA. Entender la política de entrenamiento es clave para decidir si usar sus soluciones.",
+      "context": "Cloudflare ha desarrollado productos de IA que incluyen modelos de lenguaje para mejorar sus servicios. La transparencia sobre el uso de datos es un tema recurrente en la industria, especialmente tras regulaciones de privacidad.",
+      "watch": "Observar si Cloudflare publica una nueva política de datos o aclara qué modelos utilizan información de clientes.",
+      "explain": {
+        "principiante": "Antes Cloudflare decía que no usaba la información de sus usuarios para enseñar a sus robots de texto, pero ahora ha quitado esa frase, dejando dudas sobre si sí lo hace.",
+        "intermedio": "La empresa retiró la declaración de que sus LLMs no se entrenan con datos de clientes, lo que sugiere un posible cambio en la práctica de entrenamiento o una revisión de la política de privacidad.",
+        "experto": "La eliminación del aviso implica que Cloudflare podría estar incorporando datos de clientes en el fine‑tuning de sus modelos propietarios o de terceros, lo que plantea cuestiones de cumplimiento con normativas de protección de datos y de gestión de riesgos de filtración de información sensible."
+      },
+      "concepts": [
+        "entrenamiento",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-23T00:28:03.000Z",
+      "readMin": 3,
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "link": "https://news.ycombinator.com/item?id=51016411"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r21babb00ff",
+      "schema": 2,
+      "title": "Grammarly paga entre 3 y 3,5 millones para cerrar demanda por su función Expert Review",
+      "dek": "La empresa acordó compensar a los expertos cuyos nombres usó sin permiso y establecer nuevas políticas de consentimiento.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge que cita a la empresa y al abogado de los demandantes.",
+      "bullets": [
+        "Grammarly acordó pagar entre 3 M$ y 3,5 M$ a los expertos citados sin autorización en la función Expert Review.",
+        "La función se desactivó en marzo tras la publicación del reportaje de The Verge.",
+        "El acuerdo incluye obligaciones de consentimiento, compensación y creación de un panel asesor para futuros usos de nombres."
+      ],
+      "body": [
+        "Grammarly, a través de su empresa matriz Superhuman, ha aceptado un acuerdo de entre 3 millones y 3,5 millones de dólares para resolver una demanda colectiva presentada por Julia Angwin y otros expertos. La acción legal alegaba violaciones de derechos de privacidad y de publicidad al usar nombres de expertos sin su consentimiento en la función de IA \"Expert Review\".",
+        "La compañía retiró la función Expert Review en marzo, antes de que se presentara la demanda, y ha anunciado que cualquier futura reincorporación requerirá el consentimiento previo de los expertos, una compensación acordada y una divulgación clara del uso de sus nombres. Además, el acuerdo obliga a crear un panel asesor de expertos para guiar la integración de sus aportaciones en los productos de Grammarly.",
+        "El abogado de los demandantes, Peter Romer‑Friedman, señaló que la cantidad del acuerdo supera 4,5 veces los ingresos que Grammarly obtuvo con la función mientras estuvo disponible. El CEO de Superhuman, Shishir Mehrotra, describió Expert Review como una característica con escaso uso y confirmó el compromiso de respetar los derechos de los expertos en futuros desarrollos."
+      ],
+      "why": "Este caso muestra la importancia de respetar los derechos de imagen y consentimiento al integrar a expertos en productos de IA, un tema relevante para desarrolladores y usuarios de herramientas de escritura asistida.",
+      "context": "Grammarly había lanzado Expert Review, una función que ofrecía sugerencias de escritura atribuidas a expertos reales, pero sin su autorización. La falta de control sobre el uso de nombres provocó la demanda por violación de derechos de privacidad y publicidad.",
+      "watch": "Vigilará si Grammarly reinstala la función bajo las nuevas condiciones y cómo evoluciona el panel asesor de expertos.",
+      "explain": {
+        "principiante": "Imagina que una app de corrección usa el nombre de un profesor sin preguntarle; ahora la empresa le paga por haberlo hecho sin permiso y promete pedir permiso antes de volver a usarlo.",
+        "intermedio": "Grammarly utilizó IA para ofrecer revisiones etiquetadas con nombres de expertos sin su consentimiento, lo que infringió leyes de derechos de publicidad. El acuerdo incluye cláusulas de consentimiento previo, compensación y un panel asesor para evitar futuras infracciones.",
+        "experto": "El acuerdo establece políticas programáticas de tres años que obligan a obtener consentimiento, compensar y responder a notificaciones de uso no autorizado, lo que podría sentar precedentes regulatorios para productos de IA que empleen identidades de terceros."
+      },
+      "concepts": [
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-22T22:54:35.000Z",
+      "readMin": 3,
+      "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra6e8715b58",
+      "schema": 2,
+      "title": "Mistral lanza nivel Max‑Tier con $1.8 k de uso en Vibe",
+      "dek": "El nuevo nivel Max‑Tier permite acceso completo a Vibe, con límites de uso bajo la política de fair usage y precios pay‑as‑you‑go.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Mistral.",
+      "bullets": [
+        "Max‑Tier ofrece acceso ilimitado a Vibe, sujeto a límites de uso razonable y los Términos de Servicio.",
+        "El modelo de precios sigue siendo pay‑as‑you‑go, con tarifas por [[token|token]] y descuentos por procesamiento por lotes.",
+        "Incluye herramientas como Vibe CLI, plugins para IDE, modo voz y conectores beta para integrar con Notion, Slack y otros."
+      ],
+      "body": [
+        "Mistral ha anunciado la creación de un nuevo nivel llamado Max‑Tier, que brinda acceso completo a su plataforma Vibe para tareas de programación y trabajos de larga duración. El uso está regulado por límites de fair usage y los Términos de Servicio de la compañía.",
+        "El modelo de precios se mantiene en modalidad pay‑as‑you‑go para todos los modelos de Mistral, con tarifas diferenciadas por token de entrada y salida, y descuentos para procesamiento por lotes. No se establece un precio fijo para el nivel Max‑Tier, sino que el coste depende del consumo real, que en el anuncio se menciona como $1.8 k de uso.",
+        "Vibe se ofrece a través de varias interfaces: una versión web, una CLI para terminal, plugins para VS Code y JetBrains, y un modo voz. Además, incluye funcionalidades como carga de documentos, programación de tareas, generación de imágenes y conectores beta para integrar herramientas empresariales."
+      ],
+      "why": "Este anuncio amplía las posibilidades de desarrollo autónomo y de integración de IA en entornos de programación, relevante para desarrolladores y equipos que buscan automatizar flujos de trabajo con IA.",
+      "context": "Mistral ya ofrece planes Free, Pro, Team y Enterprise con diferentes límites y características. Vibe es su entorno de IA para codificación y tareas multimodales, accesible mediante [[api|API]] y herramientas locales.",
+      "watch": "Será importante seguir la evolución de los límites de fair usage y la adopción de los conectores beta, así como cualquier ajuste en la política de precios.",
+      "explain": {
+        "principiante": "Imagina Vibe como un asistente de programación que puedes usar en el navegador o en tu editor de código, y que cobra según cuánto lo utilices, como si pagaras por kilovatios de electricidad.",
+        "intermedio": "Vibe combina un modelo de lenguaje grande con herramientas de integración (CLI, plugins, conectores) y se factura por token consumido, con descuentos por procesamiento por lotes y límites de uso razonable.",
+        "experto": "El nivel Max‑Tier mantiene la arquitectura pay‑as‑you‑go de Mistral, permitiendo acceso ilimitado bajo fair usage, lo que facilita despliegues a gran escala y la integración de flujos de trabajo multimodales mediante APIs y conectores [[mcp|MCP]]."
+      },
+      "concepts": [
+        "api",
+        "token",
+        "agente-codigo",
+        "mcp"
+      ],
+      "sensitive": false,
+      "link": "https://mistral.ai/pricing/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-22T22:02:33.000Z",
+      "readMin": 3,
+      "originalTitle": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "link": "https://mistral.ai/pricing/"
         }
       ],
       "fullArticle": true,
@@ -3133,57 +3287,6 @@
           "source": "Xataka",
           "title": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
           "link": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7da12360cf",
-      "schema": 2,
-      "title": "Red.es confirma acceso no autorizado a sus sistemas",
-      "dek": "La entidad pública ha activado protocolos de contención y no ha detectado exfiltración de datos personales.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Red.es ha comunicado el incidente a través de su propio comunicado oficial.",
-      "bullets": [
-        "Red.es detectó un acceso no autorizado y activó los protocolos de contención.",
-        "No se ha encontrado evidencia de exfiltración de datos personales hasta el momento.",
-        "Autoridades como la Policía Nacional, la AEPD y el CCN‑CERT han sido notificadas."
-      ],
-      "body": [
-        "Red.es, la empresa pública responsable de los dominios .es y de varias iniciativas de digitalización del Estado, ha confirmado que sufrió un acceso no autorizado en sus sistemas. Tras detectar la intrusión, la entidad activó sus protocolos de contención y detuvo el acceso, informando a las autoridades competentes.",
-        "En el comunicado se indica que, hasta la fecha, no se ha detectado exfiltración de datos personales y que se está trabajando para restablecer los servicios afectados. La Policía Nacional, la Agencia Española de Protección de Datos y el Centro Criptológico Nacional han sido puestos al corriente del incidente.",
-        "Red.es desempeña un papel clave en la infraestructura digital del país, gestionando dominios .es, la red académica RedIRIS y programas como el Kit Digital. Por ello, cualquier vulnerabilidad en sus sistemas puede repercutir en administraciones, empresas y universidades."
-      ],
-      "why": "El incidente muestra la vulnerabilidad de infraestructuras críticas del Estado, lo que interesa a profesionales de ciberseguridad y a quienes dependen de los servicios digitales públicos.",
-      "context": "En las últimas semanas se han registrado varios ciberataques contra organismos españoles, como Renfe o la Agencia Tributaria, lo que ha puesto de relieve la creciente amenaza de intrusiones en la administración pública.",
-      "watch": "Será relevante seguir la evolución de la investigación para saber si se identifican los vectores de ataque y si se confirma alguna participación de agentes de IA.",
-      "explain": {
-        "principiante": "Es como si alguien entrara sin permiso a la oficina central de una empresa y, al darse cuenta, cerrara la puerta antes de que se lleve documentos importantes.",
-        "intermedio": "Un acceso no autorizado indica que un atacante logró superar las defensas perimetrales de Red.es; los protocolos de contención buscan aislar la brecha y evitar la fuga de datos.",
-        "experto": "El incidente subraya la necesidad de reforzar la segmentación de redes y la monitorización de anomalías en entornos críticos, especialmente en la interconexión de sistemas gubernamentales."
-      },
-      "concepts": [
-        "interconexion",
-        "despliegue"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-20T07:02:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
-          "link": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado"
         }
       ],
       "fullArticle": true,
