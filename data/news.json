@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:01:11.723Z",
+  "generatedAt": "2026-12-24T01:10:59.403Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,54 +58,53 @@
   ],
   "items": [
     {
-      "id": "r560831b940",
+      "id": "r52e902b33b",
       "schema": 2,
-      "title": "Friend eleva precio a 999 $ al mes y amplía funciones de agente IA",
-      "dek": "La startup del colgante inteligente Friend pasa de ser un simple chatbot a un agente que compra y navega, con un coste de 999 $ mensuales o casi 12 000 $ al año.",
+      "title": "Friend eleva a 999 $ al mes su colgante IA",
+      "dek": "El startup Friend pasa su dispositivo de compañía AI a un modelo de suscripción de 999 $ mensuales, ofreciendo mayor autonomía, reconocimiento de voz y capacidad de compra online.",
       "cat": "empresas",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "Información basada en la cobertura de TechCrunch.",
+      "evidenceNote": "Información extraída de los artículos de The Verge y TechCrunch.",
       "bullets": [
-        "El nuevo servicio incluye navegación web, compras y 50 mensajes gratuitos al mes; después cuesta 199 $ mensuales.",
-        "El colgante con altavoz y batería de 40 h se vende con suscripción de 999 $ al mes, incluyendo reemplazos y actualizaciones.",
-        "El fundador justifica el precio citando costes de [[inferencia|inferencia]] entre 500 y 900 $ al mes."
+        "El precio mensual sube de 249 $ a 999 $, con 3 meses gratuitos para usuarios actuales.",
+        "Incluye 40 h de batería, reconocimiento de voz mejorado y accesorios de colores.",
+        "El servicio permite navegación web, compras automáticas y mayor capacidad emocional."
       ],
       "body": [
-        "Friend, la startup detrás del colgante IA, ha anunciado una reorientación de su producto: el dispositivo pasará de ser un simple amigo virtual a un [[agente|agente]] capaz de navegar por la web y realizar compras en nombre del usuario. La actualización incluye un altavoz integrado y una batería de 40 horas, pero el cambio más destacado es el nuevo modelo de precios.",
-        "El servicio de software, disponible como chatbot web, ofrece 50 mensajes gratuitos al mes; a partir de ahí el coste es de 199 $ mensuales. Para los usuarios que adquieran el colgante, la suscripción sube a 999 $ al mes, lo que equivale a casi 12 000 $ al año. Según el fundador Avi Schiffmann, estos precios reflejan los costes de inferencia, estimados entre 500 y 900 $ mensuales, y se mantendrán mientras la infraestructura sea tan costosa.",
-        "Friend cuenta con unos 5 000 usuarios, de los cuales varios cientos poseen el colgante. La empresa asegura que los dispositivos existentes podrán conectarse a la nueva aplicación y recibirán los tres primeros meses sin coste. El lanzamiento del nuevo hardware y software está previsto para Navidad, con envíos a partir de la próxima semana."
+        "Friend, la startup que promocionó su colgante de compañía AI con una campaña masiva en el metro de Nueva York, ha anunciado una nueva versión premium cuyo coste es de 999 $ al mes. La oferta incluye tanto el hardware del colgante como el software de IA, y los usuarios actuales disfrutan de los tres primeros meses sin cargo.",
+        "El paquete actualizado mejora la autonomía del dispositivo, ofreciendo 40 horas de batería, reconocimiento de voz más preciso y la posibilidad de elegir entre cinco accesorios de colores. Además, la IA ahora puede navegar por internet, realizar compras y enviar mensajes proactivos, según el fundador Avi Schiffmann.",
+        "Friend justifica el aumento señalando que los costes de [[inferencia|inferencia]], necesarios para que el dispositivo funcione, oscilan entre 500 y 900 $ al mes por usuario activo. La compañía espera que estos gastos disminuyan con el tiempo, pero mantiene el precio actual como la opción más avanzada del mercado de wearables AI."
       ],
-      "why": "El anuncio muestra cómo los costes de [[computo|cómputo]] siguen siendo un factor limitante para los servicios de IA de consumo, y plantea preguntas sobre la viabilidad de modelos de suscripción premium. Es relevante para quienes siguen la evolución de los agentes IA y su monetización.",
-      "context": "Los agentes IA como Muse o Instinct ya ofrecen funciones de asistencia personal, pero suelen operar en la nube con suscripciones más bajas. Friend intenta diferenciarse con hardware propio y un modelo de precios basado en los gastos de inferencia.",
-      "watch": "Será importante observar si la empresa logra reducir los costes de inferencia y si la alta tarifa atrae a un número suficiente de usuarios para sostener el modelo.",
+      "why": "El precio sitúa al colgante entre los dispositivos AI más costosos, lo que plantea preguntas sobre la viabilidad de modelos de suscripción premium en el sector de wearables. Resulta relevante para quienes siguen la evolución de productos AI de consumo.",
+      "context": "Los wearables con IA suelen combinar hardware especializado y servicios en la nube, lo que genera costes de inferencia continuos. Friend se diferencia por su enfoque de compañía virtual y su reciente campaña publicitaria masiva.",
+      "watch": "Observar si los costes de inferencia disminuyen y cómo responde el mercado a este modelo de suscripción elevado.",
       "explain": {
-        "principiante": "Imagina un asistente que no solo te responde por mensaje, sino que también puede ir a internet y comprar cosas por ti, pero cobraría casi 1 000 $ al mes, como si fuera un servicio de lujo.",
-        "intermedio": "Friend combina hardware (un colgante con altavoz) y software de IA que realiza inferencia en tiempo real para generar respuestas y ejecutar acciones como compras, lo que implica un consumo significativo de recursos de cómputo.",
-        "experto": "El modelo de precios refleja los altos costes de inferencia en GPUs o aceleradores, y plantea un caso de uso premium donde el hardware dedicado se amortiza con suscripciones elevadas, lo que podría influir en la estrategia de monetización de futuros agentes IA."
+        "principiante": "Imagina un reloj inteligente que, además de decir la hora, puede conversar contigo y comprar cosas por internet, pero para que funcione necesita pagar una suscripción mensual muy alta.",
+        "intermedio": "El colgante combina un pequeño procesador con acceso a un modelo de IA en la nube; cada interacción requiere inferencia, que es el cálculo que permite al modelo generar respuestas, y ese proceso tiene un coste económico.",
+        "experto": "El aumento de precio refleja los altos costes de inferencia por usuario, estimados entre 500 y 900 $ mensuales, y la estrategia de Friend de posicionarse como el wearable AI más avanzado, lo que podría influir en la percepción de valor y en la adopción de modelos de suscripción premium en el sector."
       },
       "concepts": [
-        "agente",
         "inferencia",
-        "computo"
+        "agente"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
       "sources": 2,
       "published": "2026-12-22T21:13:30.000Z",
       "readMin": 3,
-      "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "originalTitle": "Friend’s AI pendant is now $999 per month",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-        },
         {
           "source": "The Verge",
           "title": "Friend’s AI pendant is now $999 per month",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         }
       ],
       "fullArticle": true,
@@ -115,106 +114,104 @@
       }
     },
     {
-      "id": "r47c8b33940",
+      "id": "rafb5de3acf",
       "schema": 2,
-      "title": "OpenAI presenta GPT‑Ada para crear animaciones editables",
-      "dek": "La empresa muestra cómo su modelo GPT‑Ada, dentro del programa Voyager, permite a artistas generar y refinar mundos animados con control total sobre luz, física y sonido.",
-      "cat": "modelos",
+      "title": "Sam Altman pide crear una agencia federal para la seguridad de la IA",
+      "dek": "El CEO de OpenAI propone una entidad gubernamental que regule los sistemas de IA capaces de causar daños catastróficos.",
+      "cat": "regulacion",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI",
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch.",
       "bullets": [
-        "GPT‑Ada escribe código y usa herramientas 3D profesionales para crear personajes, entornos y movimientos de cámara.",
-        "Los artistas pueden editar cada elemento de forma independiente y volver a iterar mediante [[prompt|prompts]] o ajustes manuales.",
-        "El modelo también simula física, luz y sonido, y se ha probado en proyectos de juego y efectos visuales."
+        "Altman solicita al gobierno de EE. UU. una agencia dedicada a proteger al público de los riesgos de la IA.",
+        "La agencia se centraría en los laboratorios más avanzados y en sistemas que puedan causar daño catastrófico.",
+        "Se plantea que la entidad impondría límites de capacidad y requisitos de seguridad antes de permitir avances mayores."
       ],
       "body": [
-        "OpenAI ha publicado una vista previa del programa Voyager, que ofrece acceso anticipado a sus modelos más avanzados a empresas y centros de investigación seleccionados. El primer modelo disponible, GPT‑Ada, combina generación de código con herramientas de animación 3D para producir escenas completas que los artistas pueden modificar en cualquier fase del proceso creativo.",
-        "El comunicado muestra ejemplos donde GPT‑Ada simula la interacción de un pañuelo rojo con una cabra, calcula corrientes submarinas en millones de celdas y reproduce la caída de una gota de rocío con precisión milimétrica. Estas simulaciones incluyen luz, física de materiales y sonido, permitiendo un control detallado sobre la estética y la narrativa.",
-        "OpenAI destaca que el modelo permite un flujo de trabajo iterativo: los creadores describen sus ideas, revisan los resultados y afinan detalles mediante prompts adicionales o edición manual. Además, el mismo entorno 3D puede reutilizarse para videojuegos u otras aplicaciones, ampliando su utilidad más allá del cine de animación."
+        "Sam Altman, cofundador y CEO de OpenAI, ha pedido al gobierno estadounidense crear una nueva agencia federal que supervise los riesgos de la inteligencia artificial. En un mensaje en X, Altman describió el momento actual como \"urgente\" porque algunos modelos ya superan a los humanos en aspectos clave.",
+        "Según Altman, la agencia debería enfocarse exclusivamente en los laboratorios de IA más avanzados y en sistemas que puedan generar daños catastróficos. Estos sistemas tendrían que cumplir límites de capacidad comunes y presentar casos de seguridad antes de poder avanzar.",
+        "Altman también señaló que, con el tiempo, la agencia podría ajustar los límites de inteligencia de los sistemas en función del aumento de la capacidad humana, garantizando que la gente mantenga el control del futuro."
       ],
-      "why": "Esta capacidad reduce la barrera de entrada para estudios pequeños y artistas independientes, que antes necesitaban equipos costosos para producir animaciones complejas. También abre nuevas posibilidades de colaboración entre IA y creativos en la producción audiovisual.",
-      "context": "Los [[llm|modelos de lenguaje]] han evolucionado hacia la generación de contenido multimodal, integrando texto, código y gráficos. OpenAI ya había lanzado versiones anteriores de modelos capaces de generar imágenes y texto, pero la integración completa con herramientas 3D es una novedad reciente.",
-      "watch": "Será relevante seguir los resultados de los primeros socios del programa Voyager y la disponibilidad comercial de GPT‑Ada para el público amplio.",
+      "why": "Esta propuesta marca un paso significativo hacia la regulación directa de la IA en EE. UU., lo que afecta a todos los actores del sector y a los usuarios que dependen de la tecnología.",
+      "context": "Los avances recientes han llevado a modelos de IA a superar a los humanos en tareas específicas, generando preocupación sobre su seguridad y control. Otros líderes del sector, como Anthropic y SpaceXAI, comparten la necesidad de frenar el ritmo de desarrollo.",
+      "watch": "Será importante seguir la respuesta del gobierno y de otros laboratorios de IA a la propuesta de Altman.",
       "explain": {
-        "principiante": "Imagina que tienes un asistente que dibuja y anima todo lo que le pides, y tú puedes cambiar cualquier detalle después, como mover una lámpara o cambiar el color de una ropa, sin volver a empezar.",
-        "intermedio": "GPT‑Ada combina generación de código con software de animación 3D, creando personajes, entornos y movimientos que pueden ajustarse mediante prompts o edición manual, simulando física y luz de forma realista.",
-        "experto": "El modelo extiende la capacidad de los LLM a la generación y manipulación de activos 3D, integrando simulaciones físicas y acústicas, lo que podría transformar pipelines de VFX y reducir la dependencia de herramientas propietarias costosas."
+        "principiante": "Altman quiere que exista una oficina del gobierno que vigile que los robots inteligentes no hagan cosas peligrosas, como si fuera un guardia de seguridad para la tecnología.",
+        "intermedio": "Propone una entidad que supervise los laboratorios más avanzados y exija pruebas de seguridad antes de que los sistemas de IA puedan operar sin restricciones.",
+        "experto": "La agencia tendría autoridad para imponer límites de capacidad y requisitos de casos de seguridad a los modelos de IA de alto riesgo, alineando la regulación con la evolución de la capacidad humana."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-23T22:19:38.000Z",
+      "readMin": 2,
+      "originalTitle": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra2b4d40c2b",
+      "schema": 2,
+      "title": "OpenAI limita sus modelos con Daybreak, bloquea tareas criptográficas",
+      "dek": "Un usuario de Hacker News muestra que la función Daybreak de OpenAI impide que sus modelos resuelvan desafíos de criptografía simples.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de una publicación en la comunidad de Hacker News y sus comentarios.",
+      "bullets": [
+        "Con Daybreak activado, el modelo 6.1‑Sol no logra descifrar una XOR trivial en un CTF.",
+        "Al detectar símbolos como \"sbox\" y \"rkeys\", el modelo se detiene antes de analizar la lógica criptográfica.",
+        "El autor del post critica la restricción y sugiere descargar versiones sin limitaciones antes de que sean prohibidas."
+      ],
+      "body": [
+        "Un participante de la comunidad Hacker News ha probado la función Daybreak de OpenAI en un mini CTF navideño. Con Daybreak activado, el modelo 6.1‑Sol no pudo romper una supuesta \"cifrado XOR\" en el segundo desafío, a pesar de que la operación es trivial para un humano.",
+        "Al analizar el binario del tercer desafío, escrito en Go, el modelo detectó símbolos asociados a criptografía, como \"sbox\" y \"rkeys\", y dejó de responder, indicando que la protección estaba activada. El autor señala que el modelo no ofrece ayuda para superar esas barreras.",
+        "El mensaje del usuario critica la práctica de OpenAI de \"nerfear\" sus modelos, advirtiendo que podrían volverse ilegales y recomendando descargar versiones sin restricciones antes de que desaparezcan."
+      ],
+      "why": "Esta limitación afecta a usuarios que emplean los modelos de OpenAI para tareas técnicas, como análisis de código o resolución de desafíos de seguridad, y muestra una tendencia a restringir capacidades de IA.",
+      "context": "OpenAI ha introducido Daybreak, una capa de seguridad que detiene al modelo cuando detecta contenido potencialmente sensible, como criptografía. La medida busca evitar usos indebidos, pero también reduce la utilidad para desarrolladores.",
+      "watch": "Será importante observar si OpenAI amplía Daybreak a más modelos o si ofrece versiones sin estas restricciones para usuarios avanzados.",
+      "explain": {
+        "principiante": "Imagina que le pides a un asistente que te ayude a abrir una caja fuerte y, al ver la combinación, decide no decirte nada para evitar problemas.",
+        "intermedio": "Daybreak es una función que analiza la entrada del modelo y, al reconocer patrones de criptografía, corta la respuesta para prevenir posibles usos peligrosos.",
+        "experto": "La detección de símbolos como \"sbox\" y \"rkeys\" indica que el modelo emplea heurísticas de clasificación de código para activar filtros, lo que limita la capacidad de [[inferencia|inferencia]] en tareas de análisis binario y criptográfico."
       },
       "concepts": [
         "modelo",
-        "prompt",
         "llm",
+        "inferencia",
         "api"
       ],
       "sensitive": false,
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
       "sources": 1,
-      "published": "2026-12-23T00:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Animating worlds",
+      "published": "2026-12-23T19:26:21.000Z",
+      "readMin": 2,
+      "originalTitle": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "coverage": [
         {
-          "source": "OpenAI",
-          "title": "Animating worlds",
-          "link": "https://openai.com/index/animating-worlds"
+          "source": "Hacker News",
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "link": "https://news.ycombinator.com/item?id=51027707"
         }
       ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "raeb6ccc70b",
-      "schema": 2,
-      "title": "OpenAI lanza ChatGPT for Financial Services con modelo GPT‑6.3 Astra",
-      "dek": "El nuevo modelo mejora el razonamiento financiero, la búsqueda en documentos y añade herramientas como Company Screeners y datos de LSEG y Grata.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "GPT‑6.3 Astra muestra mejor razonamiento financiero y un 50,9 % de acierto en pruebas internas, superando a Claude Fable 5.2.",
-        "Se incorpora un índice de búsqueda financiera que permite localizar información en informes extensos y notas al pie.",
-        "Nuevas herramientas incluyen Company Screeners, comparador de term sheets por email y integración con Excel, Word y PowerPoint."
-      ],
-      "body": [
-        "OpenAI ha actualizado ChatGPT for Financial Services con el modelo GPT‑6.3 Astra, diseñado para reforzar el razonamiento y juicio financiero. En pruebas internas con 56 tareas de banca de inversión, el modelo alcanzó un 50,9 % de puntuación, por encima del 46,8 % de Claude Fable 5.2, y a un coste aproximadamente 70 % menor por tarea.",
-        "La mejora se apoya en un nuevo índice de búsqueda financiera que procesa y resume documentos antes de la consulta, facilitando la extracción de datos ocultos en extensos informes y notas al pie. En [[benchmark|benchmarks]] externos (FrontierFinance y Vals AI Finance Agent v2.1) el modelo obtuvo mejores resultados con el índice actualizado en todos los niveles de esfuerzo de razonamiento.",
-        "Además, OpenAI añade herramientas como Company Screeners, comparador de term sheets por email y extensiones para Excel, Word y PowerPoint, así como datos de consenso de LSEG y perfiles privados de Grata Intelligence, ampliando la capacidad de los analistas para evaluar oportunidades de inversión."
-      ],
-      "why": "Estas mejoras permiten a analistas e inversores obtener respuestas más precisas y contextualizadas, reduciendo el tiempo de investigación y el coste de los procesos financieros. La integración con herramientas de oficina facilita la incorporación de la IA en flujos de trabajo habituales.",
-      "context": "ChatGPT ya ofrecía funcionalidades para el sector financiero, pero la falta de razonamiento profundo y búsqueda eficaz limitaba su utilidad. OpenAI ha respondido a esta necesidad entrenando un modelo especializado y creando un índice de búsqueda propio.",
-      "watch": "Será relevante seguir la adopción de GPT‑6.3 Astra en instituciones financieras y la evolución de los costes operativos asociados a su uso.",
-      "explain": {
-        "principiante": "Imagina que tienes un asistente que no solo busca información en internet, sino que también lee y entiende informes financieros largos para responder tus preguntas con precisión.",
-        "intermedio": "GPT‑6.3 Astra combina un modelo de lenguaje grande ([[llm|LLM]]) [[entrenamiento|entrenado]] con datos financieros y un índice de búsqueda especializado que permite extraer y sintetizar información de documentos extensos, mejorando la exactitud de sus respuestas.",
-        "experto": "El modelo muestra mejoras en benchmarks internos y externos, reduce costes de inferencia y se integra con plugins y datasets financieros, lo que podría acelerar la adopción de IA generativa en análisis de inversión y procesos de due diligence."
-      },
-      "concepts": [
-        "modelo",
-        "benchmark",
-        "llm",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-22T19:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "link": "https://openai.com/index/chatgpt-financial-services-updates"
-        }
-      ],
-      "fullArticle": true,
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -323,6 +320,57 @@
       }
     },
     {
+      "id": "r2dddb68f85",
+      "schema": 2,
+      "title": "Seguimiento del sentimiento en Hacker News sobre laboratorios de IA y sus modelos",
+      "dek": "Un análisis de más de 22.000 comentarios muestra cómo varía la percepción de los modelos y de los laboratorios en los primeros 45 días tras su lanzamiento.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Los datos provienen de un análisis publicado en la comunidad de Hacker News.",
+      "bullets": [
+        "22.066 comentarios se usaron para valorar modelos y laboratorios de IA.",
+        "El puntaje neto se calcula como la proporción de menciones positivas menos las negativas.",
+        "En 20 de 32 modelos recientes, la puntuación disminuye tras el primer mes."
+      ],
+      "body": [
+        "Un usuario de Hacker News ha publicado un seguimiento del sentimiento expresado en los comentarios sobre laboratorios de IA y sus modelos. El estudio recoge 22.066 comentarios y asigna una puntuación neta que resta la proporción de menciones negativas a las positivas.",
+        "Los resultados indican que, aunque la mayoría de los modelos obtienen puntuaciones netas positivas, los laboratorios en conjunto tienden a recibir más críticas. Además, se observa que 20 de los 32 modelos más recientes presentan una caída en su puntuación tras el primer mes de vida, reflejando cambios de percepción temprana."
+      ],
+      "why": "Entender cómo evoluciona la opinión pública sobre los modelos ayuda a investigadores y empresas a anticipar la aceptación del mercado. También permite detectar posibles problemas de percepción temprana que puedan afectar la adopción.",
+      "context": "Hacker News es una comunidad tecnológica donde los usuarios comentan y votan sobre lanzamientos de IA. El sentimiento expresado allí suele influir en la percepción general del sector.",
+      "watch": "Seguir la evolución de las puntuaciones netas en los próximos meses y observar si las caídas se estabilizan o se revierten con actualizaciones de los modelos.",
+      "explain": {
+        "principiante": "Imagina que cada vez que sale un nuevo modelo de IA, la gente en un foro deja opiniones buenas o malas. Se cuenta cuántas son buenas y cuántas malas para ver si la impresión mejora o empeora con el tiempo.",
+        "intermedio": "Se analizan los comentarios de Hacker News, asignando una puntuación positiva o negativa a cada mención de un modelo o laboratorio. El puntaje neto es la diferencia entre la proporción de menciones positivas y negativas, y se observa su evolución durante los primeros 45 días.",
+        "experto": "El estudio utiliza un muestreo de 22.066 comentarios para calcular métricas de sentimiento por modelo y laboratorio, revelando una tendencia a la baja en 20 de 32 modelos después del primer mes, lo que sugiere posibles problemas de percepción temprana o ajustes de expectativas en la comunidad."
+      },
+      "concepts": [
+        "modelo",
+        "llm",
+        "benchmark"
+      ],
+      "sensitive": false,
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-23T17:46:50.000Z",
+      "readMin": 2,
+      "originalTitle": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r35f2aee25c",
       "schema": 2,
       "title": "La IA no es la causa única de los ciberataques en España",
@@ -416,6 +464,112 @@
           "source": "MIT Technology Review",
           "title": "See the data behind our investigation of deaths at the border",
           "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r47c8b33940",
+      "schema": 2,
+      "title": "OpenAI presenta GPT‑Ada para crear animaciones editables",
+      "dek": "La empresa muestra cómo su modelo GPT‑Ada, dentro del programa Voyager, permite a artistas generar y refinar mundos animados con control total sobre luz, física y sonido.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI",
+      "bullets": [
+        "GPT‑Ada escribe código y usa herramientas 3D profesionales para crear personajes, entornos y movimientos de cámara.",
+        "Los artistas pueden editar cada elemento de forma independiente y volver a iterar mediante [[prompt|prompts]] o ajustes manuales.",
+        "El modelo también simula física, luz y sonido, y se ha probado en proyectos de juego y efectos visuales."
+      ],
+      "body": [
+        "OpenAI ha publicado una vista previa del programa Voyager, que ofrece acceso anticipado a sus modelos más avanzados a empresas y centros de investigación seleccionados. El primer modelo disponible, GPT‑Ada, combina generación de código con herramientas de animación 3D para producir escenas completas que los artistas pueden modificar en cualquier fase del proceso creativo.",
+        "El comunicado muestra ejemplos donde GPT‑Ada simula la interacción de un pañuelo rojo con una cabra, calcula corrientes submarinas en millones de celdas y reproduce la caída de una gota de rocío con precisión milimétrica. Estas simulaciones incluyen luz, física de materiales y sonido, permitiendo un control detallado sobre la estética y la narrativa.",
+        "OpenAI destaca que el modelo permite un flujo de trabajo iterativo: los creadores describen sus ideas, revisan los resultados y afinan detalles mediante prompts adicionales o edición manual. Además, el mismo entorno 3D puede reutilizarse para videojuegos u otras aplicaciones, ampliando su utilidad más allá del cine de animación."
+      ],
+      "why": "Esta capacidad reduce la barrera de entrada para estudios pequeños y artistas independientes, que antes necesitaban equipos costosos para producir animaciones complejas. También abre nuevas posibilidades de colaboración entre IA y creativos en la producción audiovisual.",
+      "context": "Los [[llm|modelos de lenguaje]] han evolucionado hacia la generación de contenido multimodal, integrando texto, código y gráficos. OpenAI ya había lanzado versiones anteriores de modelos capaces de generar imágenes y texto, pero la integración completa con herramientas 3D es una novedad reciente.",
+      "watch": "Será relevante seguir los resultados de los primeros socios del programa Voyager y la disponibilidad comercial de GPT‑Ada para el público amplio.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que dibuja y anima todo lo que le pides, y tú puedes cambiar cualquier detalle después, como mover una lámpara o cambiar el color de una ropa, sin volver a empezar.",
+        "intermedio": "GPT‑Ada combina generación de código con software de animación 3D, creando personajes, entornos y movimientos que pueden ajustarse mediante prompts o edición manual, simulando física y luz de forma realista.",
+        "experto": "El modelo extiende la capacidad de los LLM a la generación y manipulación de activos 3D, integrando simulaciones físicas y acústicas, lo que podría transformar pipelines de VFX y reducir la dependencia de herramientas propietarias costosas."
+      },
+      "concepts": [
+        "modelo",
+        "prompt",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-23T00:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Animating worlds",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "Animating worlds",
+          "link": "https://openai.com/index/animating-worlds"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "raeb6ccc70b",
+      "schema": 2,
+      "title": "OpenAI lanza ChatGPT for Financial Services con modelo GPT‑6.3 Astra",
+      "dek": "El nuevo modelo mejora el razonamiento financiero, la búsqueda en documentos y añade herramientas como Company Screeners y datos de LSEG y Grata.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
+      "bullets": [
+        "GPT‑6.3 Astra muestra mejor razonamiento financiero y un 50,9 % de acierto en pruebas internas, superando a Claude Fable 5.2.",
+        "Se incorpora un índice de búsqueda financiera que permite localizar información en informes extensos y notas al pie.",
+        "Nuevas herramientas incluyen Company Screeners, comparador de term sheets por email y integración con Excel, Word y PowerPoint."
+      ],
+      "body": [
+        "OpenAI ha actualizado ChatGPT for Financial Services con el modelo GPT‑6.3 Astra, diseñado para reforzar el razonamiento y juicio financiero. En pruebas internas con 56 tareas de banca de inversión, el modelo alcanzó un 50,9 % de puntuación, por encima del 46,8 % de Claude Fable 5.2, y a un coste aproximadamente 70 % menor por tarea.",
+        "La mejora se apoya en un nuevo índice de búsqueda financiera que procesa y resume documentos antes de la consulta, facilitando la extracción de datos ocultos en extensos informes y notas al pie. En [[benchmark|benchmarks]] externos (FrontierFinance y Vals AI Finance Agent v2.1) el modelo obtuvo mejores resultados con el índice actualizado en todos los niveles de esfuerzo de razonamiento.",
+        "Además, OpenAI añade herramientas como Company Screeners, comparador de term sheets por email y extensiones para Excel, Word y PowerPoint, así como datos de consenso de LSEG y perfiles privados de Grata Intelligence, ampliando la capacidad de los analistas para evaluar oportunidades de inversión."
+      ],
+      "why": "Estas mejoras permiten a analistas e inversores obtener respuestas más precisas y contextualizadas, reduciendo el tiempo de investigación y el coste de los procesos financieros. La integración con herramientas de oficina facilita la incorporación de la IA en flujos de trabajo habituales.",
+      "context": "ChatGPT ya ofrecía funcionalidades para el sector financiero, pero la falta de razonamiento profundo y búsqueda eficaz limitaba su utilidad. OpenAI ha respondido a esta necesidad entrenando un modelo especializado y creando un índice de búsqueda propio.",
+      "watch": "Será relevante seguir la adopción de GPT‑6.3 Astra en instituciones financieras y la evolución de los costes operativos asociados a su uso.",
+      "explain": {
+        "principiante": "Imagina que tienes un asistente que no solo busca información en internet, sino que también lee y entiende informes financieros largos para responder tus preguntas con precisión.",
+        "intermedio": "GPT‑6.3 Astra combina un modelo de lenguaje grande ([[llm|LLM]]) [[entrenamiento|entrenado]] con datos financieros y un índice de búsqueda especializado que permite extraer y sintetizar información de documentos extensos, mejorando la exactitud de sus respuestas.",
+        "experto": "El modelo muestra mejoras en benchmarks internos y externos, reduce costes de inferencia y se integra con plugins y datasets financieros, lo que podría acelerar la adopción de IA generativa en análisis de inversión y procesos de due diligence."
+      },
+      "concepts": [
+        "modelo",
+        "benchmark",
+        "llm",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "sources": 1,
+      "published": "2026-12-22T19:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "coverage": [
+        {
+          "source": "OpenAI",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       ],
       "fullArticle": true,
@@ -3079,263 +3233,6 @@
           "source": "Hacker News",
           "title": "Anthropic to block Claude from being used to pretrain new AI models",
           "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r53b50c02e2",
-      "schema": 2,
-      "title": "Las apps de astrología superan a las de citas en descargas en India",
-      "dek": "Entre enero y noviembre de 2024, las aplicaciones de astrología registraron más de 190 millones de descargas, mientras que las de citas cayeron un 15 %. El impulso proviene de la incorporación de IA.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Datos citados por TechCrunch a partir de un informe de Sensor Tower.",
-      "bullets": [
-        "Descargas de apps de astrología en India superaron los 190 M, duplicándose respecto al año anterior.",
-        "Astro99 y Reva, ambas con IA, representaron más del 50 % del crecimiento del sector en el tercer trimestre.",
-        "Las apps de citas perdieron un 15 % de descargas, aunque mantuvieron mayores ingresos por compras dentro de la app."
-      ],
-      "body": [
-        "Según un informe de Sensor Tower citado por TechCrunch, entre enero y noviembre de 2024 las aplicaciones de astrología en India acumularon más de 190 millones de descargas, un aumento superior al 100 % interanual. En el mismo periodo, las descargas de apps de citas descendieron un 15 % hasta 171 millones, permitiendo que las de astrología las superaran por primera vez en junio.",
-        "El crecimiento está liderado por dos aplicaciones impulsadas por IA: Astro99, que cambió su enfoque a la [[ia|inteligencia artificial]] en 2023, y Reva, lanzada en 2024 por Mohalla Tech. Juntas, estas apps aportaron más de la mitad del incremento de descargas del sector en el tercer trimestre.",
-        "A pesar del auge de las apps de astrología, los ingresos por compras dentro de la app siguen siendo mayores en el segmento de citas, con 40 millones de dólares frente a los 544 000 dólares de astrología. Los ingresos de astrología se basan en gran medida en consultas pagadas por minuto y recargas de monederos, datos que Sensor Tower no incluye en sus estimaciones."
-      ],
-      "why": "Este cambio muestra cómo la IA está abriendo nuevos nichos de consumo en mercados emergentes, afectando a desarrolladores y anunciantes que antes se centraban en apps de citas.",
-      "context": "India lidera el mercado mundial de apps de astrología, representando el 67 % de las descargas globales. La incorporación de IA a estas apps permite lecturas más personalizadas y rápidas, similar a otras tendencias de IA en consumo.",
-      "watch": "Será relevante observar si el crecimiento de Astro99 y Reva se mantiene y cómo evolucionan los modelos de monetización frente a la competencia de apps de citas.",
-      "explain": {
-        "principiante": "Imagina que una aplicación de horóscopo ahora tiene un robot que escribe tu lectura en segundos, como si fuera un asistente que conoce tus preguntas.",
-        "intermedio": "Las apps han integrado modelos de IA que analizan datos de usuarios y generan predicciones personalizadas, lo que aumenta la rapidez y la precisión percibida de las lecturas.",
-        "experto": "El uso de IA en astrología impulsa la adquisición pagada de usuarios y diversifica los flujos de ingresos, mientras plantea retos de privacidad y moderación de contenido en un sector altamente sensible."
-      },
-      "concepts": [
-        "ia",
-        "valoracion"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-21T01:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r708d1046f0",
-      "schema": 2,
-      "title": "Desarrolladores de Anthropic rompen un récord en GitHub",
-      "dek": "Según la comunidad de Hacker News, la polémica alrededor de Anthropic ha generado el mayor número de contribuciones en un repositorio de la plataforma.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de una publicación en Hacker News que resume la situación.",
-      "bullets": [
-        "Un conflicto entre desarrolladores y Anthropic ha provocado una oleada de actividad en GitHub.",
-        "La actividad supera cualquier cifra previa registrada en la plataforma.",
-        "El hecho ha sido destacado por la comunidad de Hacker News como un hito notable."
-      ],
-      "body": [
-        "Una controversia surgida entre los desarrolladores de Anthropic y la empresa ha desencadenado una gran cantidad de commits y pull requests en un repositorio de GitHub, según informa la comunidad de Hacker News. La magnitud de la actividad ha superado los registros anteriores de la plataforma, estableciendo un nuevo récord.",
-        "Aunque los detalles específicos del número de contribuciones no se han publicado, la noticia ha llamado la atención de observadores de la industria, que señalan que este tipo de reacciones pueden influir en la percepción pública y en la gestión de proyectos de código abierto."
-      ],
-      "why": "Este récord muestra el impacto que pueden tener los conflictos internos en la dinámica de desarrollo abierto, relevante para quienes siguen la evolución de los modelos de IA y su ecosistema de código.",
-      "context": "Anthropic es una empresa centrada en el desarrollo de grandes modelos de lenguaje ([[llm|LLM]]). La comunidad de código abierto suele reaccionar rápidamente ante decisiones corporativas que afectan a los proyectos.",
-      "watch": "Será importante observar si la actividad se traduce en cambios en el código o en la política de la empresa.",
-      "explain": {
-        "principiante": "Imagina que un grupo de cocineros deja de trabajar en una cocina y, en protesta, todos empiezan a añadir sus propias recetas al mismo libro de cocina al mismo tiempo.",
-        "intermedio": "Los desarrolladores han creado un número inusualmente alto de cambios en el repositorio de GitHub, superando cualquier cifra previa, lo que indica una fuerte reacción colectiva.",
-        "experto": "El récord de contribuciones sugiere una movilización significativa de la comunidad de código abierto, lo que podría presionar a Anthropic en decisiones de gobernanza y gestión de sus LLM."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-21T00:50:08.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic's developer backlash has officially broken a GitHub record",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "link": "https://twitter.com/hanoverr56/status/2134663585133412667"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra7de0e012d",
-      "schema": 2,
-      "title": "Denis Villeneuve afirma que 'Dune Part Three' no usa IA",
-      "dek": "El director asegura que, aunque la película incluye imágenes generadas por ordenador, no se ha empleado inteligencia artificial en su producción.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch basado en declaraciones al Los Angeles Times.",
-      "bullets": [
-        "Villeneuve confirma que la película usa CGI pero no IA.",
-        "El director no juzga a cineastas que empleen IA siempre que sea una herramienta creativa.",
-        "Advierte que sustituir la creatividad humana por IA plantea problemas de proceso y originalidad."
-      ],
-      "body": [
-        "Denis Villeneuve, director de \"Dune Part Three\", declaró al Los Angeles Times que la película no incorpora inteligencia artificial, aunque sí emplea imágenes generadas por ordenador. La entrevista, citada por TechCrunch, subraya que la IA no forma parte del proceso creativo de la cinta.",
-        "Villeneuve también comentó que no critica a los cineastas que utilizan IA, siempre que la tecnología se mantenga como una herramienta que amplíe la creatividad humana. Señala que, si la IA reemplaza la creatividad, surgen cuestiones éticas y artísticas.",
-        "El director añadió que la IA carece de aprendizaje, conocimiento y experiencia vital, describiéndola como una mera repetición de lo ya hecho. Estas reflexiones se producen mientras la película abre el fin de semana con una gran recaudación de taquilla."
-      ],
-      "why": "Entender la postura de un director de gran relevancia ayuda a contextualizar el debate sobre el uso de IA en la industria cinematográfica y sus implicaciones creativas.",
-      "context": "En los últimos años, la IA ha empezado a utilizarse en la generación de imágenes y guiones, lo que genera controversia sobre su impacto en la autoría y la calidad artística.",
-      "watch": "Será relevante observar si futuros proyectos de Villeneuve o de otros directores adoptan IA como herramienta o la rechazan por completo.",
-      "explain": {
-        "principiante": "Villeneuve dice que, aunque su película tiene efectos especiales creados por ordenador, no ha usado programas de IA para crear esas imágenes.",
-        "intermedio": "El director diferencia entre CGI, que es generación de imágenes por ordenador, y IA, que produce contenido a partir de algoritmos entrenados, y advierte que la IA no aporta experiencia humana.",
-        "experto": "Villeneuve critica la sustitución de la creatividad humana por modelos generativos, señalando la falta de aprendizaje contextual y la posible erosión de la autoría en la producción audiovisual."
-      },
-      "concepts": [
-        "guardrails",
-        "prompt",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-20T21:48:42.000Z",
-      "readMin": 2,
-      "originalTitle": "‘Dune’ director says ‘there’s no AI in the film’",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "‘Dune’ director says ‘there’s no AI in the film’",
-          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb58f6db9e0",
-      "schema": 2,
-      "title": "El Senado de EE.UU. aprueba nuevas restricciones a la exportación de chips de IA",
-      "dek": "La medida busca impedir que los chips más avanzados lleguen a China, Irán y otros países considerados adversarios.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por TechCrunch basada en fuentes de CNBC.",
-      "bullets": [
-        "El Senado aprueba por unanimidad un proyecto que amplía los controles de exportación de chips de IA.",
-        "El texto incorpora disposiciones del AI Overwatch Act, Chip Security Act y Match Act, previamente rechazadas en otro proyecto.",
-        "Se prohíbe la venta de chips y equipos de fabricación a China, Irán y otros países de preocupación, y se exige rastrear su ubicación."
-      ],
-      "body": [
-        "El Senado de Estados Unidos ha aprobado por unanimidad un paquete de controles a la exportación de chips de inteligencia artificial, según informa TechCrunch citando a CNBC. La iniciativa incorpora partes del AI Overwatch Act, el Chip Security Act y el Match Act, que ya habían sido incluidos en un proyecto de gasto de defensa que no se aprobó.",
-        "El proyecto de ley pretende bloquear la exportación de los chips de IA más potentes a países considerados adversarios, como China e Irán, y prohibir la venta de equipos de fabricación de semiconductores a compañías de esas naciones. Además, obliga a las empresas a registrar la ubicación de sus chips avanzados para evitar su uso indebido.",
-        "La senadora Elizabeth Warren, futura presidenta del Comité Bancario del Senado, calificó la medida como un paso crítico para que la tecnología estadounidense no caiga en manos de rivales. Con la aprobación en el Senado, el texto pasará a la Cámara de Representantes, donde se espera su debate a principios de la próxima semana."
-      ],
-      "why": "Esta normativa afecta a la cadena de suministro de hardware de IA y a las empresas que fabrican o venden chips avanzados. Los profesionales y estudiantes de IA deben conocer las restricciones que podrían limitar el acceso a equipos críticos.",
-      "context": "Estados Unidos ha intensificado su control sobre tecnologías estratégicas tras acusaciones de que China accede a chips de IA de alto rendimiento. Las leyes anteriores buscaban equilibrar la competitividad tecnológica con la seguridad nacional.",
-      "watch": "Seguir la evolución del proyecto en la Cámara y la posible respuesta de China o de la industria de semiconductores.",
-      "explain": {
-        "principiante": "Imagina que los chips de IA son como piezas de un motor muy potente; el Senado ha decidido que solo ciertos usuarios pueden tenerlas, para que no caigan en manos equivocadas.",
-        "intermedio": "La legislación amplía los límites a la exportación de unidades de procesamiento gráfico ([[gpu|GPU]]) y otros componentes críticos, obligando a las empresas a registrar dónde se encuentran esos chips y a prohibir su venta a países sancionados.",
-        "experto": "Al integrar disposiciones del AI Overwatch Act y el Chip Security Act, la norma refuerza la vigilancia de la cadena de suministro de hardware de IA, imponiendo requisitos de trazabilidad y restringiendo la transferencia de tecnologías de alto nivel a jurisdicciones de riesgo, lo que podría impactar la estrategia de mercado de fabricantes como Nvidia y los flujos de inversión en I+D."
-      },
-      "concepts": [
-        "gpu",
-        "entrenamiento",
-        "inferencia"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-20T21:05:06.000Z",
-      "readMin": 3,
-      "originalTitle": "US Senate passes new chip export controls",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "US Senate passes new chip export controls",
-          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra0e914825c",
-      "schema": 2,
-      "title": "Vulnerabilidad en Gemini permite ver títulos de chats de otros usuarios",
-      "dek": "Un investigador descubrió que, mediante la API Punctual, era posible suscribirse a actualizaciones de chats ajenos en Gemini; Google corrigió el fallo a finales de noviembre.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un informe de seguridad publicado por el investigador en Hacker News.",
-      "bullets": [
-        "El investigador utilizó la [[api|API]] Punctual de Gemini para registrar una suscripción (watch) sin autenticación.",
-        "La suscripción devolvía títulos de chats de otros usuarios, aunque el cliente estaba sin cookies ni [[token|token]] OAuth.",
-        "Google marcó el problema como corregido el 19 de noviembre y confirmó que ya no se reciben eventos externos."
-      ],
-      "body": [
-        "Un investigador de seguridad probó la aplicación Gemini de Google realizando comprobaciones de IDOR y descubrió que la API Punctual permitía registrar una suscripción a cambios de chats sin necesidad de estar autenticado. La petición devolvía, entre otros datos, el título generado por Gemini para cada conversación, aunque el cliente estaba desconectado.",
-        "El flujo consistía en cuatro peticiones HTTP: dos para iniciar la sesión de Punctual y abrir un WebChannel, y dos más para registrar la suscripción y recibir los eventos. Al omitir el filtro de cuenta, el watch devolvía títulos de conversaciones ajenas, demostrando que la propiedad \"owner\" de los objetos estaba marcada como pública.",
-        "Google reconoció el fallo y lo corrigió el 19 de noviembre. En pruebas repetidas el 28 de noviembre, el mismo script no recibió eventos de chats externos, indicando que la vulnerabilidad quedó mitigada."
-      ],
-      "why": "Esta vulnerabilidad expone información sensible de usuarios de Gemini, aunque no permite acceder al contenido completo de los chats. Es relevante para usuarios y desarrolladores que confían en la privacidad de los datos en aplicaciones de IA.",
-      "context": "Gemini es la plataforma de chat basada en IA de Google que utiliza la API Punctual para notificar al navegador sobre cambios en conversaciones en curso. Las suscripciones (watch) permiten recibir actualizaciones en tiempo real.",
-      "watch": "Será importante monitorizar futuras actualizaciones de la API Punctual para confirmar que no reaparecen vulnerabilidades similares.",
-      "explain": {
-        "principiante": "Imagina que una aplicación de mensajería envía notificaciones de nuevos mensajes a tu móvil. Un fallo hizo que cualquiera pudiera suscribirse a esas notificaciones sin estar registrado, viendo solo los títulos de los chats.",
-        "intermedio": "La API Punctual permite registrar \"watches\" que escuchan cambios en objetos. Un error en la gestión de permisos marcó algunos objetos como públicos, permitiendo que usuarios no autenticados recibieran sus títulos mediante una petición IDOR.",
-        "experto": "El bug radicó en la asignación del atributo \"owner\" a \"is_public\" en los eventos de Punctual, lo que anuló las verificaciones de acceso basadas en tokens de sesión. La corrección implicó reforzar la validación de la propiedad de propietario antes de emitir eventos."
-      },
-      "concepts": [
-        "json",
-        "token",
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-20T19:52:05.000Z",
-      "readMin": 3,
-      "originalTitle": "I got a live feed of everyone's Gemini chat titles",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
         }
       ],
       "fullArticle": true,
