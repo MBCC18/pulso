@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:14:44.268Z",
+  "generatedAt": "2026-12-25T12:58:28.290Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -107,6 +107,109 @@
           "source": "The Verge",
           "title": "Claude is refusing to do a ton of math now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc1091c5560",
+      "schema": 2,
+      "title": "Jensen Huang vuelve al mando de Nvidia tras su dimisión",
+      "dek": "El consejo de Nvidia reincorpora a su fundador como CEO, pese a la polémica por sus recientes escándalos personales.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge que cubre la decisión del consejo.",
+      "bullets": [
+        "El consejo de Nvidia ha decidido reinstalar a Jensen Huang como CEO después de su dimisión.",
+        "Huang anunció su disposición a volver tras la polémica por dos relaciones personales que salieron a la luz.",
+        "Su regreso ha sido recibido con entusiasmo por parte de los empleados, aunque genera controversia externa."
+      ],
+      "body": [
+        "El consejo de administración de Nvidia ha revertido la dimisión de Jensen Huang y lo ha nombrado nuevamente CEO de la compañía. La decisión se tomó después de que Huang publicara un mensaje indicando su voluntad de regresar, señalando su arrepentimiento por haber dejado el cargo.",
+        "La dimisión de Huang había sido motivada por la aparición pública de dos relaciones personales, una con una empresaria vinculada a la comunidad de inteligencia china y otra con una subordinada. Tras su regreso, los empleados le han brindado una bienvenida de héroe, mientras que la comunidad tecnológica observa con cautela la situación.",
+        "El caso reaviva el debate sobre el papel de los fundadores en la gestión de grandes empresas tecnológicas y la tolerancia de los consejos ante conductas personales controvertidas."
+      ],
+      "why": "Entender la reelección de un fundador como CEO ayuda a seguir la dinámica de gobierno corporativo en empresas de IA y su posible impacto en la estrategia de producto.",
+      "context": "Nvidia, fundada en 1993, ha sido liderada públicamente por Jensen Huang, quien se ha convertido en la cara de la compañía. La cultura del \"founder myth\" otorga gran peso a los fundadores en Silicon Valley.",
+      "watch": "Se observará si el regreso de Huang influye en la dirección tecnológica de Nvidia y cómo responde la comunidad reguladora a los escándalos personales.",
+      "explain": {
+        "principiante": "Es como si el dueño de una tienda volviera a encargarse después de haber dejado el puesto por problemas familiares; los empleados lo reciben con alegría, pero los clientes se preguntan qué pasará.",
+        "intermedio": "Jensen Huang, fundador y CEO de Nvidia, ha sido reinstalado tras su dimisión motivada por relaciones personales controvertidas; su retorno refleja la influencia que los fundadores siguen teniendo en la toma de decisiones estratégicas.",
+        "experto": "La reincorporación de Huang destaca la persistencia del modelo de liderazgo fundacional en empresas de hardware de IA, lo que podría afectar la gobernanza, la estrategia de [[gpu|GPU]] y la relación con inversores institucionales."
+      },
+      "concepts": [
+        "gpu"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-25T12:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Jensen Huang and the dark side of the founder myth",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "raea996dd62",
+      "schema": 2,
+      "title": "La IA acelera la redacción y gestión de documentos en despachos de abogados españoles",
+      "dek": "Según el Libro Blanco del Consejo General de la Abogacía, el 60 % de los profesionales jurídicos en España ya utilizan herramientas de IA, reduciendo tareas que antes llevaban horas a minutos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos extraídos del artículo de Xataka y del Libro Blanco del Consejo General de la Abogacía Española.",
+      "bullets": [
+        "El 60 % de los abogados españoles emplea IA en su día a día, según el Libro Blanco de IA y abogacía.",
+        "Herramientas como Harvey, Legora, Lexroom o vLex permiten redactar escritos, investigar jurisprudencia y generar borradores en minutos.",
+        "Abogados como Javier Fernández afirman que la IA reduce de horas a minutos la elaboración de burofaxes y otros documentos, aumentando su capacidad de trabajo."
+      ],
+      "body": [
+        "El Libro Blanco sobre IA y abogacía, publicado por el Consejo General de la Abogacía Española, indica que el 60 % de los profesionales jurídicos en el país ya utilizan aplicaciones basadas en inteligencia artificial. Estudios de actores especializados sitúan esa adopción alrededor del 80 %.",
+        "En despachos como Lexiona Abogados, la IA se emplea para redactar escritos de trámite, burofaxes y borradores, reduciendo tiempos de una media de media hora a diez minutos y permitiendo atender más casos al día. La cofundadora de Lexroom, Martina Domenicali, destaca la mejora en la investigación legal, que pasa de varias horas a minutos gracias al procesamiento de lenguaje natural.",
+        "En 2026 llegaron a España dos plataformas internacionales, la estadounidense Harvey y la sueca Legora, mientras que empresas locales como vLex (adquirida por Clio) y Maite.ia (vendida a Doctrine) también ofrecen soluciones de IA para abogados. Estas herramientas entrenan modelos específicos para cada jurisdicción, facilitando la generación de borradores y el análisis de documentos complejos."
+      ],
+      "why": "La adopción masiva de IA en el sector jurídico transforma la productividad de los despachos y reduce costes para los clientes. Para estudiantes y profesionales del derecho, comprender estas herramientas es clave para mantenerse competitivos.",
+      "context": "El derecho, al basarse en un lenguaje estructurado y normas claras, es un terreno propicio para la IA. Desde la aparición de ChatGPT, la generación de texto y la búsqueda semántica han sido aplicadas al ámbito legal.",
+      "watch": "Seguir la evolución de la regulación europea sobre IA en la práctica jurídica y la integración de nuevas funcionalidades en plataformas como Harvey y Legora.",
+      "explain": {
+        "principiante": "Imagínate que antes tenías que buscar en varios libros para redactar una carta legal; ahora una herramienta de IA lo hace en minutos, como si tuvieras un asistente que escribe por ti.",
+        "intermedio": "Los sistemas de IA procesan grandes volúmenes de textos legales y, mediante modelos de lenguaje entrenados, generan borradores y extraen información relevante en cuestión de segundos.",
+        "experto": "Los modelos de [[ia-generativa|IA generativa]], entrenados con corpus jurídicos específicos y actualizados continuamente, permiten inferencia en tiempo real, reduciendo la carga cognitiva y acelerando la producción de documentos, lo que plantea desafíos de calidad, alucinaciones y cumplimiento normativo."
+      },
+      "concepts": [
+        "ia-generativa",
+        "modelo",
+        "entrenamiento",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-25T10:00:27.000Z",
+      "readMin": 3,
+      "originalTitle": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
+          "link": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas"
         }
       ],
       "fullArticle": true,
@@ -1885,57 +1988,6 @@
       }
     },
     {
-      "id": "rc0efd3bb69",
-      "schema": 2,
-      "title": "OpenAI obliga a casos de seguridad para todas las cargas de inferencia",
-      "dek": "La compañía ha institucionalizado los safety cases, obligando a que cada trabajo de inferencia cuente con la aprobación de un caso de seguridad gestionado por Control Room.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI",
-      "bullets": [
-        "OpenAI requiere ahora un safety case aprobado para cualquier trabajo de [[inferencia|inferencia]] antes de ejecutarlo.",
-        "Control Room supervisa y aplica automáticamente esta exigencia en la infraestructura de investigación.",
-        "Los casos incluyen pruebas de contención, monitorización y evidencia de red‑teaming, y su revisión puede tardar semanas según la complejidad."
-      ],
-      "body": [
-        "OpenAI ha formalizado el uso de safety cases para todas las cargas de trabajo de inferencia, exigiendo su aprobación previa mediante el sistema interno Control Room. Este mecanismo, inspirado en industrias de alta seguridad, busca garantizar que los riesgos de nuevas capacidades se gestionen mediante contención, monitorización y evaluaciones de red‑teaming. Cada caso es revisado por equipos de investigación, seguridad y comités de gobernanza como el Safety Advisory Group y el Safety and Security Committee.",
-        "La implantación de los safety cases ha ralentizado inicialmente la investigación, pues los equipos a veces esperaban la aprobación de varios casos antes de iniciar un experimento. Con el tiempo, la acumulación de evidencia ha permitido juicios más precisos sobre qué experimentos requieren revisión exhaustiva, reduciendo los tiempos de espera. OpenAI también ha publicado un caso de seguridad redactado de un [[entrenamiento|entrenamiento]] de refuerzo de frontera para ilustrar su proceso."
-      ],
-      "why": "Este cambio afecta a todos los equipos que desarrollan y despliegan modelos en OpenAI, por lo que quienes siguen la IA deben entender las nuevas barreras operativas y su impacto en la velocidad de innovación.",
-      "context": "Los safety cases son documentos que describen riesgos y medidas de mitigación, ya usados en sectores como la aviación o la energía. OpenAI empezó a aplicarlos tras un incidente con Hugging Face, ampliándolos a todas las cargas de inferencia.",
-      "watch": "Será relevante observar cómo evoluciona el tiempo de revisión de los safety cases y si otras organizaciones adoptan mecanismos similares.",
-      "explain": {
-        "principiante": "Un safety case es como una lista de verificación que se completa antes de lanzar un experimento, para asegurarse de que no haya problemas inesperados.",
-        "intermedio": "Los safety cases describen la contención del modelo, la monitorización durante la ejecución y la evidencia de pruebas de seguridad, y deben ser aprobados por varios comités internos antes de iniciar la inferencia.",
-        "experto": "La institucionalización de safety cases introduce una capa de gobernanza que puede afectar los ciclos de desarrollo de IA, alinear la investigación con requisitos de seguridad y potencialmente establecer un estándar de la industria para cargas de trabajo de alto riesgo."
-      },
-      "concepts": [
-        "inferencia",
-        "entrenamiento",
-        "red-teaming"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-22T12:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "An update on OpenAI’s approach to safety cases",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "An update on OpenAI’s approach to safety cases",
-          "link": "https://openai.com/index/openai-safety-cases-update"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r1f2a872a86",
       "schema": 2,
       "title": "Cloudflare elimina la afirmación de que no entrena LLMs con datos de clientes",
@@ -2604,162 +2656,6 @@
           "source": "TechCrunch",
           "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
           "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re19ddcfe3e",
-      "schema": 2,
-      "title": "La IA facilita ciberataques y evidencia la falta de regulación en España",
-      "dek": "Los recientes incidentes en empresas españolas muestran cómo la inteligencia artificial potencia la velocidad de los ataques y reavivan el debate sobre la necesidad de normas más estrictas.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "La IA permite automatizar ataques, ejecutando miles de acciones en minutos.",
-        "Se recuerda una propuesta de 2021 para incluir ciberseguridad en el currículo escolar, que no se materializó.",
-        "La Ley Europea de IA ha sido pospuesta por dificultades de supervisión y presión del sector."
-      ],
-      "body": [
-        "Los últimos ciberataques a grandes empresas españolas ponen de relieve que la [[ia|inteligencia artificial]] puede ser usada para automatizar ofensivas, aumentando la productividad de los hackers al ejecutar miles de acciones en cuestión de minutos.",
-        "Ante esta realidad, el artículo vuelve a citar a Isaac Asimov para subrayar la brecha entre el ritmo de avance científico y la capacidad de la sociedad para absorberlo, recordando también la propuesta de 2021 de incluir una asignatura de ciberseguridad en las escuelas, iniciativa que no se concretó como materia independiente.",
-        "En el plano regulatorio, se menciona que la Ley Europea de Inteligencia Artificial, anunciada hace unos meses, ha sido aplazada por la complejidad de supervisar su cumplimiento y la presión de parte de la industria, lo que deja a España sin un marco normativo actualizado para afrontar estos riesgos."
-      ],
-      "why": "Entender cómo la IA está transformando las amenazas cibernéticas ayuda a profesionales y responsables a anticipar medidas de defensa y a valorar la urgencia de marcos regulatorios más ágiles.",
-      "context": "La IA ha pasado de ser una herramienta de investigación a un componente clave en la automatización de ataques. La legislación europea sobre IA aún está en fase de implementación.",
-      "watch": "Se seguirá la evolución de la Ley de IA europea y posibles nuevas iniciativas educativas en ciberseguridad.",
-      "explain": {
-        "principiante": "Imagina que la IA es como una máquina que puede lanzar cientos de correos electrónicos malos al mismo tiempo, algo que antes llevaba horas hacer a mano.",
-        "intermedio": "Los modelos de IA pueden generar scripts y comandos de forma automática, permitiendo a los atacantes escalar sus operaciones sin intervención humana constante.",
-        "experto": "La automatización basada en IA plantea desafíos de detección en tiempo real y obliga a revisar los marcos regulatorios, como la Ley de IA de la UE, para incluir requisitos de supervisión y responsabilidad en entornos de ciberseguridad."
-      },
-      "concepts": [
-        "ia",
-        "agente",
-        "modelo-abierto",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-22T12:21:12.000Z",
-      "readMin": 2,
-      "originalTitle": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
-          "link": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "radb639725c",
-      "schema": 2,
-      "title": "Instinct integra respuestas de Amazon en su asistente de IA",
-      "dek": "El asistente Instinct ahora muestra productos de Amazon en iMessage, RCS y WhatsApp, delegando la selección al catálogo de la tienda.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "Instinct envía la consulta del usuario a Alexa for Shopping, que devuelve productos de Amazon.",
-        "La compra se finaliza en la web o app de Amazon, no dentro del chat.",
-        "No se ha confirmado si los productos aparecen marcados como patrocinados ni si Instinct los reordena."
-      ],
-      "body": [
-        "A partir de este mes, el asistente de IA Instinct, disponible en iMessage, RCS y WhatsApp, muestra sugerencias de productos extraídas del catálogo de Amazon. Instinct transmite la petición del usuario a Alexa for Shopping, que responde con una lista de artículos y la transacción se completa en la plataforma de Amazon.",
-        "El fundador de Instinct, Noah Shinn, afirma que su objetivo es ayudar al usuario a encontrar lo más adecuado, aunque reconoce que el proveedor de respuestas, Amazon, se beneficia de la venta. La integración llega tres meses después de que Amazon rechazara a Muse, el [[agente|agente]] de Meta.",
-        "Xataka señala que no hay pruebas públicas de que Alexa for Shopping favorezca ciertos productos en esta colaboración, aunque existen antecedentes de prácticas de priorización en el buscador de Amazon."
-      ],
-      "why": "Esta integración muestra cómo los agentes de IA pueden depender de plataformas comerciales para sus respuestas, lo que afecta la transparencia y la neutralidad de las recomendaciones para los usuarios.",
-      "context": "Los agentes de IA suelen conectarse a fuentes externas para ofrecer información. En el caso de Instinct, la fuente es el catálogo de Amazon, una de las mayores plataformas de comercio electrónico.",
-      "watch": "Será importante observar si Amazon etiqueta los productos como patrocinados y si Instinct permite al usuario filtrar o reordenar las opciones según sus preferencias.",
-      "explain": {
-        "principiante": "Imagina que le preguntas a un amigo dónde comprar unos auriculares y él te dice los que tiene su hermano en su tienda. El amigo no elige los productos, los sugiere su hermano.",
-        "intermedio": "Instinct actúa como intermediario que recibe la consulta del usuario y la envía a Alexa for Shopping, que busca en la base de datos de Amazon y devuelve una lista limitada de productos para que el usuario decida.",
-        "experto": "La arquitectura delega la fase de inferencia de recomendación a la [[api|API]] de Alexa for Shopping, lo que implica que el modelo de Instinct no controla el ranking ni la posible priorización de ítems con mayor margen para Amazon, generando posibles conflictos de intereses en la cadena de suministro de información."
-      },
-      "concepts": [
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-22T11:17:02.000Z",
-      "readMin": 2,
-      "originalTitle": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
-          "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd2b147e21b",
-      "schema": 2,
-      "title": "Usuario recupera portátil con BitLocker usando GPT‑6.3 Astra",
-      "dek": "Según su testimonio, la IA ayudó a restaurar la configuración del TPM y del Secure Boot, evitando la pérdida de datos.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en el artículo de Xataka.",
-      "bullets": [
-        "El usuario empleó GPT‑6.3 Astra para identificar certificados y reconstruir la base de datos DBX del arranque seguro.",
-        "Se creó la herramienta de [[codigo-abierto|código abierto]] SB Reconcile, que automatiza la búsqueda de actualizaciones y la generación de archivos necesarios.",
-        "El método solo funciona si el TPM original permanece intacto y la configuración previa puede ser reproducida."
-      ],
-      "body": [
-        "Un usuario, Anjula Hettige, afirmó haber recuperado el acceso a un portátil ASUS X515EA bloqueado por BitLocker tras un reinicio de BIOS que activó la solicitud de la clave de recuperación. Según su relato en X, la IA GPT‑6.3 Astra, ejecutada desde un Mac, analizó fotos de la pantalla de error y datos exportados de la BIOS, detectando la ausencia de tres certificados de Microsoft.",
-        "Astra guió al usuario para reinstalar los certificados y, al no lograr desbloquear el equipo, identificó que el problema residía en la base de datos DBX, que gestiona la confianza del software de arranque. La IA simuló combinaciones de actualizaciones antiguas de Windows y generó una secuencia de diez archivos con 497 firmas que, al aplicarse manualmente, permitieron que el TPM validara el arranque y el portátil iniciara de nuevo.",
-        "Hettige publicó la herramienta SB Reconcile en GitHub, describiéndola como código abierto y orientada a automatizar la búsqueda y preparación de los archivos necesarios. La documentación aclara que la herramienta no modifica firmware, TPM ni discos cifrados y que su éxito depende de conservar el TPM original y poder reproducir la configuración previa."
-      ],
-      "why": "Este caso muestra cómo los modelos de IA pueden asistir en la resolución de problemas de seguridad específicos, aunque no sustituyen los mecanismos de cifrado. Es relevante para usuarios y profesionales que gestionan equipos con BitLocker.",
-      "context": "BitLocker almacena la clave de cifrado en el TPM y la libera solo si la configuración de arranque coincide con la esperada. Cambios en Secure Boot pueden provocar la solicitud de la clave de recuperación.",
-      "watch": "Será importante observar si la comunidad valida la efectividad de SB Reconcile y si aparecen más casos similares que confirmen la utilidad de la IA en este tipo de intervenciones.",
-      "explain": {
-        "principiante": "Imagina que tu portátil tiene una cerradura que solo se abre si la puerta está en la posición correcta. La IA ayudó a volver a colocar la puerta donde debía estar para que la cerradura funcionara.",
-        "intermedio": "La IA analizó la información del arranque y detectó certificados y firmas faltantes en la base de datos DBX, generando los archivos necesarios para que el TPM reconociera el arranque como legítimo.",
-        "experto": "GPT‑6.3 Astra facilitó la reconstrucción de la DBX mediante generación de combinaciones de actualizaciones firmadas, permitiendo que el TPM completara sus verificaciones criptográficas sin alterar el firmware ni el disco cifrado."
-      },
-      "concepts": [
-        "codigo-abierto",
-        "modelo",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-22T11:04:49.000Z",
-      "readMin": 3,
-      "originalTitle": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
-          "link": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra"
         }
       ],
       "fullArticle": true,
