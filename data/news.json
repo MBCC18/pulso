@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:00:15.888Z",
+  "generatedAt": "2026-12-25T01:11:55.867Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,111 +58,54 @@
   ],
   "items": [
     {
-      "id": "rff1d0d2ea5",
+      "id": "r5998c93a59",
       "schema": 2,
-      "title": "Things integra ChatGPT y Claude mediante MCP",
-      "dek": "La app de tareas Things abre su API beta Model Context Protocol para que asistentes de IA creen y gestionen listas y proyectos.",
-      "cat": "herramientas",
+      "title": "Anthropic restringe Claude Opus 5.6 y Sonnet 5.6 en matemáticas",
+      "dek": "Los nuevos modelos de Anthropic bloquean gran parte de consultas matemáticas, lo que los vuelve poco útiles para investigadores.",
+      "cat": "modelos",
       "importance": 2,
       "evidence": "informe",
-      "evidenceNote": "Información publicada por TechCrunch y citada por otros medios.",
+      "evidenceNote": "La información proviene de un artículo de The Verge que cita a varios matemáticos.",
       "bullets": [
-        "Things 3.26 incluye soporte beta para Model Context Protocol ([[mcp|MCP]]).",
-        "ChatGPT, Claude y otros asistentes pueden crear, editar y consultar tareas en Things.",
-        "Se ofrecen dos servidores MCP: uno local en macOS y otro en la nube, con distinta capacidad de acceso a datos."
+        "Claude Opus 5.6 y Sonnet 5.6 incluyen salvaguardas que impiden responder preguntas de criptografía y matemáticas avanzadas.",
+        "Investigadores de universidades de Toronto, MIT, ETH Zurich y otras reportan rechazos frecuentes e injustificados en pruebas como MathArena.",
+        "Anthropic reconoce que las restricciones son conservadoras y planea afinarlas, pero advierte que podrían seguir limitando trabajos legítimos."
       ],
       "body": [
-        "Things, la aplicación de gestión de tareas premiada por Apple en 2026, ha anunciado la incorporación del Model Context Protocol (MCP) en versión beta pública. Con la actualización a la versión 3.26, los usuarios pueden conectar asistentes de IA como ChatGPT y Claude para crear y organizar listas, proyectos y recordatorios directamente desde la conversación con el asistente.",
-        "El lanzamiento incluye dos tipos de servidores MCP. El servidor local, que se ejecuta en el Mac del usuario, otorga al asistente acceso completo a los datos de Things. El servidor en la nube, por su parte, permite a aplicaciones móviles de IA añadir o modificar elementos sin leer el contenido existente, garantizando que la información del usuario no se exponga al servicio remoto.",
-        "Esta integración amplía la oferta de Things más allá de Siri, que empezó a soportarse en septiembre, y sigue la tendencia de otras apps de productividad como Todoist, Notion, Asana o ClickUp, que también adoptan MCP para permitir la interacción con [[agente|agentes]] de IA externos."
+        "El lunes Anthropic lanzó Claude Opus 5.6 y Claude Sonnet 5.6, sus modelos más avanzados hasta la fecha. Junto al despliegue, la empresa activó salvaguardas que bloquean respuestas en áreas consideradas de riesgo, como la criptografía y la matemática teórica.",
+        "Matemáticos de distintas instituciones, entre ellos Daniel Litt (Universidad de Toronto) y Ryan Williams (MIT), describen que los modelos rechazan la mayoría de sus consultas, incluso aquellas sin relación directa con criptografía. En pruebas con el [[benchmark|benchmark]] MathArena, el modelo Opus 5.6 negó responder aproximadamente la mitad de los problemas.",
+        "Anthropic ha justificado la medida como una política “conservadora” para evitar que sus modelos faciliten la ruptura de algoritmos de cifrado. La compañía indica que ajustará las salvaguardas con el tiempo, aunque reconoce que la restricción actual afecta a investigaciones legítimas."
       ],
-      "why": "Permite a los usuarios gestionar sus tareas mediante conversaciones naturales, simplificando flujos de trabajo. Es relevante para quienes siguen la convergencia entre productividad y asistentes de IA.",
-      "context": "El Model Context Protocol es una especificación que facilita la comunicación entre aplicaciones y agentes de IA, ya utilizada por varias plataformas de productividad para integrar asistentes externos.",
-      "watch": "Se observará la adopción de MCP por parte de más apps y la evolución de la funcionalidad del servidor en la nube, especialmente en cuanto a privacidad de datos.",
+      "why": "Esta limitación afecta a la comunidad académica que utiliza IA para explorar problemas matemáticos, y muestra el dilema entre seguridad y utilidad en modelos de gran capacidad.",
+      "context": "Los [[llm|modelos de lenguaje]] grande pueden generar soluciones a problemas matemáticos complejos, lo que ha generado preocupación sobre su posible uso para vulnerar criptografía basada en problemas difíciles.",
+      "watch": "Será importante seguir cómo Anthropic afina sus filtros y si otras empresas adoptan medidas similares.",
       "explain": {
-        "principiante": "Imagina que tu agenda puede hablar con tu asistente de voz: le dices \"añade una reunión el viernes\" y él lo escribe por ti. Eso es lo que hace esta nueva conexión.",
-        "intermedio": "MCP actúa como un puente estándar que permite a los asistentes de IA enviar comandos a Things, creando o modificando tareas mediante una [[api|API]] definida, con versiones locales y en la nube.",
-        "experto": "La doble arquitectura MCP (local y cloud) equilibra latencia y privacidad, ofreciendo acceso total a datos en el dispositivo y escritura segura desde la nube, lo que podría impulsar la adopción de agentes autónomos en entornos de productividad."
+        "principiante": "Imagínate que una calculadora se niega a resolver ciertos ejercicios porque el fabricante teme que alguien la use para abrir una caja fuerte. Así ocurre con Claude: bloquea preguntas de matemáticas que podrían ayudar a romper códigos.",
+        "intermedio": "Claude Opus 5.6 y Sonnet 5.6 incorporan un clasificador que detecta solicitudes relacionadas con criptografía, número teoría y áreas afines, y bloquea la respuesta para evitar posibles abusos.",
+        "experto": "Las salvaguardas de Anthropic emplean filtros basados en heurísticas de riesgo, lo que genera falsos positivos que reducen la cobertura del modelo en dominios matemáticos amplios, comprometiendo su valor como herramienta de investigación."
       },
       "concepts": [
-        "mcp",
-        "agente",
-        "api"
+        "benchmark",
+        "modelo",
+        "llm"
       ],
       "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
       "sources": 2,
       "published": "2026-12-23T15:13:22.000Z",
-      "readMin": 3,
-      "originalTitle": "Popular to-do app Things now works with ChatGPT and Claude",
+      "readMin": 2,
+      "originalTitle": "Claude is refusing to do a ton of math now",
       "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-        },
         {
           "source": "The Verge",
           "title": "Claude is refusing to do a ton of math now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r560831b940",
-      "schema": 2,
-      "title": "Friend eleva a $999 al mes su colgante IA",
-      "dek": "El startup Friend pasa de un modelo de mensajería a un agente IA que compra y navega, con un precio de $999 mensuales por el hardware y servicio.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch y citada por otros medios",
-      "bullets": [
-        "El nuevo servicio permite al colgante comprar y navegar en la web, similar a otros [[agente|agentes]] IA",
-        "El precio del paquete hardware + software sube a $999 al mes, casi $12.000 al año",
-        "Friend afirma que el coste de [[inferencia|inferencia]] para usuarios activos ronda los $500‑$900 mensuales"
-      ],
-      "body": [
-        "Friend, la startup detrás del colgante IA, ha anunciado una reorientación del producto tras la escasa adopción del dispositivo como simple compañero de texto. En julio añadió un altavoz para respuestas habladas, pero ahora el servicio se presenta como un agente capaz de navegar y realizar compras en nombre del usuario, al estilo de Muse o Instinct.",
-        "El modelo de suscripción se divide: 50 mensajes gratuitos al mes y $199 mensuales por el chatbot web; el paquete completo que incluye el colgante cuesta $999 al mes, lo que equivale a casi $12.000 al año. El fundador Avi Schiffmann justifica el precio señalando los costes de inferencia, estimados entre $500 y $900 mensuales, y promete mejoras en inteligencia y capacidad emocional.",
-        "Friend cuenta con unos 5.000 usuarios, de los cuales varios cientos poseen el colgante. El nuevo dispositivo ofrece 40 horas de batería, reconocimiento de voz mejorado y accesorios de colores, además de reemplazos y actualizaciones gratuitos mientras dure la suscripción. El lanzamiento está previsto para Navidad, con envíos a partir de la próxima semana."
-      ],
-      "why": "Este cambio muestra cómo los startups de IA buscan monetizar servicios de agente personal, apuntando a un nicho de alto poder adquisitivo. Es relevante para quienes siguen la evolución de los dispositivos wearables y los modelos de negocio basados en IA.",
-      "context": "Los agentes IA son sistemas que actúan en nombre del usuario, realizando tareas como búsquedas o compras. El coste de inferencia se refiere al gasto computacional necesario para generar respuestas en tiempo real, que suele ser la mayor partida de gasto en servicios de IA.",
-      "watch": "Seguir la disponibilidad del colgante y la respuesta del mercado a este precio, así como cualquier ajuste en los costes de inferencia anunciados por la empresa.",
-      "explain": {
-        "principiante": "Imagina un asistente que lleva puesto un collar y, además de hablar contigo, puede ir a internet y comprar cosas por ti, pero cuesta casi mil euros al mes.",
-        "intermedio": "Friend ha pasado de ser un chatbot de texto a un agente IA con capacidad de navegación y compras, cobrando $999 al mes por el hardware y el servicio, justificando el precio por los altos costes de inferencia computacional.",
-        "experto": "La estrategia de Friend combina hardware dedicado con un modelo de suscripción premium, basándose en costes de inferencia de $500‑$900/mes. Este enfoque plantea preguntas sobre la escalabilidad del modelo de negocio y la viabilidad de precios premium en el mercado de agentes IA."
-      },
-      "concepts": [
-        "agente",
-        "inferencia",
-        "computo"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "sources": 2,
-      "published": "2026-12-22T21:13:30.000Z",
-      "readMin": 3,
-      "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
-          "source": "The Verge",
-          "title": "Friend’s AI pendant is now $999 per month",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+          "source": "TechCrunch",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
         }
       ],
       "fullArticle": true,
@@ -475,6 +418,63 @@
           "source": "Hacker News",
           "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
           "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r560831b940",
+      "schema": 2,
+      "title": "Friend eleva a $999 al mes su colgante IA",
+      "dek": "El startup Friend pasa de un modelo de mensajería a un agente IA que compra y navega, con un precio de $999 mensuales por el hardware y servicio.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de TechCrunch y citada por otros medios",
+      "bullets": [
+        "El nuevo servicio permite al colgante comprar y navegar en la web, similar a otros [[agente|agentes]] IA",
+        "El precio del paquete hardware + software sube a $999 al mes, casi $12.000 al año",
+        "Friend afirma que el coste de [[inferencia|inferencia]] para usuarios activos ronda los $500‑$900 mensuales"
+      ],
+      "body": [
+        "Friend, la startup detrás del colgante IA, ha anunciado una reorientación del producto tras la escasa adopción del dispositivo como simple compañero de texto. En julio añadió un altavoz para respuestas habladas, pero ahora el servicio se presenta como un agente capaz de navegar y realizar compras en nombre del usuario, al estilo de Muse o Instinct.",
+        "El modelo de suscripción se divide: 50 mensajes gratuitos al mes y $199 mensuales por el chatbot web; el paquete completo que incluye el colgante cuesta $999 al mes, lo que equivale a casi $12.000 al año. El fundador Avi Schiffmann justifica el precio señalando los costes de inferencia, estimados entre $500 y $900 mensuales, y promete mejoras en inteligencia y capacidad emocional.",
+        "Friend cuenta con unos 5.000 usuarios, de los cuales varios cientos poseen el colgante. El nuevo dispositivo ofrece 40 horas de batería, reconocimiento de voz mejorado y accesorios de colores, además de reemplazos y actualizaciones gratuitos mientras dure la suscripción. El lanzamiento está previsto para Navidad, con envíos a partir de la próxima semana."
+      ],
+      "why": "Este cambio muestra cómo los startups de IA buscan monetizar servicios de agente personal, apuntando a un nicho de alto poder adquisitivo. Es relevante para quienes siguen la evolución de los dispositivos wearables y los modelos de negocio basados en IA.",
+      "context": "Los agentes IA son sistemas que actúan en nombre del usuario, realizando tareas como búsquedas o compras. El coste de inferencia se refiere al gasto computacional necesario para generar respuestas en tiempo real, que suele ser la mayor partida de gasto en servicios de IA.",
+      "watch": "Seguir la disponibilidad del colgante y la respuesta del mercado a este precio, así como cualquier ajuste en los costes de inferencia anunciados por la empresa.",
+      "explain": {
+        "principiante": "Imagina un asistente que lleva puesto un collar y, además de hablar contigo, puede ir a internet y comprar cosas por ti, pero cuesta casi mil euros al mes.",
+        "intermedio": "Friend ha pasado de ser un chatbot de texto a un agente IA con capacidad de navegación y compras, cobrando $999 al mes por el hardware y el servicio, justificando el precio por los altos costes de inferencia computacional.",
+        "experto": "La estrategia de Friend combina hardware dedicado con un modelo de suscripción premium, basándose en costes de inferencia de $500‑$900/mes. Este enfoque plantea preguntas sobre la escalabilidad del modelo de negocio y la viabilidad de precios premium en el mercado de agentes IA."
+      },
+      "concepts": [
+        "agente",
+        "inferencia",
+        "computo"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "sources": 2,
+      "published": "2026-12-22T21:13:30.000Z",
+      "readMin": 3,
+      "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Friend’s AI pendant is now $999 per month",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
         }
       ],
       "fullArticle": true,
@@ -2248,58 +2248,6 @@
       }
     },
     {
-      "id": "r28d968d7b7",
-      "schema": 2,
-      "title": "OpenAI abre oficina en Toronto, Canadá",
-      "dek": "La empresa anuncia una nueva sede en Toronto, creando empleo y reforzando su presencia en el mercado canadiense.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de OpenAI.",
-      "bullets": [
-        "OpenAI inaugura una oficina en Toronto para ampliar su equipo y proyectos en Canadá.",
-        "La expansión busca crear puestos de trabajo y facilitar la colaboración con empresas locales como Loblaw y KPMG.",
-        "Toronto se consolida como uno de los diez principales mercados de OpenAI a nivel global."
-      ],
-      "body": [
-        "OpenAI ha anunciado la apertura de una nueva oficina en Toronto, reforzando su compromiso con la economía canadiense y su ecosistema tecnológico. La compañía destaca el talento y la comunidad vibrante de la ciudad como factores clave para su expansión.",
-        "Según el comunicado, la presencia en Toronto permitirá crear nuevas oportunidades laborales y facilitar la colaboración con socios locales, entre ellos Loblaw, que utiliza modelos de OpenAI para su asistente Robin, y KPMG Canada, que ha desplegado ChatGPT Enterprise para miles de empleados.",
-        "OpenAI también menciona su colaboración con Creative Destruction Lab y Village Media, que ofrecen créditos y apoyo técnico a startups y mejoran el acceso a información local fiable."
-      ],
-      "why": "Esta apertura muestra la estrategia de OpenAI de acercarse a mercados con alto potencial de desarrollo de IA, lo que es relevante para profesionales y empresas que buscan integrar tecnologías de OpenAI en sus productos.",
-      "context": "OpenAI ya cuenta con oficinas en Londres y Singapur y mantiene una de sus diez mayores bases de usuarios de [[api|API]] fuera de EE. UU. Canadá es un hub importante para la investigación y la industria de IA.",
-      "watch": "Seguir la evolución de la contratación en Toronto y la expansión de proyectos locales que utilicen la API de OpenAI.",
-      "explain": {
-        "principiante": "OpenAI abrirá una oficina en Toronto, como una nueva sucursal de una tienda, para trabajar más cerca de los talentos y empresas canadienses.",
-        "intermedio": "La nueva sede permitirá a OpenAI colaborar directamente con compañías locales mediante su API y [[llm|modelos de lenguaje]], facilitando la integración de IA en productos y servicios.",
-        "experto": "Esta expansión refuerza la presencia de OpenAI en un mercado clave, potencialmente incrementando la adopción de sus LLM y API, y fortaleciendo alianzas estratégicas con actores del ecosistema canadiense."
-      },
-      "concepts": [
-        "api",
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI",
-      "sources": 1,
-      "published": "2026-12-22T00:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Opening an OpenAI Office in Canada",
-      "coverage": [
-        {
-          "source": "OpenAI",
-          "title": "Opening an OpenAI Office in Canada",
-          "link": "https://openai.com/index/opening-an-openai-office-in-canada"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r8a189b8c21",
       "schema": 2,
       "title": "Usuarios de Claude Opus 5.5 perciben una degradación del rendimiento",
@@ -2603,69 +2551,6 @@
           "source": "TechCrunch",
           "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
           "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r03f0f5320e",
-      "schema": 2,
-      "title": "Anthropic actualiza Sonnet y Opus a la versión 5.6 con funciones 3D",
-      "dek": "Los nuevos modelos mejoran habilidades de negocio y añaden el artefacto “3D Build”, manteniendo los precios actuales.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Sonnet 5.6 y Opus 5.6 superan a sus predecesores en pruebas de codificación y tareas legales.",
-        "Incluyen un artefacto “3D Build” que permite generar, editar y exportar modelos 3D desde Claude.",
-        "Los precios de uso permanecen sin cambios y se añaden salvaguardas para ciberseguridad, biología y criptografía."
-      ],
-      "body": [
-        "Anthropic ha lanzado la versión 5.6 de sus [[llm|modelos de lenguaje]] Sonnet y Opus, tres meses después de la actualización 5.5. Ambos modelos se centran en habilidades empresariales, como programación y trabajo legal, y obtienen puntuaciones notablemente superiores en los [[benchmark|benchmarks]] correspondientes.",
-        "La novedad principal es el artefacto “3D Build”, que permite a Claude crear modelos 3D editables y exportables a programas CAD. Unity Technologies probó la versión preliminar de Opus 5.6 para generar un modelo en tiempo real de sus oficinas de Montreal, demostrando la capacidad de combinar fuentes de datos y optimizar el código generado.",
-        "Además de la funcionalidad 3D, Anthropic ha reforzado las salvaguardas en áreas sensibles como ciberseguridad, biología, criptografía e incluso en el pre‑entrenamiento de LLM. Los precios de uso de Sonnet y Opus se mantienen sin variaciones, lo que facilita la adopción de estas mejoras por parte de los usuarios actuales."
-      ],
-      "why": "Esta actualización muestra cómo los LLM pueden ampliar su alcance a tareas de diseño físico, lo que afecta a desarrolladores, ingenieros y empresas de CAD. Los usuarios de IA empresarial deben conocer las nuevas capacidades y los riesgos asociados.",
-      "context": "Anthropic ha posicionado sus modelos Claude como competidores de OpenAI, enfocándose en seguridad y aplicaciones empresariales. La incorporación de artefactos [[multimodal|multimodales]] sigue la tendencia de integrar texto, código y ahora geometría 3D en un mismo flujo.",
-      "watch": "Será importante seguir la adopción del artefacto 3D Build y comparar su rendimiento con software CAD especializado, así como observar posibles ajustes de precios o nuevas salvaguardas.",
-      "explain": {
-        "principiante": "Imagina que puedes pedirle a un asistente virtual que dibuje un objeto en 3D, como si fuera un LEGO digital, y luego lo exporte para imprimirlo en casa.",
-        "intermedio": "Los modelos Sonnet y Opus ahora incluyen un artefacto llamado “3D Build”, que permite generar representaciones tridimensionales a partir de texto, integrando capacidades multimodales dentro del LLM.",
-        "experto": "La integración del artefacto 3D Build en Claude 5.6 amplía el espectro de salida del modelo, facilitando pipelines de diseño CAD automatizado y potencialmente desplazando soluciones SaaS tradicionales, mientras que las salvaguardas reforzadas mitigan riesgos en dominios críticos."
-      },
-      "concepts": [
-        "benchmark",
-        "llm",
-        "modelo",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch",
-      "sources": 3,
-      "published": "2026-12-21T19:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-        },
-        {
-          "source": "Xataka",
-          "title": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
-          "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
         }
       ],
       "fullArticle": true,
