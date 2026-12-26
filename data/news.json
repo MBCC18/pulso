@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:01:35.463Z",
+  "generatedAt": "2026-12-26T12:54:27.343Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,59 @@
     }
   ],
   "items": [
+    {
+      "id": "r42e6058e5d",
+      "schema": 2,
+      "title": "Los agentes de IA siguen siendo más caros que los humanos en atención telefónica",
+      "dek": "Un informe de Goldman Sachs muestra que el coste diario de un agente de IA supera al de un operario en EE UU, aunque la balanza cambia en tareas de programación.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos citados provienen de un informe de Goldman Sachs y de pronósticos de Gartner publicados en Xataka.",
+      "bullets": [
+        "Goldman Sachs calcula que un [[agente|agente]] de IA telefónico cuesta 92,90 USD al día, frente a 90 USD de un operario humano en EE UU.",
+        "En programación, el mismo estudio estima 13 USD diarios para IA contra 300 USD de un ingeniero de software.",
+        "Gartner prevé que en 2030 cada consulta resuelta con [[ia-generativa|IA generativa]] costará más de 3 USD, superando el coste de teleoperadores subcontratados."
+      ],
+      "body": [
+        "Eva Ivars, directora ejecutiva de Afflelou España y Portugal, compartió en LinkedIn que, según un informe de Goldman Sachs, el coste de mantener un agente de IA en el teléfono supera al de contratar a una persona. El cálculo indica 92,90 USD diarios para la IA frente a 90 USD para un trabajador humano en EE UU.",
+        "El mismo informe muestra que en actividades de programación la situación se invierte: un agente de IA costaría unos 13 USD al día, mientras que un ingeniero de software tendría un coste medio de 300 USD por la misma tarea. Gartner, por su parte, estima que para 2030 el coste de una consulta atendida por IA generativa superará los 3 USD, por encima del gasto en teleoperadores subcontratados.",
+        "Goldman Sachs también señala que la reducción de precios de los nuevos chips de IA, entre un 60 % y 70 % anual, podría modificar pronto esta comparación de costes. Estudios de Stanford y experimentos en Alibaba indican que combinar IA y atención humana mejora la eficiencia, aunque la satisfacción del cliente sigue prefiriendo la interacción humana."
+      ],
+      "why": "Entender la relación coste‑beneficio de la IA en atención al cliente ayuda a decidir cuándo automatizar y cuándo mantener personal humano. Es relevante para directivos y profesionales que evalúan inversiones tecnológicas.",
+      "context": "Los agentes de IA se facturan por token, unidad de texto o audio procesada. En conversaciones en tiempo real, el número de [[token|tokens]] es elevado, lo que eleva el coste operativo. La mejora de hardware y algoritmos puede reducir este gasto.",
+      "watch": "Seguir la evolución de los precios de los chips de IA y los próximos informes de Goldman Sachs sobre costes de token.",
+      "explain": {
+        "principiante": "Imagínate que pagar por una llamada a un robot es como pagar por cada palabra que dice; al final, el robot termina costando más que una persona que habla sin cobrar por palabra.",
+        "intermedio": "Los agentes de IA se facturan por tokens, que son fragmentos de texto o audio. Cuando una conversación es larga, el número de tokens crece y el coste diario supera al de un operario humano en tareas de atención telefónica.",
+        "experto": "El informe de Goldman Sachs muestra que, con precios actuales de token y hardware, los agentes de IA en telefonía son menos rentables que la mano de obra humana, aunque la caída de precios de los chips y la mayor eficiencia en programación podrían revertir la tendencia. Gartner anticipa que para 2030 el coste por consulta IA‑generativa superará los 3 USD, lo que plantea desafíos de escalabilidad y modelo de negocio."
+      },
+      "concepts": [
+        "agente",
+        "token",
+        "ia-generativa",
+        "atencion"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-26T10:00:29.000Z",
+      "readMin": 3,
+      "originalTitle": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+          "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "ra812088295",
       "schema": 2,
@@ -157,6 +210,108 @@
         }
       ],
       "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb6e88a2398",
+      "schema": 2,
+      "title": "Inference Cooperative lanza infraestructura cooperativa para inferencia ética",
+      "dek": "El proyecto, gobernado por sus miembros, ofrece acceso a chat y API de IA a cambio de cuotas escalonadas, bajo patrocinio de Metagov y Open Collective.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del propio anuncio del proyecto en la comunidad de Hacker News.",
+      "bullets": [
+        "Los usuarios se suscriben pagando cuotas según sus posibilidades y reciben acceso a chat y [[api|API]] de IA.",
+        "La infraestructura está gestionada de forma cooperativa, con decisiones tomadas por los miembros.",
+        "El proyecto está patrocinado fiscalmente por Metagov y financiado a través de Open Collective."
+      ],
+      "body": [
+        "Inference Cooperative es un proyecto gestionado por sus miembros que busca ofrecer [[inferencia|inferencia]] de IA de forma más ética. Los participantes aportan una cuota mensual ajustada a sus recursos y, a cambio, obtienen acceso a servicios de chat y a una API basada en [[llm|modelos de lenguaje]].",
+        "La iniciativa se apoya en una infraestructura compartida y gobernada cooperativamente, lo que permite a los usuarios influir en las políticas de uso y en la dirección del proyecto. La organización cuenta con el patrocinio fiscal de Metagov, una entidad sin ánimo de lucro, y recibe financiación mediante la plataforma Open Collective."
+      ],
+      "why": "Este modelo propone una alternativa a los servicios centralizados de IA, interesando a quienes buscan mayor control y transparencia en el uso de modelos de lenguaje.",
+      "context": "La inferencia de IA suele estar dominada por grandes proveedores que controlan tanto el acceso como las condiciones de uso. Los modelos cooperativos pretenden democratizar ese acceso mediante estructuras de gobernanza colectiva.",
+      "watch": "Seguir la evolución de la base de miembros y la disponibilidad de nuevos modelos dentro de la cooperativa será clave para evaluar su sostenibilidad.",
+      "explain": {
+        "principiante": "Imagina un club donde, pagando una cuota, puedes usar un robot que responde preguntas; las decisiones del club se toman entre todos los socios.",
+        "intermedio": "Es un servicio de inferencia de IA donde los usuarios pagan cuotas variables y, a cambio, acceden a una API y a un chat basado en LLM, gestionado por una cooperativa de miembros.",
+        "experto": "La cooperativa introduce un modelo de gobernanza descentralizada para la inferencia, combinando financiación vía Open Collective y patrocinio fiscal, lo que podría influir en la competencia del mercado de APIs de IA y en la regulación de la responsabilidad ética."
+      },
+      "concepts": [
+        "api",
+        "inferencia",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-25T15:49:54.000Z",
+      "readMin": 2,
+      "originalTitle": "Inference Cooperative",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Inference Cooperative",
+          "link": "https://docs.inference.coop/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4f2ac1f041",
+      "schema": 2,
+      "title": "Anthropic aclara uso de datos según su política de privacidad",
+      "dek": "La política indica que los datos de usuarios pueden usarse para investigación y mejora del servicio, pero el entrenamiento del modelo requiere que el usuario no haya optado por excluirlo.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída de la política de privacidad de Anthropic citada en Hacker News",
+      "bullets": [
+        "La sección 10 permite usar entradas y salidas para investigación y mejora del servicio, excluyendo el [[entrenamiento|entrenamiento]] del modelo.",
+        "La sección 2 establece que los datos pueden entrenarse solo si el usuario no ha optado por excluirlos en la configuración de su cuenta.",
+        "Los usuarios pueden desactivar el uso de sus datos para entrenamiento mediante la opción de exclusión en su cuenta."
+      ],
+      "body": [
+        "Según la política de privacidad de Anthropic, los datos que los usuarios generan al interactuar con sus servicios pueden emplearse para mejorar los servicios y para fines de investigación, siempre que no impliquen entrenamiento directo del modelo. La sección 10 del documento especifica este uso para investigación, excluyendo el entrenamiento de modelos.",
+        "En la sección 2 se indica que los datos pueden emplearse para entrenar y mejorar los modelos de Anthropic, pero únicamente si el usuario no ha activado la opción de exclusión en la configuración de su cuenta. De este modo, la empresa depende del consentimiento explícito del usuario para incluir sus datos en procesos de entrenamiento."
+      ],
+      "why": "Entender cómo se utilizan los datos es esencial para usuarios y desarrolladores que confían en los modelos de IA. La política define los límites entre investigación y entrenamiento, lo que afecta la privacidad y la calidad del modelo.",
+      "context": "Anthropic, como otros proveedores de IA, recoge datos de interacción para refinar sus sistemas. La normativa de privacidad exige transparencia sobre qué usos están permitidos y bajo qué condiciones.",
+      "watch": "Seguir si Anthropic modifica sus opciones de exclusión o amplía los casos de uso de los datos en futuras actualizaciones de la política.",
+      "explain": {
+        "principiante": "Es como cuando una app te pide permiso para usar tus fotos: si dices que no, no las usará para mejorar la app. Anthropic hace algo similar con los datos que generas al usar sus IA.",
+        "intermedio": "La política distingue entre usar datos para investigación (analizar patrones) y para entrenamiento (ajustar el modelo). Sólo se entrenan con datos de usuarios que no hayan optado por excluirlos en su cuenta.",
+        "experto": "La distinción entre investigación y entrenamiento tiene implicaciones regulatorias y de gobernanza de datos; la exclusión de entrenamiento depende de la configuración del usuario, lo que afecta la disponibilidad de datos para fine‑tuning y la exposición a riesgos de privacidad."
+      },
+      "concepts": [
+        "entrenamiento",
+        "modelo",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-25T15:34:21.000Z",
+      "readMin": 2,
+      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "link": "https://news.ycombinator.com/item?id=51050528"
+        }
+      ],
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -518,108 +673,6 @@
         }
       ],
       "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb6e88a2398",
-      "schema": 2,
-      "title": "Inference Cooperative lanza infraestructura cooperativa para inferencia ética",
-      "dek": "El proyecto, gobernado por sus miembros, ofrece acceso a chat y API de IA a cambio de cuotas escalonadas, bajo patrocinio de Metagov y Open Collective.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del propio anuncio del proyecto en la comunidad de Hacker News.",
-      "bullets": [
-        "Los usuarios se suscriben pagando cuotas según sus posibilidades y reciben acceso a chat y [[api|API]] de IA.",
-        "La infraestructura está gestionada de forma cooperativa, con decisiones tomadas por los miembros.",
-        "El proyecto está patrocinado fiscalmente por Metagov y financiado a través de Open Collective."
-      ],
-      "body": [
-        "Inference Cooperative es un proyecto gestionado por sus miembros que busca ofrecer [[inferencia|inferencia]] de IA de forma más ética. Los participantes aportan una cuota mensual ajustada a sus recursos y, a cambio, obtienen acceso a servicios de chat y a una API basada en [[llm|modelos de lenguaje]].",
-        "La iniciativa se apoya en una infraestructura compartida y gobernada cooperativamente, lo que permite a los usuarios influir en las políticas de uso y en la dirección del proyecto. La organización cuenta con el patrocinio fiscal de Metagov, una entidad sin ánimo de lucro, y recibe financiación mediante la plataforma Open Collective."
-      ],
-      "why": "Este modelo propone una alternativa a los servicios centralizados de IA, interesando a quienes buscan mayor control y transparencia en el uso de modelos de lenguaje.",
-      "context": "La inferencia de IA suele estar dominada por grandes proveedores que controlan tanto el acceso como las condiciones de uso. Los modelos cooperativos pretenden democratizar ese acceso mediante estructuras de gobernanza colectiva.",
-      "watch": "Seguir la evolución de la base de miembros y la disponibilidad de nuevos modelos dentro de la cooperativa será clave para evaluar su sostenibilidad.",
-      "explain": {
-        "principiante": "Imagina un club donde, pagando una cuota, puedes usar un robot que responde preguntas; las decisiones del club se toman entre todos los socios.",
-        "intermedio": "Es un servicio de inferencia de IA donde los usuarios pagan cuotas variables y, a cambio, acceden a una API y a un chat basado en LLM, gestionado por una cooperativa de miembros.",
-        "experto": "La cooperativa introduce un modelo de gobernanza descentralizada para la inferencia, combinando financiación vía Open Collective y patrocinio fiscal, lo que podría influir en la competencia del mercado de APIs de IA y en la regulación de la responsabilidad ética."
-      },
-      "concepts": [
-        "api",
-        "inferencia",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T15:49:54.000Z",
-      "readMin": 2,
-      "originalTitle": "Inference Cooperative",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Inference Cooperative",
-          "link": "https://docs.inference.coop/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4f2ac1f041",
-      "schema": 2,
-      "title": "Anthropic aclara uso de datos según su política de privacidad",
-      "dek": "La política indica que los datos de usuarios pueden usarse para investigación y mejora del servicio, pero el entrenamiento del modelo requiere que el usuario no haya optado por excluirlo.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída de la política de privacidad de Anthropic citada en Hacker News",
-      "bullets": [
-        "La sección 10 permite usar entradas y salidas para investigación y mejora del servicio, excluyendo el [[entrenamiento|entrenamiento]] del modelo.",
-        "La sección 2 establece que los datos pueden entrenarse solo si el usuario no ha optado por excluirlos en la configuración de su cuenta.",
-        "Los usuarios pueden desactivar el uso de sus datos para entrenamiento mediante la opción de exclusión en su cuenta."
-      ],
-      "body": [
-        "Según la política de privacidad de Anthropic, los datos que los usuarios generan al interactuar con sus servicios pueden emplearse para mejorar los servicios y para fines de investigación, siempre que no impliquen entrenamiento directo del modelo. La sección 10 del documento especifica este uso para investigación, excluyendo el entrenamiento de modelos.",
-        "En la sección 2 se indica que los datos pueden emplearse para entrenar y mejorar los modelos de Anthropic, pero únicamente si el usuario no ha activado la opción de exclusión en la configuración de su cuenta. De este modo, la empresa depende del consentimiento explícito del usuario para incluir sus datos en procesos de entrenamiento."
-      ],
-      "why": "Entender cómo se utilizan los datos es esencial para usuarios y desarrolladores que confían en los modelos de IA. La política define los límites entre investigación y entrenamiento, lo que afecta la privacidad y la calidad del modelo.",
-      "context": "Anthropic, como otros proveedores de IA, recoge datos de interacción para refinar sus sistemas. La normativa de privacidad exige transparencia sobre qué usos están permitidos y bajo qué condiciones.",
-      "watch": "Seguir si Anthropic modifica sus opciones de exclusión o amplía los casos de uso de los datos en futuras actualizaciones de la política.",
-      "explain": {
-        "principiante": "Es como cuando una app te pide permiso para usar tus fotos: si dices que no, no las usará para mejorar la app. Anthropic hace algo similar con los datos que generas al usar sus IA.",
-        "intermedio": "La política distingue entre usar datos para investigación (analizar patrones) y para entrenamiento (ajustar el modelo). Sólo se entrenan con datos de usuarios que no hayan optado por excluirlos en su cuenta.",
-        "experto": "La distinción entre investigación y entrenamiento tiene implicaciones regulatorias y de gobernanza de datos; la exclusión de entrenamiento depende de la configuración del usuario, lo que afecta la disponibilidad de datos para fine‑tuning y la exposición a riesgos de privacidad."
-      },
-      "concepts": [
-        "entrenamiento",
-        "modelo",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T15:34:21.000Z",
-      "readMin": 2,
-      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "link": "https://news.ycombinator.com/item?id=51050528"
-        }
-      ],
-      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -1810,264 +1863,6 @@
           "source": "MIT Technology Review",
           "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
           "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4d6f045a29",
-      "schema": 2,
-      "title": "Crean calendario interactivo para seguir los ciberataques en España en diciembre",
-      "dek": "Más de cien brechas confirmadas por la AEPD se recogen en una herramienta visual que permite buscar por empresa y tipo de dato filtrado.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka, que cita los datos publicados por la propia iniciativa.",
-      "bullets": [
-        "Más de 100 casos de ciberataques confirmados en diciembre en España.",
-        "El calendario permite filtrar por empresa, institución y tipo de información filtrada (DNI, tarjetas, salud, etc.).",
-        "Se actualiza en tiempo real conforme la AEPD notifica nuevas brechas."
-      ],
-      "body": [
-        "Xataka ha anunciado la puesta en marcha de un calendario interactivo que recopila los ciberataques oficiales confirmados por la AEPD durante el mes de diciembre. La herramienta, impulsada por el proyecto \"calendario de hackviento\" compartido en X, muestra más de cien incidentes registrados hasta la fecha.",
-        "El calendario permite a los usuarios buscar por nombre de empresa o institución y aplicar filtros según el tipo de datos comprometidos, como DNI, tarjetas de crédito o información sanitaria. La iniciativa busca dar mayor visibilidad a la oleada de filtraciones que afecta a los datos personales de los ciudadanos españoles.",
-        "Los creadores invitan a la comunidad a aportar sugerencias y a reportar posibles mejoras mediante correo electrónico, con el objetivo de mantener la herramienta clara y útil a medida que se añaden nuevos casos."
-      ],
-      "why": "Esta herramienta facilita la monitorización de brechas de seguridad en tiempo real, útil para profesionales de ciberseguridad y usuarios preocupados por la protección de sus datos.",
-      "context": "Durante diciembre de 2026 se ha registrado un aumento significativo de ciberataques en España, con más de cien incidentes confirmados por la autoridad de protección de datos.",
-      "watch": "Seguir la actualización del calendario y la publicación de nuevos casos por parte de la AEPD.",
-      "explain": {
-        "principiante": "Imagínate un calendario donde cada día se marca si ha ocurrido un robo de datos, y puedes buscar qué empresa ha sido afectada y qué información se ha filtrado.",
-        "intermedio": "El calendario interactivo recoge los avisos oficiales de la AEPD, permite filtrar por entidad y tipo de dato comprometido, y se actualiza automáticamente con cada nueva notificación.",
-        "experto": "Esta herramienta actúa como una capa de visualización de datos de incidentes de seguridad, facilitando el análisis de tendencias y la respuesta rápida ante vulnerabilidades emergentes en el ecosistema español."
-      },
-      "concepts": [
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-23T12:47:00.000Z",
-      "readMin": 2,
-      "originalTitle": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
-          "link": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r6ec7e19a83",
-      "schema": 2,
-      "title": "Meta afirma que sus gafas inteligentes ocultan caras y audio sin que se haya documentado antes",
-      "dek": "Un portavoz de Meta asegura que sus gafas Ray‑Ban ya incluyen borrado automático de rostros y voces, pero la periodista no encontró pruebas públicas de su existencia.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de The Verge que recoge declaraciones de Meta y la investigación del periodista.",
-      "bullets": [
-        "Meta declara que sus gafas Ray‑Ban borran caras, matrículas y audio de terceros antes de enviarlos a sus servidores.",
-        "El periodista no halló documentación pública ni menciones anteriores a estas funciones en notas de prensa ni entrevistas.",
-        "Meta dirige a la política de privacidad de sus gafas, donde una FAQ indica el borrado de caras y matrículas, pero no especifica cuándo se activó."
-      ],
-      "body": [
-        "Meta ha comunicado a través de su portavoz Thomas Richards que sus gafas inteligentes Ray‑Ban incluyen una función de redacción automática de rostros y audio de personas que no usan el dispositivo, con el objetivo de limitar la recolección de datos. La empresa también menciona la eliminación de matrículas y el uso de algoritmos de denoising para suprimir voces ajenas.",
-        "El autor del artículo revisó tres años de notas internas, transcripciones y correos de Meta sin encontrar referencias públicas a esa característica. La única mención encontrada está en una FAQ de la política de privacidad, que indica que caras y matrículas se difuminan, pero no indica la fecha de su incorporación.",
-        "Meta señaló que la práctica ya estaba presente antes de que sus gafas incorporaran IA, citando investigaciones previas y un posible proyecto llamado Project Aria. Sin embargo, la periodista no recibió una respuesta clara sobre cuándo se lanzó oficialmente la función ni sobre su cobertura en medios."
-      ],
-      "why": "Entender la política de privacidad de los dispositivos de realidad aumentada es clave para usuarios y reguladores, ya que afecta la cantidad de datos personales que se recogen. La falta de documentación pública genera dudas sobre la transparencia de Meta.",
-      "context": "Las gafas inteligentes de Meta compiten con productos de Google que ya anunciaron el borrado local de caras. La privacidad en dispositivos que capturan vídeo y audio ha sido un tema de debate creciente.",
-      "watch": "Será importante seguir si Meta publica documentación oficial con fechas de activación y si se realizan auditorías independientes de la efectividad del borrado.",
-      "explain": {
-        "principiante": "Imagina que tus gafas tienen una cámara que, antes de enviar la foto a internet, borra automáticamente los rostros de las personas que aparecen, como si pusieran una máscara.",
-        "intermedio": "Meta afirma que sus gafas aplican algoritmos de detección en el dispositivo para difuminar caras y matrículas y eliminar voces ajenas antes de subir los datos a sus servidores, reduciendo la exposición de información personal.",
-        "experto": "La supuesta redacción de datos en el borde del dispositivo implica procesamiento local de visión y audio, con algoritmos de detección de objetos y denoising. La ausencia de documentación pública dificulta la verificación de cumplimiento con normas de privacidad y la evaluación de la efectividad frente a técnicas de reconocimiento [[multimodal|multimodal]]."
-      },
-      "concepts": [
-        "caracteristicas",
-        "transparencia",
-        "multimodal"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-23T12:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Meta is glasslighting me on smart glasses privacy",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Meta is glasslighting me on smart glasses privacy",
-          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r01a67a74b7",
-      "schema": 2,
-      "title": "Mistral lanza equipo de investigación con CERN y ASML tras ronda de 3.000 millones de euros",
-      "dek": "El nuevo proyecto Mistral Discovery cuenta con científicos del CERN y una inversión de 1.300 M€ de ASML, mientras la empresa afirma que su modelo abierto Mistral 5 Flash supera a Claude Fable 5.1 en pruebas científicas.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "Mistral crea el equipo Mistral Discovery con una docena de científicos y colabora con CERN y ASML.",
-        "Cierra una ronda de financiación de 3.000 M€; ASML invierte 1.300 M€ en la startup.",
-        "Mistral 5 Flash alcanza 73,3 % en RiemannBench, superando a Claude Fable 5.1 (71,2 %)."
-      ],
-      "body": [
-        "Mistral ha puesto en marcha Mistral Discovery, un equipo de investigación compuesto por científicos y físicos que trabajará junto al CERN, el mayor acelerador de partículas, y a ASML, fabricante de equipos de litografía para chips. El proyecto arranca con una docena de investigadores y se espera que se amplíe en 2027.",
-        "En septiembre la compañía cerró una ronda de financiación de 3.000 millones de euros, la mayor de su historia. De esa cantidad, ASML ha aportado 1.300 millones de euros, mientras que el resto se destinará a la construcción de [[centro-datos|centros de datos]] propios y al desarrollo del equipo de investigación.",
-        "Mistral afirma que su [[modelo-abierto|modelo abierto]] Mistral 5 Flash supera a Claude Fable 5.1 en la prueba RiemannBench, con una puntuación del 73,3 % frente al 71,2 % del rival. En la misma prueba, la versión más avanzada de Gemini alcanza el 87,2 %."
-      ],
-      "why": "Esta iniciativa muestra cómo una startup europea busca competir con los gigantes de la IA mediante alianzas estratégicas y financiación significativa, lo que interesa a profesionales y estudiantes de IA que siguen el ecosistema europeo.",
-      "context": "El CERN aporta experiencia en el análisis de datos de alta energía, mientras que ASML es clave en la fabricación de chips avanzados. Ambas colaboraciones refuerzan la capacidad de Mistral para entrenar modelos a gran escala.",
-      "watch": "Será relevante seguir la evolución del acuerdo con el CERN y la puesta en marcha de los centros de datos propios de Mistral.",
-      "explain": {
-        "principiante": "Mistral ha formado un grupo de científicos que trabajará con el laboratorio de partículas más grande del mundo y con la empresa que fabrica las máquinas para crear chips, para mejorar su inteligencia artificial.",
-        "intermedio": "El proyecto combina la experiencia del CERN en procesar enormes volúmenes de datos con la tecnología de fabricación de chips de ASML, lo que permite entrenar modelos de IA más potentes y eficientes.",
-        "experto": "La colaboración con el CERN y la inversión de ASML refuerzan la infraestructura de cómputo de Mistral, facilitando entrenamientos a gran escala y potencialmente reduciendo la dependencia de proveedores externos de hardware."
-      },
-      "concepts": [
-        "modelo",
-        "modelo-abierto",
-        "benchmark",
-        "centro-datos"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-23T12:00:30.000Z",
-      "readMin": 3,
-      "originalTitle": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
-          "link": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r83c54d975e",
-      "schema": 2,
-      "title": "LG Display presentará panel OLED de 97 pulgadas con 140 % más brillo",
-      "dek": "En el CES 2027 la filial de LG mostrará un nuevo panel OLED de gran formato que promete un brillo significativamente superior y un proceso de fabricación asistido por IA.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del comunicado oficial de LG Display y la cobertura de Xataka.",
-      "bullets": [
-        "LG Display exhibirá en el CES 2027 un panel OLED de 97 pulgadas con un aumento de brillo del 140 % respecto a la generación anterior.",
-        "La empresa ha incorporado IA (sistema AI Transformation – AX) en el diseño y la producción para reducir defectos y bajar el coste de los paneles.",
-        "Se mostrará una configuración de dos paneles de 97 pulgadas unidos horizontalmente, creando una pantalla de 176 pulgadas para entornos domésticos de gran tamaño."
-      ],
-      "body": [
-        "LG Display, la unidad encargada de fabricar las pantallas de los televisores LG y de otras marcas, ha anunciado que presentará en el CES 2027 su nuevo panel OLED de 97 pulgadas. Según el comunicado, el nuevo modelo ofrece un brillo 140 % mayor que la generación previa, lo que supone una mejora sustancial en el rendimiento visual.",
-        "La compañía indica que ha integrado un sistema llamado AI Transformation (AX) en el proceso de desarrollo, utilizando inteligencia artificial para simular diseños y reducir la aparición de paneles defectuosos. Este enfoque permitiría disminuir el número de unidades descartadas y, en consecuencia, ofrecer precios más accesibles, aunque no se cuantifica el ahorro.",
-        "Durante el evento, LG Display mostrará una configuración especial que une dos paneles de 97 pulgadas en posición horizontal, creando una pantalla continua de 176 pulgadas (aproximadamente 4,3 m de ancho). El objetivo, según Hyeon‑woo Lee, es proporcionar una experiencia visual más inmersiva, aunque la viabilidad comercial del montaje aún no está clara."
-      ],
-      "why": "Esta noticia es relevante para profesionales y entusiastas de la IA aplicada a la fabricación, ya que muestra cómo la inteligencia artificial puede optimizar procesos de producción de hardware de alta gama. Además, el aumento de brillo y el concepto de pantallas gigantes pueden influir en el mercado de televisores premium.",
-      "context": "Los paneles OLED de gran tamaño son complejos de producir debido a la densidad de circuitos y al control de uniformidad de brillo. La incorporación de IA en el diseño busca simplificar estos retos y reducir costes.",
-      "watch": "Será importante seguir la respuesta del mercado al nuevo panel y confirmar si la configuración de doble pantalla llega a comercializarse.",
-      "explain": {
-        "principiante": "Imagina que una fábrica de televisores usa un programa de ordenador que, como un asistente inteligente, revisa cada paso de la producción para evitar errores y así conseguir pantallas más brillantes y baratas.",
-        "intermedio": "LG Display ha añadido un sistema de IA llamado AI Transformation (AX) que simula el diseño de los paneles OLED, detectando posibles fallos antes de la fabricación y mejorando el brillo en un 140 % respecto a la versión anterior.",
-        "experto": "La integración de IA en la cadena de diseño y producción de OLED permite optimizar el throughput y la tasa de defectos, lo que potencialmente reduce el coste por unidad y abre la puerta a formatos de gran tamaño más competitivos en el segmento premium."
-      },
-      "concepts": [
-        "caracteristicas"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/televisores/panel-oled-grande-mundo-sigue-midiendo-97-pulgadas-lg-promete-ahora-140-brillo",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-23T11:30:29.000Z",
-      "readMin": 3,
-      "originalTitle": "El panel OLED más grande del mundo sigue midiendo 97 pulgadas. LG promete ahora un 140% más de brillo",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "El panel OLED más grande del mundo sigue midiendo 97 pulgadas. LG promete ahora un 140% más de brillo",
-          "link": "https://www.xataka.com/televisores/panel-oled-grande-mundo-sigue-midiendo-97-pulgadas-lg-promete-ahora-140-brillo"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9b379e817f",
-      "schema": 2,
-      "title": "GPT‑6.3 Astra no logra descifrar el manuscrito Voynich",
-      "dek": "El modelo de IA, a apenas dos días de su lanzamiento, se rindió dos veces al intentar interpretar el enigmático libro medieval.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo publicado en Xataka.",
-      "bullets": [
-        "El 12 de diciembre Alex Bouchard solicitó a GPT‑6.3 Astra que descifrara el manuscrito Voynich.",
-        "Astra abandonó la tarea, la retomó y volvió a rendirse el 16 de diciembre sin ofrecer una solución.",
-        "Una teoría viral sugiere que el modelo encontró una taquigrafía medieval con un 96,4 % de coincidencia, pero sin resultados concretos."
-      ],
-      "body": [
-        "El 12 de diciembre el desarrollador Alex Bouchard puso a prueba GPT‑6.3 Astra, un [[llm|modelo de lenguaje]] recién disponible, con el objetivo de descifrar el manuscrito Voynich, un texto del siglo XV que sigue sin ser comprendido. Tras varios intentos, el propio modelo dejó de responder y, según Bouchard, volvió a abandonar la tarea el 16 de diciembre, sin producir ninguna traducción ni hipótesis verificable.",
-        "El manuscrito, conocido por sus ilustraciones de plantas inexistentes y símbolos crípticos, ha desafiado a criptógrafos y lingüistas durante casi cuatro siglos. En el artículo de Xataka se menciona una hipótesis que circuló en redes sociales, en la que Astra habría identificado una supuesta taquigrafía medieval sin vocales con un 96,4 % de coincidencia, aunque sin explicar el cálculo ni presentar texto descifrado.",
-        "Los expertos citados en la pieza recuerdan que, aunque el manuscrito cumple la ley de Zipf, eso no garantiza que sea una lengua codificada. Estudios recientes también han mostrado que textos inventados pueden seguir la misma distribución estadística, lo que complica aún más cualquier intento de interpretación basada únicamente en patrones de frecuencia."
-      ],
-      "why": "Este intento muestra los límites actuales de los grandes modelos de lenguaje al enfrentarse a datos sin referencia lingüística conocida. Es relevante para quienes siguen el desarrollo de IA y su aplicación a problemas históricos o de criptografía.",
-      "context": "Los LLM como GPT‑6.3 Astra pueden procesar grandes volúmenes de texto, pero dependen de datos de entrenamiento y de patrones estadísticos. El manuscrito Voynich carece de un corpus comparable, lo que dificulta su análisis automático.",
-      "watch": "Será importante observar si futuras versiones de modelos multimodales o entrenados con datos especializados logran avances significativos en la interpretación del Voynich.",
-      "explain": {
-        "principiante": "Imagínate que le pides a un traductor automático que entienda un libro escrito en un idioma que nadie conoce; el traductor se queda sin pistas y no puede ofrecer una traducción.",
-        "intermedio": "Los LLM generan texto basándose en patrones aprendidos de grandes cantidades de datos; sin ejemplos del idioma del Voynich, el modelo no dispone de la información necesaria para producir una traducción fiable.",
-        "experto": "GPT‑6.3 Astra muestra una [[alucinacion|alucinación]] potencial al reportar coincidencias estadísticas sin respaldo metodológico, lo que subraya la necesidad de datos de entrenamiento específicos y de evaluaciones rigurosas para tareas de descifrado criptográfico."
-      },
-      "concepts": [
-        "ia",
-        "modelo",
-        "llm",
-        "alucinacion"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/investigacion/le-pidieron-a-gpt-6-3-astra-que-descifrara-manuscrito-voynich-se-rindio-dos-veces-inventarse-solucion",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-23T11:00:27.000Z",
-      "readMin": 3,
-      "originalTitle": "Le pidieron a GPT-6.3 Astra que descifrara el manuscrito Voynich. Se rindió dos veces antes que inventarse una solución",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Le pidieron a GPT-6.3 Astra que descifrara el manuscrito Voynich. Se rindió dos veces antes que inventarse una solución",
-          "link": "https://www.xataka.com/investigacion/le-pidieron-a-gpt-6-3-astra-que-descifrara-manuscrito-voynich-se-rindio-dos-veces-inventarse-solucion"
         }
       ],
       "fullArticle": true,
