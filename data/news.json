@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:09:31.510Z",
+  "generatedAt": "2026-12-26T07:01:35.463Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -111,57 +111,6 @@
       }
     },
     {
-      "id": "red76c0b96e",
-      "schema": 2,
-      "title": "Sin datos verificables sobre Opus 5.6 de Anthropic",
-      "dek": "No se dispone de información concreta en la fuente citada para describir el modelo o sus supuestos problemas de reglas y guardrails.",
-      "cat": "modelos",
-      "importance": 1,
-      "evidence": "rumor",
-      "evidenceNote": "La única referencia proviene de un post en Hacker News sin contenido verificable.",
-      "bullets": [
-        "La publicación citada no contiene detalles sobre el modelo Opus 5.6 ni sobre su comportamiento.",
-        "No se ha encontrado ninguna declaración oficial de Anthropic al respecto.",
-        "No hay datos públicos que confirmen la existencia o características del supuesto modelo."
-      ],
-      "body": [
-        "Según la única referencia encontrada en Hacker News, se menciona de forma vaga un supuesto comentario de un empleado de Anthropic sobre un modelo llamado Opus 5.6 y su posible paranoia respecto a reglas y guardrails. La publicación no incluye citas, datos técnicos ni contexto que permitan validar la afirmación.",
-        "Dado que la fuente no proporciona contenido verificable, no se pueden confirmar ni describir características del modelo, su arquitectura ni su estado de desarrollo. No se dispone de comunicados oficiales ni de documentación pública que respalde la información."
-      ],
-      "why": "Sin datos fiables, la noticia no aporta información útil a la comunidad que sigue la IA. Es importante señalar la ausencia de fuentes verificables para evitar la difusión de rumores.",
-      "context": "Anthropic es una empresa conocida por desarrollar modelos de lenguaje grande ([[llm|LLM]]) con énfasis en guardrails de seguridad. Sin embargo, no se ha publicado información oficial sobre una versión 5.6.",
-      "watch": "Esperar comunicados oficiales de Anthropic o publicaciones en medios acreditados que confirmen la existencia y características de Opus 5.6.",
-      "explain": {
-        "principiante": "Imagínate que alguien dice que ha creado una nueva receta, pero no muestra los ingredientes ni el paso a paso; sin esa información no puedes saber si realmente existe.",
-        "intermedio": "Se ha mencionado un modelo llamado Opus 5.6 con supuestas limitaciones de reglas, pero la fuente no aporta datos técnicos ni evidencia de su entrenamiento o arquitectura.",
-        "experto": "La falta de documentación oficial impide evaluar el impacto potencial de Opus 5.6 en el panorama de LLM y sus guardrails, así como su posible integración en APIs o infraestructuras existentes."
-      },
-      "concepts": [
-        "guardrails",
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T19:58:31.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rcbda211322",
       "schema": 2,
       "title": "Video Instan, el videoclub más antiguo de España, sobrevive con tarifa plana",
@@ -208,108 +157,6 @@
         }
       ],
       "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb6e88a2398",
-      "schema": 2,
-      "title": "Inference Cooperative lanza infraestructura cooperativa para inferencia ética",
-      "dek": "El proyecto, gobernado por sus miembros, ofrece acceso a chat y API de IA a cambio de cuotas escalonadas, bajo patrocinio de Metagov y Open Collective.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del propio anuncio del proyecto en la comunidad de Hacker News.",
-      "bullets": [
-        "Los usuarios se suscriben pagando cuotas según sus posibilidades y reciben acceso a chat y [[api|API]] de IA.",
-        "La infraestructura está gestionada de forma cooperativa, con decisiones tomadas por los miembros.",
-        "El proyecto está patrocinado fiscalmente por Metagov y financiado a través de Open Collective."
-      ],
-      "body": [
-        "Inference Cooperative es un proyecto gestionado por sus miembros que busca ofrecer [[inferencia|inferencia]] de IA de forma más ética. Los participantes aportan una cuota mensual ajustada a sus recursos y, a cambio, obtienen acceso a servicios de chat y a una API basada en [[llm|modelos de lenguaje]].",
-        "La iniciativa se apoya en una infraestructura compartida y gobernada cooperativamente, lo que permite a los usuarios influir en las políticas de uso y en la dirección del proyecto. La organización cuenta con el patrocinio fiscal de Metagov, una entidad sin ánimo de lucro, y recibe financiación mediante la plataforma Open Collective."
-      ],
-      "why": "Este modelo propone una alternativa a los servicios centralizados de IA, interesando a quienes buscan mayor control y transparencia en el uso de modelos de lenguaje.",
-      "context": "La inferencia de IA suele estar dominada por grandes proveedores que controlan tanto el acceso como las condiciones de uso. Los modelos cooperativos pretenden democratizar ese acceso mediante estructuras de gobernanza colectiva.",
-      "watch": "Seguir la evolución de la base de miembros y la disponibilidad de nuevos modelos dentro de la cooperativa será clave para evaluar su sostenibilidad.",
-      "explain": {
-        "principiante": "Imagina un club donde, pagando una cuota, puedes usar un robot que responde preguntas; las decisiones del club se toman entre todos los socios.",
-        "intermedio": "Es un servicio de inferencia de IA donde los usuarios pagan cuotas variables y, a cambio, acceden a una API y a un chat basado en LLM, gestionado por una cooperativa de miembros.",
-        "experto": "La cooperativa introduce un modelo de gobernanza descentralizada para la inferencia, combinando financiación vía Open Collective y patrocinio fiscal, lo que podría influir en la competencia del mercado de APIs de IA y en la regulación de la responsabilidad ética."
-      },
-      "concepts": [
-        "api",
-        "inferencia",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T15:49:54.000Z",
-      "readMin": 2,
-      "originalTitle": "Inference Cooperative",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Inference Cooperative",
-          "link": "https://docs.inference.coop/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4f2ac1f041",
-      "schema": 2,
-      "title": "Anthropic aclara uso de datos según su política de privacidad",
-      "dek": "La política indica que los datos de usuarios pueden usarse para investigación y mejora del servicio, pero el entrenamiento del modelo requiere que el usuario no haya optado por excluirlo.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída de la política de privacidad de Anthropic citada en Hacker News",
-      "bullets": [
-        "La sección 10 permite usar entradas y salidas para investigación y mejora del servicio, excluyendo el [[entrenamiento|entrenamiento]] del modelo.",
-        "La sección 2 establece que los datos pueden entrenarse solo si el usuario no ha optado por excluirlos en la configuración de su cuenta.",
-        "Los usuarios pueden desactivar el uso de sus datos para entrenamiento mediante la opción de exclusión en su cuenta."
-      ],
-      "body": [
-        "Según la política de privacidad de Anthropic, los datos que los usuarios generan al interactuar con sus servicios pueden emplearse para mejorar los servicios y para fines de investigación, siempre que no impliquen entrenamiento directo del modelo. La sección 10 del documento especifica este uso para investigación, excluyendo el entrenamiento de modelos.",
-        "En la sección 2 se indica que los datos pueden emplearse para entrenar y mejorar los modelos de Anthropic, pero únicamente si el usuario no ha activado la opción de exclusión en la configuración de su cuenta. De este modo, la empresa depende del consentimiento explícito del usuario para incluir sus datos en procesos de entrenamiento."
-      ],
-      "why": "Entender cómo se utilizan los datos es esencial para usuarios y desarrolladores que confían en los modelos de IA. La política define los límites entre investigación y entrenamiento, lo que afecta la privacidad y la calidad del modelo.",
-      "context": "Anthropic, como otros proveedores de IA, recoge datos de interacción para refinar sus sistemas. La normativa de privacidad exige transparencia sobre qué usos están permitidos y bajo qué condiciones.",
-      "watch": "Seguir si Anthropic modifica sus opciones de exclusión o amplía los casos de uso de los datos en futuras actualizaciones de la política.",
-      "explain": {
-        "principiante": "Es como cuando una app te pide permiso para usar tus fotos: si dices que no, no las usará para mejorar la app. Anthropic hace algo similar con los datos que generas al usar sus IA.",
-        "intermedio": "La política distingue entre usar datos para investigación (analizar patrones) y para entrenamiento (ajustar el modelo). Sólo se entrenan con datos de usuarios que no hayan optado por excluirlos en su cuenta.",
-        "experto": "La distinción entre investigación y entrenamiento tiene implicaciones regulatorias y de gobernanza de datos; la exclusión de entrenamiento depende de la configuración del usuario, lo que afecta la disponibilidad de datos para fine‑tuning y la exposición a riesgos de privacidad."
-      },
-      "concepts": [
-        "entrenamiento",
-        "modelo",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T15:34:21.000Z",
-      "readMin": 2,
-      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "link": "https://news.ycombinator.com/item?id=51050528"
-        }
-      ],
-      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -620,6 +467,159 @@
         }
       ],
       "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "red76c0b96e",
+      "schema": 2,
+      "title": "Sin datos verificables sobre Opus 5.6 de Anthropic",
+      "dek": "No se dispone de información concreta en la fuente citada para describir el modelo o sus supuestos problemas de reglas y guardrails.",
+      "cat": "modelos",
+      "importance": 1,
+      "evidence": "rumor",
+      "evidenceNote": "La única referencia proviene de un post en Hacker News sin contenido verificable.",
+      "bullets": [
+        "La publicación citada no contiene detalles sobre el modelo Opus 5.6 ni sobre su comportamiento.",
+        "No se ha encontrado ninguna declaración oficial de Anthropic al respecto.",
+        "No hay datos públicos que confirmen la existencia o características del supuesto modelo."
+      ],
+      "body": [
+        "Según la única referencia encontrada en Hacker News, se menciona de forma vaga un supuesto comentario de un empleado de Anthropic sobre un modelo llamado Opus 5.6 y su posible paranoia respecto a reglas y guardrails. La publicación no incluye citas, datos técnicos ni contexto que permitan validar la afirmación.",
+        "Dado que la fuente no proporciona contenido verificable, no se pueden confirmar ni describir características del modelo, su arquitectura ni su estado de desarrollo. No se dispone de comunicados oficiales ni de documentación pública que respalde la información."
+      ],
+      "why": "Sin datos fiables, la noticia no aporta información útil a la comunidad que sigue la IA. Es importante señalar la ausencia de fuentes verificables para evitar la difusión de rumores.",
+      "context": "Anthropic es una empresa conocida por desarrollar modelos de lenguaje grande ([[llm|LLM]]) con énfasis en guardrails de seguridad. Sin embargo, no se ha publicado información oficial sobre una versión 5.6.",
+      "watch": "Esperar comunicados oficiales de Anthropic o publicaciones en medios acreditados que confirmen la existencia y características de Opus 5.6.",
+      "explain": {
+        "principiante": "Imagínate que alguien dice que ha creado una nueva receta, pero no muestra los ingredientes ni el paso a paso; sin esa información no puedes saber si realmente existe.",
+        "intermedio": "Se ha mencionado un modelo llamado Opus 5.6 con supuestas limitaciones de reglas, pero la fuente no aporta datos técnicos ni evidencia de su entrenamiento o arquitectura.",
+        "experto": "La falta de documentación oficial impide evaluar el impacto potencial de Opus 5.6 en el panorama de LLM y sus guardrails, así como su posible integración en APIs o infraestructuras existentes."
+      },
+      "concepts": [
+        "guardrails",
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-25T19:58:31.000Z",
+      "readMin": 2,
+      "originalTitle": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb6e88a2398",
+      "schema": 2,
+      "title": "Inference Cooperative lanza infraestructura cooperativa para inferencia ética",
+      "dek": "El proyecto, gobernado por sus miembros, ofrece acceso a chat y API de IA a cambio de cuotas escalonadas, bajo patrocinio de Metagov y Open Collective.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "La información proviene del propio anuncio del proyecto en la comunidad de Hacker News.",
+      "bullets": [
+        "Los usuarios se suscriben pagando cuotas según sus posibilidades y reciben acceso a chat y [[api|API]] de IA.",
+        "La infraestructura está gestionada de forma cooperativa, con decisiones tomadas por los miembros.",
+        "El proyecto está patrocinado fiscalmente por Metagov y financiado a través de Open Collective."
+      ],
+      "body": [
+        "Inference Cooperative es un proyecto gestionado por sus miembros que busca ofrecer [[inferencia|inferencia]] de IA de forma más ética. Los participantes aportan una cuota mensual ajustada a sus recursos y, a cambio, obtienen acceso a servicios de chat y a una API basada en [[llm|modelos de lenguaje]].",
+        "La iniciativa se apoya en una infraestructura compartida y gobernada cooperativamente, lo que permite a los usuarios influir en las políticas de uso y en la dirección del proyecto. La organización cuenta con el patrocinio fiscal de Metagov, una entidad sin ánimo de lucro, y recibe financiación mediante la plataforma Open Collective."
+      ],
+      "why": "Este modelo propone una alternativa a los servicios centralizados de IA, interesando a quienes buscan mayor control y transparencia en el uso de modelos de lenguaje.",
+      "context": "La inferencia de IA suele estar dominada por grandes proveedores que controlan tanto el acceso como las condiciones de uso. Los modelos cooperativos pretenden democratizar ese acceso mediante estructuras de gobernanza colectiva.",
+      "watch": "Seguir la evolución de la base de miembros y la disponibilidad de nuevos modelos dentro de la cooperativa será clave para evaluar su sostenibilidad.",
+      "explain": {
+        "principiante": "Imagina un club donde, pagando una cuota, puedes usar un robot que responde preguntas; las decisiones del club se toman entre todos los socios.",
+        "intermedio": "Es un servicio de inferencia de IA donde los usuarios pagan cuotas variables y, a cambio, acceden a una API y a un chat basado en LLM, gestionado por una cooperativa de miembros.",
+        "experto": "La cooperativa introduce un modelo de gobernanza descentralizada para la inferencia, combinando financiación vía Open Collective y patrocinio fiscal, lo que podría influir en la competencia del mercado de APIs de IA y en la regulación de la responsabilidad ética."
+      },
+      "concepts": [
+        "api",
+        "inferencia",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-25T15:49:54.000Z",
+      "readMin": 2,
+      "originalTitle": "Inference Cooperative",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Inference Cooperative",
+          "link": "https://docs.inference.coop/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4f2ac1f041",
+      "schema": 2,
+      "title": "Anthropic aclara uso de datos según su política de privacidad",
+      "dek": "La política indica que los datos de usuarios pueden usarse para investigación y mejora del servicio, pero el entrenamiento del modelo requiere que el usuario no haya optado por excluirlo.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída de la política de privacidad de Anthropic citada en Hacker News",
+      "bullets": [
+        "La sección 10 permite usar entradas y salidas para investigación y mejora del servicio, excluyendo el [[entrenamiento|entrenamiento]] del modelo.",
+        "La sección 2 establece que los datos pueden entrenarse solo si el usuario no ha optado por excluirlos en la configuración de su cuenta.",
+        "Los usuarios pueden desactivar el uso de sus datos para entrenamiento mediante la opción de exclusión en su cuenta."
+      ],
+      "body": [
+        "Según la política de privacidad de Anthropic, los datos que los usuarios generan al interactuar con sus servicios pueden emplearse para mejorar los servicios y para fines de investigación, siempre que no impliquen entrenamiento directo del modelo. La sección 10 del documento especifica este uso para investigación, excluyendo el entrenamiento de modelos.",
+        "En la sección 2 se indica que los datos pueden emplearse para entrenar y mejorar los modelos de Anthropic, pero únicamente si el usuario no ha activado la opción de exclusión en la configuración de su cuenta. De este modo, la empresa depende del consentimiento explícito del usuario para incluir sus datos en procesos de entrenamiento."
+      ],
+      "why": "Entender cómo se utilizan los datos es esencial para usuarios y desarrolladores que confían en los modelos de IA. La política define los límites entre investigación y entrenamiento, lo que afecta la privacidad y la calidad del modelo.",
+      "context": "Anthropic, como otros proveedores de IA, recoge datos de interacción para refinar sus sistemas. La normativa de privacidad exige transparencia sobre qué usos están permitidos y bajo qué condiciones.",
+      "watch": "Seguir si Anthropic modifica sus opciones de exclusión o amplía los casos de uso de los datos en futuras actualizaciones de la política.",
+      "explain": {
+        "principiante": "Es como cuando una app te pide permiso para usar tus fotos: si dices que no, no las usará para mejorar la app. Anthropic hace algo similar con los datos que generas al usar sus IA.",
+        "intermedio": "La política distingue entre usar datos para investigación (analizar patrones) y para entrenamiento (ajustar el modelo). Sólo se entrenan con datos de usuarios que no hayan optado por excluirlos en su cuenta.",
+        "experto": "La distinción entre investigación y entrenamiento tiene implicaciones regulatorias y de gobernanza de datos; la exclusión de entrenamiento depende de la configuración del usuario, lo que afecta la disponibilidad de datos para fine‑tuning y la exposición a riesgos de privacidad."
+      },
+      "concepts": [
+        "entrenamiento",
+        "modelo",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-25T15:34:21.000Z",
+      "readMin": 2,
+      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "link": "https://news.ycombinator.com/item?id=51050528"
+        }
+      ],
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
