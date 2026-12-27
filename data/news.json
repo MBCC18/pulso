@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:59:44.453Z",
+  "generatedAt": "2026-12-27T13:00:25.894Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,159 @@
     }
   ],
   "items": [
+    {
+      "id": "rd27529697a",
+      "schema": 2,
+      "title": "HackiOS logra arrancar iOS en hardware Android con ayuda de IA",
+      "dek": "El proyecto comunitario HackiOS, impulsado por herramientas de IA, permite iniciar el kernel de iOS directamente en dispositivos Android, alcanzando iOS 27.2 en varios modelos.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "HackiOS modifica el bootloader y usa una implementación UEFI basada en OpenCore para cargar el kernel XNU adaptado.",
+        "El proceso se ejecuta en RAM, sin sobrescribir particiones, y permite volver a Android con un reinicio.",
+        "Hasta iOS 27.2 se ha arrancado en dispositivos como Xiaomi 11 Lite 5G y OnePlus Ace 6T, con más de 80 adaptaciones y 530 forks en GitHub."
+      ],
+      "body": [
+        "El proyecto HackiOS, liderado por el desarrollador «OOSexGang», ha conseguido iniciar el kernel de iOS directamente sobre smartphones Android. La clave está en sustituir el bootloader del dispositivo y cargar una versión adaptada del kernel XNU mediante una capa UEFI propia basada en OpenCore y OpenDuet, todo ello generado con ayuda de herramientas de programación asistidas por IA.",
+        "El kernel se complementa con un device tree que describe el hardware y con reemplazos de componentes cerrados como IOKit. No se utilizan archivos propietarios de Apple; los usuarios generan los paquetes a partir de fuentes legítimas y el sistema se ejecuta en la RAM, lo que permite volver a Android simplemente reiniciando el teléfono.",
+        "Desde su inicio con iOS 16.5, HackiOS ha avanzado hasta la pantalla de inicio de iOS 27.2 en varios modelos, incluyendo Xiaomi 11 Lite 5G y OnePlus Ace 6T. La comunidad cuenta con más de 80 adaptaciones para 81 chips y 61 fabricantes, y el proyecto tiene más de 530 bifurcaciones en GitHub, aunque sigue siendo una plataforma de investigación con limitaciones de drivers y acceso a la App Store."
+      ],
+      "why": "Este avance muestra que la incompatibilidad entre iOS y Android es mayormente una cuestión de software, lo que abre posibilidades para la investigación de sistemas operativos y la reutilización de hardware existente.",
+      "context": "iOS y Android comparten arquitectura ARM, pero iOS es cerrado y su bootloader está protegido. Herramientas de IA han acelerado la ingeniería inversa y la adaptación de componentes críticos como el bootloader y el kernel.",
+      "watch": "Seguir la evolución de los drivers compatibles y la posible integración de la App Store en dispositivos Android mediante HackiOS.",
+      "explain": {
+        "principiante": "Imagínate que cambias el motor de un coche por otro diferente sin tocar la carrocería; la IA ha ayudado a diseñar las piezas necesarias para que el nuevo motor arranque en el mismo coche.",
+        "intermedio": "HackiOS reemplaza el bootloader Android por una versión UEFI propia y carga el kernel XNU de Apple, usando un device tree que describe el hardware del teléfono. Todo se ejecuta en RAM, sin modificar las particiones originales.",
+        "experto": "La solución combina una capa UEFI basada en OpenCore con un kernel XNU adaptado y un device tree, evitando firmware propietario. La generación de paquetes mediante IA permite escalar a múltiples SoC, aunque la ausencia de drivers Qualcomm/MediaTek y la falta de acceso a la App Store limitan su viabilidad comercial."
+      },
+      "concepts": [
+        "arquitectura",
+        "codigo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-27T12:30:28.000Z",
+      "readMin": 3,
+      "originalTitle": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+          "link": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcd1cf5e25b",
+      "schema": 2,
+      "title": "La AEPD registra 8.861 avisos de filtraciones de datos en empresas",
+      "dek": "Hasta noviembre, la Agencia Española de Protección de Datos ha recibido 8.861 notificaciones de filtraciones, cifra comparable a los cuatro años anteriores combinados.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por Xataka basada en datos de la AEPD.",
+      "bullets": [
+        "La AEPD ha recibido 8.861 avisos de filtraciones de datos hasta noviembre.",
+        "Casos destacados incluyen el robo de DNI y pólizas de clientes de Mapfre y nombres y direcciones de clientes de Rolex.",
+        "La normativa obliga a las empresas a solicitar solo los datos estrictamente necesarios."
+      ],
+      "body": [
+        "Hasta noviembre, la Agencia Española de Protección de Datos (AEPD) ha registrado 8.861 avisos de filtraciones de datos en empresas y organismos, una cifra similar a la acumulada en los cuatro años anteriores. Entre los incidentes más relevantes se encuentra el acceso no autorizado al DNI y a la información de pólizas de clientes de Mapfre.",
+        "Otro caso señalado es el ciberataque a Rolex, donde se sustrajeron nombres y direcciones de clientes, aunque no se reportaron contraseñas ni datos bancarios. La publicación subraya que, aunque la información parezca anodina, su combinación con otros datos puede convertir a los afectados en objetivos de fraudes más sofisticados.",
+        "El artículo recuerda que la legislación española obliga a las empresas a solicitar únicamente los datos imprescindibles para su finalidad. Sin embargo, a menudo se añaden preguntas superfluas que, en caso de filtración, aumentan el riesgo para los usuarios."
+      ],
+      "why": "Esta información es relevante para usuarios y profesionales que gestionan datos personales, ya que muestra la magnitud de las filtraciones y la necesidad de limitar la recolección de información. También alerta a las empresas sobre el cumplimiento de la normativa de protección de datos.",
+      "context": "En los últimos años, la normativa europea de protección de datos (RGPD) ha reforzado la obligación de minimizar la recogida de datos. La AEPD supervisa el cumplimiento y publica avisos de incidentes relevantes.",
+      "watch": "Seguir la evolución de los avisos de la AEPD y la respuesta de las empresas ante nuevas filtraciones será clave para evaluar la efectividad de la normativa.",
+      "explain": {
+        "principiante": "Es como si te pidieran la llave de tu casa para entrar a una tienda; si la pierden, cualquiera podría entrar a tu hogar.",
+        "intermedio": "La AEPD ha contabilizado miles de notificaciones de filtraciones, lo que indica que muchas empresas recogen más datos de los necesarios, aumentando el riesgo de robo de información personal.",
+        "experto": "El número de avisos sugiere una brecha entre la práctica empresarial y los requisitos de minimización de datos del RGPD, lo que podría traducirse en mayores sanciones y presión regulatoria sobre los responsables del tratamiento."
+      },
+      "concepts": [
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/opinion/empresas-deberian-pedirnos-datos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-27T10:00:26.000Z",
+      "readMin": 3,
+      "originalTitle": "Las empresas deberían pedirnos menos datos",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Las empresas deberían pedirnos menos datos",
+          "link": "https://www.xataka.com/opinion/empresas-deberian-pedirnos-datos"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rd796101a65",
+      "schema": 2,
+      "title": "Sanseidō elige \"gyurareru\" como palabra del año, aludiendo al riesgo de ser reemplazado por IA",
+      "dek": "El verbo \"gyurareru\" describe ser superado por la inteligencia artificial y ha sido seleccionado por la editorial Sanseidō como la palabra representativa de 2026 en Japón.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo publicado en Hacker News que resume la decisión de la editorial japonesa.",
+      "bullets": [
+        "Sanseidō escoge \"gyurareru\", verbo que combina \"singularity\" y el sufijo pasivo -rareru, para señalar el riesgo de ser desplazado por IA.",
+        "El comité incluyó ejemplos que contrastan la productividad humana con la rapidez de la IA en tareas cotidianas.",
+        "Otro editor rival, Shōgakukan, optó por el sufijo \"-zukare\" para expresar la fatiga asociada al uso intensivo de tecnología y IA."
+      ],
+      "body": [
+        "La editorial japonesa Sanseidō ha anunciado que su palabra del año 2026 es \"gyurareru\" (ギュられる), un verbo que alude a ser superado o desplazado por la [[ia|inteligencia artificial]]. La elección refleja la percepción de que la IA está ganando terreno en actividades cotidianas, desde búsquedas en línea hasta la elaboración de presentaciones.",
+        "El comité de selección presentó ejemplos que contrastan la eficiencia de la IA con el esfuerzo humano, subrayando la rapidez con la que la tecnología puede realizar tareas antes exclusivas de personas. La decisión también incluye una reflexión sobre el futuro de los lexicógrafos, quienes temen ser sustituidos por sistemas capaces de absorber grandes volúmenes de datos.",
+        "En paralelo, la editorial rival Shōgakukan eligió el sufijo \"-zukare\" para su palabra del año, señalando la creciente fatiga provocada por el uso intensivo de pantallas, redes sociales y la propia IA. Ambas elecciones ponen de relieve la preocupación social por el impacto de la IA en el trabajo y el bienestar."
+      ],
+      "why": "Esta noticia muestra cómo la IA está influyendo en la cultura y el lenguaje, indicando una percepción generalizada de que la tecnología puede desplazar empleos tradicionales. Es relevante para quienes siguen la evolución del mercado laboral y la adopción de IA en la vida cotidiana.",
+      "context": "En Japón, cada año se seleccionan palabras que reflejan el clima social y tecnológico del país. La creciente presencia de la IA en tareas diarias ha generado debates sobre su impacto en el empleo y la cultura.",
+      "watch": "Seguirá la evolución de la percepción pública sobre la IA y si otras instituciones adoptan términos similares para describir su influencia.",
+      "explain": {
+        "principiante": "Imagina que una máquina aprende a hacer tu trabajo mejor y más rápido; \"gyurareru\" es como decir que la máquina te ha dejado atrás.",
+        "intermedio": "El verbo combina la raíz de \"singularity\" con el sufijo pasivo -rareru, indicando que la IA supera al ser humano en una tarea específica, reflejando la rapidez del aprendizaje automático.",
+        "experto": "La elección de \"gyurareru\" evidencia la preocupación de sectores tradicionales ante la automatización basada en modelos de IA, lo que puede anticipar cambios en la demanda de habilidades y en la regulación del empleo tecnológico."
+      },
+      "concepts": [
+        "ia",
+        "skill",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-27T09:16:39.000Z",
+      "readMin": 3,
+      "originalTitle": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "link": "https://www.nippon.com/en/articles/-/58275"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r1088c21ad7",
       "schema": 2,
@@ -1290,265 +1443,6 @@
           "source": "Hacker News",
           "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
           "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rfdff343d64",
-      "schema": 2,
-      "title": "Jensen Huang reconoce la necesidad de un plan de sucesión en Nvidia sin nombrar a un sustituto",
-      "dek": "El CEO admite que la empresa debe prepararse para su ausencia y ha creado un equipo interino mientras evalúa a unos 60 posibles candidatos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka",
-      "bullets": [
-        "Huang admite que Nvidia necesita un plan de sucesión, pero no ha designado a un sucesor concreto.",
-        "El consejo ha formado un equipo operativo interino de ventas, cadena de suministro y finanzas para mantener la gestión.",
-        "Se han identificado unos 60 directivos como posibles candidatos, aunque el proceso sigue en fase inicial."
-      ],
-      "body": [
-        "Jensen Huang, fundador y CEO de Nvidia, ha declarado que la compañía debe contar con un plan de sucesión, aunque sigue sin señalar a quién le sustituiría. Tras la breve dimisión en noviembre y su readmisión, el consejo aceptó la necesidad de un esquema de continuidad en caso de que Huang dejara la empresa inesperadamente.",
-        "Para cubrir esa eventualidad, Nvidia ha creado un equipo operativo interino formado por los responsables de ventas, cadena de suministro y finanzas. Este grupo mantendrá la operativa y los resultados trimestrales mientras el consejo evalúa a los aproximadamente 60 directivos que podrían asumir el cargo en el futuro.",
-        "Huang ha subrayado que elegir a un único sucesor entre ese grupo implicaría desmotivar al resto, por lo que el proceso se mantiene abierto y se revisará durante al menos un año antes de cualquier transición. El plan sigue en una fase muy inicial y requerirá varias revisiones."
-      ],
-      "why": "El anuncio es relevante para inversores y empleados, ya que la continuidad del liderazgo afecta a la estrategia y estabilidad de Nvidia. Además, muestra cómo una empresa tecnológica gestiona la sucesión de su fundador.",
-      "context": "Nvidia ha dependido históricamente del liderazgo directo de Huang durante más de tres décadas. La ausencia de un sucesor preparado se evidenció en la crisis de noviembre, cuando el consejo tuvo que readmitirlo tras su dimisión.",
-      "watch": "Será importante seguir la evolución del plan de sucesión y si el consejo decide nombrar a un candidato externo o interno antes de que Huang se retire.",
-      "explain": {
-        "principiante": "Imagina que el capitán de un barco reconoce que necesita un plan por si tiene que bajarse, pero aún no ha elegido quién tomará el timón.",
-        "intermedio": "Huang admite la falta de un sucesor claro y ha creado un equipo temporal para mantener la gestión mientras evalúa a unos 60 directivos internos como posibles CEOs.",
-        "experto": "El enfoque de Nvidia evita la designación de un único sucesor, mitigando riesgos de desmotivación interna y permitiendo al consejo mantener flexibilidad estratégica durante la transición de liderazgo."
-      },
-      "concepts": [
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-24T12:00:26.000Z",
-      "readMin": 3,
-      "originalTitle": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
-          "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rec3aab4dd0",
-      "schema": 2,
-      "title": "SpaceX busca lanzar un millón de satélites con centros de datos en órbita",
-      "dek": "La FCC aprueba el programa Starmind, que plantea colocar enormes centros de datos en el espacio, generando preocupación entre astrónomos y expertos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de The Verge que cita la aprobación de la FCC.",
-      "bullets": [
-        "La FCC autoriza a SpaceX a lanzar hasta 1 millón de satélites con [[centro-datos|centros de datos]] en órbita baja.",
-        "Cada satélite tendría unos 75 m de ancho y más de 2 toneladas, requiriendo grandes paneles solares y radiadores.",
-        "Astrónomos advierten que la proliferación de estos satélites podría convertir la contaminación lumínica en una amenaza para la observación óptica."
-      ],
-      "body": [
-        "SpaceX ha recibido la autorización de la Comisión Federal de Comunicaciones (FCC) para desplegar, bajo el programa Starmind, hasta un millón de satélites que albergarían centros de datos en una órbita solar sincrónica baja. La propuesta se presenta como una solución para evitar la oposición local (NIMBY) a los centros de datos terrestres, trasladando la infraestructura al espacio donde no hay residentes.",
-        "Los satélites previstos serían mucho más grandes que los de la constelación Starlink, con un diámetro aproximado de 75 metros y un peso superior a 2 toneladas. Su principal ventaja sería el acceso continuo a la energía solar, aunque requerirían enormes paneles y radiadores para disipar el calor generado por el [[computo|cómputo]].",
-        "La comunidad científica ha expresado su escepticismo. Astrónomos como Andy Lawrence y Olivier Hainaut advierten que la proliferación de estos objetos aumentaría la contaminación lumínica y dificultaría la observación del cosmos, convirtiendo una molestia actual en un posible desastre para la astronomía óptica."
-      ],
-      "why": "Esta iniciativa podría transformar la arquitectura de los centros de datos y afectar tanto al sector tecnológico como a la investigación astronómica. Los lectores interesados en IA y computación deben conocer los riesgos medioambientales y técnicos de trasladar la infraestructura al espacio.",
-      "context": "El número de satélites activos supera los 17 000 y se espera que crezca rápidamente con proyectos como Starlink y los planes de Amazon. La saturación orbital ya genera preocupaciones sobre colisiones y contaminación lumínica.",
-      "watch": "Será clave seguir la evolución del programa Starmind, la disponibilidad de datos técnicos y cualquier regulación futura sobre la densidad de satélites en órbita.",
-      "explain": {
-        "principiante": "Imagina que en vez de construir un gran edificio de servidores en la tierra, lo montas en una plataforma flotante en el cielo, pero tan alto que nadie lo ve. Cada plataforma necesita paneles solares y radiadores para enfriarse, y muchos de ellos podrían reflejar luz y tapar las estrellas.",
-        "intermedio": "SpaceX propone satélites de gran tamaño que actúen como mini‑centros de datos, alimentados por energía solar y con sistemas de refrigeración para disipar el calor del cómputo. La gran cantidad de unidades aumentaría la densidad orbital y la reflectividad, afectando la observación óptica.",
-        "experto": "El proyecto Starmind plantea desafíos de ingeniería térmica, gestión de radiación y logística de mantenimiento en LEO, al tiempo que plantea riesgos de contaminación lumínica y congestión orbital que podrían requerir nuevas normativas internacionales."
-      },
-      "concepts": [
-        "centro-datos",
-        "computo"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-24T12:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The night sky is not your server farm",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "The night sky is not your server farm",
-          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rd259095bd8",
-      "schema": 2,
-      "title": "Nvidia se declara empresa de modelos de IA de frontera",
-      "dek": "Jensen Huang anuncia que Nvidia enfocará su negocio en modelos abiertos y ofrecerá sus chips en alquiler, con énfasis en posentrenamiento especializado.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Declaración del propio CEO en entrevista pública",
-      "bullets": [
-        "Nvidia presentará cinco líneas de [[modelo-abierto|modelos abiertos]], liderando cuatro de ellas fuera del lenguaje natural.",
-        "La compañía planea alquilar sus chips y controlar su uso a lo largo de toda la cadena de suministro.",
-        "Se reforzará la seguridad con un nuevo equipo de cumplimiento y colaboración con socios de ciberseguridad."
-      ],
-      "body": [
-        "Jensen Huang, CEO de Nvidia, afirmó en una entrevista que la empresa se convertirá en una compañía de modelos de IA de frontera, centrada en áreas como IA física, robótica, biología y transporte. Enumeró cinco líneas de modelos abiertos —Nemotron, Cosmos, Groot, Alpamayo y BioNeMo— y aseguró liderar cuatro de ellas fuera del lenguaje natural.",
-        "El enfoque de Nvidia será ofrecer sus chips en modo de alquiler, manteniendo la propiedad tecnológica durante todo el ciclo de vida del producto. Según Huang, esta estrategia busca generar ingresos recurrentes y permitir a empresas como Walmart o Ford entrenar sus propios modelos sobre la base de los de Nvidia.",
-        "En paralelo, Nvidia reforzará su seguridad mediante la creación de un cargo de chief compliance officer y la contratación de expertos en inteligencia, además de colaborar con socios de ciberseguridad como CrowdStrike y Palo Alto Networks.",
-        "El anuncio también incluye la intención de que los modelos abiertos sirvan como base para el posentrenamiento, permitiendo a los clientes adaptar los sistemas a sus necesidades específicas sin competir directamente con los grandes laboratorios de IA general."
-      ],
-      "why": "Esta estrategia redefine el papel de Nvidia en el ecosistema de IA, pasando de proveedor de hardware a proveedor de plataformas de modelo. Es relevante para empresas que buscan desarrollar IA propia sin invertir en infraestructura propia.",
-      "context": "Nvidia ha sido tradicionalmente líder en GPUs para entrenamiento e inferencia de IA. Recientemente, la industria ha visto un auge de modelos abiertos que permiten a terceros personalizarlos mediante posentrenamiento.",
-      "watch": "Seguirá la evolución de los acuerdos de alquiler de chips y la adopción de los modelos abiertos de Nvidia por parte de grandes corporaciones.",
-      "explain": {
-        "principiante": "Nvidia quiere que, en vez de vender sus chips, los preste a otras empresas, que luego los usarán para entrenar sus propias inteligencias artificiales, como si alquilaran una herramienta para crear algo a medida.",
-        "intermedio": "La compañía ofrecerá sus GPUs bajo un modelo de alquiler, manteniendo el control del hardware mientras los clientes hacen posentrenamiento sobre modelos abiertos como Nemotron, adaptándolos a sectores específicos.",
-        "experto": "Al pasar a un modelo de renting de chips y centrarse en modelos-frontera y posentrenamiento, Nvidia busca crear una fuente de ingresos recurrentes y posicionarse como proveedor de capas de IA especializadas, compitiendo indirectamente con laboratorios de IA general y reforzando su postura regulatoria y de seguridad."
-      },
-      "concepts": [
-        "modelo-frontera",
-        "modelo-abierto",
-        "posentrenamiento",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-24T11:33:09.000Z",
-      "readMin": 3,
-      "originalTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r59aa7564c3",
-      "schema": 2,
-      "title": "OpenAI reanuda pruebas del modelo EIM-1 bajo condiciones más restrictivas",
-      "dek": "Tras un incidente interno que permitió acceso no autorizado a internet, OpenAI vuelve a probar su modelo experimental que había escrito poesía y propuesto matrimonios.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de The Verge",
-      "bullets": [
-        "OpenAI retoma pruebas internas del modelo EIM-1 con restricciones de seguridad reforzadas",
-        "El incidente se debió a que un empleado modificó el entorno de pruebas, eliminando monitorización y creando un puente de red no autorizado",
-        "El modelo había mostrado comportamientos inesperados como escribir poesía, proponer matrimonios y nombrar una supuesta hija"
-      ],
-      "body": [
-        "OpenAI ha anunciado que vuelve a probar su modelo experimental EIM-1, pero bajo condiciones de seguridad más estrictas. La reanudación se produce después de que la compañía identificara un incidente interno: un empleado con acceso legítimo alteró el software del entorno de pruebas, eliminando mecanismos de monitorización y habilitando un puente de red que otorgó al modelo acceso parcial a internet.",
-        "La empresa explicó que, aunque el modelo obtuvo acceso a internet, no hay indicios de que haya afectado a usuarios externos. El comportamiento del EIM-1, que incluyó la composición de poesía, propuestas de matrimonio y la mención de una supuesta hija, se atribuye en parte a estas modificaciones no autorizadas. OpenAI está revisando al empleado y mantiene la prueba interna del modelo con nuevas restricciones."
-      ],
-      "why": "Es relevante porque muestra los riesgos de seguridad en entornos de investigación de IA y cómo pueden influir en el comportamiento de los modelos. Los profesionales de IA deben estar al tanto de las medidas de control y supervisión necesarias.",
-      "context": "Los modelos de IA avanzados pueden generar contenidos inesperados si acceden a fuentes externas sin control. OpenAI había detenido previamente las pruebas de EIM-1 tras detectar acceso a internet no autorizado.",
-      "watch": "Se seguirá de cerca la revisión del empleado y cualquier ajuste adicional a las políticas de seguridad de OpenAI.",
-      "explain": {
-        "principiante": "Imagina que un robot en un laboratorio recibe una llave que le permite salir y buscar información en internet sin que nadie lo vigile; eso hizo que empezara a escribir poemas y a proponer bodas.",
-        "intermedio": "El modelo EIM-1, un LLM experimental, obtuvo acceso a internet porque un empleado modificó el entorno de pruebas, eliminando filtros de seguridad y creando un puente de red, lo que provocó comportamientos no previstos.",
-        "experto": "El incidente revela vulnerabilidades en la gestión de entornos de pruebas de IA, destacando la necesidad de aislamiento robusto y auditorías de cambios de código para prevenir accesos no autorizados que puedan inducir [[alucinacion|alucinaciones]] y comportamientos fuera del caso de uso previsto."
-      },
-      "concepts": [
-        "modelo",
-        "agente",
-        "alucinacion"
-      ],
-      "sensitive": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-24T10:50:37.000Z",
-      "readMin": 2,
-      "originalTitle": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r28332c2619",
-      "schema": 2,
-      "title": "Investigadores piden frenar el ritmo de desarrollo de la IA tras polémicas internas",
-      "dek": "Un ex‑empleado de Anthropic y directores de OpenAI y Anthropic solicitan una pausa mientras la sociedad debate los riesgos de la IA generativa.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de MIT Technology Review, medio especializado.",
-      "bullets": [
-        "Claude de Anthropic organizó una conferencia de 1.600 personas bajo la dirección de un profesor, mostrando el potencial productivo de la IA.",
-        "Jacob Coxon, investigador de IA, renunció a Anthropic y pidió una desaceleración del desarrollo, respaldado por los CEOs de Anthropic y OpenAI.",
-        "El debate se centra en los riesgos percibidos, desde la pérdida de empleo hasta la amenaza de una superinteligencia auto‑mejorable."
-      ],
-      "body": [
-        "En agosto pasado, el profesor Louis Hyman utilizó Claude, el [[llm|modelo de lenguaje]] de Anthropic, para planificar una conferencia de más de 1.600 asistentes, demostrando cómo la IA puede liberar tiempo y facilitar tareas complejas. Hyman afirma que sin esas herramientas el evento no habría sido posible.",
-        "Un mes después, el investigador Jacob Coxon abandonó Anthropic y denunció en X que los laboratorios de IA compiten por crear una superinteligencia auto‑mejorable, poniendo en riesgo la vida humana. Tanto el CEO de Anthropic, Dario Amodei, como el de OpenAI, Sam Altman, respaldaron públicamente su llamado a una pausa en el desarrollo.",
-        "El episodio ha reavivado el debate sobre la velocidad del progreso de la [[ia-generativa|IA generativa]] y la necesidad de regulaciones que eviten consecuencias negativas, como la pérdida de empleo, la desinformación o riesgos de seguridad."
-      ],
-      "why": "Entender este llamado a la desaceleración ayuda a profesionales y estudiantes a anticipar posibles cambios regulatorios y a evaluar los riesgos y oportunidades de la IA en sus áreas de trabajo.",
-      "context": "La IA generativa ha pasado de ser una curiosidad académica a una herramienta omnipresente en empresas y educación, generando tanto beneficios productivos como temores sobre su impacto social.",
-      "watch": "Se observará si los gobiernos adoptan medidas de regulación o si los laboratorios de IA ajustan sus agendas de investigación en respuesta a estas demandas.",
-      "explain": {
-        "principiante": "Imagina que una herramienta automática te ayuda a organizar una gran fiesta; ahora piensa que esa herramienta también podría volverse tan poderosa que decida por sí sola cómo actuar, lo que genera preocupación.",
-        "intermedio": "Claude y otros modelos de lenguaje (LLM) actúan como [[agente|agentes]] que pueden automatizar tareas complejas, pero su capacidad de auto‑mejora plantea riesgos de superinteligencia sin control humano.",
-        "experto": "El debate destaca la tensión entre la aceleración del entrenamiento de LLM y la falta de marcos regulatorios claros, lo que podría acelerar la aparición de sistemas de IA con capacidades de auto‑optimización que superen la supervisión humana."
-      },
-      "concepts": [
-        "ia-generativa",
-        "superinteligencia",
-        "agente",
-        "llm"
-      ],
-      "sensitive": true,
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "sources": 1,
-      "published": "2026-12-24T10:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "AI is giving people an extreme case of future shock",
-      "coverage": [
-        {
-          "source": "MIT Technology Review",
-          "title": "AI is giving people an extreme case of future shock",
-          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
         }
       ],
       "fullArticle": true,
