@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:06:42.973Z",
+  "generatedAt": "2026-12-27T06:59:44.453Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -265,57 +265,6 @@
       }
     },
     {
-      "id": "rb26dd95c8a",
-      "schema": 2,
-      "title": "Alerta en Hacker News sobre el modelo Opus 5.6",
-      "dek": "Un aviso publicado en la comunidad de Hacker News sugiere revisar los proyectos que usan Opus 5.6 y considerar otro proveedor.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "El aviso se recoge en un post de Hacker News con 309 puntos y 116 comentarios.",
-      "bullets": [
-        "Un usuario de Hacker News advierte sobre el uso de Opus 5.6.",
-        "Se recomienda comprobar los proyectos que emplean esa versión.",
-        "Se sugiere evaluar la posibilidad de cambiar a otro proveedor."
-      ],
-      "body": [
-        "En la comunidad de Hacker News se ha publicado un mensaje que llama la atención sobre el [[llm|modelo de lenguaje]] Opus 5.6. El aviso, que ha recibido 309 puntos, insta a los usuarios a revisar sus proyectos que dependen de esa versión.",
-        "El mismo mensaje sugiere considerar la utilización de un proveedor alternativo para evitar posibles inconvenientes. La publicación ha generado 116 comentarios, aunque sin detalles adicionales sobre la naturaleza del problema."
-      ],
-      "why": "Para los desarrolladores que integran modelos de IA, validar la fiabilidad de la versión utilizada es esencial para mantener la calidad de sus aplicaciones.",
-      "context": "Opus es un modelo de lenguaje de reciente lanzamiento que ha sido adoptado por varios proyectos de IA. Cambios de versión pueden afectar el comportamiento del modelo.",
-      "watch": "Seguir la discusión en Hacker News y estar atento a posibles actualizaciones oficiales de los mantenedores de Opus.",
-      "explain": {
-        "principiante": "Es como recibir una advertencia de que el coche que usas puede tener un fallo y que deberías revisarlo o probar otro modelo antes de seguir conduciendo.",
-        "intermedio": "Un mensaje en una comunidad de desarrolladores indica que la versión 5.6 del modelo Opus podría presentar problemas, por lo que recomiendan validar su desempeño o cambiar de proveedor.",
-        "experto": "El aviso sugiere una posible degradación o inconsistencia en Opus 5.6, lo que implica que los pipelines de inferencia basados en esa versión deben ser auditados y, de ser necesario, migrados a alternativas más estables."
-      },
-      "concepts": [
-        "llm",
-        "modelo-abierto",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-26T15:33:02.000Z",
-      "readMin": 2,
-      "originalTitle": "If using Opus 5.6, check your projects and skills with a different provider",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "If using Opus 5.6, check your projects and skills with a different provider",
-          "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "re3c84b2055",
       "schema": 2,
       "title": "Barcelona suspende licencias de nuevos centros de datos hasta 2027",
@@ -356,7 +305,7 @@
       "coverage": [
         {
           "source": "Xataka",
-          "title": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
+          "title": "Ya es oficial: mientras Aragón se llena de centros de datos, Barcelona los frena un año para decidir dónde le caben",
           "link": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben"
         }
       ],
@@ -473,58 +422,6 @@
       }
     },
     {
-      "id": "r2dd5cb59a3",
-      "schema": 2,
-      "title": "Superintelligence 1 supera a modelos de mil millones de parámetros en razonamiento",
-      "dek": "El modelo de 72,9 M de parámetros alcanza el mejor rendimiento en pruebas de matemáticas y ciencia usando 20 B de tokens, superando a GPT‑3 y otros grandes modelos.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información publicada por la comunidad en Hacker News, sin verificación externa.",
-      "bullets": [
-        "72,9 M parámetros, entrenado con 20 B [[token|tokens]], establece nuevo SOTA en razonamiento <100 M parámetros.",
-        "Supera a modelos de hasta 175 B parámetros en GSM8K y MATH‑500, con 100‑300× menos tokens de entrenamiento.",
-        "Disponible en formatos GGUF y compatible con vLLM, llama.cpp y Hugging Face para inferencia en GPU."
-      ],
-      "body": [
-        "Superintelligence 1, versión 1.1.0, es un modelo de lenguaje de 72,9 millones de parámetros entrenado con 20 mil millones de tokens. Según la publicación, alcanza el mejor rendimiento (SOTA) en la frontera de razonamiento para modelos menores de 100 M, superando a modelos de varios miles de millones de parámetros en pruebas de matemáticas y ciencia.",
-        "En los [[benchmark|benchmarks]] GSM8K y MATH‑500, el modelo supera a GPT‑3 175 B, LaMDA 137 B, LLaMA‑2 13 B y otros, logrando puntuaciones superiores con 100‑300 veces menos datos de entrenamiento. Además, ofrece control de la profundidad de razonamiento mediante el prompt‑sistema y está disponible en pesos pre‑cuantizados GGUF (F16, Q8_0, Q4_K_M)."
-      ],
-      "why": "Este avance muestra que los modelos pequeños pueden competir con los grandes en tareas de razonamiento, lo que reduce costes de entrenamiento y despliegue. Es relevante para investigadores y desarrolladores que buscan soluciones eficientes.",
-      "context": "Los modelos de gran escala han dominado tradicionalmente los benchmarks de razonamiento, pero requieren enormes recursos de cómputo y datos. Recientemente, la comunidad ha explorado arquitecturas más compactas y técnicas de entrenamiento eficientes.",
-      "watch": "Seguir la disponibilidad de versiones optimizadas y la adopción en aplicaciones reales, así como la validación independiente de los resultados anunciados.",
-      "explain": {
-        "principiante": "Imagina un coche pequeño que, gracias a un motor muy afinado, puede ganar una carrera contra coches mucho más grandes y potentes. Así funciona este modelo: con menos datos y tamaño, logra resultados superiores en pruebas de matemáticas.",
-        "intermedio": "Superintelligence 1 es un LLM de 72,9 M parámetros entrenado con 20 B tokens. Usa técnicas de entrenamiento y arquitectura que le permiten alcanzar puntuaciones SOTA en GSM8K y MATH‑500, superando a modelos de cientos de miles de millones de parámetros.",
-        "experto": "El modelo demuestra que la eficiencia de datos y arquitectura puede cerrar la brecha con LLMs de escala masiva, lo que implica menores costes de GPU, menor huella de carbono y mayor accesibilidad para despliegues en entornos con recursos limitados."
-      },
-      "concepts": [
-        "modelo",
-        "benchmark",
-        "token",
-        "gguf"
-      ],
-      "sensitive": false,
-      "link": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-26T15:29:30.000Z",
-      "readMin": 2,
-      "originalTitle": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "link": "https://github.com/CyberTofue/Superintelligence-1"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rcbda211322",
       "schema": 2,
       "title": "Video Instan, el videoclub más antiguo de España, sobrevive con tarifa plana",
@@ -568,6 +465,109 @@
           "source": "Xataka",
           "title": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
           "link": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rb26dd95c8a",
+      "schema": 2,
+      "title": "Alerta en Hacker News sobre el modelo Opus 5.6",
+      "dek": "Un aviso publicado en la comunidad de Hacker News sugiere revisar los proyectos que usan Opus 5.6 y considerar otro proveedor.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "El aviso se recoge en un post de Hacker News con 309 puntos y 116 comentarios.",
+      "bullets": [
+        "Un usuario de Hacker News advierte sobre el uso de Opus 5.6.",
+        "Se recomienda comprobar los proyectos que emplean esa versión.",
+        "Se sugiere evaluar la posibilidad de cambiar a otro proveedor."
+      ],
+      "body": [
+        "En la comunidad de Hacker News se ha publicado un mensaje que llama la atención sobre el [[llm|modelo de lenguaje]] Opus 5.6. El aviso, que ha recibido 309 puntos, insta a los usuarios a revisar sus proyectos que dependen de esa versión.",
+        "El mismo mensaje sugiere considerar la utilización de un proveedor alternativo para evitar posibles inconvenientes. La publicación ha generado 116 comentarios, aunque sin detalles adicionales sobre la naturaleza del problema."
+      ],
+      "why": "Para los desarrolladores que integran modelos de IA, validar la fiabilidad de la versión utilizada es esencial para mantener la calidad de sus aplicaciones.",
+      "context": "Opus es un modelo de lenguaje de reciente lanzamiento que ha sido adoptado por varios proyectos de IA. Cambios de versión pueden afectar el comportamiento del modelo.",
+      "watch": "Seguir la discusión en Hacker News y estar atento a posibles actualizaciones oficiales de los mantenedores de Opus.",
+      "explain": {
+        "principiante": "Es como recibir una advertencia de que el coche que usas puede tener un fallo y que deberías revisarlo o probar otro modelo antes de seguir conduciendo.",
+        "intermedio": "Un mensaje en una comunidad de desarrolladores indica que la versión 5.6 del modelo Opus podría presentar problemas, por lo que recomiendan validar su desempeño o cambiar de proveedor.",
+        "experto": "El aviso sugiere una posible degradación o inconsistencia en Opus 5.6, lo que implica que los pipelines de inferencia basados en esa versión deben ser auditados y, de ser necesario, migrados a alternativas más estables."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-26T15:33:02.000Z",
+      "readMin": 2,
+      "originalTitle": "If using Opus 5.6, check your projects and skills with a different provider",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2dd5cb59a3",
+      "schema": 2,
+      "title": "Superintelligence 1 supera a modelos de mil millones de parámetros en razonamiento",
+      "dek": "El modelo de 72,9 M de parámetros alcanza el mejor rendimiento en pruebas de matemáticas y ciencia usando 20 B de tokens, superando a GPT‑3 y otros grandes modelos.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información publicada por la comunidad en Hacker News, sin verificación externa.",
+      "bullets": [
+        "72,9 M parámetros, entrenado con 20 B [[token|tokens]], establece nuevo SOTA en razonamiento <100 M parámetros.",
+        "Supera a modelos de hasta 175 B parámetros en GSM8K y MATH‑500, con 100‑300× menos tokens de entrenamiento.",
+        "Disponible en formatos GGUF y compatible con vLLM, llama.cpp y Hugging Face para inferencia en GPU."
+      ],
+      "body": [
+        "Superintelligence 1, versión 1.1.0, es un modelo de lenguaje de 72,9 millones de parámetros entrenado con 20 mil millones de tokens. Según la publicación, alcanza el mejor rendimiento (SOTA) en la frontera de razonamiento para modelos menores de 100 M, superando a modelos de varios miles de millones de parámetros en pruebas de matemáticas y ciencia.",
+        "En los [[benchmark|benchmarks]] GSM8K y MATH‑500, el modelo supera a GPT‑3 175 B, LaMDA 137 B, LLaMA‑2 13 B y otros, logrando puntuaciones superiores con 100‑300 veces menos datos de entrenamiento. Además, ofrece control de la profundidad de razonamiento mediante el prompt‑sistema y está disponible en pesos pre‑cuantizados GGUF (F16, Q8_0, Q4_K_M)."
+      ],
+      "why": "Este avance muestra que los modelos pequeños pueden competir con los grandes en tareas de razonamiento, lo que reduce costes de entrenamiento y despliegue. Es relevante para investigadores y desarrolladores que buscan soluciones eficientes.",
+      "context": "Los modelos de gran escala han dominado tradicionalmente los benchmarks de razonamiento, pero requieren enormes recursos de cómputo y datos. Recientemente, la comunidad ha explorado arquitecturas más compactas y técnicas de entrenamiento eficientes.",
+      "watch": "Seguir la disponibilidad de versiones optimizadas y la adopción en aplicaciones reales, así como la validación independiente de los resultados anunciados.",
+      "explain": {
+        "principiante": "Imagina un coche pequeño que, gracias a un motor muy afinado, puede ganar una carrera contra coches mucho más grandes y potentes. Así funciona este modelo: con menos datos y tamaño, logra resultados superiores en pruebas de matemáticas.",
+        "intermedio": "Superintelligence 1 es un LLM de 72,9 M parámetros entrenado con 20 B tokens. Usa técnicas de entrenamiento y arquitectura que le permiten alcanzar puntuaciones SOTA en GSM8K y MATH‑500, superando a modelos de cientos de miles de millones de parámetros.",
+        "experto": "El modelo demuestra que la eficiencia de datos y arquitectura puede cerrar la brecha con LLMs de escala masiva, lo que implica menores costes de GPU, menor huella de carbono y mayor accesibilidad para despliegues en entornos con recursos limitados."
+      },
+      "concepts": [
+        "modelo",
+        "benchmark",
+        "token",
+        "gguf"
+      ],
+      "sensitive": false,
+      "link": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-26T15:29:30.000Z",
+      "readMin": 2,
+      "originalTitle": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "link": "https://github.com/CyberTofue/Superintelligence-1"
         }
       ],
       "fullArticle": true,
