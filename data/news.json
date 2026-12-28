@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:13:35.828Z",
+  "generatedAt": "2026-12-28T19:00:17.798Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,49 +58,304 @@
   ],
   "items": [
     {
-      "id": "r7ae5d5093d",
+      "id": "r4489be778a",
       "schema": 2,
-      "title": "Google DeepMind refuerza guardias contra uso de Gemini en criptoanálisis",
-      "dek": "La empresa actualiza su política de uso prohibido y añade salvaguardas a los modelos Gemini para impedir que se empleen en romper criptografía convencional.",
-      "cat": "empresas",
+      "title": "Google Search lanza AI Mode para ayudar a cumplir resoluciones 2027",
+      "dek": "La nueva funcionalidad permite conectar apps y crear planes personalizados de finanzas, ejercicio, viajes y alimentación mediante IA integrada en la búsqueda.",
+      "cat": "herramientas",
       "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
       "bullets": [
-        "Se actualiza la política de uso prohibido para bloquear peticiones que intenten debilitar criptografía con Gemini.",
-        "Los modelos Gemini Carbon y Neon incorporan guardias que limitan solicitudes de criptoanálisis ofensivo.",
-        "Se mantiene el acceso para usos defensivos, educativos y de investigación sin afectar la funcionalidad general."
+        "AI Mode permite enlazar Google Wallet y Plaid para planificar finanzas y detectar gastos innecesarios.",
+        "Canvas y YouTube Music facilitan crear rutinas de entrenamiento y listas de reproducción motivadoras.",
+        "Integración con Google Flights, Translate y Google Calendar ayuda a organizar viajes, aprender idiomas y reservar actividades."
       ],
       "body": [
-        "Google DeepMind ha anunciado la incorporación de nuevas salvaguardas en sus modelos Gemini, concretamente en las versiones Carbon y Neon, para evitar que se utilicen en la ruptura de esquemas criptográficos ampliamente empleados. La medida se enmarca dentro de la actualización de su Generative AI Prohibited Use Policy, que ya prohibía usos con riesgos de ciberataques y de armas de destrucción masiva.",
-        "La compañía indica que los guardias están diseñados para bloquear peticiones que busquen reducir la seguridad de la criptografía, debilitar supuestos de dureza o acortar la brecha entre clases de complejidad computacional. Al mismo tiempo, se garantiza que los desarrolladores y defensores de ciberseguridad puedan seguir usando Gemini para migrar a criptografía post‑cuántica, revisar código o realizar operaciones defensivas.",
-        "En el ámbito académico, Gemini seguirá apoyando la enseñanza y el estudio de algoritmos criptográficos, así como la generación y verificación de pruebas matemáticas, como la verificación formal del protocolo Signal. DeepMind reconoce que los guardias pueden generar rechazos falsos y afirma que continuará afinándolos para reducir estos casos."
+        "Google ha anunciado seis nuevas formas de usar Search con AI Mode para apoyar las resoluciones de 2027. La herramienta permite conectar aplicaciones como Google Wallet, Plaid, YouTube Music o Google Calendar y generar planes de acción personalizados en finanzas, ejercicio, viajes y alimentación.",
+        "Entre las novedades destaca la posibilidad de crear horarios de entrenamiento con Canvas, diseñar menús semanales con listas de la compra organizadas por pasillos, y rastrear precios de vuelos mediante IA. También se ofrece práctica de idiomas con Google Translate y la opción de reservar actividades locales directamente desde la búsqueda.",
+        "Google indica que estas funciones están disponibles en AI Mode dentro de Search y pueden activarse vinculando las apps favoritas. La empresa invita a los usuarios a probarlas para transformar sus metas en acciones concretas."
       ],
-      "why": "Esta medida afecta a investigadores y profesionales de ciberseguridad que utilizan [[ia-generativa|IA generativa]] para tareas relacionadas con la criptografía, garantizando un uso responsable y seguro de la tecnología.",
-      "context": "El rápido avance del criptoanálisis impulsado por IA y la amenaza de ordenadores cuánticos han llevado a agencias como la NSA a recomendar una migración a criptografía post‑cuántica. DeepMind responde a estas preocupaciones con restricciones específicas en sus modelos.",
-      "watch": "Será importante observar cómo evolucionan los filtros de Gemini y si aparecen informes de falsos positivos que limiten trabajos legítimos de seguridad.",
+      "why": "Facilita a los usuarios organizar sus objetivos anuales sin cambiar de aplicación, lo que puede aumentar la adopción de herramientas de IA en la vida cotidiana.",
+      "context": "Google ha integrado IA generativa en Search durante el último año, ofreciendo respuestas más contextuales y ahora permite la automatización de tareas mediante conexiones a servicios externos.",
+      "watch": "Será importante observar la adopción de AI Mode y la precisión de las recomendaciones financieras y de viaje, así como la gestión de datos personales.",
       "explain": {
-        "principiante": "Imagina que Gemini es una herramienta que ayuda a escribir código. Ahora se le ha puesto una cerradura que impide que la usemos para crear llaves que rompan la seguridad de internet.",
-        "intermedio": "Se han añadido guardias al modelo Gemini que detectan y bloquean consultas destinadas a debilitar algoritmos criptográficos, mientras permiten usos defensivos y educativos.",
-        "experto": "La actualización de la política de uso prohibido y la implementación de filtros en Gemini Carbon y Neon buscan mitigar riesgos de dual‑use en criptoanálisis, alineándose con directrices gubernamentales y preservando la capacidad de investigación post‑cuántica."
+        "principiante": "Imagina que tu buscador se convierte en un asistente personal que, al decirle lo que quieres lograr, te ayuda a crear horarios, listas de la compra o a buscar vuelos, todo sin que tengas que usar varias apps.",
+        "intermedio": "AI Mode combina el [[llm|modelo de lenguaje]] de Google con integraciones de APIs de servicios como Google Wallet, Plaid y YouTube Music, permitiendo generar planes personalizados y ejecutar acciones directamente desde la búsqueda.",
+        "experto": "La incorporación de [[agente|agentes]] de IA y [[prompt|prompts]] específicos en Search habilita flujos de trabajo automatizados, potenciando la interoperabilidad entre productos Google y terceros, lo que plantea desafíos de privacidad y precisión en la inferencia de datos financieros y de itinerarios."
       },
       "concepts": [
-        "guardrails",
-        "ia-generativa",
+        "prompt",
+        "agente",
         "llm"
       ],
       "sensitive": false,
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
       "sources": 1,
-      "published": "2026-12-27T14:50:31.000Z",
-      "readMin": 3,
-      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
+      "published": "2026-12-28T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
       "coverage": [
         {
-          "source": "Google DeepMind",
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          "source": "Google AI",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r2806acaeca",
+      "schema": 2,
+      "title": "Robot suizo inspirado en los gusanos de arena de Dune explora el subsuelo",
+      "dek": "El prototipo de la ETH Zúrich combina excavación y análisis del terreno mediante sensores, con aplicaciones en construcción, ingeniería marina y energías renovables.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en el artículo publicado por Xataka.",
+      "bullets": [
+        "El robot, desarrollado por la ETH Zúrich, avanza bajo tierra usando dos anclajes que se alternan para excavar sin grandes perforaciones.",
+        "Incluye sensores que miden propiedades mecánicas del suelo mientras se desplaza, como resistencia y comportamiento ante deformaciones.",
+        "Se ha probado en laboratorio con arena densa y se plantea su uso en entornos difíciles, como zonas urbanas estrechas o alta mar."
+      ],
+      "body": [
+        "Un equipo de la ETH Zúrich ha creado una sonda robótica que imita el movimiento de los gusanos de arena de la novela Dune. El dispositivo cuenta con dos anclajes que se alternan: uno se fija al suelo mientras el otro se extiende y avanza, repitiendo el proceso para penetrar gradualmente en la arena sin necesidad de grandes excavaciones.",
+        "Además de excavar, la sonda lleva integrados sensores que analizan en tiempo real propiedades mecánicas del terreno, como su resistencia y respuesta a deformaciones. Estas mediciones pueden servir para evaluar la idoneidad del suelo antes de construir infraestructuras como edificios, puentes o carreteras.",
+        "Las pruebas de laboratorio, realizadas con arena muy densa, han mostrado resultados prometedores. Los investigadores visualizan aplicaciones en entornos donde la perforación tradicional es complicada, incluyendo áreas cercanas a estructuras existentes, espacios reducidos y proyectos de ingeniería marina, como estudios geotécnicos para parques eólicos offshore."
+      ],
+      "why": "Este desarrollo muestra cómo la robótica puede aportar datos precisos del subsuelo, reduciendo riesgos y costes en proyectos de construcción e infraestructura. Es relevante para profesionales de la ingeniería civil, geotécnica y energía renovable que buscan herramientas más eficientes.",
+      "context": "Los robots que combinan movilidad y sensores están ganando protagonismo en la inspección de entornos difíciles. La inspiración en la biología o la ficción, como los gusanos de Dune, facilita soluciones novedosas para la exploración subterránea.",
+      "watch": "Se seguirá la evolución del prototipo hacia pruebas en campo real y la incorporación de sistemas de navegación para evitar obstáculos.",
+      "explain": {
+        "principiante": "Imagina una lombriz que se arrastra bajo la tierra y, mientras avanza, va midiendo qué tan dura o blanda es la tierra. Así funciona este robot, que ayuda a saber si el suelo es seguro para construir.",
+        "intermedio": "El robot usa dos anclajes que se alternan para avanzar sin necesidad de perforar grandes agujeros, y lleva sensores que registran propiedades mecánicas del suelo en tiempo real, facilitando estudios geotécnicos.",
+        "experto": "La arquitectura de anclajes alternados permite una locomoción continua en medios granulares, mientras los sensores integrados proporcionan datos de resistencia y deformación del suelo, potencialmente integrables en flujos de trabajo de modelado geotécnico y planificación de infraestructuras costosas."
+      },
+      "concepts": [
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-28T17:46:51.000Z",
+      "readMin": 3,
+      "originalTitle": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
+          "link": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1d787875fd",
+      "schema": 2,
+      "title": "Satya Nadella cuestiona si la IA hará la vida mejor",
+      "dek": "El CEO de Microsoft reflexiona sobre el impacto social de la IA y advierte que el crecimiento de los modelos no garantiza bienestar.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "Nadella compara la IA con el Renacimiento y duda de su aporte al bienestar.",
+        "Destaca que la barrera para lanzar ciberataques con IA se ha desplomado.",
+        "Propone medir el progreso de la IA más allá de los [[benchmark|benchmarks]] y centrarse en problemas reales."
+      ],
+      "body": [
+        "Satya Nadella, CEO de Microsoft, ha publicado en X una reflexión en la que compara la IA con el Renacimiento y se pregunta si estos avances mejorarán la vida de las personas. En el mismo mensaje recuerda su reciente alerta sobre la caída de la barrera para lanzar ciberataques mediante IA.",
+        "El ejecutivo subraya que, aunque Microsoft apuesta por integrar IA en todos sus productos, el crecimiento de los modelos –según las [[leyes-escalado|leyes de escalado]]– no asegura beneficios sociales. Nadella pide que el progreso se evalúe por su efecto en problemas cotidianos, no solo por resultados en benchmarks.",
+        "Aunque no propone frenar la IA, sugiere que más usuarios y empresas aprendan a usarla de forma responsable, una postura que coincide con la reciente petición de Brad Smith a los gobiernos de regular los modelos frontera."
+      ],
+      "why": "Entender la visión del líder de una de las mayores empresas de IA ayuda a contextualizar debates sobre responsabilidad y regulación. Es relevante para profesionales que siguen la evolución de los modelos y su impacto social.",
+      "context": "Microsoft ha integrado IA en sus productos y su dirección ha defendido tanto la innovación como la necesidad de regulación. Las leyes de escalado describen cómo los modelos mejoran al crecer en datos y capacidad de cálculo.",
+      "watch": "Seguir las iniciativas regulatorias impulsadas por Microsoft y la evolución de sus métricas de impacto social.",
+      "explain": {
+        "principiante": "Nadella dice que, aunque la IA avanza mucho, no está claro si eso hará la vida más fácil para la gente, como cuando se inventa una herramienta nueva pero no siempre ayuda a todos.",
+        "intermedio": "El CEO señala que los modelos de IA se vuelven más potentes al crecer (leyes de escalado), pero su éxito debe medirse más allá de los benchmarks tradicionales, considerando su efecto real en la sociedad.",
+        "experto": "Nadella cuestiona la correlación entre el aumento de parámetros y datos en [[llm|LLM]] y el valor social, abogando por métricas de impacto que incluyan riesgos de ciberataques y externalidades, en línea con la presión regulatoria de Brad Smith."
+      },
+      "concepts": [
+        "leyes-escalado",
+        "benchmark",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-28T17:00:47.000Z",
+      "readMin": 2,
+      "originalTitle": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+          "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r35306f27e3",
+      "schema": 2,
+      "title": "Meta habilita direcciones de correo para el agente IA Muse en WhatsApp",
+      "dek": "Los usuarios pueden solicitar un email exclusivo para que Muse se comunique con otros servicios, sin usar su dirección personal.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por Xataka basada en el anuncio de Meta.",
+      "bullets": [
+        "Muse ya permite crear una dirección de correo propia para la IA dentro de WhatsApp.",
+        "El email está destinado exclusivamente al uso interno del [[agente|agente]] y no puede modificarse después.",
+        "Los usuarios deben elegir su nombre de usuario pronto, ya que la disponibilidad será limitada."
+      ],
+      "body": [
+        "Meta ha puesto en marcha la posibilidad de asignar una dirección de correo electrónico a Muse, su agente de inteligencia artificial integrado en WhatsApp. La función está disponible para todos los usuarios que ya utilizan Muse, ya sea a través de la aplicación independiente o dentro de la propia plataforma de mensajería.",
+        "El correo creado es exclusivamente para que el agente envíe y reciba mensajes con otros servicios, evitando que la dirección personal del usuario se exponga. Una vez configurado, el usuario indica a Muse que utilice esa cuenta para sus comunicaciones. La dirección es fija; no se puede cambiar después de la selección.",
+        "Según Xataka, la activación está en sus primeras fases y los nombres de usuario serán limitados, por lo que se recomienda reservar uno pronto para evitar combinaciones largas de números y letras."
+      ],
+      "why": "Esta funcionalidad permite separar la comunicación de la IA de la del usuario, reduciendo riesgos de privacidad y errores de envío. Es relevante para quienes integran agentes IA en su flujo de trabajo diario.",
+      "context": "Los agentes de IA suelen necesitar canales de comunicación externos, y el correo electrónico sigue siendo un medio universal. Meta busca ofrecer una solución interna que no comprometa la bandeja personal del usuario.",
+      "watch": "Será importante observar si Meta amplía esta capacidad a otros agentes y cómo gestiona la disponibilidad de nombres de correo.",
+      "explain": {
+        "principiante": "Imagina que tu asistente virtual tiene su propio buzón de correo, separado del tuyo, para que pueda enviar y recibir mensajes sin usar tu dirección personal.",
+        "intermedio": "Muse ahora dispone de una cuenta de email dedicada que solo la IA utiliza para interactuar con servicios externos, evitando mezclar correos personales y de la IA.",
+        "experto": "La incorporación de un email interno a Muse facilita la integración de [[api|APIs]] de terceros y reduce la superficie de ataque al no exponer credenciales de usuario, aunque la asignación de nombres será escasa."
+      },
+      "concepts": [
+        "agente",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-28T15:30:47.000Z",
+      "readMin": 2,
+      "originalTitle": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+          "link": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r15b7a4e9af",
+      "schema": 2,
+      "title": "Trump no firma la ley de control de exportación de chips IA pero permite su entrada en vigor",
+      "dek": "El presidente rechazó firmar el Export Controls Modernization Act de 2026, que prohíbe la venta de los chips Blackwell de Nvidia a China, aunque el proyecto seguirá vigente tras la regla de vencimiento de 10 días.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de The Verge que cita declaraciones de Trump y el texto de la ley.",
+      "bullets": [
+        "Trump dice que la ley es \"mal encaminada\" y dañará la relación con China, pero no la firmará.",
+        "El Congreso aprobó por unanimidad el Export Controls Modernization Act, que prohíbe vender los chips Blackwell de Nvidia a China.",
+        "La norma exige a las empresas un mecanismo de localización para sus chips y permite que la ley entre en vigor sin firma presidencial tras 10 días."
+      ],
+      "body": [
+        "El presidente Donald Trump ha anunciado en su cuenta de Truth Social que no firmará el Export Controls Modernization Act de 2026, aunque permitirá que la norma se convierta en ley. Según el artículo de The Verge, el proyecto busca limitar el acceso de China a los chips de IA más avanzados de Nvidia, en particular la serie Blackwell, y exige a las empresas un mecanismo de verificación de ubicación antes de exportar los dispositivos.",
+        "El Congreso aprobó por unanimidad la ley, impulsada por preocupaciones sobre el contrabando de chips de IA y un escándalo que involucró al CEO de Nvidia, Jensen Huang. La normativa también insta a los aliados a adoptar controles similares y aumenta las sanciones por incumplimiento. Nvidia ya ha anunciado que exigirá a sus clientes fuera de EE. UU usar su tecnología de seguimiento de ubicación para evitar desvíos."
+      ],
+      "why": "Esta medida afecta a la cadena de suministro de chips de IA y a las relaciones comerciales entre EE. UU. y China, un tema clave para profesionales y estudiantes de IA que siguen la evolución de la normativa tecnológica.",
+      "context": "En los últimos años, EE. UU. ha intensificado sus controles de exportación de tecnologías críticas, especialmente en el ámbito de la IA. La legislación busca prevenir que chips de alto rendimiento lleguen a competidores estratégicos.",
+      "watch": "Se observará si la administración Trump implementa los mecanismos de seguimiento y cómo reaccionan China y los aliados ante la normativa.",
+      "explain": {
+        "principiante": "Imagina que un país decide que ciertos juguetes muy avanzados no pueden venderse a otro país; aunque el presidente no los firme, la regla sigue vigente después de unos días.",
+        "intermedio": "La ley obliga a que los fabricantes de chips de IA demuestren dónde están sus productos antes de exportarlos, evitando que terminen en manos de competidores como China.",
+        "experto": "El Export Controls Modernization Act impone restricciones a la venta de los chips Blackwell de Nvidia, introduce requisitos de localización y extiende la normativa a aliados, lo que podría reconfigurar la cadena de suministro global de hardware de IA y elevar riesgos de sanciones para incumplimientos."
+      },
+      "concepts": [
+        "gpu"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-28T15:13:10.000Z",
+      "readMin": 3,
+      "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r35da53faf3",
+      "schema": 2,
+      "title": "EEUU aprueba la Export Controls Modernization Act sin la firma de Trump",
+      "dek": "La nueva ley endurece el bloqueo de chips a China y entrará en vigor el 1 de enero de 2027 tras su aprobación en Senado y Cámara.",
+      "cat": "regulacion",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "El Senado aprobó la Export Controls Modernization Act el 20 de diciembre y la Cámara el 21 con 331 votos a favor.",
+        "La norma refuerza el control de exportación de [[gpu|GPU]] y equipos de fabricación de chips dirigidos a China, Rusia, Irán, Corea del Norte y Cuba.",
+        "Entrará en vigor el 1 de enero de 2027 sin la firma de Trump, quien la calificó de “ridícula” y “peligrosa”."
+      ],
+      "body": [
+        "El Congreso de Estados Unidos ha aprobado la Export Controls Modernization Act, una legislación que endurece el control de exportación de hardware de chips y equipos de fabricación. El Senado dio su visto bueno el 20 de diciembre y la Cámara de Representantes aprobó el texto el 21 con 331 votos a favor y ninguno en contra, convirtiéndola en ley sin necesidad de la firma presidencial.",
+        "La norma se dirige a adversarios como China, Rusia, Irán, Corea del Norte y Cuba, y amplía las restricciones que ya habían afectado a GPU de Nvidia, como las A100 y H100, y al chip H20. Tras el bloqueo de la H20 en abril pasado, Nvidia sufrió una caída bursátil estimada en 5.500 millones de dólares, mientras que China incrementó sus exportaciones de circuitos integrados en un 72,6% interanual, alcanzando 43.300 millones de dólares.",
+        "Aunque el presidente Donald Trump anunció que no firmará la ley, tampoco la vetó, lo que permite su entrada en vigor el 1 de enero de 2027. Trump ha calificado la medida de “ridícula” y ha advertido de posibles tensiones con Pekín, mientras que la Casa Blanca busca mantener margen negociador con China."
+      ],
+      "why": "Esta legislación afecta a toda la cadena de suministro de chips y a empresas que dependen de la exportación de GPU y equipos de fabricación, lo que repercutirá en la competitividad tecnológica global y en la relación comercial EE.UU.-China.",
+      "context": "EEUU lleva años restringiendo la venta de GPU avanzadas a China, comenzando con vetos a las A100 y H100 y luego al chip H20. Estas medidas buscan frenar la transferencia de tecnología de IA y mantener la ventaja estratégica en hardware.",
+      "watch": "Se observará cómo reaccionan los fabricantes de chips y los clientes chinos, y si se imponen contramedidas por parte de Pekín tras la entrada en vigor de la ley.",
+      "explain": {
+        "principiante": "Imagínate que un país decide cerrar la puerta de su tienda de piezas de ordenador a otro país para que no pueda comprar los componentes más potentes y así mantener su ventaja.",
+        "intermedio": "La ley amplía los controles de exportación sobre GPU y equipos de fabricación de chips, prohibiendo su venta a ciertos países considerados riesgos de seguridad, lo que limita el acceso a tecnología de alto rendimiento.",
+        "experto": "Al reforzar los controles de exportación, EE.UU. busca limitar la capacidad de China para producir chips avanzados, afectando a la cadena de suministro de IA y potencialmente impulsando la autosuficiencia china, mientras que las empresas estadounidenses enfrentan pérdidas de mercado y deben reorientar sus estrategias de ventas."
+      },
+      "concepts": [
+        "gpu",
+        "centro-datos",
+        "computo",
+        "nube"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-28T13:38:18.000Z",
+      "readMin": 3,
+      "originalTitle": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
+          "link": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump"
         }
       ],
       "fullArticle": true,
@@ -207,6 +462,58 @@
           "source": "The Verge",
           "title": "I’m ready to hand my inbox over to AI",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7ae5d5093d",
+      "schema": 2,
+      "title": "Google DeepMind refuerza guardias contra uso de Gemini en criptoanálisis",
+      "dek": "La empresa actualiza su política de uso prohibido y añade salvaguardas a los modelos Gemini para impedir que se empleen en romper criptografía convencional.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
+      "bullets": [
+        "Se actualiza la política de uso prohibido para bloquear peticiones que intenten debilitar criptografía con Gemini.",
+        "Los modelos Gemini Carbon y Neon incorporan guardias que limitan solicitudes de criptoanálisis ofensivo.",
+        "Se mantiene el acceso para usos defensivos, educativos y de investigación sin afectar la funcionalidad general."
+      ],
+      "body": [
+        "Google DeepMind ha anunciado la incorporación de nuevas salvaguardas en sus modelos Gemini, concretamente en las versiones Carbon y Neon, para evitar que se utilicen en la ruptura de esquemas criptográficos ampliamente empleados. La medida se enmarca dentro de la actualización de su Generative AI Prohibited Use Policy, que ya prohibía usos con riesgos de ciberataques y de armas de destrucción masiva.",
+        "La compañía indica que los guardias están diseñados para bloquear peticiones que busquen reducir la seguridad de la criptografía, debilitar supuestos de dureza o acortar la brecha entre clases de complejidad computacional. Al mismo tiempo, se garantiza que los desarrolladores y defensores de ciberseguridad puedan seguir usando Gemini para migrar a criptografía post‑cuántica, revisar código o realizar operaciones defensivas.",
+        "En el ámbito académico, Gemini seguirá apoyando la enseñanza y el estudio de algoritmos criptográficos, así como la generación y verificación de pruebas matemáticas, como la verificación formal del protocolo Signal. DeepMind reconoce que los guardias pueden generar rechazos falsos y afirma que continuará afinándolos para reducir estos casos."
+      ],
+      "why": "Esta medida afecta a investigadores y profesionales de ciberseguridad que utilizan [[ia-generativa|IA generativa]] para tareas relacionadas con la criptografía, garantizando un uso responsable y seguro de la tecnología.",
+      "context": "El rápido avance del criptoanálisis impulsado por IA y la amenaza de ordenadores cuánticos han llevado a agencias como la NSA a recomendar una migración a criptografía post‑cuántica. DeepMind responde a estas preocupaciones con restricciones específicas en sus modelos.",
+      "watch": "Será importante observar cómo evolucionan los filtros de Gemini y si aparecen informes de falsos positivos que limiten trabajos legítimos de seguridad.",
+      "explain": {
+        "principiante": "Imagina que Gemini es una herramienta que ayuda a escribir código. Ahora se le ha puesto una cerradura que impide que la usemos para crear llaves que rompan la seguridad de internet.",
+        "intermedio": "Se han añadido guardias al modelo Gemini que detectan y bloquean consultas destinadas a debilitar algoritmos criptográficos, mientras permiten usos defensivos y educativos.",
+        "experto": "La actualización de la política de uso prohibido y la implementación de filtros en Gemini Carbon y Neon buscan mitigar riesgos de dual‑use en criptoanálisis, alineándose con directrices gubernamentales y preservando la capacidad de investigación post‑cuántica."
+      },
+      "concepts": [
+        "guardrails",
+        "ia-generativa",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "sources": 1,
+      "published": "2026-12-27T14:50:31.000Z",
+      "readMin": 3,
+      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
+      "coverage": [
+        {
+          "source": "Google DeepMind",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
         }
       ],
       "fullArticle": true,
@@ -1505,58 +1812,6 @@
       }
     },
     {
-      "id": "rcbda211322",
-      "schema": 2,
-      "title": "Video Instan, el videoclub más antiguo de España, sobrevive con tarifa plana",
-      "dek": "El negocio familiar de Barcelona, fundado en 1980, mantiene 250 socios mensuales y un catálogo de más de 47.000 títulos bajo un modelo de suscripción.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka, que cita a Aurora Depares y datos del propio videoclub.",
-      "bullets": [
-        "Fundado en 1980, Video Instan cuenta con 250 socios de tarifa plana que pagan 11 €/mes.",
-        "El catálogo supera los 47.000 títulos y permite alquileres de hasta 15 días sin penalizaciones.",
-        "El modelo se dirige principalmente a clientes de entre 45 y 55 años, aunque recibe visitas esporádicas."
-      ],
-      "body": [
-        "Video Instan, el videoclub más antiguo de España, sigue operando en Barcelona tras más de cuatro décadas de actividad. Fundado por Jenaro Depares y Aurora Martínez en 1980, el negocio estuvo a punto de cerrar hace 15 años, pero la hija Aurora Depares decidió renovar el modelo de negocio en 2018 cuando expiró el contrato de alquiler.",
-        "Desde entonces, el videoclub funciona con una tarifa plana de 11 euros al mes que permite a los socios alquilar cualquier película durante 15 días sin penalizaciones. Actualmente cuenta con 250 socios fijos y alrededor de 100 clientes esporádicos al mes, lo que aporta estabilidad financiera pese a la competencia de los servicios de streaming.",
-        "El atractivo principal es su extenso catálogo, que supera los 47.000 títulos y se actualiza regularmente. Los géneros más demandados son el terror y sagas como Star Wars, que mantienen una demanda constante entre los usuarios, mayoritariamente personas de entre 45 y 55 años que crecieron con el videoclub."
-      ],
-      "why": "El caso muestra cómo un modelo tradicional puede adaptarse a la era digital mediante suscripciones y un catálogo amplio. Es relevante para quienes estudian la evolución de los negocios culturales frente al streaming.",
-      "context": "Los videoclubs fueron populares hasta la llegada de la descarga de archivos, la crisis de 2008 y, finalmente, las plataformas de streaming, que desplazaron su modelo de alquiler por pago por visión.",
-      "watch": "Será importante observar si la tarifa plana logra atraer a nuevos segmentos de edad y cómo evoluciona el catálogo frente a la digitalización de contenidos.",
-      "explain": {
-        "principiante": "Imagina una biblioteca donde, pagando una cuota mensual, puedes llevarte cualquier libro y devolverlo cuando quieras; Video Instan hace lo mismo con películas.",
-        "intermedio": "El videoclub ha sustituido el alquiler por día por una suscripción mensual que elimina multas por retraso y permite un periodo de préstamo de 15 días, manteniendo un amplio inventario físico.",
-        "experto": "El modelo de suscripción de Video Instan representa una respuesta de nicho al desplazamiento del alquiler físico por streaming, combinando ingresos recurrentes con gestión de inventario físico y conservación de medios analógicos."
-      },
-      "concepts": [
-        "modelo",
-        "streaming",
-        "epoca"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-25T17:30:24.000Z",
-      "readMin": 3,
-      "originalTitle": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
-          "link": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rb26dd95c8a",
       "schema": 2,
       "title": "Alerta en Hacker News sobre el modelo Opus 5.6",
@@ -1651,157 +1906,6 @@
           "source": "Hacker News",
           "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
           "link": "https://github.com/CyberTofue/Superintelligence-1"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb6e88a2398",
-      "schema": 2,
-      "title": "Inference Cooperative lanza infraestructura cooperativa para inferencia ética",
-      "dek": "El proyecto, gobernado por sus miembros, ofrece acceso a chat y API de IA a cambio de cuotas escalonadas, bajo patrocinio de Metagov y Open Collective.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "La información proviene del propio anuncio del proyecto en la comunidad de Hacker News.",
-      "bullets": [
-        "Los usuarios se suscriben pagando cuotas según sus posibilidades y reciben acceso a chat y [[api|API]] de IA.",
-        "La infraestructura está gestionada de forma cooperativa, con decisiones tomadas por los miembros.",
-        "El proyecto está patrocinado fiscalmente por Metagov y financiado a través de Open Collective."
-      ],
-      "body": [
-        "Inference Cooperative es un proyecto gestionado por sus miembros que busca ofrecer [[inferencia|inferencia]] de IA de forma más ética. Los participantes aportan una cuota mensual ajustada a sus recursos y, a cambio, obtienen acceso a servicios de chat y a una API basada en [[llm|modelos de lenguaje]].",
-        "La iniciativa se apoya en una infraestructura compartida y gobernada cooperativamente, lo que permite a los usuarios influir en las políticas de uso y en la dirección del proyecto. La organización cuenta con el patrocinio fiscal de Metagov, una entidad sin ánimo de lucro, y recibe financiación mediante la plataforma Open Collective."
-      ],
-      "why": "Este modelo propone una alternativa a los servicios centralizados de IA, interesando a quienes buscan mayor control y transparencia en el uso de modelos de lenguaje.",
-      "context": "La inferencia de IA suele estar dominada por grandes proveedores que controlan tanto el acceso como las condiciones de uso. Los modelos cooperativos pretenden democratizar ese acceso mediante estructuras de gobernanza colectiva.",
-      "watch": "Seguir la evolución de la base de miembros y la disponibilidad de nuevos modelos dentro de la cooperativa será clave para evaluar su sostenibilidad.",
-      "explain": {
-        "principiante": "Imagina un club donde, pagando una cuota, puedes usar un robot que responde preguntas; las decisiones del club se toman entre todos los socios.",
-        "intermedio": "Es un servicio de inferencia de IA donde los usuarios pagan cuotas variables y, a cambio, acceden a una API y a un chat basado en LLM, gestionado por una cooperativa de miembros.",
-        "experto": "La cooperativa introduce un modelo de gobernanza descentralizada para la inferencia, combinando financiación vía Open Collective y patrocinio fiscal, lo que podría influir en la competencia del mercado de APIs de IA y en la regulación de la responsabilidad ética."
-      },
-      "concepts": [
-        "api",
-        "inferencia",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T15:49:54.000Z",
-      "readMin": 2,
-      "originalTitle": "Inference Cooperative",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Inference Cooperative",
-          "link": "https://docs.inference.coop/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4f2ac1f041",
-      "schema": 2,
-      "title": "Anthropic aclara uso de datos según su política de privacidad",
-      "dek": "La política indica que los datos de usuarios pueden usarse para investigación y mejora del servicio, pero el entrenamiento del modelo requiere que el usuario no haya optado por excluirlo.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída de la política de privacidad de Anthropic citada en Hacker News",
-      "bullets": [
-        "La sección 10 permite usar entradas y salidas para investigación y mejora del servicio, excluyendo el [[entrenamiento|entrenamiento]] del modelo.",
-        "La sección 2 establece que los datos pueden entrenarse solo si el usuario no ha optado por excluirlos en la configuración de su cuenta.",
-        "Los usuarios pueden desactivar el uso de sus datos para entrenamiento mediante la opción de exclusión en su cuenta."
-      ],
-      "body": [
-        "Según la política de privacidad de Anthropic, los datos que los usuarios generan al interactuar con sus servicios pueden emplearse para mejorar los servicios y para fines de investigación, siempre que no impliquen entrenamiento directo del modelo. La sección 10 del documento especifica este uso para investigación, excluyendo el entrenamiento de modelos.",
-        "En la sección 2 se indica que los datos pueden emplearse para entrenar y mejorar los modelos de Anthropic, pero únicamente si el usuario no ha activado la opción de exclusión en la configuración de su cuenta. De este modo, la empresa depende del consentimiento explícito del usuario para incluir sus datos en procesos de entrenamiento."
-      ],
-      "why": "Entender cómo se utilizan los datos es esencial para usuarios y desarrolladores que confían en los modelos de IA. La política define los límites entre investigación y entrenamiento, lo que afecta la privacidad y la calidad del modelo.",
-      "context": "Anthropic, como otros proveedores de IA, recoge datos de interacción para refinar sus sistemas. La normativa de privacidad exige transparencia sobre qué usos están permitidos y bajo qué condiciones.",
-      "watch": "Seguir si Anthropic modifica sus opciones de exclusión o amplía los casos de uso de los datos en futuras actualizaciones de la política.",
-      "explain": {
-        "principiante": "Es como cuando una app te pide permiso para usar tus fotos: si dices que no, no las usará para mejorar la app. Anthropic hace algo similar con los datos que generas al usar sus IA.",
-        "intermedio": "La política distingue entre usar datos para investigación (analizar patrones) y para entrenamiento (ajustar el modelo). Sólo se entrenan con datos de usuarios que no hayan optado por excluirlos en su cuenta.",
-        "experto": "La distinción entre investigación y entrenamiento tiene implicaciones regulatorias y de gobernanza de datos; la exclusión de entrenamiento depende de la configuración del usuario, lo que afecta la disponibilidad de datos para fine‑tuning y la exposición a riesgos de privacidad."
-      },
-      "concepts": [
-        "entrenamiento",
-        "modelo",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T15:34:21.000Z",
-      "readMin": 2,
-      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "link": "https://news.ycombinator.com/item?id=51050528"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rb2b32afc8e",
-      "schema": 2,
-      "title": "El síndrome del corazón festivo aumenta la fibrilación auricular tras el consumo de alcohol",
-      "dek": "Un estudio de 2017 detectó arritmias en el 30,5% de 3.028 personas tras beber, con 10 casos de fibrilación auricular relevante.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Los datos provienen de estudios publicados en 1978 y 2017 citados por Xataka.",
-      "bullets": [
-        "El consumo rápido de alcohol eleva la frecuencia cardiaca y puede desencadenar arritmias, incluida la fibrilación auricular.",
-        "En una muestra de 3.028 personas, el 30,5% presentó arritmias; solo 10 desarrollaron fibrilación auricular clínicamente relevante.",
-        "Hidratación, sueño y evitar mezclar alcohol con energéticas reducen el riesgo en corazones estructuralmente sanos."
-      ],
-      "body": [
-        "El llamado \"síndrome del corazón festivo\" se describe como una arritmia provocada por ingestas elevadas de alcohol en poco tiempo, especialmente durante celebraciones como Navidad. Estudios tempranos de 1978 ya señalaban un aumento de ingresos hospitalarios por alteraciones del ritmo cardiaco tras festivos, y la investigación de 2017 confirmó la relación con el alcohol.",
-        "En ese estudio se monitorizaron 3.028 personas, detectando arritmias en el 30,5% de los casos. Un subgrupo de 202 jóvenes fue observado durante 48 horas con ECG continuo; a medida que aumentaba el nivel de alcohol en sangre, la frecuencia cardiaca se incrementaba, y solo diez participantes desarrollaron fibrilación auricular significativa."
-      ],
-      "why": "Entender este fenómeno ayuda a prevenir episodios graves de arritmia durante celebraciones, especialmente en personas sin antecedentes cardiacos. Es relevante para profesionales de la salud y público general que consume alcohol en eventos festivos.",
-      "context": "El síndrome se relaciona con la respuesta del sistema nervioso autónomo al alcohol, que genera una descarga adrenérgica seguida de un rebote vagal durante la resaca. La pérdida de líquidos y electrolitos también contribuye a la inestabilidad eléctrica del corazón.",
-      "watch": "Se seguirá investigando la incidencia de arritmias en poblaciones más amplias y la efectividad de medidas preventivas como la hidratación y la moderación del consumo de alcohol.",
-      "explain": {
-        "principiante": "Beber mucho alcohol de golpe puede hacer que el corazón lata más rápido y, en algunos casos, pierda el ritmo regular, como si se desincronizara una canción.",
-        "intermedio": "El alcohol estimula el sistema nervioso autónomo, provocando una descarga de adrenalina que acelera el pulso y aumenta la excitabilidad del tejido cardiaco, lo que puede desencadenar arritmias como la fibrilación auricular.",
-        "experto": "Los estudios evidencian una correlación entre la concentración de etanol en sangre y la aparición de arritmias, con una prevalencia del 30,5% en cohortes amplias y una incidencia baja pero significativa de fibrilación auricular clínica, lo que sugiere la necesidad de protocolos de monitorización en eventos de consumo intensivo."
-      },
-      "concepts": [
-        "benchmark"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-25T15:00:31.000Z",
-      "readMin": 2,
-      "originalTitle": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-          "link": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra"
         }
       ],
       "fullArticle": true,
