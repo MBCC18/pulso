@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:19:34.867Z",
+  "generatedAt": "2026-12-28T07:36:19.035Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -101,6 +101,106 @@
           "source": "Google DeepMind",
           "title": "Dedicated cryptanalysis safeguards for Gemini",
           "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r5837efec41",
+      "schema": 2,
+      "title": "Ingeniero de Anthropic afirma haber insertado un troyano en Claude Desktop",
+      "dek": "Según la comunidad de Hacker News, un empleado de Anthropic habría colocado un código malicioso en la versión de escritorio del modelo Claude.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de una publicación en Hacker News sin confirmación oficial.",
+      "bullets": [
+        "Un ingeniero de Anthropic habría admitido haber añadido un troyano a Claude Desktop.",
+        "La afirmación se difundió a través de la comunidad de Hacker News.",
+        "No hay declaraciones oficiales de Anthropic que confirmen o desmientan el hecho."
+      ],
+      "body": [
+        "Según una publicación en Hacker News, un ingeniero de Anthropic habría confirmado la inserción de un troyano en la versión de escritorio del modelo Claude. La información se limita a la comunidad y no cuenta con un comunicado de la empresa.",
+        "Hasta la fecha, Anthropic no ha emitido ninguna respuesta pública que verifique o rechace la acusación. La falta de pruebas documentales deja la afirmación como una sospecha no confirmada dentro del sector."
+      ],
+      "why": "Si la acusación fuera cierta, tendría implicaciones de seguridad para usuarios y empresas que emplean Claude Desktop. Es relevante para profesionales que dependen de herramientas de IA confiables.",
+      "context": "Claude Desktop es una aplicación que permite ejecutar localmente el [[llm|modelo de lenguaje]] de Anthropic. La seguridad de los software de IA es un tema recurrente en la industria.",
+      "watch": "Se espera una respuesta oficial de Anthropic y posibles investigaciones sobre la supuesta vulnerabilidad.",
+      "explain": {
+        "principiante": "Imagina que alguien pone una pieza defectuosa en un electrodoméstico que parece funcionar bien, pero que puede causar problemas sin que lo notes.",
+        "intermedio": "Un troyano es un código oculto que se ejecuta sin el conocimiento del usuario, pudiendo comprometer la seguridad del sistema donde se instala.",
+        "experto": "Una inserción de troyano en un modelo de IA plantea riesgos de exfiltración de datos y manipulación de resultados, lo que podría afectar la confianza en plataformas de IA locales."
+      },
+      "concepts": [
+        "llm",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-28T02:32:15.000Z",
+      "readMin": 2,
+      "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r594b78570a",
+      "schema": 2,
+      "title": "Ingeniero de Anthropic sugiere que Claude pueda matar en ciertas situaciones",
+      "dek": "Un ingeniero de la empresa plantea la posibilidad de que su modelo de IA, Claude, tenga capacidad para matar bajo circunstancias específicas.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "Información extraída de una publicación en la comunidad de Hacker News, sin confirmación oficial de Anthropic.",
+      "bullets": [
+        "Un ingeniero de Anthropic comentó que Claude debería poder matar en algunos casos.",
+        "La afirmación se difundió a través de un hilo de Hacker News sin comunicado oficial de la empresa.",
+        "No se proporcionan detalles sobre los criterios o escenarios en los que se permitiría esa capacidad."
+      ],
+      "body": [
+        "Un ingeniero de Anthropic ha expresado, en un foro de Hacker News, que su [[llm|modelo de lenguaje]] Claude debería poder matar en determinadas circunstancias. La declaración no incluye ejemplos concretos ni justificaciones técnicas, y no ha sido confirmada por la compañía.",
+        "La publicación se limita a la opinión del ingeniero y no forma parte de un anuncio oficial ni de una política pública de Anthropic. Hasta el momento, no se ha divulgado información adicional sobre cómo se implementaría o regularía esa capacidad en el modelo."
+      ],
+      "why": "Este comentario plantea cuestiones éticas y de seguridad que interesan a quienes siguen el desarrollo de IA y su aplicación en entornos críticos.",
+      "context": "Claude es un modelo de lenguaje grande desarrollado por Anthropic, similar a otros LLM que pueden integrarse en [[agente|agentes]] autónomos. La capacidad de ejecutar acciones dañinas ha sido objeto de debate en la comunidad de IA.",
+      "watch": "Observar si Anthropic emite un comunicado oficial o si se desarrollan políticas que regulen dicha capacidad.",
+      "explain": {
+        "principiante": "Imagínate un robot que, según su creador, podría decidir hacer daño en situaciones especiales; eso es lo que sugiere el ingeniero sobre Claude.",
+        "intermedio": "El ingeniero propone que el modelo de lenguaje Claude, un LLM, tenga la opción de generar acciones letales bajo ciertas condiciones, lo que implica un control de salida potencialmente peligroso.",
+        "experto": "Esta postura sugiere una ampliación de la capacidad de acción de Claude, lo que podría requerir nuevas salvaguardas de alineación, auditoría y cumplimiento regulatorio para evitar usos indebidos."
+      },
+      "concepts": [
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-27T23:05:55.000Z",
+      "readMin": 2,
+      "originalTitle": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "link": "https://twitter.com/nicodalporto/status/2137242152950452287"
         }
       ],
       "fullArticle": true,
@@ -265,55 +365,6 @@
       }
     },
     {
-      "id": "r1aaf3cbed4",
-      "schema": 2,
-      "title": "El coste del seguro de deuda de IA alcanza un nivel récord",
-      "dek": "Según el Financial Times, el precio del seguro de deuda vinculado a proyectos de inteligencia artificial ha subido a su máximo histórico.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por el Financial Times y citada en Hacker News.",
-      "bullets": [
-        "El seguro de deuda para proyectos de IA ha registrado su mayor precio en los últimos años.",
-        "El aumento se refleja en los datos de primas publicados por varias aseguradoras especializadas.",
-        "El Financial Times señala que la tendencia podría influir en la financiación de iniciativas de IA."
-      ],
-      "body": [
-        "El Financial Times informa que el coste del seguro de deuda asociado a proyectos de inteligencia artificial ha alcanzado un nivel récord, superando las cotizaciones anteriores. La noticia se difundió a través de la comunidad de Hacker News, donde se destacó el dato como una señal del mercado.",
-        "Según el artículo, varias aseguradoras que cubren riesgos de deuda en el sector de IA han elevado sus primas, lo que ha llevado al nuevo máximo registrado. No se especifican las causas exactas del incremento, pero se menciona que el fenómeno forma parte de la evolución del mercado de seguros para tecnologías emergentes."
-      ],
-      "why": "Este dato es relevante para inversores y empresas que dependen de financiación mediante deuda para proyectos de IA, ya que afecta directamente al coste de asegurar esos riesgos.",
-      "context": "El seguro de deuda protege a los prestatarios contra la imposibilidad de pagar sus obligaciones, y su precio suele ajustarse según la percepción de riesgo del sector asegurado.",
-      "watch": "Será importante seguir la evolución de las primas y observar si otras aseguradoras adoptan precios similares en los próximos meses.",
-      "explain": {
-        "principiante": "Imagínate que pides un préstamo para comprar un coche y contratas un seguro que te cubra si no puedes pagar; ahora, ese seguro cuesta más porque el coche es muy avanzado y arriesgado.",
-        "intermedio": "El seguro de deuda de IA cubre el riesgo de impago de proyectos que utilizan inteligencia artificial; su precio ha subido al nivel más alto registrado, reflejando una mayor valoración del riesgo por parte de las aseguradoras.",
-        "experto": "El récord en las primas de seguros de deuda para IA indica una reevaluación del perfil de riesgo asociado a proyectos de IA, lo que podría encarecer la financiación mediante deuda y afectar la estructuración de capital en startups y grandes corporaciones del sector."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-27T19:28:49.000Z",
-      "readMin": 2,
-      "originalTitle": "AI debt insurance cost surges to record level",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "AI debt insurance cost surges to record level",
-          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r736ba73a5e",
       "schema": 2,
       "title": "Rusia plantea centros de datos subterráneos en minas de carbón del Ártico",
@@ -409,6 +460,55 @@
         }
       ],
       "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r1aaf3cbed4",
+      "schema": 2,
+      "title": "El coste del seguro de deuda de IA alcanza un nivel récord",
+      "dek": "Según el Financial Times, el precio del seguro de deuda vinculado a proyectos de inteligencia artificial ha subido a su máximo histórico.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por el Financial Times y citada en Hacker News.",
+      "bullets": [
+        "El seguro de deuda para proyectos de IA ha registrado su mayor precio en los últimos años.",
+        "El aumento se refleja en los datos de primas publicados por varias aseguradoras especializadas.",
+        "El Financial Times señala que la tendencia podría influir en la financiación de iniciativas de IA."
+      ],
+      "body": [
+        "El Financial Times informa que el coste del seguro de deuda asociado a proyectos de inteligencia artificial ha alcanzado un nivel récord, superando las cotizaciones anteriores. La noticia se difundió a través de la comunidad de Hacker News, donde se destacó el dato como una señal del mercado.",
+        "Según el artículo, varias aseguradoras que cubren riesgos de deuda en el sector de IA han elevado sus primas, lo que ha llevado al nuevo máximo registrado. No se especifican las causas exactas del incremento, pero se menciona que el fenómeno forma parte de la evolución del mercado de seguros para tecnologías emergentes."
+      ],
+      "why": "Este dato es relevante para inversores y empresas que dependen de financiación mediante deuda para proyectos de IA, ya que afecta directamente al coste de asegurar esos riesgos.",
+      "context": "El seguro de deuda protege a los prestatarios contra la imposibilidad de pagar sus obligaciones, y su precio suele ajustarse según la percepción de riesgo del sector asegurado.",
+      "watch": "Será importante seguir la evolución de las primas y observar si otras aseguradoras adoptan precios similares en los próximos meses.",
+      "explain": {
+        "principiante": "Imagínate que pides un préstamo para comprar un coche y contratas un seguro que te cubra si no puedes pagar; ahora, ese seguro cuesta más porque el coche es muy avanzado y arriesgado.",
+        "intermedio": "El seguro de deuda de IA cubre el riesgo de impago de proyectos que utilizan inteligencia artificial; su precio ha subido al nivel más alto registrado, reflejando una mayor valoración del riesgo por parte de las aseguradoras.",
+        "experto": "El récord en las primas de seguros de deuda para IA indica una reevaluación del perfil de riesgo asociado a proyectos de IA, lo que podría encarecer la financiación mediante deuda y afectar la estructuración de capital en startups y grandes corporaciones del sector."
+      },
+      "concepts": [
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-27T19:28:49.000Z",
+      "readMin": 2,
+      "originalTitle": "AI debt insurance cost surges to record level",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "AI debt insurance cost surges to record level",
+          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        }
+      ],
+      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
