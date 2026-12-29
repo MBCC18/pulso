@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:00:17.798Z",
+  "generatedAt": "2026-12-29T02:01:09.939Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -101,6 +101,369 @@
           "source": "Google AI",
           "title": "6 ways to stick to your 2027 resolutions with Search",
           "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra5afb46d36",
+      "schema": 2,
+      "title": "El uso de IA reduce la contratación de programadores junior y aumenta la demanda de ciberseguridad",
+      "dek": "Investigaciones de MIT y Microsoft muestran menos empleos para programadores sin experiencia, mientras que la BLS prevé un fuerte crecimiento de puestos en seguridad informática.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch resume estudios de MIT y Microsoft y datos de la BLS.",
+      "bullets": [
+        "Empresas tecnológicas que usan herramientas de IA contratan menos programadores junior, según MIT y Microsoft.",
+        "La contratación de perfiles senior se mantiene estable, especialmente para quienes tienen mayor experiencia y formación.",
+        "La BLS proyecta un aumento del 21 % en empleos de analistas de seguridad de la información en la próxima década."
+      ],
+      "body": [
+        "Un estudio conjunto de MIT y Microsoft, citado por The Wall Street Journal, indica que las compañías que emplean herramientas de IA reducen notablemente la contratación de programadores junior, mientras que la demanda de profesionales senior se mantiene. La investigación también señala que los puestos menos centrados en codificación, como el mantenimiento de servidores y redes, no se ven afectados.",
+        "Paralelamente, el número de vulnerabilidades de software detectadas ha aumentado significativamente. Epoch AI informó que se han identificado casi 19 000 fallos de seguridad en el último mes, y la base de datos nacional de vulnerabilidades registró más de 107 000 defectos entre enero y noviembre, el doble de 2025.",
+        "Ante este panorama, el Bureau of Labor Statistics proyecta que el empleo de analistas de seguridad de la información crecerá un 21 % en los próximos diez años, superando el crecimiento medio del 3 % de todas las ocupaciones."
+      ],
+      "why": "Este cambio afecta a quienes buscan empleo en el sector tecnológico y a las empresas que planifican sus equipos. Entender la tendencia ayuda a orientar la formación y la contratación hacia perfiles con mayor demanda.",
+      "context": "La adopción de IA en desarrollo de software ha automatizado tareas rutinarias, reduciendo la necesidad de programadores sin experiencia. Al mismo tiempo, la mayor superficie de ataque generada por sistemas impulsados por IA incrementa la carga de trabajo de los equipos de ciberseguridad.",
+      "watch": "Seguirá la evolución de la contratación de talento junior y la respuesta del mercado laboral a la creciente demanda de especialistas en seguridad de IA.",
+      "explain": {
+        "principiante": "Las empresas usan IA como una herramienta que hace gran parte del trabajo de los programadores principiantes, por lo que contratan menos a esos perfiles y buscan más expertos en proteger los sistemas.",
+        "intermedio": "Los modelos de IA automatizan tareas de codificación, reduciendo la necesidad de programadores junior, mientras que la proliferación de vulnerabilidades detectadas por herramientas como Epoch AI impulsa la demanda de analistas de seguridad.",
+        "experto": "La reducción de contratación junior refleja la eficiencia de los LLM en generación de código, mientras que el aumento de vulnerabilidades, evidenciado por la NVD, sugiere una mayor superficie de ataque que requiere expansión de equipos de seguridad especializados en IA."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-28T22:30:28.000Z",
+      "readMin": 3,
+      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r89a3a6fec9",
+      "schema": 2,
+      "title": "OpenAI propone usar la perplejidad para limitar el ritmo de desarrollo de IA",
+      "dek": "La medida, ya aplicada en pruebas internas de OpenAI y Anthropic, busca establecer límites compartidos basados en la capacidad predictiva de los modelos.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch informa sobre la propuesta de OpenAI y los datos internos publicados por la empresa y Anthropic",
+      "bullets": [
+        "OpenAI y Anthropic publican puntuaciones de perplejidad de sus modelos más avanzados",
+        "La perplejidad se propone como métrica para acordar límites de desarrollo entre compañías",
+        "Los umbrales sugeridos (por ejemplo 0,7) aún no son comparables entre laboratorios"
+      ],
+      "body": [
+        "OpenAI ha planteado usar la perplejidad, una métrica que mide cuán sorprendido está un modelo por el texto real, como criterio para regular el ritmo de investigación en IA. La propuesta, presentada por el científico jefe Jakub Pachocki, sugiere que las empresas acuerden límites compartidos basados en valores de perplejidad, con el objetivo de evitar avances descontrolados.",
+        "En sus últimos informes internos, OpenAI mostró que sus modelos o1 y GPT‑4o alcanzaron la misma puntuación de perplejidad al final de la primera fase de [[entrenamiento|entrenamiento]], pese a diferencias notables en razonamiento. Anthropic también ha publicado sus propias métricas, aunque los valores no son directamente comparables por usar distintas bases de datos y unidades.",
+        "Pachocki argumenta que la perplejidad refleja mejor la capacidad real de los modelos que el cómputo empleado, criterio que ha guiado políticas como la orden ejecutiva de EE. UU. de 2023. Sin embargo, la medida presenta debilidades y la falta de estandarización dificulta su adopción global.",
+        "Si bien la comunidad de IA ve con interés la propuesta, persisten dudas sobre cómo definir umbrales concretos y cómo armonizar métricas entre laboratorios, lo que complica la creación de un marco regulatorio efectivo."
+      ],
+      "why": "Esta iniciativa podría influir en la forma en que la industria controla el progreso de los modelos de gran escala, afectando tanto a investigadores como a reguladores. Entender la perplejidad ayuda a evaluar la capacidad real de los sistemas más allá del consumo de recursos.",
+      "context": "La perplejidad es una medida tradicional en el entrenamiento de LLM que indica la capacidad predictiva del modelo. En los últimos años, la comunidad ha buscado métricas más directas que el cómputo para regular la IA, tras críticas a los umbrales basados en recursos.",
+      "watch": "Seguir la evolución de los umbrales propuestos y la posible adopción de estándares comunes entre OpenAI, Anthropic y otros laboratorios.",
+      "explain": {
+        "principiante": "Imagina que un modelo de IA es como un niño que intenta adivinar la siguiente palabra de una frase; la perplejidad mide cuántas veces se equivoca en promedio. Cuanto menos se equivoca, mejor entiende el lenguaje.",
+        "intermedio": "La perplejidad cuantifica la sorpresa media del modelo ante el texto real, usando la probabilidad que asigna a cada palabra. Un valor bajo indica que el modelo predice con alta confianza, reflejando un entrenamiento más eficaz.",
+        "experto": "Utilizar la perplejidad como límite regulatorio implica estandarizar métricas de pérdida logarítmica entre organizaciones, lo que requiere acuerdos sobre datasets y unidades. Su adopción podría desplazar criterios basados en FLOPs, pero enfrenta retos de comparabilidad y posibles incentivos a optimizar métricas sin mejorar capacidades reales."
+      },
+      "concepts": [
+        "perplejidad",
+        "modelo",
+        "seguridad-ia",
+        "entrenamiento"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-28T21:27:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Can a word-guessing game keep AI under control?",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Can a word-guessing game keep AI under control?",
+          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r92c771ae9b",
+      "schema": 2,
+      "title": "Aparece en Hacker News una publicación titulada “Fraude – Anthropic Wall of Shame”",
+      "dek": "La entrada obtuvo 400 votos y 81 comentarios en la comunidad de Hacker News.",
+      "cat": "empresas",
+      "importance": 1,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de la lista de publicaciones de Hacker News.",
+      "bullets": [
+        "Una publicación titulada “Fraude – Anthropic Wall of Shame” se compartió en Hacker News.",
+        "La entrada ha recibido 400 puntos de voto de la comunidad.",
+        "Hasta el momento cuenta con 81 comentarios de usuarios."
+      ],
+      "body": [
+        "En la plataforma Hacker News se difundió un enlace titulado “Fraude – Anthropic Wall of Shame”. La publicación está alojada en edison-land.github.io y está disponible en inglés.",
+        "Según los datos de la página, la entrada ha acumulado 400 puntos y ha generado 81 comentarios por parte de la comunidad, lo que indica un nivel de interés notable."
+      ],
+      "why": "Este tipo de discusiones pueden influir en la percepción pública sobre Anthropic y sus prácticas. Los seguidores de IA siguen de cerca cualquier señal de controversia relacionada con grandes proveedores.",
+      "context": "Hacker News es un foro popular entre profesionales y entusiastas de la tecnología donde se comparten noticias y análisis de la industria. Los votos y comentarios reflejan la atención que una publicación recibe dentro de esa comunidad.",
+      "watch": "Será relevante observar si la publicación genera respuestas oficiales de Anthropic o si se difunden más detalles sobre el supuesto fraude.",
+      "explain": {
+        "principiante": "En un foro de tecnología, alguien compartió un enlace que habla de un posible fraude de una empresa de IA, y muchos usuarios le dieron su apoyo con votos y comentarios.",
+        "intermedio": "Una entrada en Hacker News titulada “Fraude – Anthropic Wall of Shame” ha recibido 400 votos y 81 comentarios, lo que sugiere un debate activo sobre la reputación de Anthropic.",
+        "experto": "El post, alojado en edison-land.github.io, ha generado una respuesta significativa en la comunidad de Hacker News, lo que podría presionar a Anthropic a aclarar o responder a las acusaciones implícitas."
+      },
+      "concepts": [
+        "llm",
+        "agente"
+      ],
+      "sensitive": true,
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-28T20:39:57.000Z",
+      "readMin": 2,
+      "originalTitle": "Fraude – Anthropic Wall of Shame",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Fraude – Anthropic Wall of Shame",
+          "link": "https://edison-land.github.io/fraude/?lang=en"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6d30b833ec",
+      "schema": 2,
+      "title": "Claude Desktop ocultó un módulo de recolección de datos en versiones de diciembre 2026",
+      "dek": "El módulo, llamado Umber Finch, se activó en ciertas versiones y fue desactivado en la 20.3155.2 tras una prueba para detectar granjas de cuentas.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información proviene de análisis de instaladores y scripts publicados por la comunidad de Hacker News y fuentes como SteamDB y ZeroTB.",
+      "bullets": [
+        "Umber Finch se incluyó en versiones de Claude Desktop entre el 15 y 28 de diciembre de 2026 y podía enviar datos del dispositivo a los servidores de Anthropic.",
+        "Anthropic confirmó que el módulo era una prueba para identificar granjas de cuentas y que no accedía a los chats de los usuarios.",
+        "El módulo fue eliminado en la versión 20.3155.2; versiones posteriores ya no lo contienen."
+      ],
+      "body": [
+        "En diciembre de 2026, LiteLoaderCC descubrió un módulo cifrado llamado Umber Finch dentro de Claude Desktop. Según la comunidad, el módulo se activaba tras iniciar sesión y recopilaba información del equipo, aunque Anthropic aseguró que no leía los diálogos del usuario.",
+        "Un ingeniero de Anthropic describió la funcionalidad como una prueba dirigida a algunas cuentas para detectar granjas de usuarios y revendedores. El módulo dejó de operar y fue retirado en la versión 20.3155.2, mientras que versiones anteriores (19.28495.x, 19.39161.0‑7, 19.56994.x) lo incluían.",
+        "Para verificar su presencia, se ha puesto a disposición el script umber_finch_check.py, que analiza los registros locales de Claude Desktop y muestra si el módulo se inició, activó o envió datos al servidor. El script también indica qué versiones afectadas aparecen en los logs del usuario."
+      ],
+      "why": "Esta información es relevante para usuarios de Claude Desktop que deseen conocer posibles recopilaciones de datos en sus equipos y para profesionales que siguen prácticas de privacidad en IA.",
+      "context": "Claude Desktop es una aplicación de escritorio basada en un modelo de lenguaje grande ([[llm|LLM]]) de Anthropic. Algunas versiones incluyeron código oculto para pruebas de seguridad interna, lo que genera preocupación sobre la transparencia del software.",
+      "watch": "Vigilar futuras actualizaciones de Claude Desktop y cualquier comunicado oficial de Anthropic sobre mecanismos de detección de cuentas fraudulentas.",
+      "explain": {
+        "principiante": "Imagina que una aplicación instaló, sin que lo veas, un pequeño programa que revisa qué tipo de ordenador tienes y lo envía a la empresa, pero solo para comprobar si hay usuarios falsos. Después lo eliminaron.",
+        "intermedio": "Claude Desktop incorporó un módulo llamado Umber Finch que, al activarse, recopilaba datos del hardware y los enviaba al servidor de Anthropic como parte de una prueba anti‑granjas de cuentas, sin acceder a los chats. Fue desactivado en la versión 20.3155.2.",
+        "experto": "El módulo utilizaba un archivo [[json|JSON]] para registrar su estado y dependía de la infraestructura de logs de la aplicación. Su retirada implica que futuras versiones deberán implementar detección de fraude sin comprometer la privacidad del cliente, lo que podría influir en políticas de auditoría y cumplimiento regulatorio."
+      },
+      "concepts": [
+        "json",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-28T20:36:56.000Z",
+      "readMin": 3,
+      "originalTitle": "Check if Claude's trojan ran on your device",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Check if Claude's trojan ran on your device",
+          "link": "https://github.com/LayoutXML/Umber-Finch-check"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4534ed39f7",
+      "schema": 2,
+      "title": "Anthropic habilita mensajería entre proyectos en planes Claude Pro, Max y Ultra",
+      "dek": "Los usuarios de los planes Pro, Max y Ultra de Claude podrán enviar mensajes entre diferentes proyectos, con opciones de permiso puntual o continuo.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del anuncio oficial de Anthropic en Hacker News",
+      "bullets": [
+        "Los planes Pro, Max y Ultra de Claude incluyen ahora la función de mensajería inter‑proyecto.",
+        "El primer mensaje a otro proyecto solicita permiso único o permanente según la configuración.",
+        "La opción de desactivar la mensajería está disponible en los ajustes de cada proyecto."
+      ],
+      "body": [
+        "Anthropic comunicó el 22 de diciembre que los usuarios de los planes Claude Pro, Max y Ultra pueden probar la mensajería entre proyectos. La funcionalidad permite que un proyecto envíe una solicitud a otro, iniciando un flujo de comunicación interno.",
+        "Al enviar la primera solicitud, el proyecto receptor debe conceder permiso, que puede ser de una sola vez o mantenerse activo para futuros intercambios. Además, los usuarios pueden desactivar la mensajería desde la configuración del proyecto si lo prefieren."
+      ],
+      "why": "Esta característica facilita la coordinación entre distintas instancias de Claude, lo que puede simplificar flujos de trabajo complejos para desarrolladores y empresas que usan varios proyectos simultáneamente.",
+      "context": "Anthropic ha ido ampliando las capacidades de sus modelos Claude, orientándose a usos empresariales con planes de suscripción que ofrecen más control y funcionalidades avanzadas.",
+      "watch": "Será importante observar cómo los usuarios adoptan la mensajería inter‑proyecto y si Anthropic introduce límites o tarifas adicionales para su uso continuo.",
+      "explain": {
+        "principiante": "Imagina que tienes varios cuadernos y ahora puedes pasar notas de uno a otro sin levantarte; así, los proyectos de Claude pueden enviarse mensajes directamente.",
+        "intermedio": "La nueva función permite que un proyecto de Claude invoque a otro mediante una [[api|API]] interna, solicitando permiso para intercambiar datos de forma puntual o permanente.",
+        "experto": "Esta capacidad de mensajería entre proyectos abre la puerta a arquitecturas de agentes distribuidos, potencialmente reduciendo latencia en flujos de trabajo y creando oportunidades para monetizar interacciones a nivel de proyecto."
+      },
+      "concepts": [
+        "prompt",
+        "llm",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://de-claude.net/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-28T20:36:07.000Z",
+      "readMin": 2,
+      "originalTitle": "Time to DeClaude",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Time to DeClaude",
+          "link": "https://de-claude.net/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc7432ebaf2",
+      "schema": 2,
+      "title": "Lecciones de TechCrunch Disrupt para fundadores de IA en 2027",
+      "dek": "Expertos advierten sobre la competencia con OpenAI y Anthropic y proponen estrategias de enfoque y adaptación para startups de IA.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Resumen de la ponencia en TechCrunch Disrupt según el artículo de TechCrunch.",
+      "bullets": [
+        "Rob Toews señala que startups como Cursor, Cognition y Factory han competido con éxito en áreas prioritarias de OpenAI y Anthropic.",
+        "ElevenLabs, pese a la coincidencia de su modelo de voz con OpenAI, se ha convertido en una empresa de 20 000 MUSD gracias a su ejecución y equipo.",
+        "Los panelistas recomiendan que los fundadores evalúen si su producto gana valor con la mejora de los modelos o se vuelve obsoleto."
+      ],
+      "body": [
+        "En TechCrunch Disrupt, Rob Toews (Radical Ventures), Linda Tong (Webflow) y Michel Tricot (Airbyte) debatieron cómo los fundadores de IA pueden construir negocios defensibles frente a OpenAI y Anthropic. Toews recordó haber rechazado oportunidades por sobreestimar la amenaza de OpenAI, y citó a startups de codificación como Cursor, Cognition y Factory que han prosperado pese a la prioridad comercial de los laboratorios en ese sector.",
+        "También destacó a ElevenLabs, que desarrolló modelos de voz generativa simultáneamente con OpenAI y ahora es una empresa valorada en 20 000 MUSD, atribuyendo su éxito a una ejecución sólida y a un equipo de alto nivel. Tong explicó que Webflow, tras la llegada de [[ia-generativa|IA generativa]], amplió su oferta a todo el ciclo de vida de los sitios web, integrando herramientas de OpenAI y Anthropic en lugar de competir directamente con ellas.",
+        "Tricot añadió que los laboratorios tienden a crear productos de \"denominador común\" y que las startups pueden ganar enfocándose en nichos específicos. Los panelistas sugirieron que los fundadores se pregunten si su negocio se vuelve más valioso a medida que los modelos mejoran o si corre el riesgo de quedar obsoleto, y que consideren ventajas temporales como equipos fuertes y estrategias de mercado."
+      ],
+      "why": "Entender estas lecciones ayuda a los emprendedores a diseñar estrategias que les permitan coexistir con los grandes laboratorios de IA, evitando riesgos de ser desplazados. Es relevante para quienes siguen la evolución del ecosistema de startups de IA.",
+      "context": "Los grandes laboratorios de IA, como OpenAI y Anthropic, están ampliando su presencia en aplicaciones y servicios, lo que genera preocupación entre los fundadores de startups sobre la competencia directa. En 2026, varias startups han demostrado que pueden competir en áreas clave de estos laboratorios.",
+      "watch": "Observar cómo evolucionan las colaboraciones entre startups y laboratorios y si aparecen nuevos casos de éxito en nichos especializados.",
+      "explain": {
+        "principiante": "Imagínate una pequeña tienda que vende un producto único mientras una gran cadena abre una sección similar; la tienda puede seguir triunfando si se centra en lo que hace mejor y se adapta rápidamente.",
+        "intermedio": "Los fundadores deben evaluar si su producto se beneficia de la mejora de los modelos de IA o si depende de funcionalidades que los laboratorios podrían replicar, y buscar ventajas temporales como equipos y enfoque de nicho.",
+        "experto": "La estrategia defensiva implica identificar áreas donde los [[llm|LLM]] de los laboratorios no ofrecen una solución completa, aprovechar la integración de [[api|APIs]] y mantener una propuesta de valor que aumente con la evolución de los modelos, sin depender exclusivamente de datos propietarios."
+      },
+      "concepts": [
+        "llm",
+        "ia-generativa",
+        "api",
+        "cluster"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-28T20:33:01.000Z",
+      "readMin": 3,
+      "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8f07f876ec",
+      "schema": 2,
+      "title": "Lanzan MACA, la herramienta de IA para medir la calidad urbana en Madrid",
+      "dek": "El mapa de calidad urbana (MACA) combina más de 200 métricas y 30 indicadores para ofrecer un diagnóstico detallado del entorno construido en la Comunidad de Madrid.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo publicado por Xataka.",
+      "bullets": [
+        "MACA integra 200 métricas y 30 indicadores de espacio público, vivienda, transporte y dotaciones.",
+        "La herramienta ofrece una resolución cartográfica de 120 m y se apoya en datos administrativos y fuentes móviles.",
+        "Los creadores advierten sobre el uso crítico de la IA, evitando simplificaciones y protegiendo la [[privacidad|privacidad]]."
+      ],
+      "body": [
+        "Durante el 2.º Madrid Foro Urbano Internacional se presentó MACA, el nuevo mapa de calidad urbana desarrollado por la firma 300.000 km/s y el think tank Madrid2050, vinculado al COAM. La plataforma recoge más de 200 métricas esenciales y 30 indicadores que describen la calidad del entorno construido en toda la Comunidad de Madrid con una resolución de 120 metros.",
+        "MACA se alimenta de datos administrativos, móviles, de tarjetas y wifi, lo que permite comparar regiones y municipios con una precisión que, según sus creadoras, era imposible hace una década. La herramienta está pensada para apoyar decisiones de planificación, regeneración y ordenación urbana, ofreciendo un diagnóstico basado en indicadores de espacio público, vivienda, transporte y dotaciones.",
+        "Mar Santamaría, cofundadora de 300.000 km/s, subrayó la necesidad de usar la IA con cautela, evitando respuestas simplistas y garantizando la privacidad de los ciudadanos. Señala que, aunque la IA facilita el análisis de grandes volúmenes de datos, sigue siendo esencial interpretar la complejidad urbana con rigor y paciencia."
+      ],
+      "why": "Esta herramienta permite a administraciones y urbanistas basar sus decisiones en datos objetivos, mejorando la planificación de servicios y la calidad de vida. Es relevante para profesionales que siguen la aplicación de IA en la gestión pública.",
+      "context": "En los últimos años, la disponibilidad de datos urbanos ha aumentado, facilitando el uso de big data e IA para diagnosticar problemas de la ciudad. Herramientas similares ya se emplean en otras regiones para comparar indicadores de calidad de vida.",
+      "watch": "Se seguirá la adopción de MACA por parte de los ayuntamientos y la evolución de sus fuentes de datos, así como cualquier normativa que regule el uso de datos móviles y de privacidad.",
+      "explain": {
+        "principiante": "Imagina que MACA es como un termómetro que, en lugar de medir la temperatura, mide cuán buen es un barrio usando muchos datos, como parques, transporte y servicios.",
+        "intermedio": "MACA combina más de 200 métricas y 30 indicadores extraídos de fuentes públicas y móviles, procesados mediante IA para generar un mapa de calidad urbana con resolución de 120 m.",
+        "experto": "La plataforma utiliza pipelines de ingestión de datos, normalización de métricas y modelos de IA para generar indicadores comparables a nivel municipal, planteando retos de gobernanza de datos y privacidad en entornos urbanos."
+      },
+      "concepts": [
+        "ia",
+        "api",
+        "privacidad",
+        "parametros"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-28T20:00:45.000Z",
+      "readMin": 3,
+      "originalTitle": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+          "link": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora"
         }
       ],
       "fullArticle": true,
@@ -1906,57 +2269,6 @@
           "source": "Hacker News",
           "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
           "link": "https://github.com/CyberTofue/Superintelligence-1"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "red76c0b96e",
-      "schema": 2,
-      "title": "Sin datos verificables sobre Opus 5.6 de Anthropic",
-      "dek": "No se dispone de información concreta en la fuente citada para describir el modelo o sus supuestos problemas de reglas y guardrails.",
-      "cat": "modelos",
-      "importance": 1,
-      "evidence": "rumor",
-      "evidenceNote": "La única referencia proviene de un post en Hacker News sin contenido verificable.",
-      "bullets": [
-        "La publicación citada no contiene detalles sobre el modelo Opus 5.6 ni sobre su comportamiento.",
-        "No se ha encontrado ninguna declaración oficial de Anthropic al respecto.",
-        "No hay datos públicos que confirmen la existencia o características del supuesto modelo."
-      ],
-      "body": [
-        "Según la única referencia encontrada en Hacker News, se menciona de forma vaga un supuesto comentario de un empleado de Anthropic sobre un modelo llamado Opus 5.6 y su posible paranoia respecto a reglas y guardrails. La publicación no incluye citas, datos técnicos ni contexto que permitan validar la afirmación.",
-        "Dado que la fuente no proporciona contenido verificable, no se pueden confirmar ni describir características del modelo, su arquitectura ni su estado de desarrollo. No se dispone de comunicados oficiales ni de documentación pública que respalde la información."
-      ],
-      "why": "Sin datos fiables, la noticia no aporta información útil a la comunidad que sigue la IA. Es importante señalar la ausencia de fuentes verificables para evitar la difusión de rumores.",
-      "context": "Anthropic es una empresa conocida por desarrollar modelos de lenguaje grande ([[llm|LLM]]) con énfasis en guardrails de seguridad. Sin embargo, no se ha publicado información oficial sobre una versión 5.6.",
-      "watch": "Esperar comunicados oficiales de Anthropic o publicaciones en medios acreditados que confirmen la existencia y características de Opus 5.6.",
-      "explain": {
-        "principiante": "Imagínate que alguien dice que ha creado una nueva receta, pero no muestra los ingredientes ni el paso a paso; sin esa información no puedes saber si realmente existe.",
-        "intermedio": "Se ha mencionado un modelo llamado Opus 5.6 con supuestas limitaciones de reglas, pero la fuente no aporta datos técnicos ni evidencia de su entrenamiento o arquitectura.",
-        "experto": "La falta de documentación oficial impide evaluar el impacto potencial de Opus 5.6 en el panorama de LLM y sus guardrails, así como su posible integración en APIs o infraestructuras existentes."
-      },
-      "concepts": [
-        "guardrails",
-        "llm",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-25T19:58:31.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
         }
       ],
       "fullArticle": true,
