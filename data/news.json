@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:27:08.888Z",
+  "generatedAt": "2026-12-29T13:06:51.025Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -101,6 +101,361 @@
           "source": "Google AI",
           "title": "6 ways to stick to your 2027 resolutions with Search",
           "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc237bc1806",
+      "schema": 2,
+      "title": "OpenAI permite previsualizar apps iOS con Codex Cloud desde el móvil",
+      "dek": "Los suscriptores de ChatGPT Plus, Pro y Business pueden describir una app y verla en SwiftUI directamente en el navegador, aunque sigue sin poder compilarla ni publicarla.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "confirmado",
+      "evidenceNote": "OpenAI ha anunciado la función y Xataka la ha verificado con la demostración oficial.",
+      "bullets": [
+        "Los usuarios describen la app en lenguaje natural y la ven en una vista previa interactiva en el navegador.",
+        "La previsualización solo soporta una parte de SwiftUI y no permite compilar ni instalar la app en iPhone.",
+        "Requiere un entorno Codex Cloud creado previamente y está disponible para suscriptores Plus, Pro y Business."
+      ],
+      "body": [
+        "OpenAI ha incorporado a Codex Cloud una vista previa interactiva de aplicaciones para iPhone y iPad. Desde la app de ChatGPT, los usuarios pueden describir la app que desean y ver un prototipo funcional en el navegador, con posibilidad de solicitar cambios en tiempo real. La función está habilitada para suscriptores de ChatGPT Plus, Pro y Business que ya tengan un entorno Codex Cloud configurado.",
+        "Aunque la herramienta permite probar la interfaz mediante SwiftUI, solo cubre una parte de esta tecnología y no sustituye al proceso de compilación, firma e instalación que sigue requiriendo un Mac con Xcode y una cuenta de desarrollador de Apple. Por tanto, la novedad facilita la fase de prototipado, especialmente para usuarios de Windows o Linux que antes necesitaban un Mac para iniciar el desarrollo."
+      ],
+      "why": "Esta mejora reduce la barrera de entrada para crear prototipos de apps iOS, lo que puede acelerar la fase de ideación para desarrolladores y emprendedores. Es relevante para quienes siguen la evolución de herramientas de IA aplicadas al desarrollo de software.",
+      "context": "Tradicionalmente, crear apps nativas para iOS exigía un Mac con Xcode para compilar y probar el código. Las IA generativas han empezado a ofrecer asistencia en la escritura de código, pero la integración directa en el flujo de desarrollo móvil es reciente.",
+      "watch": "Será importante observar si OpenAI amplía la compatibilidad de SwiftUI y si permite la compilación o despliegue directo desde la nube.",
+      "explain": {
+        "principiante": "Imagina que puedes describir una aplicación como si le contaras a un amigo y, al instante, ves una versión de prueba en la pantalla de tu móvil, sin necesidad de instalar nada.",
+        "intermedio": "Codex Cloud interpreta la descripción en lenguaje natural, genera código SwiftUI y lo muestra en una vista previa en el navegador, permitiendo ajustes inmediatos, aunque la compilación final sigue requiriendo Xcode.",
+        "experto": "La integración de Codex Cloud con ChatGPT ofrece generación y renderizado de UI en tiempo real, limitado a un subconjunto de SwiftUI; la compilación, firma y distribución continúan dependiendo de la infraestructura local de Apple, lo que mantiene la dependencia de Xcode y cuentas de desarrollador."
+      },
+      "concepts": [
+        "agente",
+        "nube",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-29T12:46:56.000Z",
+      "readMin": 3,
+      "originalTitle": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+          "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcd103dbeb6",
+      "schema": 2,
+      "title": "Sony amplía su política de privacidad de PlayStation para usar datos de usuarios en IA",
+      "dek": "A partir del 29 de septiembre de 2026, la nueva versión 10 permite entrenar modelos de IA con información personal sin opción de exclusión directa.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída de la política publicada y analizada por Inven Global, citada en Hacker News",
+      "bullets": [
+        "La política versión 10 incluye el uso de datos personales para [[entrenamiento|entrenar]] IA y modelos de [[aprendizaje-automatico|aprendizaje automático]].",
+        "No se ofrece a los usuarios una opción para excluir sus datos de este entrenamiento.",
+        "Los datos cubiertos incluyen mensajes de voz y texto, grabaciones de juego, acciones en el juego y capturas de errores."
+      ],
+      "body": [
+        "Sony Interactive Entertainment ha actualizado su Política de Privacidad de PlayStation a la versión 10, vigente desde el 29 de septiembre de 2026. La nueva redacción permite que la información personal de los jugadores sea utilizada para desarrollar y entrenar modelos de [[ia|inteligencia artificial]] y aprendizaje automático, sin requerir una acción explícita por parte del usuario.",
+        "El anuncio se comunicó a los usuarios mediante un correo electrónico en diciembre, casi tres meses después de la fecha de entrada en vigor. La política global sustituye a los documentos regionales anteriores, manteniendo solo los detalles exigidos por la legislación local. No se especifica qué datos concretos se emplearán, aunque la definición de información personal incluye mensajes, grabaciones de soporte, contenido generado por el usuario, grabaciones de juego y datos de errores."
+      ],
+      "why": "Esta medida afecta a la privacidad de los jugadores y al uso de sus datos para entrenar sistemas de IA, un tema relevante para usuarios y profesionales que siguen la evolución de la IA en productos de consumo.",
+      "context": "Las políticas de privacidad de plataformas de videojuegos suelen limitar el uso de datos a mejoras de servicios y publicidad. Incorporar cláusulas de IA refleja una tendencia creciente en la industria para aprovechar grandes volúmenes de datos de usuarios en el entrenamiento de modelos.",
+      "watch": "Será importante observar si Sony comienza a utilizar activamente estos datos en sus modelos y si introduce mecanismos de exclusión o mayor transparencia en el futuro.",
+      "explain": {
+        "principiante": "Sony ha añadido a sus reglas que puede usar tus mensajes y grabaciones del juego para enseñar a sus ordenadores a ser más inteligentes, y no puedes decir que no.",
+        "intermedio": "La nueva política permite que Sony emplee datos personales, como chats y grabaciones de juego, como material de entrenamiento para modelos de aprendizaje automático, sin ofrecer una opción de exclusión directa.",
+        "experto": "La inclusión de cláusulas de entrenamiento de IA en la política de privacidad de PlayStation implica que Sony podrá alimentar modelos de IA con datos de usuarios a gran escala, lo que plantea cuestiones de cumplimiento legal y de gestión de derechos de datos bajo distintas jurisdicciones."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "entrenamiento",
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-29T11:37:46.000Z",
+      "readMin": 3,
+      "originalTitle": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r38d11d7e0b",
+      "schema": 2,
+      "title": "Huawei prepara un portátil barato con HarmonyOS y ranura SIM",
+      "dek": "La compañía china apunta a un modelo asequible inspirado en el MacBook Neo, con su propio chip y funciones de IA, para 2027.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "Información basada en filtración publicada por Xataka.",
+      "bullets": [
+        "Huawei trabajaría en un portátil ligero, de colores llamativos y con ranura para tarjeta SIM.",
+        "El dispositivo usaría un chip propio de la compañía, pensado para mantener un precio bajo.",
+        "Se espera su lanzamiento en el primer trimestre de 2027, con funciones de IA y HarmonyOS PC."
+      ],
+      "body": [
+        "Según una filtración citada por Xataka, Huawei está desarrollando un nuevo portátil inspirado en el MacBook Neo de Apple. El proyecto busca un formato ligero, colores juveniles y una ranura para tarjeta SIM, y se orienta a un segmento de precios más accesible que sus modelos anteriores.",
+        "El equipo incorporaría un chip propio de Huawei, sin especificar la familia Kirin, con el objetivo de contener costes y ofrecer funciones de IA integradas. El portátil ejecutaría HarmonyOS PC, el sistema operativo de la compañía que ya supera el millón de envíos en China.",
+        "La filtración sitúa el posible estreno del dispositivo en el primer trimestre de 2027. Huawei pretende usar este modelo para ampliar la cuota de HarmonyOS PC en su mercado doméstico antes de intentar una expansión internacional."
+      ],
+      "why": "El anuncio muestra la estrategia de Huawei para competir con Apple en el segmento de portátiles asequibles y reforzar la adopción de HarmonyOS PC. Es relevante para usuarios y analistas que siguen la evolución de los ecosistemas de hardware y software chinos.",
+      "context": "Huawei ya lanzó varios portátiles con HarmonyOS, como el MateBook 14 HarmonyOS Edition, pero ninguno ha cubierto un rango de precios bajo. El sistema operativo ha superado el 1,6 % de cuota en China y busca crecer fuera del país.",
+      "watch": "Confirmar el diseño final, el chip que se integrará y el precio oficial del portátil cuando Huawei lo anuncie oficialmente.",
+      "explain": {
+        "principiante": "Huawei quiere vender un portátil barato que funcione como su móvil, con una tarjeta SIM para conectarse a internet sin depender de Wi‑Fi.",
+        "intermedio": "El nuevo portátil combinará el propio chip de Huawei con HarmonyOS PC, un sistema operativo que ya funciona en móviles y tablets, ofreciendo integración y funciones de IA a bajo coste.",
+        "experto": "El proyecto apunta a reducir la dependencia de Windows en China, impulsando la adopción de HarmonyOS PC mediante un dispositivo de bajo coste con hardware propio, lo que podría afectar la cuota de mercado de los OEM tradicionales."
+      },
+      "concepts": [
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-29T11:30:46.000Z",
+      "readMin": 3,
+      "originalTitle": "Huawei busca su propia \"fórmula MacBook Neo\". El objetivo: sacar a HarmonyOS PC del nicho en China",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Huawei busca su propia \"fórmula MacBook Neo\". El objetivo: sacar a HarmonyOS PC del nicho en China",
+          "link": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r711573dcb6",
+      "schema": 2,
+      "title": "Anthropic elimina módulo que recopilaba datos en Claude Desktop",
+      "dek": "La empresa retiró el componente “Umber Finch”, usado en una prueba de prevención de fraude que recogía información del hardware y actividad del usuario sin aviso claro.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en la cobertura de The Verge.",
+      "bullets": [
+        "El módulo “Umber Finch” realizó 153 consultas al sistema y generó un informe con 136 campos de datos.",
+        "Se activó entre el 15 y el 27 de diciembre en menos del 10 % de las cuentas de Claude Desktop.",
+        "Anthropic ha eliminado el código, borrado los datos recopilados y pide actualizar la aplicación para asegurar la eliminación."
+      ],
+      "body": [
+        "Anthropic ha retirado de la aplicación Claude Desktop un módulo no documentado llamado “Umber Finch”. Según The Verge, el componente recopilaba información del hardware, software de seguridad y actividad del usuario sin notificarlo, lo que generó críticas que lo calificaron de spyware.",
+        "La empresa explicó que el módulo formaba parte de una prueba de prevención de fraude lanzada entre el 15 y el 27 de diciembre, y que se aplicó a menos del 10 % de las cuentas gratuitas y de pago. La prueba buscaba detectar abusos como la creación de cuentas falsas y su venta a usuarios en regiones no soportadas.",
+        "Anthropic afirma que el test no accedió a chats, documentos ni texto introducido por los usuarios. Tras la polémica, ha eliminado el código, está borrando los datos recopilados y recomienda actualizar a la última versión de Claude Desktop para asegurar la eliminación completa."
+      ],
+      "why": "Esta decisión muestra los límites de la recopilación de datos en aplicaciones de IA y la necesidad de mayor transparencia. Afecta a usuarios de Claude Desktop y a profesionales que evalúan la confianza en herramientas de IA.",
+      "context": "Las pruebas de detección de fraude son comunes en servicios de IA para prevenir abusos, pero suelen requerir un equilibrio entre seguridad y privacidad del usuario.",
+      "watch": "Se observará si Anthropic introduce nuevos mecanismos de prevención de fraude con mayor claridad y cómo responde la comunidad a futuras actualizaciones.",
+      "explain": {
+        "principiante": "Imagínate que una aplicación de mensajería instala una función secreta que mira qué programas tienes en el ordenador sin decirte nada; Anthropic la quitó tras la polémica.",
+        "intermedio": "El módulo “Umber Finch” ejecutó consultas al sistema operativo para obtener datos de hardware y software, con el objetivo de identificar patrones de abuso, pero lo hizo sin informar al usuario.",
+        "experto": "La retirada del módulo subraya la tensión entre la necesidad de datos para modelos de detección de fraude y los requisitos regulatorios de privacidad, lo que podría influir en futuras políticas de recopilación de telemetría en productos [[llm|LLM]]."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-29T11:11:29.000Z",
+      "readMin": 3,
+      "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re851a4d43e",
+      "schema": 2,
+      "title": "Nothing lanza el Phone (4c) con 4 GB de RAM a 258 $ en India",
+      "dek": "El nuevo modelo de gama baja sacrifica pantalla y memoria física para mantener un precio bajo, reflejando la crisis del coste de la RAM en smartphones económicos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka, medio especializado.",
+      "bullets": [
+        "El Phone (4c) llega con 4 GB de RAM LPDDR4X y 128 GB de almacenamiento, anunciando 8 GB de RAM virtual.",
+        "Su pantalla LCD HD+ de 6,67 pulgadas tiene 120 Hz y 550 nits, mientras que el chip es un Dimensity 6300.",
+        "El precio en India es de 23.999 rupias, unos 258 USD, similar al coste del Phone (2a) de hace dos años."
+      ],
+      "body": [
+        "Nothing presentó el Phone (4c) en India, programado para su venta el 8 de enero de 2027. El dispositivo, dirigido a la gama de entrada, reduce especificaciones como la pantalla AMOLED y la trasera transparente, sustituyéndolas por un panel LCD texturizado y un marco metálico. Internamente incorpora un procesador Dimensity 6300, cámara principal de 50 MP y 4 GB de RAM LPDDR4X, con una promesa de 8 GB de RAM virtual.",
+        "El precio anunciado es de 23.999 rupias, aproximadamente 258 USD, lo que sitúa al Phone (4c) en el mismo rango que modelos de hace dos años con mejores características. A pesar de los recortes, mantiene batería de 5.200 mAh, altavoces estéreo, jack de 3,5 mm y ranura microSD, y ejecuta Nothing OS 4.1 sobre Android 16 con dos años de actualizaciones."
+      ],
+      "why": "Este lanzamiento ilustra cómo la escasez y el encarecimiento de la RAM afectan a los smartphones de bajo coste, un segmento clave para usuarios con presupuestos limitados. Entender estas decisiones ayuda a seguir la evolución del mercado de dispositivos asequibles.",
+      "context": "La demanda de memoria ha aumentado por la expansión de la IA, elevando los precios de los chips RAM. Los fabricantes de gama baja deben equilibrar coste y prestaciones para seguir siendo competitivos.",
+      "watch": "Observar si Nothing ampliará la oferta del Phone (4c) a otros mercados y cómo evolucionará el uso de RAM virtual frente a la física en futuros modelos.",
+      "explain": {
+        "principiante": "Imagínate que un móvil es como una mochila: ahora tiene menos espacio real para guardar cosas (RAM), pero la marca dice que puedes usar una bolsa extra (RAM virtual) para compensar, aunque no es lo mismo que el espacio original.",
+        "intermedio": "El Phone (4c) cuenta con 4 GB de RAM física LPDDR4X y 8 GB de RAM virtual, una solución de software que reserva parte del almacenamiento como memoria adicional, pero con rendimiento inferior al de la RAM real.",
+        "experto": "El recorte de RAM física refleja la presión de los precios de los chips LPDDR4X, impulsada por la demanda de IA. La estrategia de RAM virtual permite mantener precios competitivos, aunque limita el rendimiento en tareas intensivas, afectando la percepción de la gama de entrada."
+      },
+      "concepts": [
+        "modelo"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-29T10:40:17.000Z",
+      "readMin": 3,
+      "originalTitle": "El ejemplo más claro de cómo la RAM ha encarecido los móviles nos lo trae Nothing",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "El ejemplo más claro de cómo la RAM ha encarecido los móviles nos lo trae Nothing",
+          "link": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r941ffe2445",
+      "schema": 2,
+      "title": "Claude Desktop recopiló datos sin avisar y Anthropic lo explica",
+      "dek": "Anthropic confirma que una versión de prueba de Claude Desktop enviaba información cifrada para detectar abusos, afectando a menos del 10 % de los usuarios.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en el artículo de Xataka.",
+      "bullets": [
+        "Claude Desktop enviaba datos cifrados del equipo para identificar posibles abusos del servicio.",
+        "La prueba se limitó a menos del 10 % de usuarios entre el 15 y el 27 de diciembre.",
+        "La versión actual ya no incluye el código oculto y la app móvil también ha sido desactivada."
+      ],
+      "body": [
+        "Anthropic ha reconocido que una versión de prueba de su aplicación Claude Desktop recopilaba información del ordenador y la enviaba cifrada a sus servidores. Según la empresa, el objetivo era detectar usos indebidos, como la reventa de acceso a sus modelos o la creación masiva de cuentas falsas.",
+        "El análisis se realizó entre el 15 y el 27 de diciembre y solo afectó a menos del 10 % de las cuentas gratuitas, Pro, Max y Ultra. La compañía afirma que no se recogían chats, documentos ni texto tecleado, aunque el código era más amplio de lo necesario y podría haber accedido a datos no recolectados.",
+        "Anthropic también ha admitido que las versiones móviles de Claude para iOS y Android contenían código similar, ahora desactivado. La empresa asegura que la versión actual de Claude Desktop está libre del software oculto y que las próximas actualizaciones eliminarán el código de las apps móviles."
+      ],
+      "why": "Este caso muestra los riesgos de la recopilación oculta de datos en herramientas de IA, relevante para usuarios y desarrolladores que confían en la [[privacidad|privacidad]] de sus dispositivos.",
+      "context": "Muchas aplicaciones de IA requieren acceso al sistema para ofrecer funcionalidades avanzadas, pero la política de privacidad suele limitar la información que pueden recoger. La falta de transparencia genera desconfianza.",
+      "watch": "Seguir las próximas actualizaciones de Claude Desktop y de las apps móviles para confirmar que el código oculto ha sido eliminado por completo.",
+      "explain": {
+        "principiante": "Claude Desktop era como una aplicación que, sin que lo supieras, enviaba información de tu ordenador a la empresa para buscar usos indebidos, similar a un detector de fraude que revisa tu cuenta sin avisar.",
+        "intermedio": "La herramienta incorporó un módulo que recopilaba datos del sistema y los enviaba cifrados a Anthropic para identificar patrones de abuso, aunque el alcance del código superó lo necesario y se aplicó solo a una muestra limitada de usuarios.",
+        "experto": "El incidente revela una práctica de monitoreo de integridad de uso mediante telemetría oculta, planteando cuestiones de cumplimiento con normativas de privacidad y potenciales vulnerabilidades de seguridad en la cadena de suministro de software de IA."
+      },
+      "concepts": [
+        "privacidad",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-29T09:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+          "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rabb552f121",
+      "schema": 2,
+      "title": "Madrid destina 877,8 millones a digitalizar su administración",
+      "dek": "La Comunidad de Madrid presenta su Estrategia de Digitalización 2026‑2028, con 54 medidas que incluyen IA, menos papel y 70 millones para ciberseguridad.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Según Xataka, basado en el anuncio oficial de la Comunidad de Madrid",
+      "bullets": [
+        "El plan prevé una inversión total de 877,8 millones de euros hasta 2028.",
+        "Se destinarán unos 70 millones a reforzar la ciberseguridad, especialmente en hospitales y transportes.",
+        "Se ampliará la Cuenta Digital y se creará un registro de casos de uso de IA en la administración."
+      ],
+      "body": [
+        "La Comunidad de Madrid ha puesto en marcha su Estrategia de Digitalización 2026‑2028, con un presupuesto de 877,8 millones de euros. El programa incluye 54 medidas y 18 iniciativas que sustituyen al anterior periodo 2023‑2026, cuyo Ejecutivo afirma haber cumplido al 100 %.",
+        "El objetivo principal es simplificar la relación de los ciudadanos con la administración mediante procesos más automatizados y menos documentación. Para ello se ampliará la plataforma online Cuenta Digital y se creará un registro de casos de uso de IA, con especial atención a la explotación de datos sanitarios para mejorar la atención al paciente.",
+        "En materia de ciberseguridad, el plan asigna alrededor de 70 millones de euros, un 8 % del total, destinándose a hospitales, transportes y al refuerzo del ‘Escudo Digital’ para proteger municipios pequeños. La iniciativa se apoya en la Agencia de Ciberseguridad y la nube soberana de la región."
+      ],
+      "why": "Este plan define cómo se gastará el presupuesto tecnológico de Madrid, afectando a servicios cotidianos como salud, educación y justicia. Es relevante para quienes siguen la evolución de la IA y la digitalización en el sector público.",
+      "context": "Madrid registra unas 70.000 amenazas digitales al año, de las que más del 99 % se repelen sin consecuencias. La digitalización de la administración busca reducir la carga burocrática y mejorar la eficiencia mediante IA y automatización.",
+      "watch": "Seguiremos la publicación de los detalles sobre la distribución de los casi 800 millones restantes y la evaluación de la efectividad de los nuevos trámites digitales.",
+      "explain": {
+        "principiante": "Imagina que la administración de Madrid es una oficina que ahora quiere usar más ordenadores y menos papel, y además instalar una alarma más fuerte para evitar robos digitales.",
+        "intermedio": "El plan invierte en IA para automatizar trámites y en una infraestructura de nube soberana que almacena datos de forma segura, mientras destina recursos a ciberseguridad para proteger esos sistemas.",
+        "experto": "Con 877,8 M€ se refuerzan iniciativas como la Agencia de Ciberseguridad y el Escudo Digital, se amplía la Cuenta Digital y se crea un registro de casos de uso de IA, lo que implica mayor integración de IA en procesos públicos y una mayor dependencia de la nube soberana regional."
+      },
+      "concepts": [
+        "nube",
+        "atencion"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-29T09:27:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+          "link": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques"
         }
       ],
       "fullArticle": true,
@@ -2217,59 +2572,6 @@
           "source": "Xataka",
           "title": "Ya es oficial: mientras Aragón se llena de centros de datos, Barcelona los frena un año para decidir dónde le caben",
           "link": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r42e6058e5d",
-      "schema": 2,
-      "title": "Los agentes de IA siguen siendo más caros que los humanos en atención telefónica",
-      "dek": "Un informe de Goldman Sachs muestra que el coste diario de un agente de IA supera al de un operario en EE UU, aunque la balanza cambia en tareas de programación.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Datos citados provienen de un informe de Goldman Sachs y de pronósticos de Gartner publicados en Xataka.",
-      "bullets": [
-        "Goldman Sachs calcula que un [[agente|agente]] de IA telefónico cuesta 92,90 USD al día, frente a 90 USD de un operario humano en EE UU.",
-        "En programación, el mismo estudio estima 13 USD diarios para IA contra 300 USD de un ingeniero de software.",
-        "Gartner prevé que en 2030 cada consulta resuelta con [[ia-generativa|IA generativa]] costará más de 3 USD, superando el coste de teleoperadores subcontratados."
-      ],
-      "body": [
-        "Eva Ivars, directora ejecutiva de Afflelou España y Portugal, compartió en LinkedIn que, según un informe de Goldman Sachs, el coste de mantener un agente de IA en el teléfono supera al de contratar a una persona. El cálculo indica 92,90 USD diarios para la IA frente a 90 USD para un trabajador humano en EE UU.",
-        "El mismo informe muestra que en actividades de programación la situación se invierte: un agente de IA costaría unos 13 USD al día, mientras que un ingeniero de software tendría un coste medio de 300 USD por la misma tarea. Gartner, por su parte, estima que para 2030 el coste de una consulta atendida por IA generativa superará los 3 USD, por encima del gasto en teleoperadores subcontratados.",
-        "Goldman Sachs también señala que la reducción de precios de los nuevos chips de IA, entre un 60 % y 70 % anual, podría modificar pronto esta comparación de costes. Estudios de Stanford y experimentos en Alibaba indican que combinar IA y atención humana mejora la eficiencia, aunque la satisfacción del cliente sigue prefiriendo la interacción humana."
-      ],
-      "why": "Entender la relación coste‑beneficio de la IA en atención al cliente ayuda a decidir cuándo automatizar y cuándo mantener personal humano. Es relevante para directivos y profesionales que evalúan inversiones tecnológicas.",
-      "context": "Los agentes de IA se facturan por token, unidad de texto o audio procesada. En conversaciones en tiempo real, el número de [[token|tokens]] es elevado, lo que eleva el coste operativo. La mejora de hardware y algoritmos puede reducir este gasto.",
-      "watch": "Seguir la evolución de los precios de los chips de IA y los próximos informes de Goldman Sachs sobre costes de token.",
-      "explain": {
-        "principiante": "Imagínate que pagar por una llamada a un robot es como pagar por cada palabra que dice; al final, el robot termina costando más que una persona que habla sin cobrar por palabra.",
-        "intermedio": "Los agentes de IA se facturan por tokens, que son fragmentos de texto o audio. Cuando una conversación es larga, el número de tokens crece y el coste diario supera al de un operario humano en tareas de atención telefónica.",
-        "experto": "El informe de Goldman Sachs muestra que, con precios actuales de token y hardware, los agentes de IA en telefonía son menos rentables que la mano de obra humana, aunque la caída de precios de los chips y la mayor eficiencia en programación podrían revertir la tendencia. Gartner anticipa que para 2030 el coste por consulta IA‑generativa superará los 3 USD, lo que plantea desafíos de escalabilidad y modelo de negocio."
-      },
-      "concepts": [
-        "agente",
-        "token",
-        "ia-generativa",
-        "atencion"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-26T10:00:29.000Z",
-      "readMin": 3,
-      "originalTitle": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
-          "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona"
         }
       ],
       "fullArticle": true,
