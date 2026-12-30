@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:04:41.950Z",
+  "generatedAt": "2026-12-30T19:00:00.721Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -115,50 +115,204 @@
       }
     },
     {
-      "id": "r8f5e311dbe",
+      "id": "rd790ec403d",
       "schema": 2,
-      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
-      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "title": "Cómo desactivar los avisos de IA de Gemini en Google Docs",
+      "dek": "Google permite desactivar las \"smart features\" de Gemini desde Gmail y mediante la extensión gratuita Bye Bye Gemini para Chrome.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de TechCrunch que describe los pasos y la extensión disponible.",
       "bullets": [
-        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
-        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
-        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
+        "En Gmail, la opción \"smart features\" permite desactivar Gemini en toda la suite de Google Workspace.",
+        "La extensión \"Bye Bye Gemini\" oculta los elementos de IA en Docs, Gmail, Search y otras apps de Google.",
+        "La versión gratuita oculta todos los avisos; la versión Pro permite activar o desactivar funciones específicas."
       ],
       "body": [
-        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
-        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
-        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
+        "El artículo de TechCrunch muestra que, al abrir un documento en Google Docs, aparece un cuadro invitando a usar Gemini, la IA de Google. La autora indica que no existe un botón directo para cerrar el aviso dentro de Docs.",
+        "Para evitar estos mensajes en toda la suite, se puede desactivar la opción \"smart features\" desde la configuración de Gmail, lo que afecta a Drive, Docs, Sheets y otras aplicaciones.",
+        "Como alternativa, la extensión de Chrome \"Bye Bye Gemini\" utiliza CSS para ocultar los componentes de IA en varios productos de Google, incluida la barra de búsqueda y los diálogos de Gemini. La versión básica es gratuita, mientras que la versión Pro permite activar o desactivar funciones concretas."
       ],
-      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
-      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
-      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
+      "why": "Desactivar los avisos de IA mejora la experiencia de usuarios que prefieren trabajar sin interrupciones. Es útil para profesionales y estudiantes que usan Google Workspace a diario.",
+      "context": "Google ha integrado Gemini, su modelo de lenguaje, como función predeterminada en varias aplicaciones. Los usuarios pueden controlar estas \"smart features\" a través de la configuración de Gmail o extensiones de navegador.",
+      "watch": "Vigilar futuras actualizaciones de Google que puedan reactivar los avisos o introducir nuevas configuraciones de IA.",
       "explain": {
-        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
-        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
-        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
+        "principiante": "Imagina que tu coche tiene una luz que se enciende cada vez que pasa algo. Con la extensión, puedes apagar esa luz para que no te distraiga mientras conduces.",
+        "intermedio": "Los avisos de Gemini son elementos de la interfaz que aparecen mediante código CSS. La extensión los oculta modificando ese código, mientras la configuración de Gmail desactiva la función a nivel de cuenta.",
+        "experto": "Desactivar \"smart features\" corta la llamada a la API de Gemini en la capa de backend de Google Workspace. La extensión actúa a nivel de cliente, inyectando estilos CSS para suprimir la renderización de los componentes UI, lo que plantea consideraciones de compatibilidad con futuras actualizaciones de la plataforma."
+      },
+      "concepts": [
+        "caracteristicas",
+        "guardrails"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-30T15:27:00.000Z",
+      "readMin": 2,
+      "originalTitle": "How to get the AI pop-ups in your Google Docs to go away",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r5d4c3ad257",
+      "schema": 2,
+      "title": "España confirma Tarragona como sede de gigafactoría de IA",
+      "dek": "El consorcio público‑privado ha presentado su propuesta y ha fijado Móra la Nova, Tarragona, como ubicación única para la gigafactoría europea de IA.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Según Xataka, basado en comunicado oficial y datos del Gobierno.",
+      "bullets": [
+        "La propuesta se entregó el 29 de diciembre, a un día del cierre del concurso.",
+        "La sede única confirmada es Móra la Nova; la posible ampliación a Madrid queda pendiente.",
+        "El proyecto moviliza hasta 5.000 M€, con 719 M€ ya autorizados por el Consejo de Ministros."
+      ],
+      "body": [
+        "España ha presentado oficialmente su candidatura para una de las gigafactorías de [[ia|inteligencia artificial]] de la UE, con la sede elegida en Móra la Nova, Tarragona. El consorcio, formado por Telefónica, ACS, Banco Santander, Multiverse Computing y la Sociedad Española para la Transformación Tecnológica, entregó la propuesta el 29 de diciembre, justo antes del cierre del proceso.",
+        "Inicialmente el plan contemplaba dos ubicaciones, Tarragona y San Fernando de Henares, pero la única sede confirmada es la tarraconense. La ampliación a la Comunidad de Madrid dependerá de la decisión de los socios. El proyecto aspira a movilizar hasta 5.000 millones de euros, con una inversión de 719 millones ya autorizada por el Gobierno.",
+        "La gigafactoría será un gran [[centro-datos|centro de datos]] destinado al [[entrenamiento|entrenamiento]] y uso de modelos avanzados de IA, requiriendo 40.000 [[acelerador|aceleradores]] en la primera fase y 100.000 en la segunda, equivalentes a chips H100 de Nvidia. La UE puede aportar hasta 1.000 millones por proyecto, con un tope del 17 % de la inversión total."
+      ],
+      "why": "Esta iniciativa posiciona a España como referente europeo en infraestructura de IA, lo que beneficia a empresas, investigadores y administraciones que buscan reducir la dependencia de proveedores externos.",
+      "context": "La UE está impulsando gigafactorías de IA para crear capacidad de cálculo propia y fomentar la competitividad tecnológica. España compite por la categoría de mayor tamaño, que exige cientos de miles de aceleradores.",
+      "watch": "Se abrirán las ofertas el 7 de enero de 2027 y se seleccionarán hasta tres proyectos; habrá que seguir la adjudicación y los plazos de puesta en marcha.",
+      "explain": {
+        "principiante": "Imagínate un enorme centro de entrenamiento donde se enseña a los robots a reconocer cosas; España ha propuesto construir uno de esos centros en Tarragona.",
+        "intermedio": "Se trata de un centro de datos con miles de aceleradores, equipos especializados para entrenar grandes modelos de IA, similar a los chips H100 de Nvidia, que permitirá ejecutar y desarrollar algoritmos avanzados.",
+        "experto": "La gigafactoría requerirá 40 k‑100 k aceleradores H100‑equivalentes, movilizando hasta 5 000 M€ y potencialmente 1 000 M€ de fondos UE, lo que implica una infraestructura de alto rendimiento y una fuerte colaboración público‑privada para escalar el entrenamiento de LLMs y otras aplicaciones de IA."
+      },
+      "concepts": [
+        "acelerador",
+        "centro-datos",
+        "entrenamiento",
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-30T15:13:48.000Z",
+      "readMin": 3,
+      "originalTitle": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+          "link": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcbb9f8e25f",
+      "schema": 2,
+      "title": "El FBI investiga el robo de código de los modelos Gemini 4 de Google",
+      "dek": "Google confirma que hackers accedieron al código de los modelos Gemini 4 Hydrogen y Carbon y colabora con la agencia para esclarecer el incidente.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de The Verge que cita a la Financial Times y al comunicado de Google.",
+      "bullets": [
+        "Hackers copiaron código de los modelos Gemini 4 Hydrogen y Carbon durante una intrusión en un entorno de pruebas en la nube.",
+        "Google trabajó con el FBI y asegura que no hay indicios de manipulación del modelo ni acceso a datos de usuarios.",
+        "La empresa no ha confirmado si se sustrajeron pesos del modelo, pero advierte sobre riesgos de seguridad en la industria IA."
+      ],
+      "body": [
+        "Google ha informado que una intrusión cibernética el 24 y 25 de diciembre permitió a un atacante obtener copias del código de sus modelos Gemini 4 Hydrogen y Carbon. La filtración se produjo al explotar credenciales de empleados en un entorno de pruebas aislado en la nube.",
+        "Según el comunicado de la compañía, los equipos de seguridad bloquearon el acceso del atacante y no se detectaron indicios de manipulación del modelo, de participación interna ni de acceso a datos de clientes o de entrenamiento. Google está colaborando con el FBI para identificar al responsable.",
+        "El incidente se describe como un \"material cybersecurity incident\" en la presentación a la SEC. Aunque no se ha confirmado el robo de pesos del modelo, la posible exposición de código plantea riesgos de seguridad para la industria, según la propia empresa."
+      ],
+      "why": "Este suceso muestra la vulnerabilidad de los sistemas de IA de gran escala y la importancia de la ciberseguridad en el desarrollo de modelos. Es relevante para profesionales y seguidores de la IA que dependen de la integridad de estos sistemas.",
+      "context": "Los modelos Gemini 4 fueron lanzados en noviembre de 2026, con Hydrogen orientado a tareas cotidianas y Carbon enfocado en capacidades de ciberseguridad. La extracción de código de IA es una amenaza creciente en el sector.",
+      "watch": "Seguir las investigaciones del FBI y cualquier anuncio de Google sobre la posible pérdida de pesos del modelo o medidas de mitigación adicionales.",
+      "explain": {
+        "principiante": "Imagina que el código de un coche nuevo fue copiado sin permiso; ahora alguien podría intentar replicarlo o modificarlo. Lo mismo ocurrió con el software de los modelos de IA de Google.",
+        "intermedio": "Los atacantes accedieron al código fuente de los modelos Gemini 4, que define su arquitectura y funcionamiento. Aunque no se ha confirmado el robo de los pesos, la exposición del código facilita la ingeniería inversa y posibles usos malintencionados.",
+        "experto": "La filtración del código de Gemini 4 Hydrogen y Carbon expone vulnerabilidades en la gestión de credenciales y entornos de pruebas. La falta de evidencia de extracción de pesos sugiere que la amenaza inmediata es la posible replicación del modelo, lo que podría afectar la ventaja competitiva de Google y requerir revisiones de políticas de seguridad y cumplimiento regulatorio."
       },
       "concepts": [
         "modelo",
-        "latencia",
-        "token",
-        "api"
+        "llm"
       ],
       "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
       "sources": 1,
-      "published": "2026-12-29T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "The latest AI news we announced in December 2026",
+      "published": "2026-12-30T14:28:47.000Z",
+      "readMin": 3,
+      "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
       "coverage": [
         {
-          "source": "Google AI",
-          "title": "The latest AI news we announced in December 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+          "source": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r14b2d58091",
+      "schema": 2,
+      "title": "Nvidia podría dejar sin apoyo a los neoclouds que dependen de sus chips",
+      "dek": "El fabricante de GPUs ha invertido en empresas que alquilan su hardware, pero ahora planea alquilar directamente los chips, lo que podría convertirlas en competidoras.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge, que cita datos de Pitchbook y declaraciones de ejecutivos.",
+      "bullets": [
+        "Nvidia ha invertido y es cliente de neoclouds como CoreWeave, Lambda y otros, que compran sus [[gpu|GPUs]] y alquilan capacidad de [[computo|cómputo]].",
+        "Ante sospechas de que algunas neoclouds podrían haber desviado chips a China, Nvidia anunció que empezará a alquilar sus GPUs directamente a los usuarios finales.",
+        "El modelo de negocio de los neoclouds depende de deuda respaldada por GPUs Nvidia; el aumento de tipos de interés y la competencia de hyperscalers ponen en riesgo su viabilidad."
+      ],
+      "body": [
+        "Empresas denominadas neoclouds, que adquieren GPUs Nvidia y ofrecen capacidad de cómputo a desarrolladores de IA, han crecido con el apoyo financiero y comercial del propio fabricante. Según datos de Pitchbook, Nvidia ha invertido en compañías como CoreWeave, Lambda, Nebius o Volta, y también es uno de sus mayores clientes.",
+        "Recientemente, tras preguntas sobre la posible evasión de controles de exportación por parte de Megaspeed, Nvidia ha indicado que cambiará su modelo de venta y empezará a alquilar sus chips directamente a los usuarios finales, con el objetivo de controlar mejor su destino. Esta medida podría convertir a Nvidia en competidor directo de los neoclouds.",
+        "El modelo de los neoclouds se sustenta en préstamos respaldados por GPUs Nvidia; el aumento de los tipos de interés y la creciente capacidad de los hyperscalers para construir sus propios [[centro-datos|centros de datos]] generan incertidumbre sobre la rentabilidad y la capacidad de financiar nuevas infraestructuras."
+      ],
+      "why": "Entender este cambio es clave para seguir la evolución del ecosistema de cómputo de IA, ya que afecta a proveedores de infraestructura y a clientes que dependen de servicios de alquiler de GPU.",
+      "context": "Los neoclouds surgieron como intermediarios que compran GPUs Nvidia y las ponen a disposición de startups y grandes empresas que no disponen de sus propios centros de datos. Su crecimiento ha sido impulsado por la escasez de chips y la alta demanda de entrenamiento e inferencia de modelos de IA.",
+      "watch": "Será importante observar cómo evoluciona la estrategia de alquiler directo de Nvidia y si los neoclouds logran refinanciar sus deudas bajo condiciones de mercado más estrictas.",
+      "explain": {
+        "principiante": "Imagina que una empresa compra ordenadores potentes y luego los alquila a otras compañías que los usan para sus programas. Nvidia ahora quiere alquilar esos ordenadores directamente, sin pasar por la empresa que los revende.",
+        "intermedio": "Los neoclouds adquieren GPUs Nvidia, las usan para ofrecer capacidad de cómputo en la nube y financian sus centros de datos con préstamos garantizados por esas GPUs. Nvidia planea cambiar de venta a alquiler directo, lo que altera la cadena de suministro.",
+        "experto": "El paso de Nvidia a un modelo de leasing de GPUs implica una reconfiguración de los flujos de capital y riesgo en el segmento de neoclouds, potencialmente reduciendo la exposición de Nvidia a la deuda de estos proveedores y creando competencia directa en el mercado de cómputo como servicio."
+      },
+      "concepts": [
+        "centro-datos",
+        "computo",
+        "gpu"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-30T13:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
         }
       ],
       "fullArticle": true,
@@ -312,6 +466,59 @@
           "source": "Xataka",
           "title": "Es oficial: el cartel que verás en las gasolineras a partir del 1 de enero para informar de los descuentos del diésel y la gasolina",
           "link": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8f5e311dbe",
+      "schema": 2,
+      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
+      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
+        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
+        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
+      ],
+      "body": [
+        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
+        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
+        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
+      ],
+      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
+      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
+      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
+        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
+        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
+      },
+      "concepts": [
+        "modelo",
+        "latencia",
+        "token",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-29T15:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The latest AI news we announced in December 2026",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "The latest AI news we announced in December 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
         }
       ],
       "fullArticle": true,
@@ -671,59 +878,6 @@
           "source": "Google AI",
           "title": "6 ways to stick to your 2027 resolutions with Search",
           "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r46e425891e",
-      "schema": 2,
-      "title": "Google confirma robo de código de dos modelos Gemini 4",
-      "dek": "Un atacante accedió a entornos de pruebas en la nube y sustrajo código de Gemini 4 Hydrogen y Gemini 4 Carbon, sin que se haya detectado manipulación ni fuga de datos de usuarios.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "confirmado",
-      "evidenceNote": "La información proviene de la notificación de Alphabet a la SEC y de la cobertura de Xataka y Reuters.",
-      "bullets": [
-        "El ataque se produjo los 24 y 25 de diciembre en un entorno de pruebas aislado de Google Cloud.",
-        "El intruso explotó una vulnerabilidad vinculada a la credencial de un empleado para extraer código de Gemini 4 Hydrogen y Carbon.",
-        "Google asegura que los modelos siguen operando normalmente y no hay indicios de manipulación ni acceso a datos de clientes."
-      ],
-      "body": [
-        "Google ha admitido que un atacante accedió a uno de sus entornos de pruebas en la nube y sustrajo código de dos versiones de su modelo Gemini 4, denominadas Hydrogen y Carbon. La intrusión, detectada el 24 y 25 de diciembre, fue comunicada a la SEC por Alphabet, la matriz de la compañía.",
-        "Según la empresa, el acceso se logró mediante una vulnerabilidad relacionada con la credencial de un empleado. El entorno comprometido operaba de forma independiente y el acceso ya ha sido bloqueado, mientras Google colabora con las autoridades para identificar al responsable.",
-        "Los modelos afectados ya estaban disponibles al público antes del incidente y Google no ha encontrado evidencia de que el atacante haya manipulado los modelos, accedido a datos de clientes o a otros sistemas internos. La compañía asegura que sus servicios continúan funcionando con normalidad.",
-        "El suceso se enmarca dentro de una serie de intentos de robo de código de IA en el sector, coincidiendo con un reciente incidente de seguridad en Mistral. Google no ha especificado si se utilizó IA en el ataque ni la cantidad exacta de código sustraído."
-      ],
-      "why": "Este robo muestra la vulnerabilidad de los entornos de pruebas de IA, un punto crítico para la seguridad de los modelos avanzados. Es relevante para profesionales y estudiantes que siguen la evolución de la IA y sus riesgos.",
-      "context": "Los modelos Gemini forman parte de la oferta de IA generativa de Google, entrenados en grandes volúmenes de datos y desplegados tanto en la nube como en productos de consumo. Los entornos de pruebas permiten a los equipos experimentar con nuevas versiones antes de su lanzamiento público.",
-      "watch": "Se seguirá de cerca la investigación sobre la magnitud del código sustraído y si aparecen indicios de uso malicioso o de replicación por parte de competidores.",
-      "explain": {
-        "principiante": "Imagina que una empresa guarda el plano de un coche nuevo en un taller cerrado; un ladrón entró al taller y se llevó los planos, pero no tocó los coches ya fabricados.",
-        "intermedio": "Un atacante aprovechó una credencial comprometida para entrar en un entorno de pruebas aislado en la nube y copiar parte del código fuente de dos versiones del modelo Gemini 4, sin alterar los modelos ni acceder a datos de usuarios.",
-        "experto": "El incidente evidencia riesgos en la gestión de credenciales y en la segmentación de entornos de desarrollo en la nube, subrayando la necesidad de controles de acceso más estrictos y auditorías de código en pipelines de IA de gran escala."
-      },
-      "concepts": [
-        "nube",
-        "llm",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T16:13:21.000Z",
-      "readMin": 3,
-      "originalTitle": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-          "link": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado"
         }
       ],
       "fullArticle": true,
@@ -2182,58 +2336,6 @@
       }
     },
     {
-      "id": "r7ae5d5093d",
-      "schema": 2,
-      "title": "Google DeepMind refuerza guardias contra uso de Gemini en criptoanálisis",
-      "dek": "La empresa actualiza su política de uso prohibido y añade salvaguardas a los modelos Gemini para impedir que se empleen en romper criptografía convencional.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "Información proviene del anuncio oficial de Google DeepMind",
-      "bullets": [
-        "Se actualiza la política de uso prohibido para bloquear peticiones que intenten debilitar criptografía con Gemini.",
-        "Los modelos Gemini Carbon y Neon incorporan guardias que limitan solicitudes de criptoanálisis ofensivo.",
-        "Se mantiene el acceso para usos defensivos, educativos y de investigación sin afectar la funcionalidad general."
-      ],
-      "body": [
-        "Google DeepMind ha anunciado la incorporación de nuevas salvaguardas en sus modelos Gemini, concretamente en las versiones Carbon y Neon, para evitar que se utilicen en la ruptura de esquemas criptográficos ampliamente empleados. La medida se enmarca dentro de la actualización de su Generative AI Prohibited Use Policy, que ya prohibía usos con riesgos de ciberataques y de armas de destrucción masiva.",
-        "La compañía indica que los guardias están diseñados para bloquear peticiones que busquen reducir la seguridad de la criptografía, debilitar supuestos de dureza o acortar la brecha entre clases de complejidad computacional. Al mismo tiempo, se garantiza que los desarrolladores y defensores de ciberseguridad puedan seguir usando Gemini para migrar a criptografía post‑cuántica, revisar código o realizar operaciones defensivas.",
-        "En el ámbito académico, Gemini seguirá apoyando la enseñanza y el estudio de algoritmos criptográficos, así como la generación y verificación de pruebas matemáticas, como la verificación formal del protocolo Signal. DeepMind reconoce que los guardias pueden generar rechazos falsos y afirma que continuará afinándolos para reducir estos casos."
-      ],
-      "why": "Esta medida afecta a investigadores y profesionales de ciberseguridad que utilizan [[ia-generativa|IA generativa]] para tareas relacionadas con la criptografía, garantizando un uso responsable y seguro de la tecnología.",
-      "context": "El rápido avance del criptoanálisis impulsado por IA y la amenaza de ordenadores cuánticos han llevado a agencias como la NSA a recomendar una migración a criptografía post‑cuántica. DeepMind responde a estas preocupaciones con restricciones específicas en sus modelos.",
-      "watch": "Será importante observar cómo evolucionan los filtros de Gemini y si aparecen informes de falsos positivos que limiten trabajos legítimos de seguridad.",
-      "explain": {
-        "principiante": "Imagina que Gemini es una herramienta que ayuda a escribir código. Ahora se le ha puesto una cerradura que impide que la usemos para crear llaves que rompan la seguridad de internet.",
-        "intermedio": "Se han añadido guardias al modelo Gemini que detectan y bloquean consultas destinadas a debilitar algoritmos criptográficos, mientras permiten usos defensivos y educativos.",
-        "experto": "La actualización de la política de uso prohibido y la implementación de filtros en Gemini Carbon y Neon buscan mitigar riesgos de dual‑use en criptoanálisis, alineándose con directrices gubernamentales y preservando la capacidad de investigación post‑cuántica."
-      },
-      "concepts": [
-        "guardrails",
-        "ia-generativa",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "sources": 1,
-      "published": "2026-12-27T14:50:31.000Z",
-      "readMin": 3,
-      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
-      "coverage": [
-        {
-          "source": "Google DeepMind",
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rceb80ababb",
       "schema": 2,
       "title": "La herramienta Pangram intensifica el debate sobre la detección de textos generados por IA",
@@ -2751,107 +2853,6 @@
       }
     },
     {
-      "id": "r736ba73a5e",
-      "schema": 2,
-      "title": "Rusia plantea centros de datos subterráneos en minas de carbón del Ártico",
-      "dek": "Putin propone un proyecto piloto en Vorkutá, aprovechando energía y refrigeración natural, y busca colaboración con EE.UU.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en varios medios, sin confirmación oficial de empresas o presupuestos",
-      "bullets": [
-        "Rusia quiere instalar [[centro-datos|centros de datos]] en minas de carbón en Vorkutá, Kuzbass y Yakutia",
-        "El proyecto busca usar energía del yacimiento y el clima ártico para reducir costes de refrigeración",
-        "Se plantea una cooperación con empresas estadounidenses, aunque aún no hay acuerdos ni presupuesto definido"
-      ],
-      "body": [
-        "El presidente ruso Vladimir Putin ha defendido la idea de ubicar centros de datos en minas de carbón del Ártico, iniciando un proyecto piloto en la ciudad minera de Vorkutá. Según Reuters y The Moscow Times, el plan forma parte de una orden presidencial que pretende crear instalaciones en regiones carboneras antes de fin de año, extendiéndose a Kuzbass y Yakutia.",
-        "Moscú argumenta que la energía disponible en los yacimientos y el clima frío del Ártico reducen significativamente los costes operativos, especialmente de refrigeración, lo que consideraría una ventaja competitiva. Además, la propuesta surge tras ataques a centros de datos de Yandex, lo que ha impulsado la idea de proteger la infraestructura bajo tierra.",
-        "Putin ha sugerido que la construcción y gestión de estos centros podría realizarse conjuntamente con empresas estadounidenses, en el marco de conversaciones recientes. Sin embargo, no se ha concretado ninguna empresa ni presupuesto, y la falta de chips avanzados por restricciones de exportación sigue siendo un obstáculo."
-      ],
-      "why": "El proyecto muestra una estrategia de Rusia para reducir costes energéticos y proteger su infraestructura digital, relevante para quienes siguen la evolución de la IA y la computación en la región.",
-      "context": "Los centros de datos consumen gran cantidad de energía y requieren refrigeración intensiva; usar minas activas permite aprovechar energía local y clima frío. Rusia ha sufrido ataques a su infraestructura digital, lo que impulsa la búsqueda de soluciones subterráneas.",
-      "watch": "Seguiremos la evolución de posibles acuerdos con empresas estadounidenses y la legislación estadounidense sobre exportación de chips que podría afectar al proyecto.",
-      "explain": {
-        "principiante": "Imagina un gran frigorífico bajo tierra donde se guardan ordenadores; el frío del Ártico y la energía del carbón hacen que funcione sin gastar mucho en aire acondicionado.",
-        "intermedio": "Los centros de datos necesitan mucha energía y refrigeración; al situarlos en minas activas se aprovecha la energía del yacimiento y el clima ártico, reduciendo costes operativos y mejorando la seguridad física.",
-        "experto": "El proyecto combina ventajas de energía local y climatización natural, pero enfrenta limitaciones de suministro de chips avanzados por sanciones y la ausencia de acuerdos comerciales con proveedores occidentales."
-      },
-      "concepts": [
-        "centro-datos",
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-27T18:00:32.000Z",
-      "readMin": 3,
-      "originalTitle": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
-          "link": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r27efa4f483",
-      "schema": 2,
-      "title": "Ciberataques asistidos por IA afectan a más de 50 firmas de pagos en China",
-      "dek": "Al menos una empresa perdió cientos de miles de dólares tras ataques que explotaron sistemas ERP y conexiones bancarias durante la semana de Navidad.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en el artículo de TechCrunch.",
-      "bullets": [
-        "Más de 50 proveedores de pagos chinos sufrieron incidentes vinculados a IA durante la semana de Navidad.",
-        "Los atacantes comprometieron ERP de Kingdee y Yony y usaron conexiones bancarias para transferencias no autorizadas.",
-        "Autoridades financieras chinas piden refuerzos de ciberseguridad tras los incidentes."
-      ],
-      "body": [
-        "TechCrunch informa que durante la semana de Navidad, más de cincuenta empresas de pagos de terceros en China fueron blanco de ciberataques asistidos por inteligencia artificial. Al menos una compañía reportó pérdidas de cientos de miles de dólares tras que los atacantes accedieran a sus sistemas internos y ejecutaran transacciones no autorizadas mediante conexiones directas con bancos.",
-        "Los incidentes se produjeron en entornos ERP de proveedores como Kingdee y Yony, lo que sugiere vulnerabilidades en la gestión de operaciones, contabilidad y pagos. Aunque no se ha identificado con certeza el software vulnerable ni las herramientas de IA utilizadas, las autoridades financieras chinas han solicitado medidas de seguridad más estrictas.",
-        "Estos ataques forman parte de una ola de incidentes de ciberseguridad en la región Asia‑Pacífico, que incluye brechas en Japón, Corea del Sur, Singapur y Australia, afectando a gobiernos, bancos y proveedores de salud. La posible implicación de IA eleva la preocupación sobre la capacidad de los atacantes para automatizar y escalar vulnerabilidades."
-      ],
-      "why": "El hecho muestra cómo la IA puede potenciar ataques financieros, un riesgo relevante para empresas que manejan pagos y datos sensibles. Entender estas amenazas ayuda a profesionales de ciberseguridad y a directivos a reforzar sus defensas.",
-      "context": "En los últimos meses se ha observado un aumento de ciberataques vinculados a IA contra sistemas financieros a nivel global. Los ERP son plataformas críticas que integran procesos contables y de pago, por lo que su compromiso puede generar pérdidas económicas significativas.",
-      "watch": "Será importante seguir las recomendaciones de las autoridades chinas y observar si se identifican los vectores de IA específicos utilizados en estos ataques.",
-      "explain": {
-        "principiante": "Imagina que un ladrón usa una herramienta automática para abrir muchas cerraduras al mismo tiempo; aquí, la IA ayuda a los hackers a entrar en los sistemas de pago y robar dinero.",
-        "intermedio": "Los atacantes emplearon IA para explotar vulnerabilidades en software ERP y en conexiones bancarias, automatizando la extracción de fondos sin autorización.",
-        "experto": "Estos incidentes evidencian la necesidad de auditorías de seguridad en ERP y de monitorizar patrones de transacciones anómalas, así como de desarrollar contramedidas contra herramientas de IA que facilitan la explotación de vulnerabilidades."
-      },
-      "concepts": [
-        "seguridad-ia"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-27T17:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r1aaf3cbed4",
       "schema": 2,
       "title": "El coste del seguro de deuda de IA alcanza un nivel récord",
@@ -2895,111 +2896,6 @@
         }
       ],
       "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rfe36ca785f",
-      "schema": 2,
-      "title": "Nuevo algoritmo para parsear JSON en GPUs presentado por JSON Huang",
-      "dek": "El autor describe una serie de publicaciones que detallan un algoritmo de parsing de JSON totalmente ejecutado en GPU, con el objetivo de superar a simdjson en rendimiento y eficiencia energética.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "El propio autor anuncia el algoritmo y la serie de posts en la comunidad de Hacker News.",
-      "bullets": [
-        "El algoritmo transforma bytes en una cinta de [[token|tokens]] [[json|JSON]] mediante seis pasos paralelos.",
-        "Se basa en primitivas paralelas como map y prefix‑scan para adaptar la lógica secuencial al modelo SIMT de [[gpu|GPU]].",
-        "El autor planea publicar benchmarks comparando su parser con simdjson en velocidad y consumo energético."
-      ],
-      "body": [
-        "JSON Huang ha publicado en Hacker News una primera entrada donde expone el algoritmo que permite parsear documentos JSON completamente en la GPU. El método divide el proceso en seis fases, comenzando con un hilo por byte y terminando con un hilo por token, para generar una cinta plana de tokens que representa la estructura del JSON.",
-        "Para adaptar una tarea aparentemente secuencial, como identificar si una coma está dentro de una cadena, el autor emplea primitivas de paralelismo como map y prefix‑scan, aprovechando el modelo SIMT (single instruction, multiple threads) de las GPUs. Cada hilo ejecuta el mismo shader sobre diferentes fragmentos de datos, mientras que los grupos de trabajo utilizan memoria compartida y barreras para sincronizarse cuando es necesario.",
-        "El objetivo declarado es superar a la biblioteca simdjson en rendimiento bruto y eficiencia energética. El autor indica que publicará una serie de posts con optimizaciones, resultados de perfilado y comparativas de benchmarks contra simdjson."
-      ],
-      "why": "Esta iniciativa muestra cómo los GPUs pueden usarse para tareas de procesamiento de datos más allá de gráficos y aprendizaje profundo, lo que puede interesar a desarrolladores que buscan acelerar pipelines de ingestión de datos JSON.",
-      "context": "Los GPUs se utilizan habitualmente para operaciones altamente paralelizables, como entrenamiento de redes neuronales. Parsear JSON es tradicionalmente secuencial, por lo que adaptarlo al paralelismo de GPU representa un reto técnico relevante.",
-      "watch": "Se deberá seguir la serie de publicaciones para conocer los resultados de los benchmarks y la evolución de la eficiencia del algoritmo.",
-      "explain": {
-        "principiante": "Imagina que tienes una fila de personas y cada una debe revisar su propio papel; en una GPU, todas pueden hacerlo al mismo tiempo, lo que acelera mucho la tarea.",
-        "intermedio": "El algoritmo divide el JSON en bytes y asigna a cada hilo de la GPU una porción, usando operaciones como map y prefix‑scan para determinar la posición de cada token sin depender del orden secuencial.",
-        "experto": "Al mapear la FSM de detección de strings a operaciones paralelas y emplear prefix‑scan para propagar estados, el parser reduce la latencia y mejora el throughput, potencialmente superando a simdjson en métricas de velocidad y consumo energético."
-      },
-      "concepts": [
-        "gpu",
-        "json",
-        "token",
-        "algoritmo"
-      ],
-      "sensitive": false,
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-27T16:51:00.000Z",
-      "readMin": 3,
-      "originalTitle": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-          "link": "http://chunkofcoal.com/posts/gpu-json/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2439b5d511",
-      "schema": 2,
-      "title": "Los chips de IA de Nvidia consumen entre el 6% y el 9% de la capacidad mundial de EUV",
-      "dek": "En 2026 la participación de Nvidia en la litografía EUV pasa de 1% en 2023 a entre 6% y 9%, impulsada mayormente por la memoria de alta ancho de banda.",
-      "cat": "chips",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Datos publicados por Epoch basados en estimaciones de ventas y capacidad de ASML.",
-      "bullets": [
-        "La cuota de capacidad EUV usada por Nvidia sube de ~1% en 2023 a 6‑9% en 2026.",
-        "Las exposiciones EUV para sus chips aumentan de 0,7 millones a 13 millones en el mismo periodo.",
-        "El 60 % del incremento proviene de la memoria de alto ancho de banda (HBM)."
-      ],
-      "body": [
-        "Según el análisis de Epoch, los chips de IA de Nvidia han pasado de requerir alrededor del 1 % de la capacidad mundial de litografía extreme ultraviolet (EUV) en 2023 a entre el 6 % y el 9 % en 2026. La estimación se basa en datos de ventas de chips y en la capacidad de los escáneres EUV de ASML.",
-        "El número de exposiciones EUV necesarias para producir los chips de Nvidia pasó de aproximadamente 0,7 millones en 2023 a 13 millones en 2026. De ese aumento, cerca del 60 % se atribuye al crecimiento de la memoria de alto ancho de banda (HBM), tanto por mayor cantidad como por su fabricación cada vez más dependiente de EUV.",
-        "Aunque el ritmo de crecimiento del uso de EUV por parte de Nvidia se ha desacelerado (más de 4 × en 2024 a 1,7 × en 2026), sigue superando el crecimiento de la capacidad global, que se duplicó entre 2023 y 2026."
-      ],
-      "why": "Este dato muestra la creciente dependencia de la producción de chips de IA de Nvidia de la limitada capacidad EUV, lo que puede afectar la disponibilidad y los costes de futuros dispositivos. Es relevante para inversores, fabricantes y usuarios de IA que siguen la evolución del hardware.",
-      "context": "La litografía EUV, fabricada exclusivamente por ASML, es esencial para imprimir los rasgos más finos de los chips avanzados. La capacidad mundial de EUV ha aumentado aproximadamente al doble entre 2023 y 2026.",
-      "watch": "Seguir la expansión de la capacidad EUV de ASML y la evolución de la demanda de HBM en los próximos años.",
-      "explain": {
-        "principiante": "Imagina que cada chip necesita pasar por una máquina especial para grabar su diseño; Nvidia está usando cada vez más tiempo de esas máquinas, como si reservase más horas en una cocina muy limitada.",
-        "intermedio": "La litografía EUV es la técnica que permite crear los circuitos más pequeños en los chips. Nvidia ha incrementado su consumo de exposiciones EUV de 0,7 M a 13 M, principalmente por la memoria HBM, mientras la capacidad global de máquinas EUV se ha duplicado.",
-        "experto": "El aumento del 6‑9 % de la cuota EUV de Nvidia, impulsado por HBM, indica una presión creciente sobre la cadena de suministro de ASML. La desaceleración del crecimiento relativo sugiere que la expansión de la capacidad EUV será un factor crítico para la escalabilidad de los futuros [[gpu|GPUs]] de IA."
-      },
-      "concepts": [
-        "gpu",
-        "throughput",
-        "computo"
-      ],
-      "sensitive": true,
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-27T13:29:24.000Z",
-      "readMin": 3,
-      "originalTitle": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-        }
-      ],
-      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
