@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:07:56.363Z",
+  "generatedAt": "2026-12-30T07:13:57.674Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -323,6 +323,58 @@
       }
     },
     {
+      "id": "r4489be778a",
+      "schema": 2,
+      "title": "Google Search lanza AI Mode para ayudar a cumplir resoluciones 2027",
+      "dek": "La nueva funcionalidad permite conectar apps y crear planes personalizados de finanzas, ejercicio, viajes y alimentación mediante IA integrada en la búsqueda.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "AI Mode permite enlazar Google Wallet y Plaid para planificar finanzas y detectar gastos innecesarios.",
+        "Canvas y YouTube Music facilitan crear rutinas de entrenamiento y listas de reproducción motivadoras.",
+        "Integración con Google Flights, Translate y Google Calendar ayuda a organizar viajes, aprender idiomas y reservar actividades."
+      ],
+      "body": [
+        "Google ha anunciado seis nuevas formas de usar Search con AI Mode para apoyar las resoluciones de 2027. La herramienta permite conectar aplicaciones como Google Wallet, Plaid, YouTube Music o Google Calendar y generar planes de acción personalizados en finanzas, ejercicio, viajes y alimentación.",
+        "Entre las novedades destaca la posibilidad de crear horarios de entrenamiento con Canvas, diseñar menús semanales con listas de la compra organizadas por pasillos, y rastrear precios de vuelos mediante IA. También se ofrece práctica de idiomas con Google Translate y la opción de reservar actividades locales directamente desde la búsqueda.",
+        "Google indica que estas funciones están disponibles en AI Mode dentro de Search y pueden activarse vinculando las apps favoritas. La empresa invita a los usuarios a probarlas para transformar sus metas en acciones concretas."
+      ],
+      "why": "Facilita a los usuarios organizar sus objetivos anuales sin cambiar de aplicación, lo que puede aumentar la adopción de herramientas de IA en la vida cotidiana.",
+      "context": "Google ha integrado IA generativa en Search durante el último año, ofreciendo respuestas más contextuales y ahora permite la automatización de tareas mediante conexiones a servicios externos.",
+      "watch": "Será importante observar la adopción de AI Mode y la precisión de las recomendaciones financieras y de viaje, así como la gestión de datos personales.",
+      "explain": {
+        "principiante": "Imagina que tu buscador se convierte en un asistente personal que, al decirle lo que quieres lograr, te ayuda a crear horarios, listas de la compra o a buscar vuelos, todo sin que tengas que usar varias apps.",
+        "intermedio": "AI Mode combina el [[llm|modelo de lenguaje]] de Google con integraciones de APIs de servicios como Google Wallet, Plaid y YouTube Music, permitiendo generar planes personalizados y ejecutar acciones directamente desde la búsqueda.",
+        "experto": "La incorporación de [[agente|agentes]] de IA y [[prompt|prompts]] específicos en Search habilita flujos de trabajo automatizados, potenciando la interoperabilidad entre productos Google y terceros, lo que plantea desafíos de privacidad y precisión en la inferencia de datos financieros y de itinerarios."
+      },
+      "concepts": [
+        "prompt",
+        "agente",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-28T16:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "r46e425891e",
       "schema": 2,
       "title": "Google confirma robo de código de dos modelos Gemini 4",
@@ -633,58 +685,6 @@
           "source": "Xataka",
           "title": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
           "link": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4489be778a",
-      "schema": 2,
-      "title": "Google Search lanza AI Mode para ayudar a cumplir resoluciones 2027",
-      "dek": "La nueva funcionalidad permite conectar apps y crear planes personalizados de finanzas, ejercicio, viajes y alimentación mediante IA integrada en la búsqueda.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "AI Mode permite enlazar Google Wallet y Plaid para planificar finanzas y detectar gastos innecesarios.",
-        "Canvas y YouTube Music facilitan crear rutinas de entrenamiento y listas de reproducción motivadoras.",
-        "Integración con Google Flights, Translate y Google Calendar ayuda a organizar viajes, aprender idiomas y reservar actividades."
-      ],
-      "body": [
-        "Google ha anunciado seis nuevas formas de usar Search con AI Mode para apoyar las resoluciones de 2027. La herramienta permite conectar aplicaciones como Google Wallet, Plaid, YouTube Music o Google Calendar y generar planes de acción personalizados en finanzas, ejercicio, viajes y alimentación.",
-        "Entre las novedades destaca la posibilidad de crear horarios de entrenamiento con Canvas, diseñar menús semanales con listas de la compra organizadas por pasillos, y rastrear precios de vuelos mediante IA. También se ofrece práctica de idiomas con Google Translate y la opción de reservar actividades locales directamente desde la búsqueda.",
-        "Google indica que estas funciones están disponibles en AI Mode dentro de Search y pueden activarse vinculando las apps favoritas. La empresa invita a los usuarios a probarlas para transformar sus metas en acciones concretas."
-      ],
-      "why": "Facilita a los usuarios organizar sus objetivos anuales sin cambiar de aplicación, lo que puede aumentar la adopción de herramientas de IA en la vida cotidiana.",
-      "context": "Google ha integrado IA generativa en Search durante el último año, ofreciendo respuestas más contextuales y ahora permite la automatización de tareas mediante conexiones a servicios externos.",
-      "watch": "Será importante observar la adopción de AI Mode y la precisión de las recomendaciones financieras y de viaje, así como la gestión de datos personales.",
-      "explain": {
-        "principiante": "Imagina que tu buscador se convierte en un asistente personal que, al decirle lo que quieres lograr, te ayuda a crear horarios, listas de la compra o a buscar vuelos, todo sin que tengas que usar varias apps.",
-        "intermedio": "AI Mode combina el [[llm|modelo de lenguaje]] de Google con integraciones de APIs de servicios como Google Wallet, Plaid y YouTube Music, permitiendo generar planes personalizados y ejecutar acciones directamente desde la búsqueda.",
-        "experto": "La incorporación de [[agente|agentes]] de IA y [[prompt|prompts]] específicos en Search habilita flujos de trabajo automatizados, potenciando la interoperabilidad entre productos Google y terceros, lo que plantea desafíos de privacidad y precisión en la inferencia de datos financieros y de itinerarios."
-      },
-      "concepts": [
-        "prompt",
-        "agente",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-28T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "6 ways to stick to your 2027 resolutions with Search",
-          "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
         }
       ],
       "fullArticle": true,
