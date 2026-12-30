@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:08:25.135Z",
+  "generatedAt": "2026-12-30T01:07:56.363Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -92,7 +92,7 @@
       "sensitive": false,
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "source": "Google AI",
-      "sources": 1,
+      "sources": 2,
       "published": "2026-12-29T15:00:00.000Z",
       "readMin": 2,
       "originalTitle": "60 of our biggest announcements in 2026",
@@ -101,6 +101,11 @@
           "source": "Google AI",
           "title": "60 of our biggest announcements in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
         }
       ],
       "fullArticle": true,
@@ -154,6 +159,161 @@
           "source": "Google AI",
           "title": "The latest AI news we announced in December 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rfe00794231",
+      "schema": 2,
+      "title": "El director de IA de Meta advierte sobre riesgos mientras la empresa muestra optimismo",
+      "dek": "En una charla privada, Wang, jefe de IA de Meta, habló de la capacidad de la IA para superar a los humanos en los negocios y de la necesidad de redistribuir la riqueza generada.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "TechCrunch reproduce declaraciones obtenidas por The New York Times.",
+      "bullets": [
+        "Wang dijo que la IA será mejor que las personas para crear empresas y que podría vaciar la economía.",
+        "Predijo que los gobiernos redistribuirán la riqueza de la IA, comparando el futuro con modelos nórdicos.",
+        "Tras la polémica, Wang se disculpó en X, alegando que sus palabras fueron sacadas de contexto."
+      ],
+      "body": [
+        "Según un informe de TechCrunch basado en una grabación obtenida por The New York Times, Wang, director de IA de Meta, comentó en un evento de Greenoaks que la inteligencia artificial superará a los humanos en la creación de negocios y que las grandes tecnológicas podrían despojar a la economía de valor. Estas afirmaciones contrastan con el discurso público de Mark Zuckerberg, que defiende que la IA debe empoderar a los trabajadores.",
+        "Wang también anticipó que los gobiernos podrían intervenir para redistribuir la enorme riqueza generada por la IA, insinuando un modelo similar al de Noruega. Tras la publicación de sus comentarios, se disculpó en la red social X, calificando su lenguaje de \"estúpido\" y \"retardado\" como inapropiado y asegurando que la prensa había sacado sus palabras de contexto.",
+        "El fundador de Greenoaks, Neil Mehta, respaldó a Wang, indicando que la charla buscaba provocar reflexiones incómodas sobre el futuro de la IA. Estas ideas no son nuevas; ya en 2015, el inversor Steve Jurvetson advertía que la automatización ampliaría la brecha entre ricos y pobres."
+      ],
+      "why": "Entender la visión interna de Meta sobre el impacto económico de la IA ayuda a anticipar posibles cambios en el mercado laboral y en la regulación. Es relevante para profesionales y estudiantes que siguen la evolución de la IA en grandes corporaciones.",
+      "context": "Meta ha presentado públicamente la IA como una herramienta para complementar al trabajo humano. Sin embargo, debates internos sobre sus efectos disruptivos se han intensificado en los últimos años.",
+      "watch": "Seguir las respuestas de reguladores y posibles iniciativas de redistribución de riqueza tecnológica, así como la evolución del discurso público de Meta.",
+      "explain": {
+        "principiante": "Wang, el jefe de IA de Meta, dijo que los ordenadores podrían ser mejores que la gente para montar empresas y que los gobiernos quizá tengan que repartir esa riqueza, como ocurre en algunos países nórdicos.",
+        "intermedio": "En una charla privada, el director de IA de Meta advirtió que la IA podría superar a los humanos en la creación de negocios y que la concentración de valor podría requerir intervenciones gubernamentales para evitar desigualdades.",
+        "experto": "Las declaraciones de Wang revelan una visión interna de Meta que reconoce riesgos estructurales de la IA, como la concentración de poder económico y la necesidad de guardrails regulatorios para mitigar la brecha de riqueza."
+      },
+      "concepts": [
+        "seguridad-ia",
+        "guardrails"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-30T00:02:26.000Z",
+      "readMin": 3,
+      "originalTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rf8c877cc7f",
+      "schema": 2,
+      "title": "El jefe de IA de Meta se disculpa por comentarios polémicos sobre el futuro del trabajo",
+      "dek": "Alexandr Wang afirmó que sus declaraciones fueron sacadas de contexto y pidió disculpas tras la difusión de una grabación donde criticaba la capacidad humana frente a la IA.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de The Verge basado en la cobertura del New York Times.",
+      "bullets": [
+        "Wang dijo que la IA superará a los humanos en la creación de empresas, pero calificó sus palabras como parte de un ejercicio provocador.",
+        "El ejecutivo de Meta se disculpó en Twitter, admitiendo que el lenguaje usado fue inapropiado y fuera de contexto.",
+        "Aseguró que los riesgos de la IA se pueden mitigar y que su equipo trabaja diariamente en esa dirección."
+      ],
+      "body": [
+        "En un evento privado para fundadores de startups, el jefe de IA de Meta, Alexandr Wang, comentó que la inteligencia artificial pronto superará a los humanos en la construcción de negocios, usando un lenguaje que fue calificado como ofensivo. La grabación de esas declaraciones fue publicada por The New York Times y citada por The Verge.",
+        "Wang explicó que sus palabras formaban parte de un debate intencionalmente provocador sobre escenarios futuros de la IA y que fueron sacadas de contexto. En un comunicado, reiteró su preocupación por los riesgos de la IA y afirmó que su laboratorio trabaja para mitigarlos.",
+        "Posteriormente, Wang publicó una disculpa en Twitter, reconociendo que el tono empleado fue “totalmente tonto y equivocado”. También recordó su optimismo sobre el potencial de la IA para empoderar a las personas y citó proyectos internos como Muse."
+      ],
+      "why": "Este episodio muestra la sensibilidad que rodea al discurso de los líderes de IA y la necesidad de una comunicación cuidadosa. Es relevante para quienes siguen la evolución de la IA y su impacto en el empleo.",
+      "context": "Meta ha invertido fuertemente en modelos de IA generativa y ha lanzado productos como Llama. Las declaraciones de sus ejecutivos son observadas de cerca por reguladores y el público.",
+      "watch": "Se seguirá la reacción de la comunidad tecnológica y posibles respuestas regulatorias a la percepción de riesgos asociados a la IA.",
+      "explain": {
+        "principiante": "Wang habló en una reunión privada y usó palabras duras para describir cómo la IA podría hacer mejor que la gente en crear empresas; después pidió perdón porque esas palabras se difundieron.",
+        "intermedio": "Durante un debate interno, el responsable de IA de Meta planteó escenarios extremos donde la IA supera a los humanos en emprendimiento, pero luego aclaró que esas ideas eran hipotéticas y que su equipo trabaja en controlar esos riesgos.",
+        "experto": "Las declaraciones de Wang, aunque provocativas, reflejan la tensión entre la aceleración de modelos de gran escala y la gestión de riesgos éticos y de empleo; su disculpa busca mitigar la presión pública y regulatoria mientras Meta avanza en su hoja de ruta de IA generativa."
+      },
+      "concepts": [
+        "modelo",
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-29T22:44:41.000Z",
+      "readMin": 3,
+      "originalTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9228559bb9",
+      "schema": 2,
+      "title": "XPeng prevé que sus robots humanoides superen en beneficios a los coches",
+      "dek": "El CEO He Xiaopeng asegura que la unidad de robótica generará más ganancias que la automotriz en tres o cuatro años y comenzará la producción en enero de 2027.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de una entrevista exclusiva publicada por TechCrunch.",
+      "bullets": [
+        "XPeng planea iniciar la producción en serie del robot humanoide IRON en enero de 2027.",
+        "El CEO estima que la división de robótica será más rentable que la de automóviles en 3‑4 años.",
+        "Se espera que IRON realice tareas comerciales sin control remoto y soporte entre 30 y 40 idiomas."
+      ],
+      "body": [
+        "El fundador y CEO de XPeng, He Xiaopeng, ha declarado que la empresa confía en que su negocio de robots humanoides superará en beneficios al de los vehículos dentro de tres a cuatro años. La compañía, que empezó a invertir en robótica en 2018, lanzará la producción masiva de su robot IRON en enero de 2027, dirigido inicialmente a clientes empresariales.",
+        "He explica que el 75 % de la tecnología automotriz, como la navegación y la evasión de obstáculos, puede reutilizarse en los robots. Además, XPeng desarrolla chips propios para cubrir las necesidades de cálculo tanto de coches como de robots, lo que acelera el desarrollo y mejora el rendimiento.",
+        "El robot IRON está pensado para interactuar con personas en entornos comerciales, ofreciendo funciones como saludo a visitantes o asistencia en tiendas. XPeng también busca certificaciones internacionales y planea que el robot soporte de 30 a 40 idiomas sin conexión a internet."
+      ],
+      "why": "Esta apuesta muestra cómo un fabricante de coches está diversificando hacia la robótica, lo que puede cambiar la estructura de ingresos del sector y abrir nuevas oportunidades de negocio para clientes empresariales.",
+      "context": "La robótica humanoide es un mercado emergente con varios actores chinos y extranjeros. XPeng combina su experiencia en conducción autónoma con hardware y software propio para acelerar su entrada.",
+      "watch": "Se deberá seguir la puesta en marcha de la producción de IRON y la respuesta de los primeros clientes empresariales, así como la evolución de la normativa en los mercados objetivo.",
+      "explain": {
+        "principiante": "XPeng, que fabrica coches eléctricos, está creando un robot con forma humana que podrá trabajar en tiendas y oficinas, y espera que este robot le genere más dinero que sus coches.",
+        "intermedio": "La empresa reutiliza gran parte de la tecnología de sus vehículos autónomos —sensores, algoritmos de visión y chips de cálculo— para dotar al robot de capacidades de navegación y reconocimiento, reduciendo costes de desarrollo.",
+        "experto": "Al integrar arquitectura de IA compartida y chips diseñados a medida, XPeng busca sinergias entre automoción y robótica, lo que podría crear una ventaja competitiva frente a rivales que desarrollan hardware y software por separado, y plantea retos regulatorios en certificación y seguridad."
+      },
+      "concepts": [
+        "arquitectura",
+        "datos-entrenamiento",
+        "seguridad-ia"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-29T20:15:00.000Z",
+      "readMin": 3,
+      "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
         }
       ],
       "fullArticle": true,
@@ -270,59 +430,6 @@
       }
     },
     {
-      "id": "rba1488b8e8",
-      "schema": 2,
-      "title": "Marlin-4B supera a modelos Mistral y Gemma con menos de 4 GB",
-      "dek": "El modelo de 2,6 GB de Marlin alcanza mejor puntuación que los últimos Mistral 3 y Gemma 4 en varios benchmarks, manteniendo una velocidad de 60 tok/s en una GPU T4 gratuita.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Los datos provienen del anuncio oficial de los autores en Hacker News y del repositorio de evaluación.",
-      "bullets": [
-        "Marlin-4B (2,6 GB, 11,2 s) supera a Mistral 3 3B (54,8 %), 8B (58,8 %), 14B (62,7 %) y Devstral Small 2 24B (65,1 %).",
-        "También supera a Gemma 4 E2B (61,7 %) pese a usar menos de la mitad de memoria que los modelos mayores.",
-        "Se ejecuta a 60 tokens/s en una GPU T4 gratuita de Google Colab y está disponible en [[hugging-face|Hugging Face]] y Ollama."
-      ],
-      "body": [
-        "Marlin-4B, el modelo de 2,6 GB de la familia Marlin, ha obtenido la mejor puntuación entre los modelos que ocupan menos de 4 GB de memoria, superando a los cuatro últimos modelos de la serie Mistral 3 (3 B, 8 B, 14 B) y al Devstral Small 2 24 B, así como a Gemma 4 E2B. Las comparaciones se realizaron con una configuración zero‑shot greedy, sin temperatura y con un límite de 2 048 tokens en los [[benchmark|benchmarks]] GPQA Diamond, MATH‑500, HumanEval, MBPP, IFEval y LiveCodeBench v6.",
-        "En la prueba de MATH‑500, Marlin-4B alcanzó el 82,8 % de aciertos, mientras que en HumanEval y MBPP los resultados más altos se registraron con el modelo mayor Marlin‑9B. La velocidad de inferencia reportada es de 60 tokens por segundo en una GPU T4 gratuita de Google Colab, y el modelo está disponible a través de Hugging Face Space, Ollama y LM Studio para dispositivos móviles.",
-        "Marlin‑kv, la biblioteca oficial de PyTorch que acompaña a los modelos, incluye una arquitectura de memoria KV recurrente que permite reutilizar slots de contexto mediante un límite de razonamiento de 512 tokens, sin añadir parámetros arquitectónicos adicionales."
-      ],
-      "why": "Este avance muestra que los modelos compactos pueden competir con modelos mucho más grandes en tareas de razonamiento y programación, lo que es relevante para desarrolladores que buscan soluciones eficientes en coste y consumo de memoria.",
-      "context": "En los últimos años, la tendencia ha sido escalar [[llm|modelos de lenguaje]] para mejorar su rendimiento, pero el coste de hardware y energía ha impulsado la búsqueda de modelos más pequeños con técnicas de optimización como la memoria KV y la auto‑distilación.",
-      "watch": "Se seguirá la evolución de la versión de mayor capacidad, Marlin‑9B, y la adopción de la biblioteca marlin‑kv en entornos de producción.",
-      "explain": {
-        "principiante": "Marlin‑4B es como un coche pequeño que, gracias a un motor muy eficiente, logra recorrer más distancia que coches más grandes que consumen más gasolina.",
-        "intermedio": "El modelo usa una memoria KV recurrente que reutiliza los slots de contexto, permitiendo que un modelo de 2,6 GB mantenga información relevante sin necesidad de ampliar su tamaño.",
-        "experto": "Marlin‑kv implementa un bucle de razonamiento con un presupuesto de 512 tokens y proyección top‑k con RMS matching, logrando una alta eficiencia de inferencia sin añadir parámetros arquitectónicos, lo que reduce la huella de VRAM y mejora la latencia en GPUs de gama media."
-      },
-      "concepts": [
-        "benchmark",
-        "cache-kv",
-        "hugging-face",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-29T15:45:09.000Z",
-      "readMin": 3,
-      "originalTitle": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "link": "https://github.com/simeronAI/marlin"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rbb7cf6f444",
       "schema": 2,
       "title": "El uso de IA será más barato, pero su construcción más costosa en 2027",
@@ -367,6 +474,59 @@
           "source": "TechCrunch",
           "title": "AI will get cheaper to use, and pricier to build, in 2027",
           "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rba1488b8e8",
+      "schema": 2,
+      "title": "Marlin-4B supera a modelos Mistral y Gemma con menos de 4 GB",
+      "dek": "El modelo de 2,6 GB de Marlin alcanza mejor puntuación que los últimos Mistral 3 y Gemma 4 en varios benchmarks, manteniendo una velocidad de 60 tok/s en una GPU T4 gratuita.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Los datos provienen del anuncio oficial de los autores en Hacker News y del repositorio de evaluación.",
+      "bullets": [
+        "Marlin-4B (2,6 GB, 11,2 s) supera a Mistral 3 3B (54,8 %), 8B (58,8 %), 14B (62,7 %) y Devstral Small 2 24B (65,1 %).",
+        "También supera a Gemma 4 E2B (61,7 %) pese a usar menos de la mitad de memoria que los modelos mayores.",
+        "Se ejecuta a 60 tokens/s en una GPU T4 gratuita de Google Colab y está disponible en [[hugging-face|Hugging Face]] y Ollama."
+      ],
+      "body": [
+        "Marlin-4B, el modelo de 2,6 GB de la familia Marlin, ha obtenido la mejor puntuación entre los modelos que ocupan menos de 4 GB de memoria, superando a los cuatro últimos modelos de la serie Mistral 3 (3 B, 8 B, 14 B) y al Devstral Small 2 24 B, así como a Gemma 4 E2B. Las comparaciones se realizaron con una configuración zero‑shot greedy, sin temperatura y con un límite de 2 048 tokens en los [[benchmark|benchmarks]] GPQA Diamond, MATH‑500, HumanEval, MBPP, IFEval y LiveCodeBench v6.",
+        "En la prueba de MATH‑500, Marlin-4B alcanzó el 82,8 % de aciertos, mientras que en HumanEval y MBPP los resultados más altos se registraron con el modelo mayor Marlin‑9B. La velocidad de inferencia reportada es de 60 tokens por segundo en una GPU T4 gratuita de Google Colab, y el modelo está disponible a través de Hugging Face Space, Ollama y LM Studio para dispositivos móviles.",
+        "Marlin‑kv, la biblioteca oficial de PyTorch que acompaña a los modelos, incluye una arquitectura de memoria KV recurrente que permite reutilizar slots de contexto mediante un límite de razonamiento de 512 tokens, sin añadir parámetros arquitectónicos adicionales."
+      ],
+      "why": "Este avance muestra que los modelos compactos pueden competir con modelos mucho más grandes en tareas de razonamiento y programación, lo que es relevante para desarrolladores que buscan soluciones eficientes en coste y consumo de memoria.",
+      "context": "En los últimos años, la tendencia ha sido escalar [[llm|modelos de lenguaje]] para mejorar su rendimiento, pero el coste de hardware y energía ha impulsado la búsqueda de modelos más pequeños con técnicas de optimización como la memoria KV y la auto‑distilación.",
+      "watch": "Se seguirá la evolución de la versión de mayor capacidad, Marlin‑9B, y la adopción de la biblioteca marlin‑kv en entornos de producción.",
+      "explain": {
+        "principiante": "Marlin‑4B es como un coche pequeño que, gracias a un motor muy eficiente, logra recorrer más distancia que coches más grandes que consumen más gasolina.",
+        "intermedio": "El modelo usa una memoria KV recurrente que reutiliza los slots de contexto, permitiendo que un modelo de 2,6 GB mantenga información relevante sin necesidad de ampliar su tamaño.",
+        "experto": "Marlin‑kv implementa un bucle de razonamiento con un presupuesto de 512 tokens y proyección top‑k con RMS matching, logrando una alta eficiencia de inferencia sin añadir parámetros arquitectónicos, lo que reduce la huella de VRAM y mejora la latencia en GPUs de gama media."
+      },
+      "concepts": [
+        "benchmark",
+        "cache-kv",
+        "hugging-face",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-29T15:45:09.000Z",
+      "readMin": 3,
+      "originalTitle": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "link": "https://github.com/simeronAI/marlin"
         }
       ],
       "fullArticle": true,
@@ -2738,58 +2898,6 @@
           "source": "Hacker News",
           "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "link": "https://www.nippon.com/en/articles/-/58275"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1088c21ad7",
-      "schema": 2,
-      "title": "Hackers norcoreanos usan IA y engaño social para robar cripto",
-      "dek": "Según el Wall Street Journal, la operación “FaceStealer” empleó herramientas como Gemini, Claude, ChatGPT y Grok para comprometer a empleados de Binance y a más de 1.400 víctimas.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo del Wall Street Journal citado por TechCrunch.",
-      "bullets": [
-        "La operación “FaceStealer” de Corea del Norte habría robado más de 400 millones de dólares en cripto.",
-        "Los atacantes usaron IA de Google, Anthropic, OpenAI y xAI en casi todas las fases del hackeo.",
-        "Al menos cinco empleados de Binance fueron comprometidos antes del ataque de 6,3 mil millones de dólares."
-      ],
-      "body": [
-        "Un informe del Wall Street Journal, citado por TechCrunch, indica que la operación de hackers norcoreanos conocida como “FaceStealer” ha comprometido los equipos de al menos cinco trabajadores de Binance y de más de 1.400 víctimas en total. La FBI estima que la campaña ha generado robos de cripto por encima de 400 millones de dólares.",
-        "Según el WSJ, los atacantes emplearon diversas herramientas de inteligencia artificial desarrolladas por compañías estadounidenses, entre ellas Gemini de Google, Claude de Anthropic, ChatGPT de OpenAI y Grok de xAI. La IA habría sido utilizada en casi todas las etapas del ataque, desde la generación de contenidos persuasivos hasta la automatización de la extracción de credenciales.",
-        "A pesar del uso de IA, la operación también se basó en técnicas tradicionales de ingeniería social. Un fundador de una empresa cripto describió cómo fue engañado para participar en una videollamada, durante la cual su ordenador fue infectado y su rostro grabado, lo que permitió a los atacantes suplantar su identidad en posteriores contactos."
-      ],
-      "why": "Entender cómo se combinan IA y técnicas de ingeniería social ayuda a profesionales de ciberseguridad y a usuarios de cripto a reforzar sus defensas. La noticia muestra la creciente sofisticación de los ataques en el sector financiero digital.",
-      "context": "Los ataques de cripto han aumentado en los últimos años, y la IA se ha convertido en una herramienta accesible para automatizar fases del phishing y la explotación de vulnerabilidades. La operación “FaceStealer” se detectó tras un hackeo de 6,3 mil millones de dólares que obligó a Binance a suspender retiros.",
-      "watch": "Se debe seguir la respuesta de Binance y de las autoridades ante la amenaza, así como la evolución de las defensas basadas en IA contra este tipo de ataques.",
-      "explain": {
-        "principiante": "Imagina que un estafador usa un robot para crear mensajes muy convincentes y luego llama por videollamada para engañar a la gente y robarles su dinero digital.",
-        "intermedio": "Los hackers combinaron modelos de IA para generar contenido persuasivo y automatizar la extracción de datos, mientras utilizaban técnicas clásicas de ingeniería social, como videollamadas falsas, para comprometer dispositivos.",
-        "experto": "La campaña “FaceStealer” ilustra la integración de [[llm|LLMs]] de proveedores líderes en la cadena de ataque, facilitando la generación de phishing multimodal y la extracción de credenciales, lo que plantea desafíos regulatorios y de detección para plataformas de cripto."
-      },
-      "concepts": [
-        "llm",
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-26T21:30:32.000Z",
-      "readMin": 3,
-      "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
         }
       ],
       "fullArticle": true,
