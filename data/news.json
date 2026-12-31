@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:00:00.721Z",
+  "generatedAt": "2026-12-31T01:05:18.244Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -106,6 +106,110 @@
           "source": "TechCrunch",
           "title": "We dug, we pestered, we published: our favorite scoops of 2026",
           "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re8489d1ec8",
+      "schema": 2,
+      "title": "SpaceX habría empleado la IA de Anthropic para entrenar su modelo Grok",
+      "dek": "Según publicaciones en Hacker News, la compañía aeroespacial habría utilizado la tecnología de Anthropic en el proceso de entrenamiento de su propio modelo de IA llamado Grok.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de discusiones en Hacker News y no ha sido confirmada por SpaceX ni Anthropic.",
+      "bullets": [
+        "Usuarios de Hacker News comparten que SpaceX habría usado la IA de Anthropic para [[entrenamiento|entrenar]] Grok.",
+        "No existen comunicados oficiales de SpaceX ni de Anthropic que respalden la afirmación.",
+        "El rumor sugiere que el entrenamiento habría aprovechado recursos de cómputo de Anthropic, aunque los detalles técnicos no se especifican."
+      ],
+      "body": [
+        "En la comunidad de Hacker News circula la afirmación de que SpaceX utilizó la inteligencia artificial de Anthropic para entrenar su modelo interno llamado Grok. La publicación original, fechada el 30 de diciembre de 2026, recoge comentarios que describen la supuesta colaboración entre ambas empresas.",
+        "Hasta la fecha, ni SpaceX ni Anthropic han emitido comunicados oficiales que confirmen la colaboración. Los enlaces citados incluyen una captura de archivo y referencias a artículos de prensa, pero ninguno contiene una declaración directa de las partes implicadas.",
+        "El rumor ha generado debate entre los usuarios, que especulan sobre el posible uso de la infraestructura de Anthropic para acelerar el entrenamiento de Grok, aunque no se detallan los recursos ni los métodos empleados."
+      ],
+      "why": "Entender si grandes compañías aeroespaciales están adoptando tecnologías de IA de terceros ayuda a mapear la convergencia entre sectores. La información es relevante para quienes siguen la evolución de los [[llm|modelos de lenguaje]] y su adopción industrial.",
+      "context": "Anthropic es conocida por sus modelos de lenguaje grande (LLM) y por ofrecer servicios de entrenamiento a terceros. SpaceX ha desarrollado previamente su propio modelo llamado Grok, aunque sin detallar su arquitectura ni fuentes de entrenamiento.",
+      "watch": "Es necesario observar si SpaceX o Anthropic publican declaraciones oficiales que confirmen o desmientan la colaboración.",
+      "explain": {
+        "principiante": "Imagina que una empresa de cohetes pide a otra experta en inteligencia artificial que le ayude a enseñar a su robot a entender el lenguaje, como si fuera una clase de refuerzo.",
+        "intermedio": "Según el rumor, SpaceX habría aprovechado el modelo de lenguaje de Anthropic para entrenar su propio LLM, Grok, usando probablemente datos y recursos de cómputo de Anthropic.",
+        "experto": "Si se confirmara, la colaboración implicaría una transferencia de know‑how de entrenamiento de LLM entre una empresa de IA y una de aeroespacial, lo que podría acelerar el desarrollo de modelos propietarios y afectar la competencia en el mercado de IA."
+      },
+      "concepts": [
+        "llm",
+        "entrenamiento",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-30T18:09:34.000Z",
+      "readMin": 2,
+      "originalTitle": "SpaceX used Anthropic AI to train Grok",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6396aec831",
+      "schema": 2,
+      "title": "Shrooms.md propone “dosis” de creatividad para agentes de IA",
+      "dek": "Un post de Hacker News sugiere usar archivos .MD para estimular la generación de ideas en agentes de lenguaje.",
+      "cat": "herramientas",
+      "importance": 1,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de un post de la comunidad sin documentación oficial ni pruebas verificables.",
+      "bullets": [
+        "Shrooms.md se describe como un “dosis” que recontextualiza el contexto del [[agente|agente]] para generar ideas nuevas.",
+        "Se menciona también MIXTURE.md, que se aplicaría al final o durante una sesión para estimular la creatividad.",
+        "El post cita un estudio de 1966 sobre psicodélicos y creatividad, sin vincularlo a una implementación concreta."
+      ],
+      "body": [
+        "Un mensaje publicado en Hacker News propone un archivo llamado Shrooms.md para “dosis” de creatividad en agentes de IA. Según el texto, al aplicar este archivo el agente recontextualiza su contexto y puede superar bloqueos o salidas poco inspiradas.",
+        "El mismo mensaje menciona una variante llamada MIXTURE.md, que se usaría al final de una sesión o durante ella para mediar la inspiración. No se incluye código, documentación ni pruebas de funcionamiento.",
+        "Para respaldar la idea, el post cita un estudio de 1966 sobre el uso de psicodélicos en la resolución creativa de problemas, aunque no se indica una relación directa con la herramienta propuesta."
+      ],
+      "why": "Entender estas propuestas ayuda a los lectores a distinguir entre ideas experimentales y soluciones consolidadas en el desarrollo de agentes de IA.",
+      "context": "En la comunidad de IA circulan frecuentemente conceptos que mezclan metáforas de psicodélicos con técnicas de prompting para mejorar la creatividad de los modelos.",
+      "watch": "Será necesario observar si aparecen implementaciones reales, código abierto o pruebas que validen la efectividad de Shrooms.md.",
+      "explain": {
+        "principiante": "Imagínate que le das a tu asistente virtual una “píldora” de ideas nuevas para que salga de la rutina y proponga cosas diferentes.",
+        "intermedio": "Shrooms.md pretende modificar el contexto interno del agente, similar a cambiar el prompt, para que el modelo genere respuestas más creativas y menos predecibles.",
+        "experto": "La propuesta sugiere una recontextualización dinámica del estado del modelo, lo que podría influir en la distribución de probabilidad de salida, aunque carece de validación empírica."
+      },
+      "concepts": [
+        "agente",
+        "llm",
+        "alucinacion"
+      ],
+      "sensitive": false,
+      "link": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-30T16:34:35.000Z",
+      "readMin": 2,
+      "originalTitle": "Shrooms.md – recreational drugs for your agent",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "link": "https://github.com/xraymemory/shrooms.md"
         }
       ],
       "fullArticle": true,
@@ -261,6 +365,59 @@
           "source": "The Verge",
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
           "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8f5e311dbe",
+      "schema": 2,
+      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
+      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
+        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
+        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
+      ],
+      "body": [
+        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
+        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
+        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
+      ],
+      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
+      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
+      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
+        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
+        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
+      },
+      "concepts": [
+        "modelo",
+        "latencia",
+        "token",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-29T15:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The latest AI news we announced in December 2026",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "The latest AI news we announced in December 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
         }
       ],
       "fullArticle": true,
@@ -466,59 +623,6 @@
           "source": "Xataka",
           "title": "Es oficial: el cartel que verás en las gasolineras a partir del 1 de enero para informar de los descuentos del diésel y la gasolina",
           "link": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8f5e311dbe",
-      "schema": 2,
-      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
-      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
-        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
-        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
-      ],
-      "body": [
-        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
-        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
-        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
-      ],
-      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
-      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
-      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
-      "explain": {
-        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
-        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
-        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
-      },
-      "concepts": [
-        "modelo",
-        "latencia",
-        "token",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-29T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "The latest AI news we announced in December 2026",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "The latest AI news we announced in December 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
         }
       ],
       "fullArticle": true,
@@ -2642,260 +2746,6 @@
         }
       ],
       "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r594b78570a",
-      "schema": 2,
-      "title": "Ingeniero de Anthropic sugiere que Claude pueda matar en ciertas situaciones",
-      "dek": "Un ingeniero de la empresa plantea la posibilidad de que su modelo de IA, Claude, tenga capacidad para matar bajo circunstancias específicas.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "Información extraída de una publicación en la comunidad de Hacker News, sin confirmación oficial de Anthropic.",
-      "bullets": [
-        "Un ingeniero de Anthropic comentó que Claude debería poder matar en algunos casos.",
-        "La afirmación se difundió a través de un hilo de Hacker News sin comunicado oficial de la empresa.",
-        "No se proporcionan detalles sobre los criterios o escenarios en los que se permitiría esa capacidad."
-      ],
-      "body": [
-        "Un ingeniero de Anthropic ha expresado, en un foro de Hacker News, que su [[llm|modelo de lenguaje]] Claude debería poder matar en determinadas circunstancias. La declaración no incluye ejemplos concretos ni justificaciones técnicas, y no ha sido confirmada por la compañía.",
-        "La publicación se limita a la opinión del ingeniero y no forma parte de un anuncio oficial ni de una política pública de Anthropic. Hasta el momento, no se ha divulgado información adicional sobre cómo se implementaría o regularía esa capacidad en el modelo."
-      ],
-      "why": "Este comentario plantea cuestiones éticas y de seguridad que interesan a quienes siguen el desarrollo de IA y su aplicación en entornos críticos.",
-      "context": "Claude es un modelo de lenguaje grande desarrollado por Anthropic, similar a otros LLM que pueden integrarse en [[agente|agentes]] autónomos. La capacidad de ejecutar acciones dañinas ha sido objeto de debate en la comunidad de IA.",
-      "watch": "Observar si Anthropic emite un comunicado oficial o si se desarrollan políticas que regulen dicha capacidad.",
-      "explain": {
-        "principiante": "Imagínate un robot que, según su creador, podría decidir hacer daño en situaciones especiales; eso es lo que sugiere el ingeniero sobre Claude.",
-        "intermedio": "El ingeniero propone que el modelo de lenguaje Claude, un LLM, tenga la opción de generar acciones letales bajo ciertas condiciones, lo que implica un control de salida potencialmente peligroso.",
-        "experto": "Esta postura sugiere una ampliación de la capacidad de acción de Claude, lo que podría requerir nuevas salvaguardas de alineación, auditoría y cumplimiento regulatorio para evitar usos indebidos."
-      },
-      "concepts": [
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-27T23:05:55.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-          "link": "https://twitter.com/nicodalporto/status/2137242152950452287"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r9c96e181c4",
-      "schema": 2,
-      "title": "Trump advierte a republicanos que la nueva restricción de chips podría desencadenar un conflicto en Taiwán",
-      "dek": "El expresidente envió un mensaje a legisladores advirtiendo que el control de exportación de chips podría llevar a una guerra, mientras China promete contraataques.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de TechCrunch basado en fuentes de Axios.",
-      "bullets": [
-        "Trump envió un mensaje a republicanos advirtiendo que los nuevos controles de exportación de chips podrían provocar la Tercera Guerra Mundial.",
-        "El mensaje critica el cambio de relaciones con China y afirma que un ataque a Taiwán se vuelve inevitable.",
-        "China respondió que tomará \"contramedidas resolutas\" ante la posible legislación."
-      ],
-      "body": [
-        "Según un mensaje enviado en nombre del expresidente Donald Trump, los recientes controles de exportación de chips podrían desencadenar un conflicto global, llegando a describirlo como una posible Tercera Guerra Mundial. El comunicado, enviado a legisladores republicanos durante las fiestas, contrasta con la declaración de Trump de firmar el proyecto de ley tras revisarlo.",
-        "En el mensaje, Trump señala que la relación con China ha pasado de \"paz, armonía, amistad y éxito\" a un escenario bélico en cuestión de minutos, y afirma que, mientras él era presidente, un ataque a Taiwán era impensable, pero ahora sería inevitable. China, por su parte, anunció que responderá con \"contramedidas resolutas\".",
-        "El proyecto de ley que regula la exportación de chips avanzados, impulsado por la preocupación por el acceso chino a tecnologías de IA, fue aprobado por unanimidad en ambas cámaras y entrará en vigor a menos que Trump lo veto antes de fin de año."
-      ],
-      "why": "Esta medida afecta a la cadena de suministro de semiconductores y a la seguridad geopolítica, temas clave para profesionales y estudiantes de IA que siguen la evolución de la regulación tecnológica.",
-      "context": "Los controles de exportación de chips buscan limitar el acceso de China a componentes críticos para IA. La presión se intensifica tras escándalos en la industria, como el de Jensen Huang de Nvidia.",
-      "watch": "Será importante observar si Trump veta la ley y cómo evolucionan las respuestas de China y de la industria de semiconductores.",
-      "explain": {
-        "principiante": "Imagina que un país decide no vender piezas clave de un coche a otro país; el mensaje de Trump dice que eso podría provocar una gran pelea entre ellos.",
-        "intermedio": "Los controles de exportación limitan la venta de chips avanzados usados en IA. Trump advierte que estas restricciones podrían escalar tensiones con China, que depende de esos componentes.",
-        "experto": "La legislación busca restringir la transferencia de tecnologías de IA de alto rendimiento, lo que podría afectar la competitividad de la industria de semiconductores y alterar el equilibrio geopolítico en torno a la capacidad de desarrollo de modelos de IA."
-      },
-      "concepts": [
-        "gpu",
-        "entrenamiento",
-        "inferencia"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-27T22:15:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1979778c05",
-      "schema": 2,
-      "title": "Barbie Typewriter E‑118 incluía cifrado secreto en los años 90",
-      "dek": "Mattel comercializó una máquina de escribir infantil que permitía codificar y descodificar mensajes mediante sustitución monoalfabética, función omitida del manual.",
-      "cat": "herramientas",
-      "importance": 1,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka que describe el funcionamiento del juguete.",
-      "bullets": [
-        "La Barbie Typewriter E‑118, fabricada por Mehano y vendida por Mattel, tenía un modo de cifrado monoalfabético con cuatro claves distintas.",
-        "El acceso a la función de codificación requería una combinación de teclas (SHIFT + LOCK + tecla resaltada) no documentada en el manual para niños.",
-        "El cifrado es estático durante el mensaje, a diferencia del Enigma, y se basa en sustitución simple que puede romperse con análisis de frecuencia."
-      ],
-      "body": [
-        "Mattel introdujo a finales de los noventa la Barbie Typewriter E‑118, una máquina de escribir electrónica de bajo coste diseñada para niños. Además de funciones habituales como espaciado y subrayado, el dispositivo incorporaba cuatro modos de cifrado monoalfabético, accesibles mediante una secuencia de teclas no descrita en el manual de usuario.",
-        "El cifrado, basado en sustitución monoalfabética (MASC), utilizaba cuatro alfabetos transpuestos diferentes. Para codificar o descodificar, el usuario debía seleccionar la clave correspondiente y pulsar simultáneamente tres teclas especiales. El mensaje cifrado se imprimía directamente en papel, y el proceso era reversible con la misma clave.",
-        "Aunque la función de cifrado estaba presente en todos los modelos electrónicos de la línea, Mattel la ocultó bajo la suposición de que no interesaría al público infantil femenino. El Cryptomuseum ha recuperado las instrucciones originales, permitiendo hoy recrear el método de encriptación."
-      ],
-      "why": "Esta curiosa combinación de juguete y criptografía muestra cómo tecnologías de cifrado simples pueden integrarse en productos de consumo. Resulta relevante para quienes estudian la historia de la seguridad y la difusión de conceptos criptográficos fuera del ámbito profesional.",
-      "context": "En la década de los 90, los juguetes electrónicos empezaron a incluir funciones más avanzadas, aunque rara vez se pensaba en la seguridad de la información. El cifrado monoalfabético es una de las técnicas más antiguas, conocida desde el cifrado César.",
-      "watch": "Será interesante observar si otros juguetes de la época incluían funcionalidades ocultas similares y cómo se documentan en archivos de coleccionistas.",
-      "explain": {
-        "principiante": "Imagina una caja de lápices de colores donde, al pulsar una combinación secreta, los colores cambian según un patrón fijo. Así, el mensaje escrito sale con letras diferentes, pero quien conoce la combinación puede volver a leerlo.",
-        "intermedio": "El dispositivo usa un cifrado de sustitución monoalfabético: cada letra del alfabeto se reemplaza por otra según una tabla fija. Hay cuatro tablas distintas, seleccionables mediante teclas especiales, y el proceso es reversible con la misma tabla.",
-        "experto": "Aunque el cifrado es estático y vulnerable a análisis de frecuencia, su integración en un juguete comercial ilustra la difusión temprana de conceptos criptográficos. Desde el punto de vista de la seguridad, la ausencia de rotación de claves lo hace trivial de romper, pero su descubrimiento aporta datos a la historia de la criptografía aplicada a productos de consumo."
-      },
-      "concepts": [
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-27T20:00:25.000Z",
-      "readMin": 3,
-      "originalTitle": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
-          "link": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8e170930ce",
-      "schema": 2,
-      "title": "Google añade guardrails a Gemini para proteger la criptografía",
-      "dek": "La compañía actualiza su política y los modelos Gemini Carbon y Neon para impedir que se usen en ataques a esquemas criptográficos ampliamente empleados.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de TechCrunch.",
-      "bullets": [
-        "Google modifica la política de uso de Gemini para prohibir explícitamente su empleo en vulnerar criptografía.",
-        "Los modelos Gemini Carbon y Neon recibirán restricciones técnicas que bloquean peticiones relacionadas con romper esquemas criptográficos.",
-        "La medida responde a discusiones con defensores de seguridad y al gobierno de EE. UU., y busca limitar falsos positivos sin afectar usos legítimos."
-      ],
-      "body": [
-        "Google ha anunciado la incorporación de nuevas guardrails en sus últimos modelos de [[ia-generativa|IA generativa]] Gemini, concretamente en las versiones Carbon y Neon. La empresa indica que estas restricciones evitan que los usuarios empleen los modelos para debilitar o romper esquemas criptográficos ampliamente utilizados.",
-        "La decisión se produce tras intensas conversaciones con expertos en seguridad y con autoridades estadounidenses, y tras la publicación de una declaración conjunta de grandes tecnológicas que promueven la transición a la criptografía post‑cuántica. Google también ha actualizado su política generativa, dejando claro que cualquier intento de reducir la seguridad criptográfica está prohibido.",
-        "Según Google, las nuevas limitaciones afectarán solo a solicitudes muy específicas, permitiendo que los desarrolladores sigan usando Gemini para portar código a criptografía post‑cuántica o para integrar bibliotecas de seguridad. La compañía reconoce la posibilidad de rechazos innecesarios y asegura que seguirá afinando los filtros para minimizar falsos positivos."
-      ],
-      "why": "Esta medida muestra cómo los proveedores de IA están abordando riesgos de seguridad emergentes, lo que es relevante para desarrolladores, investigadores y usuarios que dependen de Gemini. Entender estas guardrails ayuda a anticipar limitaciones en el uso de modelos generativos para tareas de seguridad.",
-      "context": "En diciembre de 2026, agencias de seguridad estadounidenses alertaron sobre posibles amenazas criptográficas derivadas de IA. Grandes empresas, incluida Google, se comprometieron a acelerar la adopción de criptografía post‑cuántica.",
-      "watch": "Será importante observar cómo Google ajusta los filtros de Gemini y si aparecen informes de falsos positivos o de evasión de las restricciones.",
-      "explain": {
-        "principiante": "Google ha puesto una especie de \"cierre de seguridad\" en su programa de IA Gemini, impidiendo que se use para intentar romper los candados digitales que protegen nuestras comunicaciones.",
-        "intermedio": "Se han añadido guardrails al modelo Gemini que bloquean peticiones que busquen vulnerar algoritmos criptográficos, siguiendo una política que prohíbe explícitamente ese tipo de uso.",
-        "experto": "Las actualizaciones de Gemini Carbon y Neon incorporan filtros de salida que detectan y rechazan consultas orientadas a debilitar supuestos de dureza criptográfica, alineándose con iniciativas de transición a criptografía post‑cuántica y con directrices gubernamentales."
-      },
-      "concepts": [
-        "guardrails",
-        "seguridad-ia",
-        "modelo",
-        "ia-generativa"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-27T19:32:22.000Z",
-      "readMin": 3,
-      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1aaf3cbed4",
-      "schema": 2,
-      "title": "El coste del seguro de deuda de IA alcanza un nivel récord",
-      "dek": "Según el Financial Times, el precio del seguro de deuda vinculado a proyectos de inteligencia artificial ha subido a su máximo histórico.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por el Financial Times y citada en Hacker News.",
-      "bullets": [
-        "El seguro de deuda para proyectos de IA ha registrado su mayor precio en los últimos años.",
-        "El aumento se refleja en los datos de primas publicados por varias aseguradoras especializadas.",
-        "El Financial Times señala que la tendencia podría influir en la financiación de iniciativas de IA."
-      ],
-      "body": [
-        "El Financial Times informa que el coste del seguro de deuda asociado a proyectos de inteligencia artificial ha alcanzado un nivel récord, superando las cotizaciones anteriores. La noticia se difundió a través de la comunidad de Hacker News, donde se destacó el dato como una señal del mercado.",
-        "Según el artículo, varias aseguradoras que cubren riesgos de deuda en el sector de IA han elevado sus primas, lo que ha llevado al nuevo máximo registrado. No se especifican las causas exactas del incremento, pero se menciona que el fenómeno forma parte de la evolución del mercado de seguros para tecnologías emergentes."
-      ],
-      "why": "Este dato es relevante para inversores y empresas que dependen de financiación mediante deuda para proyectos de IA, ya que afecta directamente al coste de asegurar esos riesgos.",
-      "context": "El seguro de deuda protege a los prestatarios contra la imposibilidad de pagar sus obligaciones, y su precio suele ajustarse según la percepción de riesgo del sector asegurado.",
-      "watch": "Será importante seguir la evolución de las primas y observar si otras aseguradoras adoptan precios similares en los próximos meses.",
-      "explain": {
-        "principiante": "Imagínate que pides un préstamo para comprar un coche y contratas un seguro que te cubra si no puedes pagar; ahora, ese seguro cuesta más porque el coche es muy avanzado y arriesgado.",
-        "intermedio": "El seguro de deuda de IA cubre el riesgo de impago de proyectos que utilizan inteligencia artificial; su precio ha subido al nivel más alto registrado, reflejando una mayor valoración del riesgo por parte de las aseguradoras.",
-        "experto": "El récord en las primas de seguros de deuda para IA indica una reevaluación del perfil de riesgo asociado a proyectos de IA, lo que podría encarecer la financiación mediante deuda y afectar la estructuración de capital en startups y grandes corporaciones del sector."
-      },
-      "concepts": [
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-27T19:28:49.000Z",
-      "readMin": 2,
-      "originalTitle": "AI debt insurance cost surges to record level",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "AI debt insurance cost surges to record level",
-          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
-        }
-      ],
-      "fullArticle": false,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
