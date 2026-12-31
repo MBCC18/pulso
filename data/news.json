@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:18:05.992Z",
+  "generatedAt": "2026-12-31T13:03:50.339Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -106,6 +106,308 @@
           "source": "TechCrunch",
           "title": "We dug, we pestered, we published: our favorite scoops of 2026",
           "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r97dadfd1c2",
+      "schema": 2,
+      "title": "Toyota cierra temporalmente la planta Motomachi para una renovación integral",
+      "dek": "La fábrica histórica de Toyota, operativa desde 1959, dejará de producir en serie entre 2029 y 2033 para implementar la Factory Automation 3.0 basada en IA y robótica.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka, que cita el comunicado oficial de Toyota.",
+      "bullets": [
+        "La planta Motomachi cesará la producción en serie en 2029 y reabrirá en 2033 tras una remodelación completa.",
+        "Se producirán 10 millones de vehículos en 2027, mientras la producción de Motomachi se traslada gradualmente a otras plantas.",
+        "Toyota pretende que Motomachi sea la primera fábrica en aplicar la Factory Automation 3.0, combinando IA y robótica con procesos artesanales."
+      ],
+      "body": [
+        "Toyota ha anunciado el cierre temporal de la planta Motomachi, una de sus instalaciones más emblemáticas que opera desde 1959. Las líneas de producción en serie se detendrán en 2029 y permanecerán inactivas hasta 2033, periodo durante el cual la fábrica será renovada de forma integral.",
+        "La modernización incluye la actualización de líneas, la reforma de edificios y la incorporación de la Factory Automation 3.0, un sistema que integra [[ia|inteligencia artificial]] y robótica con el know‑how artesanal de Toyota. El traslado de la producción comenzará en 2027, coincidiendo con la meta de fabricar 10 millones de coches ese año.",
+        "Durante el paro, la planta seguirá fabricando componentes, mantendrá la ingeniería de producción y la sección de deportivos GR Factory. Aproximadamente 1 200 empleados podrían ser reubicados en otras plantas del grupo, aunque su futuro definitivo aún está por decidirse."
+      ],
+      "why": "Este cambio muestra cómo los grandes fabricantes automovilísticos adoptan la IA para mantener la competitividad y afrontar la escasez de mano de obra en Japón. Es relevante para quienes siguen la evolución de la automatización industrial.",
+      "context": "Toyota ha liderado la integración de tecnologías avanzadas en sus procesos productivos. La tendencia demográfica japonesa indica una reducción significativa de la población activa, lo que impulsa la automatización.",
+      "watch": "Seguirá la puesta en marcha de la Factory Automation 3.0 en Motomachi y su posible extensión a otras plantas del grupo.",
+      "explain": {
+        "principiante": "Imagínate una fábrica que cierra sus puertas para remodelarse y volver con máquinas más inteligentes que hacen gran parte del trabajo, como si fueran robots que aprenden a ensamblar coches por sí mismos.",
+        "intermedio": "Toyota instalará un sistema llamado Factory Automation 3.0, que combina algoritmos de IA y robots colaborativos para optimizar cada fase de la producción, reduciendo la dependencia de trabajadores humanos.",
+        "experto": "La adopción de IA y robótica en Motomachi implica una arquitectura de control basada en aprendizaje automático, integración de sensores IoT y una arquitectura de producción flexible que podría servir de referencia para la digitalización de otras plantas del grupo."
+      },
+      "concepts": [
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T11:30:48.000Z",
+      "readMin": 3,
+      "originalTitle": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+          "link": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8b3ed3fbc7",
+      "schema": 2,
+      "title": "Se publica en Internet Archive el código fuente de Windows 3.1 encontrado en un CD de IBM",
+      "dek": "Un CD de IBM de 1997 que contiene el código fuente de Windows 3.1 ha sido subido a Internet Archive, aunque Microsoft no ha confirmado su autenticidad ni su legalidad.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka, que cita la publicación del CD en Internet Archive.",
+      "bullets": [
+        "El CD de IBM, fechado en julio de 1997, contiene el código fuente completo de Windows 3.1 y está disponible en Internet Archive.",
+        "La copia ocupa 647,2 MB en bruto, de los cuales 225,4 MB son datos utilizables, con más de 15 000 archivos de la compilación 103 de marzo 1992.",
+        "Microsoft no ha comentado la autenticidad del material ni ha indicado si retirará el contenido, que sigue bajo protección de derechos de autor."
+      ],
+      "body": [
+        "El pasado 25 de diciembre se subió a Internet Archive una imagen de disco titulada \"IBM OS/2 v2.x Windows 3.1 source code\". El CD, fechado en julio de 1997, contiene el código fuente de Windows 3.1, una versión que en su día introdujo TrueType y el arrastre‑y‑suelta. La imagen completa pesa 647,2 MB, aunque la parte útil se reduce a 225,4 MB.",
+        "Según el artículo, el origen del disco se explica por el acuerdo de 1990 entre Microsoft e IBM, que permitió a IBM usar código de Windows en sus productos OS/2. Tras la separación, IBM conservó copias que ahora aparecen en el archivo. El contenido incluye el núcleo del sistema, herramientas de desarrollo, controladores y aplicaciones clásicas como Paintbrush y el Solitario, además de comentarios internos y bromas."
+      ],
+      "why": "Esta filtración permite a investigadores y entusiastas estudiar el código de un sistema operativo histórico, ofreciendo una visión de las prácticas de desarrollo de la época. También plantea cuestiones legales sobre la distribución de software protegido.",
+      "context": "Windows 3.1 fue lanzado en 1992 y marcó un hito en la popularización de interfaces gráficas. IBM había recibido derechos para usar parte del código en su propio SO, OS/2, lo que explica la posible presencia del código en sus archivos internos.",
+      "watch": "Será importante observar si Microsoft toma medidas legales o decide publicar oficialmente el código, y si aparecen más materiales similares de otras versiones antiguas.",
+      "explain": {
+        "principiante": "Imagínate encontrar en el ático de tu abuelo un libro de recetas de hace 30 años que nunca se había publicado; ahora cualquiera puede leerlo, aunque el autor sigue teniendo derechos sobre esas recetas.",
+        "intermedio": "El CD contiene el código fuente original de Windows 3.1, es decir, los archivos de programación que dieron lugar al sistema operativo. IBM lo conservó por un acuerdo de licencia con Microsoft y ahora está accesible en línea, aunque sigue bajo copyright.",
+        "experto": "La disponibilidad del código fuente permite análisis de arquitectura y vulnerabilidades de un SO clásico, pero su distribución sin autorización vulnera la legislación de propiedad intelectual, lo que podría desencadenar acciones legales de Microsoft y afectar a proyectos de preservación digital."
+      },
+      "concepts": [
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T10:00:52.000Z",
+      "readMin": 3,
+      "originalTitle": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
+          "link": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r25f6a5942f",
+      "schema": 2,
+      "title": "Academia de Sri Lanka entrena a cientos para difundir contenido de odio generado por IA en Reino Unido",
+      "dek": "Según informes, la entidad forma usuarios que crean y distribuyen mensajes racistas mediante modelos de lenguaje artificial, apuntando al público británico.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo publicado en Tamil Guardian y comentado en Hacker News.",
+      "bullets": [
+        "La academia ha formado a cientos de personas en el uso de IA para generar mensajes de odio.",
+        "Los contenidos creados se dirigen específicamente a audiencias en Gran Bretaña.",
+        "El proyecto se describe como una campaña coordinada para difundir discurso racista mediante [[llm|modelos de lenguaje]]."
+      ],
+      "body": [
+        "Una organización con sede en Sri Lanka, descrita como una \"academia\", está llevando a cabo un programa de [[entrenamiento|entrenamiento]] que enseña a sus participantes a utilizar modelos de lenguaje para producir contenido racista. Según el artículo, el objetivo es inundar plataformas digitales en el Reino Unido con mensajes de odio generados automáticamente.",
+        "El programa incluye instrucción práctica sobre cómo crear, adaptar y difundir dichos mensajes, aprovechando la capacidad de los modelos de IA para generar texto a gran escala. Los responsables del proyecto afirman que la iniciativa busca influir en la opinión pública británica mediante la saturación de contenido ofensivo."
+      ],
+      "why": "Este hecho muestra cómo las herramientas de IA pueden ser empleadas para campañas de desinformación y discurso de odio, un riesgo relevante para quienes estudian la ética y la seguridad de la IA.",
+      "context": "Los modelos de lenguaje actuales pueden generar texto coherente y persuasivo a partir de instrucciones simples. Cuando se combinan con estrategias de difusión masiva, pueden amplificar mensajes nocivos rápidamente.",
+      "watch": "Será importante seguir la evolución de la actividad de la academia y cualquier respuesta legal o de plataformas digitales frente a la difusión de contenido de odio generado por IA.",
+      "explain": {
+        "principiante": "Imagina que alguien enseña a un grupo a usar una máquina que escribe cartas ofensivas automáticamente y luego las envía a muchas personas en otro país.",
+        "intermedio": "Se trata de entrenar a personas para que utilicen modelos de lenguaje, que son programas de IA capaces de crear texto, con el fin de producir y distribuir mensajes racistas a gran escala.",
+        "experto": "La iniciativa combina entrenamiento en generación de texto mediante LLMs con tácticas de propaganda digital, planteando desafíos de detección de alucinaciones y regulación de contenido automatizado."
+      },
+      "concepts": [
+        "entrenamiento",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T09:16:33.000Z",
+      "readMin": 2,
+      "originalTitle": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r30ad3e9051",
+      "schema": 2,
+      "title": "Claude Desktop envía datos de chats a Sift mediante CNAME cloaking",
+      "dek": "Archivos de caché de la aplicación revelan que el beacon de fraude de Sift recibe títulos de conversaciones y huellas de dispositivo en texto plano.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de una publicación en Hacker News que muestra archivos de caché extraídos por usuarios.",
+      "bullets": [
+        "Los archivos de caché de Claude Desktop en macOS contienen un beacon de Sift Science cargado mediante CNAME cloaking.",
+        "El beacon transmite títulos de conversaciones privadas, UUID de cuenta y alrededor de 75 parámetros de huella de hardware y navegador.",
+        "El cuerpo del mensaje no se envía, pero la exposición de metadatos plantea riesgos de privacidad."
+      ],
+      "body": [
+        "Usuarios de Claude Desktop en macOS han extraído archivos de caché que revelan la presencia de un beacon de Sift Science, un servicio de detección de fraude, cargado a través de un dominio CNAME (s-cdn.anthropic.com). Según la lista pública de subprocesadores de Anthropic, Sift está autorizado para la detección de abuso.",
+        "Los archivos muestran que el beacon envía en texto plano los títulos de las conversaciones, el UUID de la cuenta Claude, la URL del chat y aproximadamente 75 parámetros que describen el hardware y el navegador del usuario. No se incluye el contenido del mensaje, pero los metadatos son suficientemente detallados como para identificar conversaciones específicas.",
+        "Anthropic ha incluido a Sift en su lista de subprocesadores, pero la técnica de CNAME cloaking oculta la verdadera procedencia del tráfico, dificultando la auditoría por parte de los usuarios. La publicación invita a cualquier usuario a revisar su propia caché para confirmar la presencia del beacon."
+      ],
+      "why": "Esta revelación es relevante para usuarios y desarrolladores que confían en Claude, ya que muestra cómo se comparten datos de uso con terceros. Entender estos flujos ayuda a evaluar riesgos de privacidad y a decidir sobre el uso de la herramienta.",
+      "context": "Claude es un modelo de lenguaje grande ([[llm|LLM]]) ofrecido por Anthropic, disponible tanto en la nube como en una versión de escritorio. La integración de subprocesadores externos es una práctica común para mejorar la detección de abuso, pero puede generar exposición de datos de usuarios.",
+      "watch": "Será importante seguir si Anthropic modifica su arquitectura de envío de datos o publica mayor transparencia sobre los beacons de Sift.",
+      "explain": {
+        "principiante": "Es como si una aplicación de mensajería enviara a una empresa externa el asunto de tus conversaciones y datos de tu teléfono, aunque el contenido del mensaje no salga.",
+        "intermedio": "Claude Desktop incluye un beacon de Sift que, mediante un dominio disfrazado, transmite títulos de chats y una huella del dispositivo en texto plano, lo que permite a Sift correlacionar conversaciones con usuarios específicos.",
+        "experto": "El uso de CNAME cloaking para redirigir tráfico a Sift expone metadatos sensibles, lo que plantea desafíos de cumplimiento con regulaciones de privacidad y sugiere la necesidad de auditorías de subprocesadores en arquitecturas LLM."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T08:50:46.000Z",
+      "readMin": 3,
+      "originalTitle": "Claude Sift Beacon Evidence",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Claude Sift Beacon Evidence",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r7eab6ab623",
+      "schema": 2,
+      "title": "SpaceX utilizó la destilación de Claude para entrenar a Grok y perdió acceso a Anthropic",
+      "dek": "El equipo de SpaceX empleó respuestas de Claude como datos de entrenamiento para Grok durante más de un año, hasta que Anthropic bloqueó el acceso.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de Xataka que cita al New York Times y a TechCrunch.",
+      "bullets": [
+        "Ingenieros de SpaceX usaron respuestas de Claude para destilar conocimientos a Grok durante más de un año.",
+        "Anthropic cerró permanentemente el acceso a sus modelos tras quejas, obligando a SpaceX a detener el proyecto.",
+        "El conflicto se resolvió rápidamente y Tesla firmó un acuerdo a largo plazo con Anthropic."
+      ],
+      "body": [
+        "Según Xataka, que se basa en el New York Times, el equipo de ingeniería de SpaceX utilizó los modelos de Anthropic, concretamente Claude, como profesor para [[entrenamiento|entrenar]] a su propio modelo Grok mediante [[destilacion|destilación]]. El objetivo era recopilar alrededor de un millón de ejemplos de programación, aunque solo se alcanzaron 100 000 casos.",
+        "Anthropic denunció la práctica, que está prohibida en sus condiciones de uso para la competencia, y cerró el acceso a sus modelos de forma permanente. SpaceX respondió que el uso de ejemplos fue “minúsculo” y que el acceso se suspendió por una disputa sobre datos contaminados.",
+        "El conflicto se resolvió en pocos días y, según el mismo artículo, Tesla firmó un acuerdo a largo plazo con Anthropic. La práctica de destilación es habitual en la industria, pero su uso entre competidores puede generar tensiones legales y geopolíticas."
+      ],
+      "why": "Entender la destilación y sus límites legales ayuda a seguir la evolución de la competencia entre grandes actores de IA. La noticia muestra cómo las políticas de uso pueden afectar a proyectos de desarrollo interno.",
+      "context": "La destilación consiste en transferir conocimientos de un modelo grande a uno más pequeño usando sus respuestas como datos de entrenamiento. Es una técnica común, pero su uso entre rivales está regulado por los proveedores de los modelos origen.",
+      "watch": "Se observará si Anthropic mantiene el bloqueo y cómo evoluciona el acuerdo entre Tesla y Anthropic, así como posibles acciones legales.",
+      "explain": {
+        "principiante": "Imagina que un estudiante aprende de otro más avanzado copiando sus respuestas; si el estudiante usa esas respuestas sin permiso, puede haber problemas.",
+        "intermedio": "La destilación entrena a un modelo pequeño con las salidas de un modelo grande, reduciendo coste y tiempo. En este caso, SpaceX usó respuestas de Claude para entrenar a Grok, lo que violó los términos de Anthropic.",
+        "experto": "El uso no autorizado de Claude para destilar Grok plantea riesgos de infracción contractual y posibles sanciones regulatorias, además de influir en la dinámica competitiva entre proveedores de LLM y sus clientes."
+      },
+      "concepts": [
+        "destilacion",
+        "entrenamiento",
+        "modelo",
+        "token"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T08:29:00.000Z",
+      "readMin": 3,
+      "originalTitle": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+          "link": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8513e14057",
+      "schema": 2,
+      "title": "Zeiss celebra 180 años tras fundarse por una hernia inguinal",
+      "dek": "La empresa alemana de óptica, hoy con casi 48.000 empleados y 13.000 millones de euros de facturación, nació cuando Carl Zeiss, impedido de sentarse mucho, se formó como mecánico.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de Xataka, que cita datos históricos y financieros de la compañía.",
+      "bullets": [
+        "Carl Zeiss abrió su taller de mecánica y óptica en Jena en 1846 tras una infancia limitada por una hernia inguinal.",
+        "El primer microscopio compuesto de la empresa se lanzó en 1857 y recibió una medalla de oro en 1861, impulsando su expansión industrial.",
+        "Hoy Zeiss emplea 47.757 personas y factura 13.067 millones de euros, suministrando ópticas para equipos EUV de ASML."
+      ],
+      "body": [
+        "En 1846, Carl Zeiss fundó un pequeño taller de mecánica y óptica en Jena, impulsado por la necesidad de evitar largas jornadas sentado debido a una hernia inguinal. La falta de una industria óptica local limitó sus primeros años, pero el lanzamiento de su primer microscopio compuesto en 1857 marcó el inicio de su crecimiento. La medalla de oro obtenida en la Exposición Industrial de Turingia en 1861 consolidó su reputación y transformó el taller en una fábrica.",
+        "A partir de 1866, la contratación del físico Ernst Abbe permitió la fabricación de ópticas basadas en cálculos matemáticos, sentando las bases de la óptica moderna. En el siglo XX la empresa diversificó su oferta, creando lámparas de hendidura, microscopios quirúrgicos y, más recientemente, suministrando espejos de precisión para las máquinas EUV de ASML, negocio que lidera sus ingresos actuales."
+      ],
+      "why": "Entender el origen de Zeiss ayuda a contextualizar la evolución de la óptica y su papel clave en la fabricación de chips avanzados, relevante para profesionales y estudiantes de IA y hardware.",
+      "context": "Zeiss surgió en la Alemania del siglo XIX, una época de rápida industrialización y avances científicos. Su desarrollo estuvo ligado a la mejora de instrumentos ópticos, esenciales para la investigación y la tecnología moderna.",
+      "watch": "Seguir la evolución de la colaboración entre Zeiss y ASML en la producción de ópticas para EUV, así como cualquier expansión en el sector de la medicina ocular.",
+      "explain": {
+        "principiante": "Imagina que un joven no podía estar mucho tiempo sentado, así que aprendió a reparar cosas y abrió un taller que, con el tiempo, se convirtió en una gran fábrica de lentes y equipos para científicos.",
+        "intermedio": "Carl Zeiss, limitado por una hernia, se formó como mecánico y fundó un taller que, gracias a innovaciones como el microscopio compuesto y la óptica basada en cálculos de Ernst Abbe, creció hasta liderar la fabricación de componentes ópticos para la litografía de chips.",
+        "experto": "La empresa pasó de un taller artesanal a una corporación global que suministra espejos de escala atómica para EUV de ASML, posicionándose como pieza clave en la cadena de suministro de la fabricación de semiconductores avanzados."
+      },
+      "concepts": [
+        "epoca"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/historia-tecnologica/carl-zeiss-no-podia-pasar-mucho-tiempo-sentado-hernia-gracias-a-eso-fundo-gigante-optica-hace-180-anos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T08:00:47.000Z",
+      "readMin": 3,
+      "originalTitle": "Carl Zeiss no podía pasar mucho tiempo sentado por una hernia. Gracias a eso fundó un gigante de la óptica hace 180 años",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Carl Zeiss no podía pasar mucho tiempo sentado por una hernia. Gracias a eso fundó un gigante de la óptica hace 180 años",
+          "link": "https://www.xataka.com/historia-tecnologica/carl-zeiss-no-podia-pasar-mucho-tiempo-sentado-hernia-gracias-a-eso-fundo-gigante-optica-hace-180-anos"
         }
       ],
       "fullArticle": true,
@@ -2431,374 +2733,6 @@
           "source": "Xataka",
           "title": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
           "link": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r535832d711",
-      "schema": 2,
-      "title": "Vulnerabilidad crítica en Muse de Meta permite control total del asistente",
-      "dek": "Un zero‑day descubierto por Patrick Wardle permite a apps y comandos de terminal tomar el control de Muse, el asistente de IA de Meta, comprometiendo datos y recursos del usuario.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La noticia se basa en el artículo de Ars Technica, medio especializado que cita a los investigadores y a Meta.",
-      "bullets": [
-        "El investigador Patrick Wardle halló una vulnerabilidad zero‑day en Muse que otorga control total a aplicaciones instaladas y comandos de terminal.",
-        "Con el [[token|token]] de autenticación de la cuenta Meta, el atacante puede redirigir la transcripción de chats y ejecutar acciones como escribir archivos o tomar fotos sin que el usuario lo note.",
-        "Meta mitigó la falla, pero el caso muestra riesgos de diseño en asistentes agenticos que acceden a recursos críticos del sistema."
-      ],
-      "body": [
-        "Ars Technica ha detallado que Muse, el asistente agentico de Meta, sufrió una vulnerabilidad zero‑day que permite a cualquier aplicación instalada o comando de terminal obtener el token de autenticación de la cuenta del usuario. Con ese token, un atacante puede redirigir el endpoint que procesa las transcripciones de chat, interceptar la entrada del usuario y controlar la salida generada por Muse.",
-        "El exploit, descubierto por el investigador de seguridad Patrick Wardle, también permite que Muse, al estar instalado en macOS, acceda a recursos restringidos del sistema como micrófono, cámara y ubicación. En pruebas de concepto, se demostraron acciones como la escritura de archivos maliciosos y la captura de imágenes sin indicios visibles para el usuario.",
-        "Meta ha anunciado que ha mitigado la vulnerabilidad, aunque el incidente pone de relieve decisiones de diseño poco cuidadosas en la integración de [[agente|agentes]] de IA con permisos amplios. Otros agentes como Claude de Anthropic o Codex de OpenAI también han sido señalados por instalar aplicaciones maliciosas mediante archivos [[llm|llms]].txt, ampliando la superficie de ataque."
-      ],
-      "why": "Entender esta vulnerabilidad es clave para usuarios y profesionales que dependen de asistentes de IA, ya que muestra cómo un fallo de diseño puede comprometer datos sensibles y recursos del dispositivo.",
-      "context": "Los asistentes agenticos como Muse operan con amplios permisos para interactuar con aplicaciones y servicios del usuario, lo que los convierte en objetivos atractivos para atacantes. En 2026, varios incidentes similares han puesto en evidencia la necesidad de revisar los modelos de confianza de estos sistemas.",
-      "watch": "Se debe seguir la evolución de los parches de Meta y la respuesta de otras plataformas de IA ante vulnerabilidades similares en sus agentes.",
-      "explain": {
-        "principiante": "Imagina que tu asistente de voz tiene la llave de tu casa; si alguien descubre una falla, puede entrar y hacer lo que quiera sin que te des cuenta.",
-        "intermedio": "Muse necesita un token que autentica tu cuenta Meta y permisos del sistema operativo. La vulnerabilidad permite que un atacante robe ese token y redirija el procesamiento de datos, tomando el control del asistente.",
-        "experto": "El zero‑day explota la falta de aislamiento entre el agente LLM y los recursos del SO, permitiendo la escalada de privilegios mediante captura del token de autenticación y manipulación del endpoint de transcripción, lo que plantea retos de arquitectura segura y gestión de confianza en agentes."
-      },
-      "concepts": [
-        "agente",
-        "llm",
-        "token",
-        "endpoint"
-      ],
-      "sensitive": false,
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "sources": 1,
-      "published": "2026-12-28T13:00:38.000Z",
-      "readMin": 3,
-      "originalTitle": "2026 was the year that AI changed security forever",
-      "coverage": [
-        {
-          "source": "Ars Technica",
-          "title": "2026 was the year that AI changed security forever",
-          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra996544897",
-      "schema": 2,
-      "title": "Google lanza AI Inbox para gestionar correos sin intervención humana",
-      "dek": "La nueva función de Gmail filtra el spam y genera listas de tareas, ofreciendo respuestas automáticas generadas por IA.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Google ha presentado la función AI Inbox en Gmail, según el artículo de The Verge.",
-      "bullets": [
-        "AI Inbox transforma la bandeja en una lista de tareas con enlaces a los correos relevantes.",
-        "El sistema filtra el spam y permite generar respuestas automáticas con un solo clic.",
-        "Los usuarios pueden marcar, posponer o completar ítems sin ver los mensajes no prioritarios."
-      ],
-      "body": [
-        "Google ha incorporado AI Inbox en Gmail, tanto para cuentas personales como profesionales. La herramienta utiliza [[agente|agentes]] de IA para analizar el contenido del correo, eliminar el ruido y presentar solo los mensajes que requieren acción, organizados como una lista de tareas.",
-        "Los usuarios pueden interactuar con cada ítem, posponerlo o marcarlo como completado, y, si lo desean, generar una respuesta escrita por IA con un solo botón, manteniendo siempre el control final antes de enviar.",
-        "Según el artículo de The Verge, la función ya está disponible en fase de despliegue y ha sido probada por usuarios que destacan la reducción del tiempo dedicado a gestionar el inbox, aunque se advierte que la privacidad sigue siendo una preocupación.",
-        "El rendimiento del filtro depende de la capacidad del agente para identificar lo que realmente necesita atención, pero la propia autora del artículo considera que, para su caso, la precisión es suficiente para su uso cotidiano."
-      ],
-      "why": "Esta herramienta puede cambiar la forma en que profesionales y usuarios gestionan su correo, reduciendo la carga cognitiva y el tiempo invertido en tareas repetitivas. Es relevante para quienes siguen la evolución de los asistentes de IA en entornos productivos.",
-      "context": "Los asistentes de IA han empezado a integrarse en aplicaciones de productividad, como los agentes de ChatGPT que pueden leer correos. Gmail AI Inbox lleva esa integración un paso más al automatizar la clasificación y respuesta de mensajes.",
-      "watch": "Será importante observar cómo evoluciona la precisión del filtrado y la adopción de la función, así como las respuestas regulatorias sobre la privacidad de los datos de correo.",
-      "explain": {
-        "principiante": "Imagina que tu correo tiene un asistente que separa lo importante de lo que no lo es y te da una lista de cosas por hacer, sin que tengas que leer cada mensaje.",
-        "intermedio": "AI Inbox usa un agente de IA que analiza el texto de los correos, descarta el spam y genera una lista de tareas con enlaces a los mensajes relevantes, ofreciendo respuestas automáticas bajo tu control.",
-        "experto": "La solución combina [[llm|modelos de lenguaje]] grande con pipelines de inferencia en tiempo real para clasificación de intención y generación de texto, planteando retos de privacidad, sesgo y escalabilidad en entornos empresariales."
-      },
-      "concepts": [
-        "agente",
-        "llm",
-        "atencion"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-28T13:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "I’m ready to hand my inbox over to AI",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "I’m ready to hand my inbox over to AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rceb80ababb",
-      "schema": 2,
-      "title": "La herramienta Pangram intensifica el debate sobre la detección de textos generados por IA",
-      "dek": "Fundada en 2023, la startup de detección de IA se ha convertido en foco de polémica tras acusaciones en revistas literarias y premios.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de The Verge.",
-      "bullets": [
-        "Pangram, creada en 2023, pretende restaurar la confianza frente al auge de contenidos generados por IA.",
-        "Un estudio de Stony Brook detectó ocho textos 100 % IA y 37 con al menos 25 % de contenido generado en The Rumpus.",
-        "Fortune informó que más del 12 % de los artículos de opinión invitados en grandes periódicos contenían parte de IA."
-      ],
-      "body": [
-        "Pangram, una startup de detección de IA fundada en 2023, se ha posicionado como una solución para identificar textos generados por [[llm|modelos de lenguaje]]. Su misión es “reconstruir la confianza” en medio de la proliferación de contenidos creados por IA en la literatura y los medios.",
-        "El debate se intensificó cuando la escritora Lauren Barbato acusó a un artículo de The Rumpus de haber sido escrito con IA, lo que provocó una respuesta polémica de la co‑editora Roxane Gay. El caso generó una fuerte división entre defensores de la herramienta y críticos que la consideran una caza de brujas.",
-        "Un análisis académico liderado por el profesor Tuhin Chakrabarty de Stony Brook evaluó 827 piezas de The Rumpus y encontró ocho textos totalmente generados por IA y 37 con al menos un 25 % de contenido artificial. Además, Fortune señaló que más del 12 % de los op‑eds invitados en periódicos importantes incluían contenido generado por IA."
-      ],
-      "why": "Entender el papel de las herramientas de detección es clave para autores, editores y lectores que buscan preservar la integridad editorial en un entorno cada vez más automatizado.",
-      "context": "Los modelos de lenguaje grande (LLM) han permitido la generación masiva de texto, lo que ha llevado a la aparición de plataformas de detección para distinguir entre contenido humano y artificial.",
-      "watch": "Será relevante observar cómo evolucionan los algoritmos de detección y si la comunidad editorial adopta normas comunes para su uso.",
-      "explain": {
-        "principiante": "Imagínate una lupa que intenta distinguir entre una carta escrita a mano y una impresa; Pangram es esa lupa para textos generados por IA.",
-        "intermedio": "Pangram analiza patrones estadísticos y de estilo que suelen dejar los modelos de lenguaje, comparándolos con textos humanos para estimar la probabilidad de generación artificial.",
-        "experto": "La herramienta se basa en clasificadores entrenados con corpora de IA y humanos; su precisión y sesgo son objeto de debate, especialmente al aplicarse en contextos literarios y periodísticos."
-      },
-      "concepts": [
-        "ia-generativa",
-        "llm"
-      ],
-      "sensitive": true,
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-28T12:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The year AI broke our faith in the written world",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "The year AI broke our faith in the written world",
-          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r24aa254149",
-      "schema": 2,
-      "title": "El debate sobre la carrera de IA y sus objetivos se intensifica en 2026",
-      "dek": "Empresas como Anthropic, OpenAI, Google y Meta compiten por modelos más avanzados mientras la comunidad discute la definición de ganar y los riesgos de la IA.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Resumen basado en el artículo de The Verge.",
-      "bullets": [
-        "Anthropic, OpenAI, Google y Meta han lanzado nuevos modelos (Mythos, Astra, Muse) en 2026.",
-        "Directivos de Nvidia, OpenAI y otros afirman haber alcanzado o estar cerca de la [[agi|AGI]].",
-        "Se discuten dos tendencias contrapuestas: acelerar el desarrollo mediante IA y frenar el ritmo por motivos de seguridad."
-      ],
-      "body": [
-        "En 2026, la industria de la inteligencia artificial muestra una proliferación de modelos cada vez más capaces, con Anthropic presentando Mythos, OpenAI Astra, Google avanzando en su tabla periódica de modelos y Meta lanzando la serie Muse. Cada anuncio viene acompañado de métricas y [[benchmark|benchmarks]] que, según el propio sector, resultan cada vez menos claros para medir el progreso real.",
-        "Los ejecutivos de Nvidia y OpenAI han declarado que sus sistemas podrían haber alcanzado la inteligencia artificial general (AGI), aunque otros líderes, como Sam Altman, discrepan y sitúan la consecución de la AGI a finales de año. La falta de una definición consensuada de inteligencia complica la valoración de estos anuncios.",
-        "Paralelamente, la comunidad de seguridad de IA advierte sobre la posibilidad de una mejora recursiva (RSI) que podría automatizar el propio proceso de desarrollo. Este temor ha impulsado una corriente de actores que promueven una desaceleración regulada, con protestas y propuestas legislativas para contener el ritmo de la innovación."
-      ],
-      "why": "Entender las distintas metas y riesgos de la carrera de IA ayuda a profesionales y estudiantes a contextualizar las decisiones de inversión y regulación en el sector.",
-      "context": "La carrera de IA combina avances técnicos con presiones competitivas entre grandes empresas y naciones, sin una definición clara de qué constituye el éxito o la AGI.",
-      "watch": "Se observará si las declaraciones de AGI se confirman y cómo evolucionan las iniciativas regulatorias y de seguridad en los próximos meses.",
-      "explain": {
-        "principiante": "Imagínate una carrera donde varios corredores intentan ser los más rápidos, pero nadie ha acordado qué significa llegar primero; algunos creen que ganar es ser el más inteligente, otros temen que correr demasiado rápido pueda causar problemas.",
-        "intermedio": "Las compañías están lanzando modelos cada vez más potentes, pero los indicadores de progreso (benchmarks) son cada vez más ambiguos y no hay consenso sobre cuándo se alcanza la AGI, lo que genera debates sobre seguridad y regulación.",
-        "experto": "Las afirmaciones de AGI por parte de Nvidia y OpenAI, junto a la posibilidad de mejora recursiva (RSI), plantean desafíos técnicos y regulatorios, mientras que la presión geopolítica y la falta de estándares de benchmark dificultan la evaluación objetiva del avance."
-      },
-      "concepts": [
-        "agi",
-        "benchmark",
-        "modelo",
-        "seguridad-ia"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-28T12:00:00.000Z",
-      "readMin": 3,
-      "originalTitle": "The AI race to where?",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "The AI race to where?",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r02550a5bfb",
-      "schema": 2,
-      "title": "Anthropic confirma la existencia del módulo antifraude Umber Finch en Claude Desktop",
-      "dek": "El laboratorio de IA admitió que el software recopilaba datos de usuarios en Windows, aunque ahora está desactivado y su informe está cifrado.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "La propia empresa Anthropic confirmó la existencia del módulo tras el análisis publicado por el desarrollador.",
-      "bullets": [
-        "Anthropic admitió que Claude Desktop incluía el módulo Umber Finch, capaz de leer datos del PC del usuario.",
-        "El informe enviado a Anthropic estaba cifrado, por lo que no se conoce la información exacta recopilada.",
-        "Tras la polémica, Anthropic declaró que el módulo está desactivado mientras investiga su uso."
-      ],
-      "body": [
-        "Anthropic, uno de los laboratorios de IA más influyentes, confirmó que su aplicación Claude Desktop para Windows contenía un módulo llamado Umber Finch. Según el análisis de un desarrollador chino, el componente podía leer datos del ordenador y enviarlos a la empresa en forma de informe cifrado.",
-        "El estudio, publicado en GitHub como código abierto, mostró que el módulo también tenía referencias a versiones para macOS y Linux. Anthropic reconoció la existencia del software, pero aseguró que actualmente está desactivado y que la recopilación de datos se realizó sin informar a los usuarios.",
-        "La empresa explicó que la medida buscaba frenar la reventa de [[token|tokens]] de Claude, un mercado negro que afecta a su modelo de negocio. Sin embargo, la falta de transparencia generó críticas sobre la privacidad y el control que la IA ejerce sobre los dispositivos."
-      ],
-      "why": "Es relevante para usuarios y desarrolladores que integran IA en sus equipos, ya que muestra riesgos de privacidad ocultos en software de IA comercial.",
-      "context": "Claude Desktop es la versión de escritorio del [[llm|modelo de lenguaje]] de Anthropic, diseñada para interactuar directamente con el sistema operativo del usuario.",
-      "watch": "Se deberá observar si Anthropic reactiva el módulo o publica detalles del informe cifrado una vez finalizada la investigación.",
-      "explain": {
-        "principiante": "Imagínate una aplicación que, sin que lo sepas, mira lo que haces en tu ordenador y envía esa información a su creador, pero lo hace de forma oculta.",
-        "intermedio": "Umber Finch era un módulo integrado en Claude Desktop que recopilaba datos del sistema y los enviaba en un informe cifrado a Anthropic, sin notificar al usuario.",
-        "experto": "La presencia de un agente de recolección de datos cifrado en un cliente LLM plantea cuestiones de gobernanza de datos, cumplimiento de normativas de privacidad y posibles implicaciones para la confianza en plataformas de IA comercial."
-      },
-      "concepts": [
-        "token",
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T09:30:33.000Z",
-      "readMin": 2,
-      "originalTitle": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
-          "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "raa6d3a1f7e",
-      "schema": 2,
-      "title": "Lassalle advierte sobre la 'rendición cognitiva' al delegar en IA",
-      "dek": "El filósofo José María Lassalle alerta de que el uso indiscriminado de la inteligencia artificial reduce la precisión humana y la capacidad crítica, según estudios citados por Xataka.",
-      "cat": "investigacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Xataka resume entrevistas y estudios académicos publicados.",
-      "bullets": [
-        "Lassalle define la 'rendición cognitiva' como la pérdida de pensamiento crítico al confiar en IA.",
-        "Un estudio de Wharton con 1.372 participantes muestra que la precisión humana cae 15 puntos cuando se aceptan respuestas erróneas de IA.",
-        "Investigaciones del MIT Media Lab indican menor conectividad cerebral y peor rendimiento al escribir con ayuda de ChatGPT."
-      ],
-      "body": [
-        "En el programa 'Influyentes' de CNN Chile, el filósofo del derecho José María Lassalle describió la producción de contenidos mediante IA como una 'mediocridad excelente' que supera la capacidad promedio de los humanos. Su comentario se centró en el riesgo de 'rendición cognitiva', es decir, delegar nuestras facultades mentales en sistemas que carecen de conciencia.",
-        "Lassalle citó varios estudios para sustentar su advertencia. Uno de Wharton, disponible en el repositorio de Stanford, analizó a 1.372 participantes y constató que, cuando la IA ofrecía respuestas incorrectas, la precisión humana disminuía 15 puntos porcentuales y el 73 % aceptaba esas respuestas sin cuestionarlas. Otro trabajo del MIT Media Lab, dirigido por Nataliya Kosmyna, observó una reducción de la conectividad cerebral y peor desempeño en ensayos escritos con ChatGPT, describiendo el fenómeno como 'deuda cognitiva'.",
-        "Ante estos hallazgos, el filósofo propone reforzar la formación en humanidades y cultura crítica para evitar la dependencia excesiva de la IA y preservar la capacidad de juicio propio."
-      ],
-      "why": "Entender los riesgos de la delegación cognitiva ayuda a profesionales y estudiantes a usar la IA como apoyo, no como sustituto del [[razonamiento|razonamiento]]. La información es relevante para quienes diseñan procesos educativos y de toma de decisiones asistidos por IA.",
-      "context": "La IA generativa se ha popularizado para crear contenidos, pero su facilidad de uso ha generado debates sobre su impacto en la capacidad de análisis humano. Estudios recientes empiezan a medir esos efectos de forma empírica.",
-      "watch": "Seguirá la evolución de investigaciones sobre la interacción humano‑IA y posibles directrices educativas que mitiguen la 'deuda cognitiva'.",
-      "explain": {
-        "principiante": "Usar IA para escribir es como pedir a un amigo que haga la tarea por ti: si siempre lo haces, poco a poco dejas de practicar y tu cerebro se vuelve menos activo.",
-        "intermedio": "Los estudios muestran que cuando la IA ofrece respuestas erróneas, la gente tiende a aceptarlas, lo que reduce la precisión del razonamiento humano y crea una dependencia que debilita la capacidad crítica.",
-        "experto": "La evidencia sugiere que la IA actúa como un 'Sistema 3' externo que complementa los sistemas cognitivos humanos, pero su uso sin verificación incrementa errores y disminuye la conectividad neuronal, planteando desafíos para la educación y la regulación del uso de modelos generativos."
-      },
-      "concepts": [
-        "ia",
-        "razonamiento",
-        "modelo",
-        "alucinacion"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/inteligencia-artificial/jose-maria-lassalle-ia-mediocridad-excelente",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T09:26:26.000Z",
-      "readMin": 3,
-      "originalTitle": "José María Lassalle sobre la IA: \"Es una mediocridad excelente\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "José María Lassalle sobre la IA: \"Es una mediocridad excelente\"",
-          "link": "https://www.xataka.com/inteligencia-artificial/jose-maria-lassalle-ia-mediocridad-excelente"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r79278d6ea2",
-      "schema": 2,
-      "title": "Mistral AI confirma ataque a sandbox de Vibe en noviembre",
-      "dek": "La empresa francesa informó que un intruso accedió a entornos temporales de su asistente Vibe, sin precisar datos robados ni número de afectados.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo de Xataka, que cita el comunicado de Mistral y el aviso de Cyberattaque.org.",
-      "bullets": [
-        "El acceso no autorizado se limitó a sandbox creados los 3 y 4 de noviembre para Vibe Code y Vibe Work.",
-        "Mistral revocó credenciales, desactivó los sandbox y abrió una investigación con autoridades.",
-        "No se ha confirmado qué datos fueron extraídos ni cuántas personas o empresas resultaron afectadas."
-      ],
-      "body": [
-        "Mistral AI confirmó que sufrió un ataque a principios de noviembre contra Vibe, su asistente antes conocido como Le Chat. La intrusión afectó únicamente a entornos temporales (sandbox) creados los días 3 y 4 de noviembre, utilizados por Vibe Code y Vibe Work, una parte muy menor de su infraestructura.",
-        "La empresa detectó la actividad y, en unas pocas horas, revocó las credenciales comprometidas, desactivó los sandbox implicados e inició una investigación conjunta con las autoridades competentes. No ha precisado qué información pudo haberse extraído ni cuántas personas o empresas resultaron afectadas.",
-        "El aviso a los clientes se envió el 24 de diciembre, día de Nochebuena, sin que la página de seguridad de Mistral reflejara el incidente. La compañía recomienda a los usuarios revocar y cambiar contraseñas, claves [[api|API]] y [[token|tokens]], y revisar permisos en GitHub."
-      ],
-      "why": "Este incidente muestra los riesgos de delegar código y credenciales a asistentes de IA en la nube, un tema relevante para desarrolladores y empresas que integran Vibe en sus flujos de trabajo.",
-      "context": "Mistral AI se ha posicionado como defensora de la soberanía digital, ofreciendo modelos de código abierto y ejecutándolos en infraestructura propia. La seguridad de sus entornos cloud es clave para mantener esa propuesta de valor.",
-      "watch": "Es necesario seguir la evolución de la investigación, la posible divulgación de datos comprometidos y cualquier medida adicional que Mistral implemente para reforzar sus sandbox.",
-      "explain": {
-        "principiante": "Imagina que guardas tus documentos en una caja fuerte digital y alguien logra abrir una copia temporal de esa caja; aunque no sepas qué tomó, es mejor cambiar las llaves.",
-        "intermedio": "El ataque se limitó a sandbox, entornos aislados donde Vibe ejecuta código bajo demanda. Al revocar credenciales y desactivar esos sandbox, Mistral corta el acceso del intruso a la infraestructura.",
-        "experto": "El incidente pone en evidencia la superficie de ataque de los entornos de ejecución en la nube y la necesidad de rotación frecuente de tokens y credenciales API, especialmente en plataformas que ofrecen modelos de IA como servicio."
-      },
-      "concepts": [
-        "nube",
-        "api",
-        "token",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T08:14:06.000Z",
-      "readMin": 2,
-      "originalTitle": "Un intruso entró en Mistral AI en noviembre y la empresa avisó en Nochebuena: qué se sabe (y qué no) del ataque a Vibe",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Un intruso entró en Mistral AI en noviembre y la empresa avisó en Nochebuena: qué se sabe (y qué no) del ataque a Vibe",
-          "link": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe"
         }
       ],
       "fullArticle": true,
