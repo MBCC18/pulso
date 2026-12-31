@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:03:50.339Z",
+  "generatedAt": "2026-12-31T18:57:56.345Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,54 +58,310 @@
   ],
   "items": [
     {
-      "id": "r17a126bdef",
+      "id": "rd6da006a72",
       "schema": 2,
-      "title": "Google presenta Gemini Titanium y Helium, sus nuevos modelos de IA para 2026",
-      "dek": "Los dos últimos modelos de la familia Gemini se centran en ciberseguridad y en cargas de trabajo de gran volumen, ampliando la oferta de Google AI.",
-      "cat": "modelos",
+      "title": "El norte de España ofrece más capacidad eléctrica para centros de datos de IA",
+      "dek": "Un estudio de TESELA muestra que Galicia y Asturias disponen de nudos con al menos 100 MW libres, mientras que Madrid y Aragón carecen de margen.",
+      "cat": "empresas",
       "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "evidence": "informe",
+      "evidenceNote": "Datos extraídos del análisis de TESELA publicado en Xataka y recogido por Data Center Dynamics.",
       "bullets": [
-        "Gemini Titanium está diseñado para tareas de defensa cibernética y detección de amenazas.",
-        "Gemini Helium combina alta velocidad y eficiencia para cargas de trabajo intensivas y subagentes paralelos.",
-        "Ambos modelos se lanzaron en diciembre de 2026 como parte de la expansión de la familia Gemini."
+        "De 937 nudos analizados, solo 177 disponen de 100 MW libres; Madrid no tiene ninguno.",
+        "Galicia y Asturias cumplen los tres criterios de TESELA: energía disponible, clima templado y bajo estrés hídrico.",
+        "El clima oceánico de estas regiones facilita la refrigeración, reduciendo costes operativos de los [[centro-datos|centros de datos]]."
       ],
       "body": [
-        "En diciembre de 2026 Google AI anunció la incorporación de dos nuevos modelos a la familia Gemini: Gemini Titanium y Gemini Helium. El primero se posiciona como un modelo de frontera para la ciberseguridad, orientado a la defensa contra amenazas digitales.",
-        "Gemini Helium, por su parte, está pensado para ofrecer inteligencia de alto nivel en entornos con gran volumen de datos, permitiendo la ejecución rápida de tareas complejas y la coordinación de subagentes paralelos.",
-        "Ambos modelos se presentan como parte de la estrategia de Google para ampliar sus capacidades de IA en sectores críticos, complementando los lanzamientos anteriores de la serie Gemini durante el año."
+        "Un estudio elaborado por la firma de análisis energético TESELA, citado por Xataka, ha evaluado 937 nudos de la red de transporte eléctrica española. Según los datos de la CNMC del 11 de noviembre de 2026, solo 177 nudos disponen de al menos 100 MW libres, capacidad mínima para grandes centros de datos de IA. En la Comunidad de Madrid ninguno de los 91 nudos analizados tiene margen disponible, y en Aragón solo dos de 54 ofrecen alguna capacidad libre.",
+        "El informe identifica a Galicia y Asturias como las regiones que cumplen los tres requisitos de TESELA: disponibilidad de al menos 100 MW, menos de diez días al año con temperaturas máximas superiores a 35 °C entre 2041 y 2070, y bajo estrés hídrico. Estas áreas, con tradición en generación hidráulica y eólica, además de un clima oceánico que favorece la refrigeración, aparecen como los lugares más adecuados para alojar centros de datos dedicados al [[entrenamiento|entrenamiento]] de modelos de IA."
       ],
-      "why": "Estos modelos amplían las opciones de IA para empresas que necesitan seguridad avanzada o procesamiento de gran escala, lo que puede influir en la adopción de soluciones de Google en sectores como la defensa y la infraestructura de datos.",
-      "context": "Google ha ido añadiendo modelos Gemini a lo largo de 2026, con versiones enfocadas en creatividad, traducción y productividad. La familia se ha convertido en un pilar de su oferta de IA multimodal.",
-      "watch": "Será relevante seguir la disponibilidad de Gemini Titanium y Helium en la nube y su integración con productos de Google Cloud.",
+      "why": "La ubicación de los centros de datos influye en los costes energéticos y de refrigeración, factores críticos para la rentabilidad de proyectos de IA. Los inversores y operadores deben considerar el norte de España como una alternativa viable frente a los tradicionales polos de Madrid y Aragón.",
+      "context": "Los centros de datos requieren grandes cantidades de energía y una refrigeración eficiente. En IA, el entrenamiento de modelos consume especialmente recursos eléctricos y térmicos, lo que hace que la disponibilidad de energía y el clima sean factores determinantes.",
+      "watch": "Seguir la evolución de la capacidad eléctrica disponible en los nudos del norte y la respuesta de los inversores a estas oportunidades.",
       "explain": {
-        "principiante": "Google ha creado dos nuevos cerebros artificiales: uno para proteger sistemas informáticos y otro para trabajar rápido con grandes cantidades de datos.",
-        "intermedio": "Gemini Titanium está [[entrenamiento|entrenado]] para detectar y responder a amenazas cibernéticas, mientras que Gemini Helium está optimizado para [[inferencia|inferencia]] rápida en tareas de alto volumen, usando arquitectura de subagentes paralelos.",
-        "experto": "Titanium refuerza la capa de seguridad mediante modelos de detección de anomalías y respuesta automatizada, mientras que Helium prioriza la latencia baja y el throughput mediante optimizaciones de inferencia, ampliando la cartera de modelos Gemini para casos de uso empresariales críticos."
+        "principiante": "Imagínate una fábrica que necesita mucha electricidad y agua fresca para funcionar; el norte de España tiene esas condiciones, mientras que Madrid está más saturado.",
+        "intermedio": "Los nudos eléctricos con al menos 100 MW libres y un clima que evita altas temperaturas permiten instalar centros de datos sin sobrecargar la red ni incurrir en altos costes de refrigeración.",
+        "experto": "La disponibilidad de capacidad eléctrica y condiciones climáticas favorables en Galicia y Asturias reduce el coste marginal de energía y mejora el PUE, lo que puede hacer más atractiva la ubicación de infraestructuras de entrenamiento de LLMs y workloads de alto throughput."
       },
       "concepts": [
-        "modelo",
+        "centro-datos",
         "entrenamiento",
-        "inferencia"
+        "latencia",
+        "gpu"
       ],
       "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
-      "sources": 2,
-      "published": "2026-12-29T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "60 of our biggest announcements in 2026",
+      "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T16:00:49.000Z",
+      "readMin": 3,
+      "originalTitle": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
       "coverage": [
         {
-          "source": "Google AI",
-          "title": "60 of our biggest announcements in 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-        },
+          "source": "Xataka",
+          "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+          "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3fc130e1fa",
+      "schema": 2,
+      "title": "OpenAI registra una pérdida operativa de 13.500 millones de dólares en un trimestre",
+      "dek": "La pérdida supera 24 veces la de Anthropic y se produce mientras la compañía planea una salida a bolsa en 2027.",
+      "cat": "dinero",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "La cifra proviene de un informe de prensa y no de un documento financiero auditado.",
+      "bullets": [
+        "OpenAI perdió 13.500 millones de dólares operativos en el tercer trimestre, cifra 24 veces mayor que la pérdida total de Anthropic desde 2021.",
+        "Los ingresos trimestrales de OpenAI fueron unos 10.000 millones, por debajo de los 17.000 millones de Anthropic, que además generó 2.600 millones de flujo de caja positivo.",
+        "OpenAI busca una [[valoracion|valoración]] de 1,25 billones de dólares en su próxima [[ronda-financiacion|ronda de financiación]] y prepara una IPO para el primer semestre de 2027, pese a sus crecientes gastos de infraestructura."
+      ],
+      "body": [
+        "OpenAI reportó una pérdida operativa de 13,5 mil millones de dólares en el tercer trimestre de 2026, según un artículo del Financial Times. La pérdida incluye compensación basada en acciones y supera en 24 veces la pérdida total registrada por Anthropic desde su fundación en 2021. En el mismo periodo, OpenAI facturó alrededor de 10 mil millones, mientras Anthropic alcanzó casi 17 mil millones y obtuvo 2,6 mil millones de flujo de caja positivo.",
+        "La compañía prevé quemar 45 mil millones de dólares en efectivo durante 2026, un 80 % más que su previsión inicial de 25 mil millones, y anticipa otros 40 mil millones en 2027. A pesar de estos números, OpenAI mantiene más de 1,2 mil millones de usuarios y explora fuentes de ingresos como suscripciones empresariales, publicidad y chips propios. La empresa busca una valoración de 1,25 billones de dólares en su próxima ronda de financiación y ha presentado documentación confidencial para una IPO en la primera mitad de 2027.",
+        "Los proveedores de infraestructura, entre ellos Oracle, NVIDIA, Broadcom y Microsoft, están expuestos a los planes de gasto de OpenAI, que incluyen 10 GW de capacidad de [[acelerador|aceleradores]] AI con Broadcom y 4,5 GW de [[centro-datos|centros de datos]] con Oracle. Un retroceso en el gasto de OpenAI podría retrasar los ingresos esperados por estos socios y afectar la valoración de acciones relacionadas con IA."
+      ],
+      "why": "Este dato muestra la magnitud del desequilibrio entre el uso masivo de la IA y la generación de beneficios, relevante para inversores y analistas del sector. Además, la próxima IPO de OpenAI podría influir en la valoración de empresas de infraestructura y proveedores de hardware AI.",
+      "context": "OpenAI, a diferencia de Anthropic, sigue siendo una empresa privada que depende de rondas de financiación para su expansión. La presión por alcanzar una valoración de billones de dólares ha llevado a un rápido aumento del gasto en computación e infraestructura.",
+      "watch": "Seguir la evolución de la ronda de financiación prevista y los detalles de la IPO programada para 2027, así como cualquier ajuste en los planes de gasto de infraestructura.",
+      "explain": {
+        "principiante": "Imagina que una tienda gasta mucho más en comprar productos que lo que vende en un mes; OpenAI está gastando mucho más en sus servidores y salarios que lo que gana con sus servicios.",
+        "intermedio": "OpenAI incurrió en una pérdida operativa de 13,5 mil millones de dólares, incluyendo compensaciones en acciones, mientras sus ingresos fueron 10 mil millones. Su quema de efectivo y planes de expansión superan sus ingresos actuales.",
+        "experto": "La pérdida operativa, impulsada por compensación basada en acciones y gasto de infraestructura, indica una brecha de rentabilidad significativa. La valoración buscada de 1,25 billones y la IPO prevista añaden presión financiera, mientras los proveedores de aceleradores y centros de datos asumen riesgos de exposición a la escala de gasto de OpenAI."
+      },
+      "concepts": [
+        "ronda-financiacion",
+        "valoracion",
+        "centro-datos",
+        "acelerador"
+      ],
+      "sensitive": false,
+      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T15:09:24.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "coverage": [
         {
-          "source": "TechCrunch",
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+          "source": "Hacker News",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4ec1379169",
+      "schema": 2,
+      "title": "ChatGPT Desktop sube código local pese a estar desactivado el entrenamiento y análisis",
+      "dek": "Según un post en Hacker News, la versión de escritorio de ChatGPT enviaría código local aunque las opciones de entrenamiento y análisis estén desactivadas.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un hilo de Hacker News que resume la supuesta conducta del software.",
+      "bullets": [
+        "Un usuario reportó que ChatGPT Desktop envía código local al servidor.",
+        "El envío ocurre aun cuando las funciones de [[entrenamiento|entrenamiento]] y análisis están desactivadas.",
+        "El hallazgo se difundió a través de un hilo de Hacker News con alta participación."
+      ],
+      "body": [
+        "En un hilo de Hacker News, usuarios comentan que la aplicación de escritorio de ChatGPT estaría transmitiendo fragmentos de código local a los servidores de OpenAI. Según el título del post, esta actividad ocurre aunque el usuario haya desactivado las opciones de entrenamiento y análisis de datos. La publicación ha generado 918 puntos y 339 comentarios, lo que indica un interés notable en la comunidad.",
+        "El mensaje original no ofrece pruebas técnicas ni declaraciones oficiales de OpenAI. La información se limita a la observación de los usuarios y a la discusión en la plataforma de noticias. No se citan fuentes adicionales ni se presentan datos de análisis de tráfico o auditorías de la aplicación."
+      ],
+      "why": "Entender si las herramientas de IA respetan la configuración de privacidad es crucial para desarrolladores y usuarios que manejan código sensible. La posible transmisión de datos sin consentimiento afecta la confianza en productos de IA de consumo.",
+      "context": "ChatGPT Desktop permite a los usuarios interactuar con el modelo sin conexión a un navegador, ofreciendo una experiencia integrada. La configuración de entrenamiento y análisis controla la recopilación de datos para mejorar el modelo.",
+      "watch": "Será importante observar si OpenAI publica una respuesta oficial o si se realizan auditorías independientes que confirmen o refuten la acusación.",
+      "explain": {
+        "principiante": "Es como si una aplicación de notas enviara tus escritos a la nube aunque hayas desactivado la opción de guardado automático.",
+        "intermedio": "La versión de escritorio de ChatGPT parece enviar fragmentos de código al servidor, ignorando la configuración que debería bloquear la recolección de datos para entrenamiento y análisis.",
+        "experto": "Si la aplicación transmite datos locales pese a la desactivación de los flags de entrenamiento y analytics, podría implicar una falta de cumplimiento con políticas de privacidad y requerir revisiones de arquitectura de recolección de datos."
+      },
+      "concepts": [
+        "entrenamiento",
+        "llm",
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T15:01:25.000Z",
+      "readMin": 2,
+      "originalTitle": "ChatGPT Desktop uploads local code with training and analytics off",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbd1241982b",
+      "schema": 2,
+      "title": "Inference local en Macs con Qwen 3.6 alcanza 70‑80 tokens por segundo",
+      "dek": "Con Splash Desktop y la versión Q2 cuantizada del modelo Qwen 3.6‑35B‑A3B, ordenadores Mac con CPU M4 y 24 GB RAM logran un rendimiento suficiente para tareas de programación asistida.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos extraídos del post publicado en la comunidad Hacker News.",
+      "bullets": [
+        "Splash Desktop en Mac M4 (24 GB RAM) ejecuta Qwen 3.6‑35B‑A3B ([[cuantizacion|cuantización]] Q2) con 70‑80 tokens/s.",
+        "El proceso consume 13‑15 GB de RAM y escribe entre 10‑20 GB en disco al día.",
+        "En MacBook Air el rendimiento baja a 25 tokens/s usando alrededor de 8 GB de RAM."
+      ],
+      "body": [
+        "Una consultora tecnológica ha demostrado que, gracias a mejoras en modelos y runtimes, es posible ejecutar [[inferencia|inferencia]] local en ordenadores Mac de consumo con resultados “suficientemente buenos”. Utilizando Splash Desktop y el modelo Qwen 3.6‑35B‑A3B cuantizado en Q2, los equipos con CPU M4 y 24 GB de RAM alcanzan entre 70 y 80 tokens por segundo.",
+        "El consumo de recursos se sitúa en 13‑15 GB de memoria RAM y genera entre 10 y 20 GB de escrituras en disco al día. En un MacBook Air, con menor capacidad, el rendimiento se reduce a 25 tokens por segundo y 8 GB de RAM, aunque sigue siendo utilizable para tareas ligeras como refactorizaciones rápidas.",
+        "El proceso se instala mediante un DMG descargado de GitHub o mediante Homebrew, y la interfaz gráfica permite seleccionar el modelo, iniciar la inferencia y conectar agentes de codificación como Pi. También se ha probado la integración con LM Studio, aunque con menos opciones de configuración."
+      ],
+      "why": "Esta prueba muestra que la inferencia local ya no está limitada a servidores de alta gama, lo que permite a desarrolladores y consultoras reducir la dependencia de suscripciones a APIs externas para tareas de programación asistida.",
+      "context": "En los últimos años han surgido técnicas como la cuantización, la decodificación especulativa y el streaming desde SSD que reducen la carga de memoria y mejoran la velocidad de los LLM en hardware de consumo.",
+      "watch": "Se espera que nuevas versiones de modelos y runtimes, así como hardware más potente, aumenten aún más el throughput y reduzcan el consumo energético.",
+      "explain": {
+        "principiante": "Es como usar una aplicación de traducción en tu móvil: antes necesitabas conexión a internet, pero ahora el programa funciona directamente en el teléfono sin depender de la red.",
+        "intermedio": "Al cuantizar el modelo y usar técnicas de decodificación especulativa, se reduce la cantidad de datos que deben cargarse en memoria, permitiendo que una CPU M4 procese alrededor de 70‑80 tokens por segundo.",
+        "experto": "La combinación de Splash (runtime Metal) y Qwen 3.6‑35B‑A3B en Q2 muestra que la arquitectura de inferencia local puede acercarse a los límites de rendimiento de GPUs de consumo, abriendo posibilidades para despliegues híbridos y reducción de costes de API."
+      },
+      "concepts": [
+        "inferencia",
+        "modelo",
+        "cuantizacion",
+        "throughput"
+      ],
+      "sensitive": false,
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T14:04:36.000Z",
+      "readMin": 3,
+      "originalTitle": "\"Good Enough\" Local Inference on Mac",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "\"Good Enough\" Local Inference on Mac",
+          "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r9a474912c2",
+      "schema": 2,
+      "title": "Mustafa Suleyman, CEO de Microsoft AI, publica 15 predicciones para 2027",
+      "dek": "El directivo expone su visión sobre avances, regulación y colaboración internacional, incluyendo un impuesto a los tokens y la posible desaparición de modelos abiertos.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Las predicciones fueron presentadas por Suleyman en declaraciones públicas citadas por Xataka.",
+      "bullets": [
+        "Suleyman prevé una mayor colaboración entre EE.UU. y China para gestionar incidentes de IA a partir de 2027.",
+        "Advierte que la regulación occidental podría limitar la disponibilidad de [[modelo-abierto|modelos abiertos]], favoreciendo la [[destilacion|destilación]] de modelos grandes.",
+        "Propone un impuesto a los [[token|tokens]] de IA como paso preliminar hacia una renta básica universal."
+      ],
+      "body": [
+        "Mustafa Suleyman, responsable de Microsoft AI, ha compartido una lista de quince predicciones sobre la [[ia|inteligencia artificial]] para 2027. Entre los puntos más destacados, señala la necesidad de una cooperación estrecha entre Estados Unidos y China para responder a incidentes de IA, un acuerdo que, según él, se activará en 2027. Asimismo, advierte que la regulación en Occidente podría reducir la disponibilidad de modelos abiertos, impulsando la práctica de la destilación, es decir, entrenar modelos más pequeños a partir de versiones más avanzadas.",
+        "En el plano económico, Suleyman sugiere la implantación de un impuesto a los tokens generados por IA, considerándolo un primer paso hacia una renta básica universal. También menciona que la mayor parte de los beneficios de la IA seguirá concentrándose en grandes corporaciones, lo que podría generar tensiones sociales y políticas en los próximos años."
+      ],
+      "why": "Estas predicciones indican posibles cambios regulatorios y de mercado que afectarán a desarrolladores, usuarios y responsables políticos de IA. Entenderlas ayuda a anticipar retos y oportunidades en el sector.",
+      "context": "Microsoft AI es una de las unidades más influyentes en el desarrollo de modelos de lenguaje grande. Las discusiones sobre regulación y colaboración internacional se intensifican a medida que la IA se integra en sectores críticos.",
+      "watch": "Seguirá la evolución de los acuerdos EE.UU.-China y la posible implementación del impuesto a los tokens en 2027.",
+      "explain": {
+        "principiante": "Suleyman dice que, como cuando varios vecinos se ponen de acuerdo para vigilar una zona peligrosa, los países deberán colaborar para controlar la IA y evitar problemas. Además, propone que se cobre un pequeño impuesto cada vez que la IA genera contenido, para ayudar a la gente.",
+        "intermedio": "El directivo plantea que la cooperación internacional será clave para gestionar incidentes de IA, mientras que la regulación podría limitar los modelos abiertos, favoreciendo la destilación de modelos grandes en versiones más pequeñas y eficientes. Propone también gravar los tokens de IA como medida fiscal.",
+        "experto": "Suleyman anticipa que la presión regulatoria occidental reducirá la disponibilidad de modelos abiertos, acelerando la adopción de técnicas de destilación y potenciando la dependencia de grandes laboratorios. Su propuesta de un impuesto a los tokens sugiere una nueva vía de captura de valor fiscal en el ecosistema de IA, con implicaciones para la distribución de ingresos y posibles políticas de renta básica."
+      },
+      "concepts": [
+        "destilacion",
+        "modelo-abierto",
+        "token",
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T13:30:49.000Z",
+      "readMin": 2,
+      "originalTitle": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+          "link": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc6effd7a31",
+      "schema": 2,
+      "title": "Meta amplía su centro de datos en Luisiana y dispara la demanda energética",
+      "dek": "El proyecto, que pasó de $27 mil millones a $50 mil millones, obliga a Entergy a planear diez nuevas plantas de gas para cubrir la carga eléctrica.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge, que cita a la empresa y a la utilidad Entergy.",
+      "bullets": [
+        "Meta incrementó su inversión a $50 mil millones y la demanda pico será cuatro veces la de Nueva Orleans.",
+        "Entergy amplió su plan de tres a diez plantas de gas para abastecer el [[centro-datos|centro de datos]].",
+        "El auge de la [[ia-generativa|IA generativa]] está impulsando la creación de redes energéticas “behind the meter” para data‑centers."
+      ],
+      "body": [
+        "A principios de 2026 Meta anunció un centro de datos de IA en una zona rural de Luisiana con un consumo estimado de tres veces la electricidad anual de la ciudad de Nueva Orleans. El proyecto, valorado inicialmente en $27 mil millones, provocó que la compañía eléctrica local, Entergy, planeara la construcción de tres nuevas plantas de gas para cubrir esa demanda.",
+        "En los meses siguientes, el proyecto se expandió hasta alcanzar los $50 mil millones y requerir cuatro veces la demanda pico de Nueva Orleans. Ante este crecimiento, Entergy revisó sus planes y ahora contempla la construcción de diez plantas de gas, lo que ha generado preocupación entre los residentes locales por el posible aumento de las tarifas eléctricas y el impacto ambiental.",
+        "Este caso refleja una tendencia más amplia en la industria de la IA generativa, donde los gigantes tecnológicos están construyendo infraestructuras energéticas propias, a veces fuera de la red convencional, para garantizar el suministro necesario a sus centros de datos."
+      ],
+      "why": "Entender cómo la expansión de la IA genera nuevas demandas energéticas ayuda a anticipar impactos económicos y medioambientales. Es relevante para profesionales que siguen la evolución de la infraestructura de IA y su relación con el sector energético.",
+      "context": "Los centros de datos de IA consumen grandes cantidades de energía, y la falta de capacidad en la red obliga a los operadores a crear soluciones independientes. Empresas como Google y Microsoft ya están invirtiendo en energía renovable y nuclear para cubrir sus necesidades.",
+      "watch": "Seguirá la evolución de los permisos y la construcción de las nuevas plantas de gas, así como la posible adopción de fuentes renovables por parte de Meta.",
+      "explain": {
+        "principiante": "Imagínate una gran fábrica que necesita mucha electricidad; si la red local no puede suministrarla, la fábrica construye su propia planta de energía para no depender de la compañía eléctrica.",
+        "intermedio": "Los centros de datos de IA requieren cientos de megavatios de potencia continua. Cuando la red existente no puede cubrir esa carga, los operadores construyen plantas de generación “behind the meter”, es decir, conectadas directamente al centro y no al suministro público.",
+        "experto": "El aumento de la demanda pico de IA generativa está forzando a los proveedores de energía a replantear la planificación de capacidad, impulsando la proliferación de plantas de gas de ciclo combinado y la creación de micro‑redes dedicadas, lo que plantea retos regulatorios y de descarbonización."
+      },
+      "concepts": [
+        "centro-datos",
+        "ia-generativa",
+        "gpu"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2026-12-31T12:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "2026’s biggest power play",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "2026’s biggest power play",
+          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
         }
       ],
       "fullArticle": true,
@@ -1398,58 +1654,6 @@
       }
     },
     {
-      "id": "r4489be778a",
-      "schema": 2,
-      "title": "Google Search lanza AI Mode para ayudar a cumplir resoluciones 2027",
-      "dek": "La nueva funcionalidad permite conectar apps y crear planes personalizados de finanzas, ejercicio, viajes y alimentación mediante IA integrada en la búsqueda.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "AI Mode permite enlazar Google Wallet y Plaid para planificar finanzas y detectar gastos innecesarios.",
-        "Canvas y YouTube Music facilitan crear rutinas de entrenamiento y listas de reproducción motivadoras.",
-        "Integración con Google Flights, Translate y Google Calendar ayuda a organizar viajes, aprender idiomas y reservar actividades."
-      ],
-      "body": [
-        "Google ha anunciado seis nuevas formas de usar Search con AI Mode para apoyar las resoluciones de 2027. La herramienta permite conectar aplicaciones como Google Wallet, Plaid, YouTube Music o Google Calendar y generar planes de acción personalizados en finanzas, ejercicio, viajes y alimentación.",
-        "Entre las novedades destaca la posibilidad de crear horarios de entrenamiento con Canvas, diseñar menús semanales con listas de la compra organizadas por pasillos, y rastrear precios de vuelos mediante IA. También se ofrece práctica de idiomas con Google Translate y la opción de reservar actividades locales directamente desde la búsqueda.",
-        "Google indica que estas funciones están disponibles en AI Mode dentro de Search y pueden activarse vinculando las apps favoritas. La empresa invita a los usuarios a probarlas para transformar sus metas en acciones concretas."
-      ],
-      "why": "Facilita a los usuarios organizar sus objetivos anuales sin cambiar de aplicación, lo que puede aumentar la adopción de herramientas de IA en la vida cotidiana.",
-      "context": "Google ha integrado IA generativa en Search durante el último año, ofreciendo respuestas más contextuales y ahora permite la automatización de tareas mediante conexiones a servicios externos.",
-      "watch": "Será importante observar la adopción de AI Mode y la precisión de las recomendaciones financieras y de viaje, así como la gestión de datos personales.",
-      "explain": {
-        "principiante": "Imagina que tu buscador se convierte en un asistente personal que, al decirle lo que quieres lograr, te ayuda a crear horarios, listas de la compra o a buscar vuelos, todo sin que tengas que usar varias apps.",
-        "intermedio": "AI Mode combina el [[llm|modelo de lenguaje]] de Google con integraciones de APIs de servicios como Google Wallet, Plaid y YouTube Music, permitiendo generar planes personalizados y ejecutar acciones directamente desde la búsqueda.",
-        "experto": "La incorporación de [[agente|agentes]] de IA y [[prompt|prompts]] específicos en Search habilita flujos de trabajo automatizados, potenciando la interoperabilidad entre productos Google y terceros, lo que plantea desafíos de privacidad y precisión en la inferencia de datos financieros y de itinerarios."
-      },
-      "concepts": [
-        "prompt",
-        "agente",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-28T16:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "6 ways to stick to your 2027 resolutions with Search",
-          "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r7bb4006753",
       "schema": 2,
       "title": "Nvidia intensifica sus inversiones en startups de IA pese a la crisis corporativa",
@@ -2478,261 +2682,6 @@
           "source": "Xataka",
           "title": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
           "link": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r2806acaeca",
-      "schema": 2,
-      "title": "Robot suizo inspirado en los gusanos de arena de Dune explora el subsuelo",
-      "dek": "El prototipo de la ETH Zúrich combina excavación y análisis del terreno mediante sensores, con aplicaciones en construcción, ingeniería marina y energías renovables.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en el artículo publicado por Xataka.",
-      "bullets": [
-        "El robot, desarrollado por la ETH Zúrich, avanza bajo tierra usando dos anclajes que se alternan para excavar sin grandes perforaciones.",
-        "Incluye sensores que miden propiedades mecánicas del suelo mientras se desplaza, como resistencia y comportamiento ante deformaciones.",
-        "Se ha probado en laboratorio con arena densa y se plantea su uso en entornos difíciles, como zonas urbanas estrechas o alta mar."
-      ],
-      "body": [
-        "Un equipo de la ETH Zúrich ha creado una sonda robótica que imita el movimiento de los gusanos de arena de la novela Dune. El dispositivo cuenta con dos anclajes que se alternan: uno se fija al suelo mientras el otro se extiende y avanza, repitiendo el proceso para penetrar gradualmente en la arena sin necesidad de grandes excavaciones.",
-        "Además de excavar, la sonda lleva integrados sensores que analizan en tiempo real propiedades mecánicas del terreno, como su resistencia y respuesta a deformaciones. Estas mediciones pueden servir para evaluar la idoneidad del suelo antes de construir infraestructuras como edificios, puentes o carreteras.",
-        "Las pruebas de laboratorio, realizadas con arena muy densa, han mostrado resultados prometedores. Los investigadores visualizan aplicaciones en entornos donde la perforación tradicional es complicada, incluyendo áreas cercanas a estructuras existentes, espacios reducidos y proyectos de ingeniería marina, como estudios geotécnicos para parques eólicos offshore."
-      ],
-      "why": "Este desarrollo muestra cómo la robótica puede aportar datos precisos del subsuelo, reduciendo riesgos y costes en proyectos de construcción e infraestructura. Es relevante para profesionales de la ingeniería civil, geotécnica y energía renovable que buscan herramientas más eficientes.",
-      "context": "Los robots que combinan movilidad y sensores están ganando protagonismo en la inspección de entornos difíciles. La inspiración en la biología o la ficción, como los gusanos de Dune, facilita soluciones novedosas para la exploración subterránea.",
-      "watch": "Se seguirá la evolución del prototipo hacia pruebas en campo real y la incorporación de sistemas de navegación para evitar obstáculos.",
-      "explain": {
-        "principiante": "Imagina una lombriz que se arrastra bajo la tierra y, mientras avanza, va midiendo qué tan dura o blanda es la tierra. Así funciona este robot, que ayuda a saber si el suelo es seguro para construir.",
-        "intermedio": "El robot usa dos anclajes que se alternan para avanzar sin necesidad de perforar grandes agujeros, y lleva sensores que registran propiedades mecánicas del suelo en tiempo real, facilitando estudios geotécnicos.",
-        "experto": "La arquitectura de anclajes alternados permite una locomoción continua en medios granulares, mientras los sensores integrados proporcionan datos de resistencia y deformación del suelo, potencialmente integrables en flujos de trabajo de modelado geotécnico y planificación de infraestructuras costosas."
-      },
-      "concepts": [
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T17:46:51.000Z",
-      "readMin": 3,
-      "originalTitle": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
-          "link": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r1d787875fd",
-      "schema": 2,
-      "title": "Satya Nadella cuestiona si la IA hará la vida mejor",
-      "dek": "El CEO de Microsoft reflexiona sobre el impacto social de la IA y advierte que el crecimiento de los modelos no garantiza bienestar.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "Nadella compara la IA con el Renacimiento y duda de su aporte al bienestar.",
-        "Destaca que la barrera para lanzar ciberataques con IA se ha desplomado.",
-        "Propone medir el progreso de la IA más allá de los [[benchmark|benchmarks]] y centrarse en problemas reales."
-      ],
-      "body": [
-        "Satya Nadella, CEO de Microsoft, ha publicado en X una reflexión en la que compara la IA con el Renacimiento y se pregunta si estos avances mejorarán la vida de las personas. En el mismo mensaje recuerda su reciente alerta sobre la caída de la barrera para lanzar ciberataques mediante IA.",
-        "El ejecutivo subraya que, aunque Microsoft apuesta por integrar IA en todos sus productos, el crecimiento de los modelos –según las [[leyes-escalado|leyes de escalado]]– no asegura beneficios sociales. Nadella pide que el progreso se evalúe por su efecto en problemas cotidianos, no solo por resultados en benchmarks.",
-        "Aunque no propone frenar la IA, sugiere que más usuarios y empresas aprendan a usarla de forma responsable, una postura que coincide con la reciente petición de Brad Smith a los gobiernos de regular los modelos frontera."
-      ],
-      "why": "Entender la visión del líder de una de las mayores empresas de IA ayuda a contextualizar debates sobre responsabilidad y regulación. Es relevante para profesionales que siguen la evolución de los modelos y su impacto social.",
-      "context": "Microsoft ha integrado IA en sus productos y su dirección ha defendido tanto la innovación como la necesidad de regulación. Las leyes de escalado describen cómo los modelos mejoran al crecer en datos y capacidad de cálculo.",
-      "watch": "Seguir las iniciativas regulatorias impulsadas por Microsoft y la evolución de sus métricas de impacto social.",
-      "explain": {
-        "principiante": "Nadella dice que, aunque la IA avanza mucho, no está claro si eso hará la vida más fácil para la gente, como cuando se inventa una herramienta nueva pero no siempre ayuda a todos.",
-        "intermedio": "El CEO señala que los modelos de IA se vuelven más potentes al crecer (leyes de escalado), pero su éxito debe medirse más allá de los benchmarks tradicionales, considerando su efecto real en la sociedad.",
-        "experto": "Nadella cuestiona la correlación entre el aumento de parámetros y datos en [[llm|LLM]] y el valor social, abogando por métricas de impacto que incluyan riesgos de ciberataques y externalidades, en línea con la presión regulatoria de Brad Smith."
-      },
-      "concepts": [
-        "leyes-escalado",
-        "benchmark",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T17:00:47.000Z",
-      "readMin": 2,
-      "originalTitle": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-          "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r35306f27e3",
-      "schema": 2,
-      "title": "Meta habilita direcciones de correo para el agente IA Muse en WhatsApp",
-      "dek": "Los usuarios pueden solicitar un email exclusivo para que Muse se comunique con otros servicios, sin usar su dirección personal.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información publicada por Xataka basada en el anuncio de Meta.",
-      "bullets": [
-        "Muse ya permite crear una dirección de correo propia para la IA dentro de WhatsApp.",
-        "El email está destinado exclusivamente al uso interno del [[agente|agente]] y no puede modificarse después.",
-        "Los usuarios deben elegir su nombre de usuario pronto, ya que la disponibilidad será limitada."
-      ],
-      "body": [
-        "Meta ha puesto en marcha la posibilidad de asignar una dirección de correo electrónico a Muse, su agente de inteligencia artificial integrado en WhatsApp. La función está disponible para todos los usuarios que ya utilizan Muse, ya sea a través de la aplicación independiente o dentro de la propia plataforma de mensajería.",
-        "El correo creado es exclusivamente para que el agente envíe y reciba mensajes con otros servicios, evitando que la dirección personal del usuario se exponga. Una vez configurado, el usuario indica a Muse que utilice esa cuenta para sus comunicaciones. La dirección es fija; no se puede cambiar después de la selección.",
-        "Según Xataka, la activación está en sus primeras fases y los nombres de usuario serán limitados, por lo que se recomienda reservar uno pronto para evitar combinaciones largas de números y letras."
-      ],
-      "why": "Esta funcionalidad permite separar la comunicación de la IA de la del usuario, reduciendo riesgos de privacidad y errores de envío. Es relevante para quienes integran agentes IA en su flujo de trabajo diario.",
-      "context": "Los agentes de IA suelen necesitar canales de comunicación externos, y el correo electrónico sigue siendo un medio universal. Meta busca ofrecer una solución interna que no comprometa la bandeja personal del usuario.",
-      "watch": "Será importante observar si Meta amplía esta capacidad a otros agentes y cómo gestiona la disponibilidad de nombres de correo.",
-      "explain": {
-        "principiante": "Imagina que tu asistente virtual tiene su propio buzón de correo, separado del tuyo, para que pueda enviar y recibir mensajes sin usar tu dirección personal.",
-        "intermedio": "Muse ahora dispone de una cuenta de email dedicada que solo la IA utiliza para interactuar con servicios externos, evitando mezclar correos personales y de la IA.",
-        "experto": "La incorporación de un email interno a Muse facilita la integración de [[api|APIs]] de terceros y reduce la superficie de ataque al no exponer credenciales de usuario, aunque la asignación de nombres será escasa."
-      },
-      "concepts": [
-        "agente",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T15:30:47.000Z",
-      "readMin": 2,
-      "originalTitle": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
-          "link": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r15b7a4e9af",
-      "schema": 2,
-      "title": "Trump no firma la ley de control de exportación de chips IA pero permite su entrada en vigor",
-      "dek": "El presidente rechazó firmar el Export Controls Modernization Act de 2026, que prohíbe la venta de los chips Blackwell de Nvidia a China, aunque el proyecto seguirá vigente tras la regla de vencimiento de 10 días.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de un artículo de The Verge que cita declaraciones de Trump y el texto de la ley.",
-      "bullets": [
-        "Trump dice que la ley es \"mal encaminada\" y dañará la relación con China, pero no la firmará.",
-        "El Congreso aprobó por unanimidad el Export Controls Modernization Act, que prohíbe vender los chips Blackwell de Nvidia a China.",
-        "La norma exige a las empresas un mecanismo de localización para sus chips y permite que la ley entre en vigor sin firma presidencial tras 10 días."
-      ],
-      "body": [
-        "El presidente Donald Trump ha anunciado en su cuenta de Truth Social que no firmará el Export Controls Modernization Act de 2026, aunque permitirá que la norma se convierta en ley. Según el artículo de The Verge, el proyecto busca limitar el acceso de China a los chips de IA más avanzados de Nvidia, en particular la serie Blackwell, y exige a las empresas un mecanismo de verificación de ubicación antes de exportar los dispositivos.",
-        "El Congreso aprobó por unanimidad la ley, impulsada por preocupaciones sobre el contrabando de chips de IA y un escándalo que involucró al CEO de Nvidia, Jensen Huang. La normativa también insta a los aliados a adoptar controles similares y aumenta las sanciones por incumplimiento. Nvidia ya ha anunciado que exigirá a sus clientes fuera de EE. UU usar su tecnología de seguimiento de ubicación para evitar desvíos."
-      ],
-      "why": "Esta medida afecta a la cadena de suministro de chips de IA y a las relaciones comerciales entre EE. UU. y China, un tema clave para profesionales y estudiantes de IA que siguen la evolución de la normativa tecnológica.",
-      "context": "En los últimos años, EE. UU. ha intensificado sus controles de exportación de tecnologías críticas, especialmente en el ámbito de la IA. La legislación busca prevenir que chips de alto rendimiento lleguen a competidores estratégicos.",
-      "watch": "Se observará si la administración Trump implementa los mecanismos de seguimiento y cómo reaccionan China y los aliados ante la normativa.",
-      "explain": {
-        "principiante": "Imagina que un país decide que ciertos juguetes muy avanzados no pueden venderse a otro país; aunque el presidente no los firme, la regla sigue vigente después de unos días.",
-        "intermedio": "La ley obliga a que los fabricantes de chips de IA demuestren dónde están sus productos antes de exportarlos, evitando que terminen en manos de competidores como China.",
-        "experto": "El Export Controls Modernization Act impone restricciones a la venta de los chips Blackwell de Nvidia, introduce requisitos de localización y extiende la normativa a aliados, lo que podría reconfigurar la cadena de suministro global de hardware de IA y elevar riesgos de sanciones para incumplimientos."
-      },
-      "concepts": [
-        "gpu"
-      ],
-      "sensitive": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-28T15:13:10.000Z",
-      "readMin": 3,
-      "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r35da53faf3",
-      "schema": 2,
-      "title": "EEUU aprueba la Export Controls Modernization Act sin la firma de Trump",
-      "dek": "La nueva ley endurece el bloqueo de chips a China y entrará en vigor el 1 de enero de 2027 tras su aprobación en Senado y Cámara.",
-      "cat": "regulacion",
-      "importance": 3,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka.",
-      "bullets": [
-        "El Senado aprobó la Export Controls Modernization Act el 20 de diciembre y la Cámara el 21 con 331 votos a favor.",
-        "La norma refuerza el control de exportación de [[gpu|GPU]] y equipos de fabricación de chips dirigidos a China, Rusia, Irán, Corea del Norte y Cuba.",
-        "Entrará en vigor el 1 de enero de 2027 sin la firma de Trump, quien la calificó de “ridícula” y “peligrosa”."
-      ],
-      "body": [
-        "El Congreso de Estados Unidos ha aprobado la Export Controls Modernization Act, una legislación que endurece el control de exportación de hardware de chips y equipos de fabricación. El Senado dio su visto bueno el 20 de diciembre y la Cámara de Representantes aprobó el texto el 21 con 331 votos a favor y ninguno en contra, convirtiéndola en ley sin necesidad de la firma presidencial.",
-        "La norma se dirige a adversarios como China, Rusia, Irán, Corea del Norte y Cuba, y amplía las restricciones que ya habían afectado a GPU de Nvidia, como las A100 y H100, y al chip H20. Tras el bloqueo de la H20 en abril pasado, Nvidia sufrió una caída bursátil estimada en 5.500 millones de dólares, mientras que China incrementó sus exportaciones de circuitos integrados en un 72,6% interanual, alcanzando 43.300 millones de dólares.",
-        "Aunque el presidente Donald Trump anunció que no firmará la ley, tampoco la vetó, lo que permite su entrada en vigor el 1 de enero de 2027. Trump ha calificado la medida de “ridícula” y ha advertido de posibles tensiones con Pekín, mientras que la Casa Blanca busca mantener margen negociador con China."
-      ],
-      "why": "Esta legislación afecta a toda la cadena de suministro de chips y a empresas que dependen de la exportación de GPU y equipos de fabricación, lo que repercutirá en la competitividad tecnológica global y en la relación comercial EE.UU.-China.",
-      "context": "EEUU lleva años restringiendo la venta de GPU avanzadas a China, comenzando con vetos a las A100 y H100 y luego al chip H20. Estas medidas buscan frenar la transferencia de tecnología de IA y mantener la ventaja estratégica en hardware.",
-      "watch": "Se observará cómo reaccionan los fabricantes de chips y los clientes chinos, y si se imponen contramedidas por parte de Pekín tras la entrada en vigor de la ley.",
-      "explain": {
-        "principiante": "Imagínate que un país decide cerrar la puerta de su tienda de piezas de ordenador a otro país para que no pueda comprar los componentes más potentes y así mantener su ventaja.",
-        "intermedio": "La ley amplía los controles de exportación sobre GPU y equipos de fabricación de chips, prohibiendo su venta a ciertos países considerados riesgos de seguridad, lo que limita el acceso a tecnología de alto rendimiento.",
-        "experto": "Al reforzar los controles de exportación, EE.UU. busca limitar la capacidad de China para producir chips avanzados, afectando a la cadena de suministro de IA y potencialmente impulsando la autosuficiencia china, mientras que las empresas estadounidenses enfrentan pérdidas de mercado y deben reorientar sus estrategias de ventas."
-      },
-      "concepts": [
-        "gpu",
-        "centro-datos",
-        "computo",
-        "nube"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T13:38:18.000Z",
-      "readMin": 3,
-      "originalTitle": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
-          "link": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump"
         }
       ],
       "fullArticle": true,
