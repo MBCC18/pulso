@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:05:18.244Z",
+  "generatedAt": "2026-12-31T07:18:05.992Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -115,52 +115,210 @@
       }
     },
     {
-      "id": "re8489d1ec8",
+      "id": "r91e4d69ff7",
       "schema": 2,
-      "title": "SpaceX habría empleado la IA de Anthropic para entrenar su modelo Grok",
-      "dek": "Según publicaciones en Hacker News, la compañía aeroespacial habría utilizado la tecnología de Anthropic en el proceso de entrenamiento de su propio modelo de IA llamado Grok.",
+      "title": "Sony usa datos de PlayStation para entrenar su IA",
+      "dek": "La actualización de la política de privacidad permite a Sony emplear información personal de los usuarios en el entrenamiento de modelos de IA sin ofrecer una opción clara de exclusión.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de The Verge.",
+      "bullets": [
+        "La nueva política de privacidad, vigente desde el 29 septiembre 2026, autoriza el uso de datos de usuarios para [[entrenamiento|entrenar]] IA.",
+        "Se recogen datos como nombres, correos, direcciones y datos de pago, sin un mecanismo de exclusión explícito.",
+        "Sony notificó el cambio a los usuarios solo en diciembre, pese a que la cláusula estuvo activa desde septiembre."
+      ],
+      "body": [
+        "Sony ha actualizado su política de privacidad global, vigente desde el 29 de septiembre de 2026, para incluir la posibilidad de usar datos personales de los usuarios de PlayStation en el desarrollo y entrenamiento de sistemas de [[ia|inteligencia artificial]]. La notificación oficial, enviada el 26 de diciembre, indica que la medida afecta a información como nombres, direcciones, fechas de nacimiento y datos de facturación.",
+        "La empresa no ha proporcionado un método sencillo para que los usuarios se excluyan de la recopilación de datos destinada al entrenamiento de IA. La actualización se realizó sin una comunicación previa clara, y la información sobre la cláusula de IA se añadió de forma discreta al documento de política en septiembre.",
+        "The Verge ha contactado a Sony para preguntar si existe una opción de exclusión y está a la espera de respuesta. Mientras tanto, la comunidad de usuarios y defensores de la privacidad ha expresado su preocupación por la falta de transparencia y control sobre sus datos."
+      ],
+      "why": "Esta práctica afecta a millones de jugadores que confían en PlayStation y plantea preguntas sobre la privacidad de los datos en la era de la IA. Es relevante para quienes siguen la evolución de la IA y la gestión de datos personales.",
+      "context": "Las políticas de privacidad de plataformas de videojuegos suelen incluir cláusulas de uso de datos para mejorar servicios. Recientemente, varias compañías han ampliado estas cláusulas para cubrir el entrenamiento de modelos de IA.",
+      "watch": "Seguir la respuesta de Sony sobre la posibilidad de exclusión y cualquier regulación futura que exija mayor claridad en el uso de datos para IA.",
+      "explain": {
+        "principiante": "Sony ha decidido usar la información que ya tiene de los jugadores, como nombres y correos, para enseñar a sus programas de IA, sin dar una forma fácil de decir que no.",
+        "intermedio": "La nueva política permite que datos personales recopilados por PlayStation alimenten los conjuntos de entrenamiento de modelos de IA, una práctica que requiere consentimiento explícito según muchas normativas de privacidad.",
+        "experto": "La inclusión de datos de usuarios en los pipelines de entrenamiento de IA sin mecanismos de opt‑out puede generar riesgos de sesgo y vulnerar regulaciones como el GDPR, lo que podría impulsar revisiones regulatorias y presiones de grupos de defensa de la privacidad."
+      },
+      "concepts": [
+        "aprendizaje-automatico",
+        "entrenamiento",
+        "ia"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "sources": 2,
+      "published": "2026-12-29T13:57:14.000Z",
+      "readMin": 3,
+      "originalTitle": "PlayStation has been training AI on your personal data for months",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Request Your Claude Data",
+          "link": "https://declauding.org/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4b53ab0893",
+      "schema": 2,
+      "title": "NSA exige migrar urgentemente algoritmos criptográficos vulnerables a la era cuántica",
+      "dek": "La agencia estadounidense y el NIST priorizan la sustitución de DSA, ciertos grupos Diffie‑Hellman y curvas elípticas ante riesgos detectados por IA de Anthropic y OpenAI.",
+      "cat": "empresas",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "Información basada en comunicado oficial publicado por Xataka, que cita a la NSA y otras entidades gubernamentales.",
+      "bullets": [
+        "La NSA y el NIST piden sustituir de inmediato DSA, grupos IKE 22‑24 de Diffie‑Hellman y curvas elípticas como P‑256 y Ed25519.",
+        "Los laboratorios de IA de Anthropic y OpenAI detectaron debilidades en esos algoritmos durante pruebas internas.",
+        "Se recomienda migrar a algoritmos poscuánticos aprobados por el NIST o a soluciones provisionales autorizadas."
+      ],
+      "body": [
+        "La Agencia de Seguridad Nacional de EE. UU. (NSA), junto al NIST y otras oficinas de ciberseguridad, ha emitido un comunicado que obliga a priorizar la migración de ciertos algoritmos criptográficos. Señalan tres grupos de máxima urgencia: el sistema de firma digital DSA, configuraciones antiguas de Diffie‑Hellman (grupos 22, 23 y 24 del IKE) y la criptografía basada en emparejamientos con curvas elípticas.",
+        "Según el comunicado, descubrimientos realizados por los laboratorios de IA de Anthropic y OpenAI revelaron vulnerabilidades en esos algoritmos mientras probaban modelos no publicados. Por ello, la NSA insta a sustituir rápidamente las curvas elípticas que no sean P‑384 o P‑521, incluyendo P‑256 y Ed25519, con alternativas poscuánticas aprobadas por el NIST o, en su defecto, con algoritmos provisionales autorizados."
+      ],
+      "why": "Esta medida afecta a la seguridad de infraestructuras críticas, empresas y usuarios finales que dependen de la criptografía de clave pública. Entender la urgencia ayuda a planificar la transición y evitar brechas de seguridad.",
+      "context": "La criptografía de clave pública protege la autenticación, la firma de software y el intercambio de claves en Internet. Los avances en IA han permitido identificar debilidades que podrían ser explotadas por futuros ordenadores cuánticos.",
+      "watch": "Seguir la publicación de los estándares poscuánticos del NIST y la adopción de los algoritmos recomendados por los proveedores de software.",
+      "explain": {
+        "principiante": "Imagina que la cerradura de tu casa ya no es segura porque alguien ha descubierto una herramienta que la abre fácilmente; la NSA dice que hay que cambiar esas cerraduras antes de que eso suceda.",
+        "intermedio": "Los algoritmos DSA, ciertos grupos Diffie‑Hellman y curvas elípticas son vulnerables a ataques potenciados por IA que podrían romper la criptografía actual, por lo que se recomienda migrar a esquemas poscuánticos certificados por el NIST.",
+        "experto": "La detección de debilidades por [[llm|LLMs]] de Anthropic y OpenAI acelera la hoja de ruta poscuántica del NIST, obligando a una revaluación de la seguridad de los protocolos IKE y de firmas digitales, con implicaciones en la certificación de productos y cumplimiento regulatorio."
+      },
+      "concepts": [
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2026-12-31T06:49:00.000Z",
+      "readMin": 2,
+      "originalTitle": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
+          "link": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r30b54bd9c8",
+      "schema": 2,
+      "title": "Anthropic sustituye el spyware Umber Finch por Glistening Summit",
+      "dek": "Según la comunidad de Hacker News, la empresa ha retirado el software de vigilancia Umber Finch y lo ha reemplazado por una herramienta llamada Glistening Summit.",
       "cat": "empresas",
       "importance": 2,
       "evidence": "rumor",
-      "evidenceNote": "La información proviene de discusiones en Hacker News y no ha sido confirmada por SpaceX ni Anthropic.",
+      "evidenceNote": "La información proviene de publicaciones de usuarios en Hacker News y Reddit, sin confirmación oficial de Anthropic.",
       "bullets": [
-        "Usuarios de Hacker News comparten que SpaceX habría usado la IA de Anthropic para [[entrenamiento|entrenar]] Grok.",
-        "No existen comunicados oficiales de SpaceX ni de Anthropic que respalden la afirmación.",
-        "El rumor sugiere que el entrenamiento habría aprovechado recursos de cómputo de Anthropic, aunque los detalles técnicos no se especifican."
+        "Anthropic habría dejado de usar el spyware llamado Umber Finch.",
+        "El nuevo componente se denomina Glistening Summit.",
+        "La noticia se difundió a través de hilos de Reddit y Hacker News, sin declaración oficial."
       ],
       "body": [
-        "En la comunidad de Hacker News circula la afirmación de que SpaceX utilizó la inteligencia artificial de Anthropic para entrenar su modelo interno llamado Grok. La publicación original, fechada el 30 de diciembre de 2026, recoge comentarios que describen la supuesta colaboración entre ambas empresas.",
-        "Hasta la fecha, ni SpaceX ni Anthropic han emitido comunicados oficiales que confirmen la colaboración. Los enlaces citados incluyen una captura de archivo y referencias a artículos de prensa, pero ninguno contiene una declaración directa de las partes implicadas.",
-        "El rumor ha generado debate entre los usuarios, que especulan sobre el posible uso de la infraestructura de Anthropic para acelerar el entrenamiento de Grok, aunque no se detallan los recursos ni los métodos empleados."
+        "Una publicación en la comunidad de Hacker News indica que Anthropic ha retirado el software de vigilancia conocido como Umber Finch. Según los usuarios, el reemplazo sería una herramienta denominada Glistening Summit. La información se ha replicado en un hilo de Reddit dedicado a la empresa, donde varios comentaristas comparten la misma afirmación.",
+        "Hasta el momento, Anthropic no ha emitido ningún comunicado oficial que confirme ni detalle el cambio. La falta de fuentes verificadas hace que la noticia se mantenga en el terreno de los rumores, aunque ha generado debate entre los seguidores de la compañía y observadores de la industria."
       ],
-      "why": "Entender si grandes compañías aeroespaciales están adoptando tecnologías de IA de terceros ayuda a mapear la convergencia entre sectores. La información es relevante para quienes siguen la evolución de los [[llm|modelos de lenguaje]] y su adopción industrial.",
-      "context": "Anthropic es conocida por sus modelos de lenguaje grande (LLM) y por ofrecer servicios de entrenamiento a terceros. SpaceX ha desarrollado previamente su propio modelo llamado Grok, aunque sin detallar su arquitectura ni fuentes de entrenamiento.",
-      "watch": "Es necesario observar si SpaceX o Anthropic publican declaraciones oficiales que confirmen o desmientan la colaboración.",
+      "why": "Entender los cambios en las herramientas de recopilación de datos de una empresa de IA es relevante para quienes siguen la evolución de la privacidad y la arquitectura de los modelos. Además, indica posibles ajustes en la estrategia de desarrollo de Anthropic.",
+      "context": "Anthropic es conocida por desarrollar [[llm|modelos de lenguaje]] avanzados y ha enfrentado críticas por el uso de software de vigilancia en sus procesos. Cambios en este tipo de herramientas pueden afectar la percepción de la empresa y su cumplimiento normativo.",
+      "watch": "Es necesario observar si Anthropic publica un anuncio oficial o documentación que confirme la sustitución y describa la función de Glistening Summit.",
       "explain": {
-        "principiante": "Imagina que una empresa de cohetes pide a otra experta en inteligencia artificial que le ayude a enseñar a su robot a entender el lenguaje, como si fuera una clase de refuerzo.",
-        "intermedio": "Según el rumor, SpaceX habría aprovechado el modelo de lenguaje de Anthropic para entrenar su propio LLM, Grok, usando probablemente datos y recursos de cómputo de Anthropic.",
-        "experto": "Si se confirmara, la colaboración implicaría una transferencia de know‑how de entrenamiento de LLM entre una empresa de IA y una de aeroespacial, lo que podría acelerar el desarrollo de modelos propietarios y afectar la competencia en el mercado de IA."
+        "principiante": "Es como si una empresa cambiara una cámara de seguridad vieja por una nueva, pero sin anunciarlo públicamente.",
+        "intermedio": "Anthropic habría dejado de usar el software de monitoreo Umber Finch, sustituyéndolo por Glistening Summit, una herramienta cuyo propósito aún no está claro y que aún no ha sido confirmada por la compañía.",
+        "experto": "El reemplazo sugiere una posible revisión de los mecanismos de recolección de datos internos en Anthropic, lo que podría impactar tanto en la arquitectura de entrenamiento como en la exposición a regulaciones de privacidad, aunque la falta de confirmación oficial limita el análisis."
       },
       "concepts": [
         "llm",
-        "entrenamiento",
-        "modelo-abierto"
+        "agente",
+        "api"
       ],
       "sensitive": false,
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "Hacker News",
       "sources": 1,
-      "published": "2026-12-30T18:09:34.000Z",
+      "published": "2026-12-31T01:14:32.000Z",
       "readMin": 2,
-      "originalTitle": "SpaceX used Anthropic AI to train Grok",
+      "originalTitle": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "coverage": [
         {
           "source": "Hacker News",
-          "title": "SpaceX used Anthropic AI to train Grok",
-          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
         }
       ],
       "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r8f5e311dbe",
+      "schema": 2,
+      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
+      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
+      "cat": "modelos",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
+      "bullets": [
+        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
+        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
+        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
+      ],
+      "body": [
+        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
+        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
+        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
+      ],
+      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
+      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
+      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
+      "explain": {
+        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
+        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
+        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
+      },
+      "concepts": [
+        "modelo",
+        "latencia",
+        "token",
+        "api"
+      ],
+      "sensitive": false,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "sources": 1,
+      "published": "2026-12-29T15:00:00.000Z",
+      "readMin": 2,
+      "originalTitle": "The latest AI news we announced in December 2026",
+      "coverage": [
+        {
+          "source": "Google AI",
+          "title": "The latest AI news we announced in December 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+        }
+      ],
+      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -323,6 +481,58 @@
       }
     },
     {
+      "id": "re8489d1ec8",
+      "schema": 2,
+      "title": "SpaceX habría empleado la IA de Anthropic para entrenar su modelo Grok",
+      "dek": "Según publicaciones en Hacker News, la compañía aeroespacial habría utilizado la tecnología de Anthropic en el proceso de entrenamiento de su propio modelo de IA llamado Grok.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de discusiones en Hacker News y no ha sido confirmada por SpaceX ni Anthropic.",
+      "bullets": [
+        "Usuarios de Hacker News comparten que SpaceX habría usado la IA de Anthropic para [[entrenamiento|entrenar]] Grok.",
+        "No existen comunicados oficiales de SpaceX ni de Anthropic que respalden la afirmación.",
+        "El rumor sugiere que el entrenamiento habría aprovechado recursos de cómputo de Anthropic, aunque los detalles técnicos no se especifican."
+      ],
+      "body": [
+        "En la comunidad de Hacker News circula la afirmación de que SpaceX utilizó la inteligencia artificial de Anthropic para entrenar su modelo interno llamado Grok. La publicación original, fechada el 30 de diciembre de 2026, recoge comentarios que describen la supuesta colaboración entre ambas empresas.",
+        "Hasta la fecha, ni SpaceX ni Anthropic han emitido comunicados oficiales que confirmen la colaboración. Los enlaces citados incluyen una captura de archivo y referencias a artículos de prensa, pero ninguno contiene una declaración directa de las partes implicadas.",
+        "El rumor ha generado debate entre los usuarios, que especulan sobre el posible uso de la infraestructura de Anthropic para acelerar el entrenamiento de Grok, aunque no se detallan los recursos ni los métodos empleados."
+      ],
+      "why": "Entender si grandes compañías aeroespaciales están adoptando tecnologías de IA de terceros ayuda a mapear la convergencia entre sectores. La información es relevante para quienes siguen la evolución de los [[llm|modelos de lenguaje]] y su adopción industrial.",
+      "context": "Anthropic es conocida por sus modelos de lenguaje grande (LLM) y por ofrecer servicios de entrenamiento a terceros. SpaceX ha desarrollado previamente su propio modelo llamado Grok, aunque sin detallar su arquitectura ni fuentes de entrenamiento.",
+      "watch": "Es necesario observar si SpaceX o Anthropic publican declaraciones oficiales que confirmen o desmientan la colaboración.",
+      "explain": {
+        "principiante": "Imagina que una empresa de cohetes pide a otra experta en inteligencia artificial que le ayude a enseñar a su robot a entender el lenguaje, como si fuera una clase de refuerzo.",
+        "intermedio": "Según el rumor, SpaceX habría aprovechado el modelo de lenguaje de Anthropic para entrenar su propio LLM, Grok, usando probablemente datos y recursos de cómputo de Anthropic.",
+        "experto": "Si se confirmara, la colaboración implicaría una transferencia de know‑how de entrenamiento de LLM entre una empresa de IA y una de aeroespacial, lo que podría acelerar el desarrollo de modelos propietarios y afectar la competencia en el mercado de IA."
+      },
+      "concepts": [
+        "llm",
+        "entrenamiento",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-30T18:09:34.000Z",
+      "readMin": 2,
+      "originalTitle": "SpaceX used Anthropic AI to train Grok",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rcbb9f8e25f",
       "schema": 2,
       "title": "El FBI investiga el robo de código de los modelos Gemini 4 de Google",
@@ -365,59 +575,6 @@
           "source": "The Verge",
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
           "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8f5e311dbe",
-      "schema": 2,
-      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
-      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
-        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
-        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
-      ],
-      "body": [
-        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
-        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
-        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
-      ],
-      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
-      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
-      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
-      "explain": {
-        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
-        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
-        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
-      },
-      "concepts": [
-        "modelo",
-        "latencia",
-        "token",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-29T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "The latest AI news we announced in December 2026",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "The latest AI news we announced in December 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
         }
       ],
       "fullArticle": true,
@@ -1299,57 +1456,6 @@
           "source": "Xataka",
           "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
           "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rcd103dbeb6",
-      "schema": 2,
-      "title": "Sony amplía su política de privacidad de PlayStation para usar datos de usuarios en IA",
-      "dek": "A partir del 29 de septiembre de 2026, la nueva versión 10 permite entrenar modelos de IA con información personal sin opción de exclusión directa.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída de la política publicada y analizada por Inven Global, citada en Hacker News",
-      "bullets": [
-        "La política versión 10 incluye el uso de datos personales para [[entrenamiento|entrenar]] IA y modelos de [[aprendizaje-automatico|aprendizaje automático]].",
-        "No se ofrece a los usuarios una opción para excluir sus datos de este entrenamiento.",
-        "Los datos cubiertos incluyen mensajes de voz y texto, grabaciones de juego, acciones en el juego y capturas de errores."
-      ],
-      "body": [
-        "Sony Interactive Entertainment ha actualizado su Política de Privacidad de PlayStation a la versión 10, vigente desde el 29 de septiembre de 2026. La nueva redacción permite que la información personal de los jugadores sea utilizada para desarrollar y entrenar modelos de [[ia|inteligencia artificial]] y aprendizaje automático, sin requerir una acción explícita por parte del usuario.",
-        "El anuncio se comunicó a los usuarios mediante un correo electrónico en diciembre, casi tres meses después de la fecha de entrada en vigor. La política global sustituye a los documentos regionales anteriores, manteniendo solo los detalles exigidos por la legislación local. No se especifica qué datos concretos se emplearán, aunque la definición de información personal incluye mensajes, grabaciones de soporte, contenido generado por el usuario, grabaciones de juego y datos de errores."
-      ],
-      "why": "Esta medida afecta a la privacidad de los jugadores y al uso de sus datos para entrenar sistemas de IA, un tema relevante para usuarios y profesionales que siguen la evolución de la IA en productos de consumo.",
-      "context": "Las políticas de privacidad de plataformas de videojuegos suelen limitar el uso de datos a mejoras de servicios y publicidad. Incorporar cláusulas de IA refleja una tendencia creciente en la industria para aprovechar grandes volúmenes de datos de usuarios en el entrenamiento de modelos.",
-      "watch": "Será importante observar si Sony comienza a utilizar activamente estos datos en sus modelos y si introduce mecanismos de exclusión o mayor transparencia en el futuro.",
-      "explain": {
-        "principiante": "Sony ha añadido a sus reglas que puede usar tus mensajes y grabaciones del juego para enseñar a sus ordenadores a ser más inteligentes, y no puedes decir que no.",
-        "intermedio": "La nueva política permite que Sony emplee datos personales, como chats y grabaciones de juego, como material de entrenamiento para modelos de aprendizaje automático, sin ofrecer una opción de exclusión directa.",
-        "experto": "La inclusión de cláusulas de entrenamiento de IA en la política de privacidad de PlayStation implica que Sony podrá alimentar modelos de IA con datos de usuarios a gran escala, lo que plantea cuestiones de cumplimiento legal y de gestión de derechos de datos bajo distintas jurisdicciones."
-      },
-      "concepts": [
-        "aprendizaje-automatico",
-        "entrenamiento",
-        "ia"
-      ],
-      "sensitive": false,
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-29T11:37:46.000Z",
-      "readMin": 3,
-      "originalTitle": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
         }
       ],
       "fullArticle": true,
@@ -2693,56 +2799,6 @@
           "source": "Xataka",
           "title": "Un intruso entró en Mistral AI en noviembre y la empresa avisó en Nochebuena: qué se sabe (y qué no) del ataque a Vibe",
           "link": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r5837efec41",
-      "schema": 2,
-      "title": "Ingeniero de Anthropic afirma haber insertado un troyano en Claude Desktop",
-      "dek": "Según la comunidad de Hacker News, un empleado de Anthropic habría colocado un código malicioso en la versión de escritorio del modelo Claude.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "La información proviene de una publicación en Hacker News sin confirmación oficial.",
-      "bullets": [
-        "Un ingeniero de Anthropic habría admitido haber añadido un troyano a Claude Desktop.",
-        "La afirmación se difundió a través de la comunidad de Hacker News.",
-        "No hay declaraciones oficiales de Anthropic que confirmen o desmientan el hecho."
-      ],
-      "body": [
-        "Según una publicación en Hacker News, un ingeniero de Anthropic habría confirmado la inserción de un troyano en la versión de escritorio del modelo Claude. La información se limita a la comunidad y no cuenta con un comunicado de la empresa.",
-        "Hasta la fecha, Anthropic no ha emitido ninguna respuesta pública que verifique o rechace la acusación. La falta de pruebas documentales deja la afirmación como una sospecha no confirmada dentro del sector."
-      ],
-      "why": "Si la acusación fuera cierta, tendría implicaciones de seguridad para usuarios y empresas que emplean Claude Desktop. Es relevante para profesionales que dependen de herramientas de IA confiables.",
-      "context": "Claude Desktop es una aplicación que permite ejecutar localmente el [[llm|modelo de lenguaje]] de Anthropic. La seguridad de los software de IA es un tema recurrente en la industria.",
-      "watch": "Se espera una respuesta oficial de Anthropic y posibles investigaciones sobre la supuesta vulnerabilidad.",
-      "explain": {
-        "principiante": "Imagina que alguien pone una pieza defectuosa en un electrodoméstico que parece funcionar bien, pero que puede causar problemas sin que lo notes.",
-        "intermedio": "Un troyano es un código oculto que se ejecuta sin el conocimiento del usuario, pudiendo comprometer la seguridad del sistema donde se instala.",
-        "experto": "Una inserción de troyano en un modelo de IA plantea riesgos de exfiltración de datos y manipulación de resultados, lo que podría afectar la confianza en plataformas de IA locales."
-      },
-      "concepts": [
-        "llm",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-28T02:32:15.000Z",
-      "readMin": 2,
-      "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "link": "https://twitter.com/addyosmani/status/2137276318526148657"
         }
       ],
       "fullArticle": true,
