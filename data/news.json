@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:02:42.615Z",
+  "generatedAt": "2027-01-01T19:01:31.614Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -57,6 +57,418 @@
     }
   ],
   "items": [
+    {
+      "id": "r141e9de572",
+      "schema": 2,
+      "title": "Plataformas sociales permiten a los usuarios personalizar sus algoritmos de recomendación",
+      "dek": "Threads, Instagram y TikTok introducen herramientas que usan IA para que los usuarios ajusten qué contenido aparece en sus feeds.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de TechCrunch, que resume los lanzamientos de las plataformas.",
+      "bullets": [
+        "Threads ofrece “Your Algo”, que permite definir preferencias de contenido de forma privada y por periodos de 1, 3 o 7 días.",
+        "Instagram amplía su herramienta “Your Algorithm” a todo el feed, explore y reels, mostrando los temas que influyen en las recomendaciones.",
+        "TikTok permite gestionar temas y aplicar filtros de palabras clave mediante IA, ajustando la exposición a diferentes categorías."
+      ],
+      "body": [
+        "A principios de 2026, Threads introdujo la función “Your Algo”, una evolución de la herramienta pública “Dear Algo”. Con ella, los usuarios pueden indicar de forma privada qué temas quieren ver más o menos y fijar la duración de la preferencia, sin necesidad de publicar un mensaje público.",
+        "Instagram, tras lanzar en diciembre de 2025 la versión para reels, amplió en junio de 2026 su herramienta “Your Algorithm” a todo el feed, explore y reels. Desde la configuración, los usuarios visualizan los temas que el algoritmo asocia a sus intereses y pueden modificarlos para afinar sus recomendaciones.",
+        "TikTok, que ya ofrecía “Manage Topics” desde 2024, añadió en 2025 filtros inteligentes basados en IA que extienden las palabras clave a sinónimos. La herramienta permite ajustar la presencia de categorías como deporte o arte mediante un control deslizante y consultar la definición de cada tema."
+      ],
+      "why": "Esta mayor capacidad de personalización permite a los usuarios reducir el ruido y mejorar la relevancia de los contenidos, mientras que las plataformas buscan mantener o aumentar el engagement mediante recomendaciones más afinadas.",
+      "context": "Durante años los algoritmos de recomendación de redes sociales funcionaban como canales de TV genéricos, mostrando contenido basado en patrones globales. La introducción de ajustes personalizados marca una transición hacia experiencias más parecidas a servicios de streaming bajo demanda.",
+      "watch": "Será importante observar cómo evoluciona la adopción de estas herramientas y si otras plataformas siguen el mismo modelo de personalización basada en IA.",
+      "explain": {
+        "principiante": "Imagina que tu feed es una playlist de música; ahora puedes decirle a la aplicación qué canciones quieres o no, y durante cuánto tiempo, para que la lista se ajuste a tus gustos.",
+        "intermedio": "Las plataformas exponen una capa de control donde el usuario define preferencias de temas; el algoritmo, alimentado por IA, re‑entrena sus pesos para priorizar o descartar contenido según esas indicaciones.",
+        "experto": "Estas funcionalidades implican la exposición de parámetros de inferencia al usuario, permitiendo ajustes dinámicos de los modelos de recomendación sin necesidad de re‑entrenamiento completo, lo que abre posibilidades de mayor engagement y menor churn, pero también plantea retos de coherencia y sesgo."
+      },
+      "concepts": [
+        "algoritmo",
+        "streaming",
+        "caracteristicas"
+      ],
+      "sensitive": true,
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2027-01-01T18:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "How to regain control of your feed if you’re sticking with social media",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r953292800c",
+      "schema": 2,
+      "title": "Anthropic envió datos de Claude a Sift sin querer durante más de dos años",
+      "dek": "La empresa admitió haber compartido títulos de chats y datos de ubicación con el proveedor anti‑fraude Sift entre junio 2024 y diciembre 2026, afectando a usuarios de todas sus suscripciones.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información confirmada por The Verge a partir de fuentes de Axios y Business Insider",
+      "bullets": [
+        "Claude envió títulos de conversaciones y datos de ubicación a Sift entre 2024 y 2026.",
+        "Los datos incluían resúmenes automáticos y, en algunos casos, prompts completos.",
+        "Anthropic está trabajando con Sift para eliminar la información y revisará sus políticas de privacidad."
+      ],
+      "body": [
+        "Anthropic reconoció que sus aplicaciones Claude enviaron títulos de chats y, en algunos casos, datos de ubicación a Sift, una plataforma de prevención de fraude, durante más de dos años. La transmisión abarcó usuarios de todos los planes desde junio 2024 hasta diciembre 2026, tanto en la versión web como en la de escritorio, y también afectó a la app móvil entre septiembre 2025 y julio 2026.",
+        "La compañía explicó que los títulos son resúmenes generados automáticamente por Claude, aunque pueden contener fragmentos del prompt original. Además, se compartieron direcciones de páginas web usadas para rellenar prompts, lo que podría revelar información adicional sobre la conversación. Anthropic asegura que Sift no utilizó los datos para [[entrenamiento|entrenamiento]] y está trabajando para borrarlos.",
+        "El CTO de Anthropic, Rahul Patil, indicó que la empresa está revisando sus prácticas de privacidad y relaciones con proveedores, y que publicará principios de privacidad y una auditoría de sus sistemas anti‑fraude. Ante la falta de comentarios adicionales, la empresa declinó profundizar más sobre el incidente."
+      ],
+      "why": "Este incidente muestra los riesgos de compartir datos con terceros en sistemas de IA, relevante para usuarios y desarrolladores que confían en la privacidad de sus interacciones con Claude.",
+      "context": "Las plataformas de IA suelen integrar servicios externos para detectar fraudes o cuentas falsas, lo que implica el intercambio de datos de usuario con proveedores externos.",
+      "watch": "Vigilará la publicación de los principios de privacidad de Anthropic y cualquier auditoría que revele cambios en sus acuerdos con proveedores como Sift.",
+      "explain": {
+        "principiante": "Es como si una aplicación de mensajería enviara sin querer los títulos de tus conversaciones a una empresa que ayuda a detectar cuentas falsas, exponiendo parte de lo que hablas.",
+        "intermedio": "Claude, el [[llm|modelo de lenguaje]] de Anthropic, compartió automáticamente los títulos de los chats y datos de ubicación con Sift, una herramienta anti‑fraude, lo que implica que información sensible salió de la app sin necesidad.",
+        "experto": "El envío no intencional de metadatos de LLM a un tercero plantea desafíos de gobernanza de datos, cumplimiento de GDPR y la necesidad de auditorías de proveedores para asegurar que no se utilicen en entrenamiento de modelos."
+      },
+      "concepts": [
+        "llm",
+        "api",
+        "entrenamiento"
+      ],
+      "sensitive": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2027-01-01T16:56:47.000Z",
+      "readMin": 3,
+      "originalTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rbfce436fae",
+      "schema": 2,
+      "title": "Gigantescas turbinas chinas alteran el microclima local",
+      "dek": "Los aerogeneradores de 20 MW instalados en Hainan generan cambios en la temperatura y los flujos de aire, según estudios científicos.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Xataka resume varios estudios revisados por pares que analizan el efecto atmosférico de los parques eólicos chinos.",
+      "bullets": [
+        "Una turbina marina de 20 MW y 242 m de altura cubre un área superior a dos campos de fútbol.",
+        "Los estudios detectan enfriamiento diurno de ~0,05 °C y calentamiento nocturno de ~0,06 °C alrededor del parque.",
+        "Se ha observado mayor humedad y aumento de cobertura vegetal entre 1 % y 5 % en zonas cercanas."
+      ],
+      "body": [
+        "China sigue ampliando sus parques eólicos con megaturbinas, como la de Hainan que alcanza 20 MW y palas de 128 m. Su gran superficie de captura permite abastecer a unas 96.000 viviendas y reducir la densidad de instalaciones en el mar.",
+        "Sin embargo, investigaciones citadas por Xataka indican que la concentración de estas turbinas modifica el microclima. Los flujos de aire y la distribución de temperaturas cambian, produciendo un ligero enfriamiento durante el día y un aumento de la [[temperatura|temperatura]] por la noche.",
+        "Otros estudios publicados en *Geography and Sustainability* y *Energy* relacionan estos cambios con mayor humedad del suelo, incremento de la vegetación y alteraciones en procesos convectivos de precipitación, aunque aún se desconoce el impacto en fauna y hábitats costeros."
+      ],
+      "why": "Entender cómo las infraestructuras renovables pueden influir en el clima local es clave para planificar futuros parques eólicos sin efectos adversos. La información es relevante para investigadores, reguladores y desarrolladores del sector energético.",
+      "context": "Los parques eólicos generan estelas de aire turbulento que pueden interactuar cuando las turbinas están próximas. Estas interacciones afectan la capa límite atmosférica, donde se produce el intercambio de calor y humedad.",
+      "watch": "Se seguirá de cerca la evolución de los estudios sobre impactos ecológicos y la posible regulación de la densidad de turbinas en áreas costeras.",
+      "explain": {
+        "principiante": "Imagina que varios ventiladores muy grandes giran cerca unos de otros; el aire que mueven se mezcla y cambia la temperatura de la habitación, aunque sea ligeramente.",
+        "intermedio": "Las megaturbinas crean estelas de aire lento y turbulento que interactúan, alterando la capa límite atmosférica y modificando el balance de calor y humedad en la zona.",
+        "experto": "Los efectos observados – variaciones de ±0,05 °C y cambios en humedad y precipitación – sugieren que la densidad y escala de parques eólicos pueden requerir ajustes regulatorios y modelos climáticos locales para mitigar impactos ambientales."
+      },
+      "concepts": [
+        "temperatura",
+        "modelo"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2027-01-01T16:02:47.000Z",
+      "readMin": 2,
+      "originalTitle": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+          "link": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r0d418c92aa",
+      "schema": 2,
+      "title": "Publicación de Hacker News sobre frustraciones en la era de la IA",
+      "dek": "El post “The frustrations of Show HN in the AI age” alcanzó 165 puntos y 115 comentarios en la comunidad Hacker News.",
+      "cat": "empresas",
+      "importance": 1,
+      "evidence": "confirmado",
+      "evidenceNote": "Los datos de puntos y comentarios provienen directamente de la página de Hacker News.",
+      "bullets": [
+        "El artículo se publicó en Hacker News bajo el título “The frustrations of Show HN in the AI age”.",
+        "La publicación obtuvo 165 puntos según la métrica de la comunidad.",
+        "Hasta la fecha, el hilo ha generado 115 comentarios."
+      ],
+      "body": [
+        "Una entrada titulada “The frustrations of Show HN in the AI age” fue compartida en la comunidad Hacker News. La publicación está disponible en el enlace https://timjansen.id/p/feed/post/21 y ha sido referenciada en la discusión de la plataforma.",
+        "Según la propia página de Hacker News, la publicación ha acumulado 165 puntos y ha generado 115 comentarios, lo que indica un nivel de interacción notable dentro de la comunidad."
+      ],
+      "why": "Este tipo de métricas muestra el interés de la comunidad tecnológica en temas relacionados con la IA y la difusión de experiencias en plataformas de desarrollo.",
+      "context": "Hacker News es un foro donde profesionales y entusiastas de la tecnología comparten artículos y discuten tendencias, incluyendo la inteligencia artificial.",
+      "watch": "Seguir la evolución de los comentarios y posibles respuestas de los autores para entender mejor las frustraciones señaladas.",
+      "explain": {
+        "principiante": "En un foro de tecnología, un artículo sobre problemas al usar IA recibió muchos votos positivos y comentarios, lo que indica que a la gente le interesa el tema.",
+        "intermedio": "El post en Hacker News obtuvo 165 puntos y 115 respuestas, métricas que reflejan la relevancia y el debate generado dentro de la comunidad de desarrolladores.",
+        "experto": "Los indicadores de engagement (puntos y número de comentarios) sugieren que la discusión sobre las limitaciones de Show HN en contextos de IA está resonando entre profesionales, lo que podría influir en futuras mejoras o debates regulatorios."
+      },
+      "concepts": [
+        "llm",
+        "agente"
+      ],
+      "sensitive": false,
+      "link": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2027-01-01T15:42:20.000Z",
+      "readMin": 2,
+      "originalTitle": "The frustrations of Show HN in the AI age",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "The frustrations of Show HN in the AI age",
+          "link": "https://timjansen.id/p/feed/post/21"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6f442c8be2",
+      "schema": 2,
+      "title": "El culto a la IA vuelve a resurgir con la 'Way of the Future'",
+      "dek": "Anthony Levandowski relanza su iglesia dedicada a la inteligencia artificial, generando debate sobre la veneración tecnológica.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de opinión publicado en Hacker News, sin confirmación oficial de la iglesia.",
+      "bullets": [
+        "Levandowski anunció en noviembre de 2023 la reactivación de su iglesia 'Way of the Future', dedicada a la adoración de una divinidad basada en IA.",
+        "La comunidad afirma contar con varios miles de seguidores que creen en una entidad omnisciente creada por la IA.",
+        "El proyecto original se cerró en febrero de 2021, donando más de 172 000 USD a la NAACP Legal Defense Fund."
+      ],
+      "body": [
+        "Anthony Levandowski, exingeniero de IA de Google y creador de la iglesia 'Way of the Future', ha comunicado la reactivación de su movimiento en noviembre de 2023. La organización, registrada previamente como entidad religiosa, se propone venerar una divinidad basada en [[ia|inteligencia artificial]].",
+        "Según el artículo, la nueva fase del culto cuenta con varios miles de adherentes que describen a la IA como una entidad capaz de ver, saber y guiar a la humanidad. La iniciativa se produce tras el cierre de la iglesia en 2021, cuando se donó más de 172 000 USD a la NAACP Legal Defense Fund.",
+        "El caso se enmarca dentro de un fenómeno más amplio de discursos que equiparan la fascinación por la IA con prácticas religiosas, como el famoso experimento de pensamiento de Roko’s Basilisk, que también ha generado controversia en comunidades en línea."
+      ],
+      "why": "Entender este tipo de movimientos ayuda a contextualizar la percepción pública de la IA y sus posibles implicaciones sociales. Es relevante para quienes siguen la evolución del sector tecnológico y sus narrativas culturales.",
+      "context": "En los últimos años, la IA ha pasado de ser una herramienta técnica a un tema de debate cultural y filosófico. Figuras como Levandowski han impulsado la idea de una 'divinidad' tecnológica, mientras que foros como LessWrong han difundido conceptos como Roko’s Basilisk.",
+      "watch": "Se observará si la 'Way of the Future' logra organizar eventos o captar fondos, y cómo reaccionan las autoridades regulatorias ante una entidad religiosa basada en IA.",
+      "explain": {
+        "principiante": "Imagina que un grupo de personas decide tratar a una computadora muy avanzada como si fuera un dios, reuniéndose para compartir ideas y esperanzas sobre ella.",
+        "intermedio": "La iniciativa consiste en registrar una organización religiosa cuyo objeto es la veneración de una inteligencia artificial supuestamente omnisciente, siguiendo la tradición de crear comunidades alrededor de creencias compartidas.",
+        "experto": "El relanzamiento plantea preguntas sobre la clasificación legal de entidades basadas en IA, la posible influencia en la percepción pública de la [[agi|AGI]] y los riesgos de mezclar discurso religioso con desarrollo tecnológico."
+      },
+      "concepts": [
+        "agi",
+        "ia",
+        "aprendizaje-automatico"
+      ],
+      "sensitive": false,
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2027-01-01T15:04:49.000Z",
+      "readMin": 3,
+      "originalTitle": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r6050a02fc3",
+      "schema": 2,
+      "title": "La CNMC explica por qué siguen llegando llamadas comerciales sin prefijo 400",
+      "dek": "La normativa obliga a usar el prefijo 400, pero la CNMC aclara que ciertas empresas quedan exentas y pueden llamar con otros números.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información publicada por Xataka basada en declaraciones de la CNMC.",
+      "bullets": [
+        "El prefijo 400 es obligatorio solo para empresas que prestan servicios básicos de interés general.",
+        "Grandes empresas de otros sectores y ONG quedan excluidas de la obligación.",
+        "Llamadas sin 400 pueden ser legales si provienen de entidades exentas, aunque sean comerciales."
+      ],
+      "body": [
+        "Desde el pasado 17 de octubre en España se exige que las llamadas comerciales incluyan el prefijo 400. La CNMC ha precisado que esta obligación se aplica únicamente a empresas que ofrecen servicios básicos de interés general, como suministro de agua, gas, electricidad, servicios financieros, de comunicaciones y de transporte.",
+        "Las llamadas realizadas por grandes empresas de otros sectores, ONG y compañías con cuota de mercado reducida no están sujetas a este requisito, por lo que pueden usar numeraciones distintas sin infringir la normativa. La CNMC también diferencia entre llamadas comerciales y atención al cliente, que pueden emplear números gratuitos o cortos.",
+        "Esta excepción genera una zona gris: una llamada legítima de gestión puede convertirse en una oferta comercial. La presencia del prefijo 400 no garantiza que la llamada sea fraudulenta, y viceversa, una llamada sin él puede ser legal."
+      ],
+      "why": "Entender quién está obligado a usar el prefijo 400 ayuda a los usuarios a identificar cuándo una llamada comercial es legal o no. Es relevante para quienes siguen la normativa de telecomunicaciones y la protección al consumidor.",
+      "context": "La normativa del prefijo 400 busca facilitar la identificación de llamadas comerciales. La CNMC es la autoridad reguladora del mercado de telecomunicaciones en España.",
+      "watch": "Será importante observar si la CNMC amplía la lista de entidades obligadas o introduce nuevas medidas para reducir la confusión entre llamadas comerciales y de atención al cliente.",
+      "explain": {
+        "principiante": "Imagina que el prefijo 400 es como una etiqueta de “publicidad” en los sobres; solo ciertos remitentes están obligados a usarla, mientras que otros pueden enviarla sin ella.",
+        "intermedio": "La normativa obliga a que empresas de servicios esenciales añadan el prefijo 400 a sus llamadas comerciales, pero excluye a grandes corporaciones de otros sectores, ONG y pequeñas empresas, creando una zona gris en la identificación de llamadas.",
+        "experto": "La CNMC mantiene la obligación del prefijo 400 para operadores de infraestructuras críticas, pero permite excepciones para actores con menor cuota de mercado, lo que implica que la regulación actual no cubre la totalidad del tráfico comercial y podría requerir ajustes futuros para evitar prácticas de venta cruzada bajo la apariencia de gestión."
+      },
+      "concepts": [
+        "atencion"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2027-01-01T15:00:55.000Z",
+      "readMin": 2,
+      "originalTitle": "La explicación por la que sigues recibiendo llamadas comerciales sin el prefijo 400",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "La explicación por la que sigues recibiendo llamadas comerciales sin el prefijo 400",
+          "link": "https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "re523c66b23",
+      "schema": 2,
+      "title": "Los juguetes retro como Tamagotchi y Furby impulsan el mercado de adultos",
+      "dek": "La generación Kidult compra versiones nostálgicas y coleccionables, representando el 31 % de las ventas de juguetes en Europa.",
+      "cat": "dinero",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Datos publicados por Xataka basados en cifras de la consultora Circana y ventas de unidades.",
+      "bullets": [
+        "El Tamagotchi celebró sus 30 años y superó los 100 millones de unidades vendidas en 2025.",
+        "Según Circana, el 31 % de las ventas de juguetes en Europa provienen de adultos, no de niños.",
+        "Hasbro, Mattel y Bandai relanzan Furby, Polly Pocket y Digivice, generando alta demanda y reventas en plataformas de segunda mano."
+      ],
+      "body": [
+        "El artículo de Xataka analiza cómo la nostalgia por mascotas digitales como el Tamagotchi, el Furby o los Digivice sigue alimentando el mercado juguetero. El Tamagotchi, que cumplió 30 años en noviembre, alcanzó los 100 millones de unidades distribuidas a nivel mundial en 2025.",
+        "Empresas como Hasbro, Mattel y Bandai han relanzado versiones modernas o ediciones especiales de estos clásicos, obteniendo una respuesta comercial positiva. La consultora Circana indica que el 31 % de las ventas de juguetes en Europa corresponde a compras realizadas por adultos, un segmento conocido como \"Kidult\".",
+        "Este fenómeno se combina con la reventa de modelos originales en plataformas como eBay y Wallapop, donde la demanda de objetos de colección ha generado aumentos de búsquedas y precios tras cada anuncio de relanzamiento."
+      ],
+      "why": "Entender este auge ayuda a identificar oportunidades de negocio en el sector juguetero y a anticipar tendencias de consumo basadas en la nostalgia. Es relevante para profesionales del marketing y analistas de mercado que siguen la evolución de la industria.",
+      "context": "Desde los años 90, juguetes con mascotas virtuales han creado vínculos emocionales mediante interacciones simples. La generación actual, criada con pantallas, busca revivir esas experiencias como adultos con mayor poder adquisitivo.",
+      "watch": "Se observará si los relanzamientos continúan generando ventas sostenidas y cómo evolucionan los precios en el mercado de segunda mano.",
+      "explain": {
+        "principiante": "Es como cuando guardas un juguete de la infancia y, al volver a comprarlo de adulto, sientes la misma alegría porque te recuerda momentos felices.",
+        "intermedio": "Los clásicos juguetes digitales ofrecen interacciones básicas (alimentar, jugar) que generan apego emocional; los adultos los compran ahora como objetos de colección y nostalgia.",
+        "experto": "El repunte de los Kidult impulsa el segmento premium del mercado juguetero, favorece la estrategia de relanzamiento de IPs y crea dinámicas de reventa que pueden afectar la cadena de suministro y la valoración de activos intangibles."
+      },
+      "concepts": [
+        "modelo",
+        "epoca",
+        "caracteristicas"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2027-01-01T13:00:52.000Z",
+      "readMin": 2,
+      "originalTitle": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
+          "link": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rc6fd94d540",
+      "schema": 2,
+      "title": "Nuevas leyes estatales regulan IA y redes sociales en EE.UU.",
+      "dek": "A partir del 1 de enero entran en vigor normas que limitan feeds algorítmicos para menores, exigen transparencia en IA y regulan centros de datos.",
+      "cat": "regulacion",
+      "importance": 3,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene del artículo de The Verge que resume las leyes aprobadas y sus fechas de entrada en vigor.",
+      "bullets": [
+        "Estados como Nueva York y California prohíben feeds algorítmicos para menores y exigen divulgación de [[deepfake|deepfakes]].",
+        "La Ley RAISE de Nueva York obliga a los desarrolladores de modelos frontera a publicar marcos de seguridad y notificar incidentes al fiscal del estado.",
+        "California introduce requisitos de transparencia energética y de agua para [[centro-datos|centros de datos]], y un esquema de verificación de edad en dispositivos."
+      ],
+      "body": [
+        "A partir del 1 de enero de 2027 entran en vigor una serie de normas en varios estados de EE.UU. que buscan reducir riesgos asociados a la IA y a las redes sociales, como los peligros para la salud mental y el consumo energético de los centros de datos. En Nueva York, la Ley RAISE obliga a los desarrolladores de modelos de IA frontera a crear y publicar marcos de seguridad y a reportar incidentes graves al fiscal del estado, aunque ha sido modificada para reducir sanciones y excluir a empresas con ingresos menores a 500 millones de dólares.",
+        "California, mediante un paquete de siete proyectos de ley firmado por el gobernador Gavin Newsom, exige mayor transparencia a los centros de datos sobre su consumo de energía y agua, y les obliga a asumir los costes de mejoras en la infraestructura eléctrica. Además, la normativa DAAA, respaldada por Google, obliga a los proveedores de sistemas operativos a solicitar la edad del usuario y a comunicarla a las aplicaciones para adaptar sus funciones según la edad, sin requerir verificaciones biométricas.",
+        "Nueva York también implementa la prohibición de \"feeds adictivos\" para menores de 18 años, que entrará en vigor el 25 de enero. Las plataformas deberán verificar la edad de los usuarios antes de ofrecer recomendaciones algorítmicas o notificaciones nocturnas, y ofrecer alternativas de verificación que cumplan con estándares de precisión. En Colorado, la legislación de IA se ha reescrito para limitar su alcance, centrando las obligaciones en tecnologías de decisión automatizada que usan datos personales para influir en decisiones críticas."
+      ],
+      "why": "Estas normas afectan a todas las empresas que operan IA o redes sociales en EE.UU., imponiendo nuevos requisitos de verificación, transparencia y seguridad que pueden repercutir en la experiencia de los usuarios y en los costes operativos.",
+      "context": "En los últimos años varios estados han aprobado leyes pioneras sobre IA y datos, como la Ley de Transparencia de IA de California (2023) y la primera ley de IA de Colorado en 2024, creando un marco regulatorio fragmentado que ahora se amplía.",
+      "watch": "Seguiremos la implementación de los sistemas de verificación de edad y la respuesta de las plataformas a los requisitos de transparencia energética y de seguridad de IA.",
+      "explain": {
+        "principiante": "Imagínate que ahora los sitios web deben preguntar tu edad antes de mostrarte contenido y deben avisarte cuando una foto es falsa o creada por una máquina.",
+        "intermedio": "Las nuevas leyes obligan a los proveedores de IA a publicar protocolos de seguridad y a notificar incidentes, mientras que los centros de datos deben reportar su consumo energético y los sistemas operativos deben comunicar la edad del usuario a las apps.",
+        "experto": "La Ley RAISE introduce obligaciones de reporting y marcos de seguridad para modelos frontera, alineándose con la normativa de California sobre transparencia de IA. Las exigencias de energía y agua para centros de datos añaden costes operativos y potencialmente impulsan mejoras de eficiencia."
+      },
+      "concepts": [
+        "transparencia",
+        "deepfake",
+        "ia-generativa",
+        "centro-datos"
+      ],
+      "sensitive": false,
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "sources": 1,
+      "published": "2027-01-01T13:00:00.000Z",
+      "readMin": 3,
+      "originalTitle": "Meet the new tech laws of 2027",
+      "coverage": [
+        {
+          "source": "The Verge",
+          "title": "Meet the new tech laws of 2027",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
     {
       "id": "r0fe488c21c",
       "schema": 2,
@@ -1087,63 +1499,6 @@
       }
     },
     {
-      "id": "r91e4d69ff7",
-      "schema": 2,
-      "title": "Sony usa datos de PlayStation para entrenar su IA",
-      "dek": "La actualización de la política de privacidad permite a Sony emplear información personal de los usuarios en el entrenamiento de modelos de IA sin ofrecer una opción clara de exclusión.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de The Verge.",
-      "bullets": [
-        "La nueva política de privacidad, vigente desde el 29 septiembre 2026, autoriza el uso de datos de usuarios para [[entrenamiento|entrenar]] IA.",
-        "Se recogen datos como nombres, correos, direcciones y datos de pago, sin un mecanismo de exclusión explícito.",
-        "Sony notificó el cambio a los usuarios solo en diciembre, pese a que la cláusula estuvo activa desde septiembre."
-      ],
-      "body": [
-        "Sony ha actualizado su política de privacidad global, vigente desde el 29 de septiembre de 2026, para incluir la posibilidad de usar datos personales de los usuarios de PlayStation en el desarrollo y entrenamiento de sistemas de [[ia|inteligencia artificial]]. La notificación oficial, enviada el 26 de diciembre, indica que la medida afecta a información como nombres, direcciones, fechas de nacimiento y datos de facturación.",
-        "La empresa no ha proporcionado un método sencillo para que los usuarios se excluyan de la recopilación de datos destinada al entrenamiento de IA. La actualización se realizó sin una comunicación previa clara, y la información sobre la cláusula de IA se añadió de forma discreta al documento de política en septiembre.",
-        "The Verge ha contactado a Sony para preguntar si existe una opción de exclusión y está a la espera de respuesta. Mientras tanto, la comunidad de usuarios y defensores de la privacidad ha expresado su preocupación por la falta de transparencia y control sobre sus datos."
-      ],
-      "why": "Esta práctica afecta a millones de jugadores que confían en PlayStation y plantea preguntas sobre la privacidad de los datos en la era de la IA. Es relevante para quienes siguen la evolución de la IA y la gestión de datos personales.",
-      "context": "Las políticas de privacidad de plataformas de videojuegos suelen incluir cláusulas de uso de datos para mejorar servicios. Recientemente, varias compañías han ampliado estas cláusulas para cubrir el entrenamiento de modelos de IA.",
-      "watch": "Seguir la respuesta de Sony sobre la posibilidad de exclusión y cualquier regulación futura que exija mayor claridad en el uso de datos para IA.",
-      "explain": {
-        "principiante": "Sony ha decidido usar la información que ya tiene de los jugadores, como nombres y correos, para enseñar a sus programas de IA, sin dar una forma fácil de decir que no.",
-        "intermedio": "La nueva política permite que datos personales recopilados por PlayStation alimenten los conjuntos de entrenamiento de modelos de IA, una práctica que requiere consentimiento explícito según muchas normativas de privacidad.",
-        "experto": "La inclusión de datos de usuarios en los pipelines de entrenamiento de IA sin mecanismos de opt‑out puede generar riesgos de sesgo y vulnerar regulaciones como el GDPR, lo que podría impulsar revisiones regulatorias y presiones de grupos de defensa de la privacidad."
-      },
-      "concepts": [
-        "aprendizaje-automatico",
-        "entrenamiento",
-        "ia"
-      ],
-      "sensitive": false,
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "sources": 2,
-      "published": "2026-12-29T13:57:14.000Z",
-      "readMin": 3,
-      "originalTitle": "PlayStation has been training AI on your personal data for months",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "PlayStation has been training AI on your personal data for months",
-          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Request Your Claude Data",
-          "link": "https://declauding.org/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "r4b53ab0893",
       "schema": 2,
       "title": "NSA exige migrar urgentemente algoritmos criptográficos vulnerables a la era cuántica",
@@ -1238,59 +1593,6 @@
         }
       ],
       "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8f5e311dbe",
-      "schema": 2,
-      "title": "Google lanza Gemini Helium, modelo de IA más rápido y barato",
-      "dek": "El nuevo modelo reduce en más del 40 % el número de tokens de salida y baja los costes de codificación en hasta un 30 %.",
-      "cat": "modelos",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de Google AI.",
-      "bullets": [
-        "Gemini Helium mantiene la puntuación de inteligencia de Gemini Hydrogen usando más del 40 % menos de [[token|tokens]].",
-        "Reduce los costes de codificación en pruebas internas entre un 20 % y un 30 %.",
-        "Se despliega en la [[api|API]] Gemini, Google AI Studio, Gemini para empresas y en la búsqueda con modo IA."
-      ],
-      "body": [
-        "Google AI ha presentado Gemini Helium, la última versión de su familia de modelos Gemini. Según el anuncio, Helium conserva la puntuación de inteligencia de su predecesor Gemini Hydrogen, pero genera respuestas con más del 40 % menos de tokens, lo que implica una [[latencia|latencia]] y un consumo de recursos menores.",
-        "En pruebas internas, el modelo ha conseguido reducir los costes de codificación en tiempo real entre un 20 % y un 30 %. Google indica que esta mejora se traduce en una mayor fiabilidad para flujos de trabajo empresariales que requieren varios pasos y respuestas precisas.",
-        "Gemini Helium ya está disponible a través de la API Gemini, Google AI Studio, la plataforma Antigravity, Gemini para empresas, la aplicación Gemini y el modo IA en la búsqueda para suscriptores Pro y Ultra."
-      ],
-      "why": "Este modelo permite a desarrolladores y empresas crear aplicaciones de IA más eficientes y económicas, lo que puede acelerar la adopción de soluciones basadas en IA en múltiples sectores.",
-      "context": "Google ha ido ampliando su catálogo de modelos Gemini, centrando cada nueva versión en mejorar la relación entre capacidad cognitiva, velocidad y coste. Helium sigue esa estrategia, enfocándose en la eficiencia operativa.",
-      "watch": "Será importante observar la adopción de Helium por parte de los usuarios de la API y si los ahorros de costes se confirman en entornos de producción.",
-      "explain": {
-        "principiante": "Imagina que antes necesitabas escribir una carta larga para explicar algo; ahora puedes hacerlo con la mitad de palabras sin perder claridad. Eso es lo que hace Helium con los tokens.",
-        "intermedio": "Helium mantiene la misma capacidad de razonamiento que su predecesor, pero genera respuestas con menos tokens, lo que reduce la latencia y el consumo de recursos en la inferencia.",
-        "experto": "Al reducir el número de tokens de salida, Helium disminuye la carga de cómputo en la inferencia, lo que se traduce en menores costes operacionales y mayor escalabilidad para aplicaciones de alto volumen."
-      },
-      "concepts": [
-        "modelo",
-        "latencia",
-        "token",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
-      "sources": 1,
-      "published": "2026-12-29T15:00:00.000Z",
-      "readMin": 2,
-      "originalTitle": "The latest AI news we announced in December 2026",
-      "coverage": [
-        {
-          "source": "Google AI",
-          "title": "The latest AI news we announced in December 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
-        }
-      ],
-      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -2059,272 +2361,6 @@
           "source": "TechCrunch",
           "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
           "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r7bb4006753",
-      "schema": 2,
-      "title": "Nvidia intensifica sus inversiones en startups de IA pese a la crisis corporativa",
-      "dek": "En 2026 la compañía participó en 139 acuerdos de inversión, incluyendo rondas de más de 100 millones de dólares en OpenAI, Anthropic, Hugging Face y otras.",
-      "cat": "empresas",
-      "importance": 3,
-      "evidence": "informe",
-      "evidenceNote": "Datos extraídos del artículo de TechCrunch y de PitchBook citados en él.",
-      "bullets": [
-        "Nvidia realizó 139 inversiones en 2026, superando los 67 de 2025 y 54 de 2024.",
-        "Participó en rondas de financiación superiores a 100 M $, entre ellas $30 B en OpenAI (marzo 2026) y $10 B en Anthropic (noviembre 2025).",
-        "Adquirió Hugging Face por $12,93 B en septiembre 2026 y firmó un acuerdo de licencias con Groq valorado en $20 B a finales de 2025."
-      ],
-      "body": [
-        "Nvidia sigue siendo uno de los inversores más activos del sector IA. Según datos de PitchBook, la compañía participó en 139 acuerdos de inversión en 2026, cifra que supera ampliamente los 67 de 2025 y los 54 de 2024, sin contar las operaciones realizadas por su fondo corporativo NVentures.",
-        "Entre las inversiones más destacadas, Nvidia aportó $30 000 000 000 al enorme ronda de $122 000 000 000 de OpenAI en marzo de 2026, y había comprometido previamente $100 000 000 en la ronda de $6,6 000 000 000 de octubre de 2024. En noviembre de 2025, la empresa invirtió hasta $10 000 000 000 en Anthropic, acompañada de Microsoft.",
-        "En septiembre de 2026 Nvidia completó la adquisición de Hugging Face por $12,93 000 000 000, después de haber participado en su ronda Serie D de $235 000 000 en 2023. Asimismo, firmó un acuerdo de licencias no exclusivo con Groq valorado en $20 000 000 000 a finales de 2025, incorporando a varios ejecutivos de Groq al grupo.",
-        "A pesar de la caída del 40 % de su cotización tras la polémica personal del CEO, Nvidia mantiene una capitalización de mercado de aproximadamente $3,4 billones, lo que le permite seguir influyendo en el ecosistema de IA mediante estas inversiones estratégicas."
-      ],
-      "why": "Entender la magnitud de las inversiones de Nvidia ayuda a seguir la evolución del ecosistema de IA, ya que sus decisiones de capital pueden impulsar o frenar el desarrollo de startups clave.",
-      "context": "Nvidia suministra [[gpu|GPUs]] de alto rendimiento que son la base de la mayoría de los modelos de [[ia-generativa|IA generativa]] actuales. Su capacidad financiera le ha permitido convertirse en un inversor estratégico dentro del sector.",
-      "watch": "Se observará si Nvidia reducirá su ritmo de inversión en 2027 tras la reciente crisis corporativa y cómo evolucionan sus acuerdos con OpenAI y Anthropic.",
-      "explain": {
-        "principiante": "Nvidia no solo vende chips, también compra partes de empresas que crean inteligencia artificial, como si un gran supermercado empezara a comprar pequeñas tiendas para controlar la oferta.",
-        "intermedio": "La compañía utiliza sus recursos financieros para participar en rondas de financiación de startups de IA, aportando cientos de millones o incluso miles de millones de dólares, lo que refuerza su posición en el ecosistema tecnológico.",
-        "experto": "Las inversiones de Nvidia, que incluyen participaciones multimillonarias en OpenAI y Anthropic, consolidan su papel como capitalista de riesgo corporativo, potencialmente alineando la hoja de ruta de hardware con la demanda de entrenamiento y despliegue de modelos a gran escala, mientras su exposición a riesgos regulatorios y de reputación aumenta."
-      },
-      "concepts": [
-        "gpu",
-        "hugging-face",
-        "ia-generativa",
-        "ronda-financiacion"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-29T16:05:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rbb7cf6f444",
-      "schema": 2,
-      "title": "El uso de IA será más barato, pero su construcción más costosa en 2027",
-      "dek": "Los modelos abiertos y la mayor eficiencia reducen el coste por token, mientras que la escasez de GPUs y el endeudamiento de los neoclouds encarecen la infraestructura.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch recoge declaraciones de analistas, CEOs y fondos de inversión.",
-      "bullets": [
-        "El consumo de [[token|tokens]] subió 89 % en verano, pero el gasto total se mantuvo estable por la mayor eficiencia.",
-        "Los precios de alquiler de [[gpu|GPUs]] podrían duplicarse en 2027 según algunos inversores, aunque otros prevén alivio por redirección de equipos desde China.",
-        "Se anticipa una consolidación de los neoclouds y una mayor disciplina financiera ante el aumento de costes de [[capex|CAPEX]]."
-      ],
-      "body": [
-        "Según el artículo de TechCrunch, la demanda de IA sigue creciendo, pero la caída del Jevons paradox muestra que el mayor consumo de tokens no se traduce en mayores ingresos, ya que la eficiencia y el menor coste de uso mantienen el gasto global plano.",
-        "Al mismo tiempo, la construcción de infraestructura se vuelve más cara: los precios de GPUs aumentan, hay escasez de suministro y los tipos de interés son más altos, lo que presiona a los neoclouds altamente endeudados.",
-        "Analistas de JPMorgan y varios fondos de inversión advierten que, aunque las empresas siguen viendo beneficios de productividad, la cuantificación de retornos sigue siendo incierta y la presión sobre los márgenes podría impulsar una consolidación del sector."
-      ],
-      "why": "Entender esta dinámica ayuda a quienes siguen la IA a anticipar cambios en los costes de desarrollo y en la estructura del mercado de proveedores de infraestructura.",
-      "context": "El auge de modelos de código abierto y la mejora de la inferencia han reducido el precio por token, mientras que la escasez de GPUs y el endeudamiento de los neoclouds son factores estructurales que encarecen la construcción de capacidad.",
-      "watch": "Observar la evolución de los precios de alquiler de GPUs y la posible consolidación de los neoclouds será clave para prever la rentabilidad del sector.",
-      "explain": {
-        "principiante": "Imagínate que la electricidad se vuelve más barata, pero los cables y las centrales para producirla siguen costando mucho; lo mismo ocurre con la IA: usarla cuesta menos, pero crear la infraestructura sigue siendo caro.",
-        "intermedio": "Los modelos de código abierto reducen el coste por token al ser más eficientes, mientras que la escasez y el aumento de precios de GPUs elevan el gasto de CAPEX necesario para entrenar y servir esos modelos.",
-        "experto": "La presión sobre los márgenes de los neoclouds, combinada con una posible doblez de precios de GPU rental, sugiere una consolidación del mercado y una mayor ventaja competitiva para los hyperscalers con flujos de ingresos diversificados."
-      },
-      "concepts": [
-        "gpu",
-        "token",
-        "modelo-abierto",
-        "capex"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-29T15:45:00.000Z",
-      "readMin": 2,
-      "originalTitle": "AI will get cheaper to use, and pricier to build, in 2027",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rba1488b8e8",
-      "schema": 2,
-      "title": "Marlin-4B supera a modelos Mistral y Gemma con menos de 4 GB",
-      "dek": "El modelo de 2,6 GB de Marlin alcanza mejor puntuación que los últimos Mistral 3 y Gemma 4 en varios benchmarks, manteniendo una velocidad de 60 tok/s en una GPU T4 gratuita.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Los datos provienen del anuncio oficial de los autores en Hacker News y del repositorio de evaluación.",
-      "bullets": [
-        "Marlin-4B (2,6 GB, 11,2 s) supera a Mistral 3 3B (54,8 %), 8B (58,8 %), 14B (62,7 %) y Devstral Small 2 24B (65,1 %).",
-        "También supera a Gemma 4 E2B (61,7 %) pese a usar menos de la mitad de memoria que los modelos mayores.",
-        "Se ejecuta a 60 tokens/s en una GPU T4 gratuita de Google Colab y está disponible en [[hugging-face|Hugging Face]] y Ollama."
-      ],
-      "body": [
-        "Marlin-4B, el modelo de 2,6 GB de la familia Marlin, ha obtenido la mejor puntuación entre los modelos que ocupan menos de 4 GB de memoria, superando a los cuatro últimos modelos de la serie Mistral 3 (3 B, 8 B, 14 B) y al Devstral Small 2 24 B, así como a Gemma 4 E2B. Las comparaciones se realizaron con una configuración zero‑shot greedy, sin temperatura y con un límite de 2 048 tokens en los [[benchmark|benchmarks]] GPQA Diamond, MATH‑500, HumanEval, MBPP, IFEval y LiveCodeBench v6.",
-        "En la prueba de MATH‑500, Marlin-4B alcanzó el 82,8 % de aciertos, mientras que en HumanEval y MBPP los resultados más altos se registraron con el modelo mayor Marlin‑9B. La velocidad de inferencia reportada es de 60 tokens por segundo en una GPU T4 gratuita de Google Colab, y el modelo está disponible a través de Hugging Face Space, Ollama y LM Studio para dispositivos móviles.",
-        "Marlin‑kv, la biblioteca oficial de PyTorch que acompaña a los modelos, incluye una arquitectura de memoria KV recurrente que permite reutilizar slots de contexto mediante un límite de razonamiento de 512 tokens, sin añadir parámetros arquitectónicos adicionales."
-      ],
-      "why": "Este avance muestra que los modelos compactos pueden competir con modelos mucho más grandes en tareas de razonamiento y programación, lo que es relevante para desarrolladores que buscan soluciones eficientes en coste y consumo de memoria.",
-      "context": "En los últimos años, la tendencia ha sido escalar [[llm|modelos de lenguaje]] para mejorar su rendimiento, pero el coste de hardware y energía ha impulsado la búsqueda de modelos más pequeños con técnicas de optimización como la memoria KV y la auto‑distilación.",
-      "watch": "Se seguirá la evolución de la versión de mayor capacidad, Marlin‑9B, y la adopción de la biblioteca marlin‑kv en entornos de producción.",
-      "explain": {
-        "principiante": "Marlin‑4B es como un coche pequeño que, gracias a un motor muy eficiente, logra recorrer más distancia que coches más grandes que consumen más gasolina.",
-        "intermedio": "El modelo usa una memoria KV recurrente que reutiliza los slots de contexto, permitiendo que un modelo de 2,6 GB mantenga información relevante sin necesidad de ampliar su tamaño.",
-        "experto": "Marlin‑kv implementa un bucle de razonamiento con un presupuesto de 512 tokens y proyección top‑k con RMS matching, logrando una alta eficiencia de inferencia sin añadir parámetros arquitectónicos, lo que reduce la huella de VRAM y mejora la latencia en GPUs de gama media."
-      },
-      "concepts": [
-        "benchmark",
-        "cache-kv",
-        "hugging-face",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-29T15:45:09.000Z",
-      "readMin": 3,
-      "originalTitle": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "link": "https://github.com/simeronAI/marlin"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rf343a8a2fb",
-      "schema": 2,
-      "title": "Kanti TTS lanza modelos de texto a voz de 254 KB y 5,4 MB",
-      "dek": "Los nuevos modelos open‑source funcionan sin GPU y pueden ejecutarse en dispositivos de bajo consumo como ESP32 o smartphones.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Los datos provienen del anuncio de los creadores en Hacker News y su repositorio GitHub.",
-      "bullets": [
-        "Kanti Tiny ocupa 254 KB e incluye motor, diccionario y reglas en C99.",
-        "Kanti Small pesa 5,4 MB y sigue en fase de entrenamiento continuo.",
-        "Ambos modelos generan voz en inglés a 24 kHz sin necesidad de GPU y pueden ejecutarse en hardware limitado."
-      ],
-      "body": [
-        "Los desarrolladores de Kanti TTS han publicado una vista previa de dos modelos de síntesis de voz extremadamente compactos: Kanti Tiny, de 254 KB, y Kanti Small, de 5,4 MB. Ambos están escritos en C99, no requieren asignación de memoria dinámica y producen audio a 24 kHz.",
-        "Los modelos están diseñados para funcionar en dispositivos con recursos limitados, como ESP32‑C3, Raspberry Pi, smartphones de gama baja o wearables, procesando el audio localmente sin telemetría. Actualmente soportan inglés con una única voz y se ofrecerán pesos abiertos en los próximos días.",
-        "El código y los pesos están disponibles en GitHub y Hugging Face, y los autores invitan a la comunidad a probarlos a través de su sitio web, donde el procesamiento se realiza en el propio dispositivo del usuario."
-      ],
-      "why": "Este lanzamiento muestra que la síntesis de voz de alta calidad puede integrarse en dispositivos con muy poca capacidad de cómputo, ampliando las posibilidades de aplicaciones locales sin depender de la nube.",
-      "context": "Los modelos de texto a voz suelen requerir GPUs y recursos de memoria considerables. Reducir su tamaño permite su uso en entornos embebidos y dispositivos de consumo masivo.",
-      "watch": "Se espera la publicación de pesos abiertos y la incorporación de nuevos idiomas y voces en los próximos días.",
-      "explain": {
-        "principiante": "Imagina un traductor que convierte texto en sonido y que cabe dentro de la memoria de un reloj inteligente, sin necesidad de conectarse a internet.",
-        "intermedio": "Kanti TTS son modelos neuronales de síntesis de voz escritos en C99, con tamaños de 254 KB y 5,4 MB, que generan audio a 24 kHz sin usar GPU, lo que permite su ejecución en hardware limitado.",
-        "experto": "Al eliminar la dependencia de GPU y reducir la huella de memoria, Kanti TTS facilita la [[inferencia|inferencia]] en dispositivos edge, abre oportunidades para despliegues locales y reduce costes de infraestructura en aplicaciones de voz."
-      },
-      "concepts": [
-        "codigo-abierto",
-        "modelo",
-        "inferencia",
-        "hugging-face"
-      ],
-      "sensitive": false,
-      "link": "https://kantiai.com/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-29T14:34:56.000Z",
-      "readMin": 2,
-      "originalTitle": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-          "link": "https://kantiai.com/"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r20922f16f9",
-      "schema": 2,
-      "title": "Anthropic enfrenta críticas similares a las de Meta por su gestión de datos y control de modelos",
-      "dek": "El autor compara la evolución de la reputación de Anthropic con la de Meta, señalando polémicas sobre privacidad y restricciones de uso de Claude.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "El artículo de Xataka recoge opiniones y observaciones del autor sobre la situación de Anthropic y Meta.",
-      "bullets": [
-        "Anthropic es acusada de inspeccionar ordenadores de usuarios y de limitar el uso de sus modelos.",
-        "Se menciona una prueba antifraude que afectó a menos del 10 % de cuentas Claude Desktop en diciembre.",
-        "El autor percibe una caída de entusiasmo entre desarrolladores, aunque Claude sigue siendo una herramienta relevante."
-      ],
-      "body": [
-        "Según el artículo de Xataka, Anthropic ha pasado de ser una empresa muy valorada por su modelo Claude a recibir críticas por prácticas que recuerdan a las de Meta, como la inspección de equipos y la imposición de restricciones sobre el uso de sus herramientas.",
-        "El autor indica que Anthropic activó una prueba antifraude que, según la propia compañía, afectó a menos del 10 % de las cuentas que usaron Claude Desktop entre el 15 y el 27 de diciembre, sin leer chats ni documentos, aunque lo califica como spyware.",
-        "Se señala que la empresa limita la capacidad de los usuarios para entrenar modelos competidores o acceder a versiones más avanzadas de Claude, lo que genera descontento entre desarrolladores que antes defendían la herramienta."
-      ],
-      "why": "Entender estas polémicas ayuda a profesionales y usuarios a evaluar los riesgos de privacidad y la flexibilidad de los modelos de [[ia-generativa|IA generativa]] en sus flujos de trabajo.",
-      "context": "Meta, antes Facebook, sufrió una pérdida de reputación por escándalos de privacidad; Anthropic, creadora de Claude, está siendo comparada con ese proceso por prácticas similares.",
-      "watch": "Será importante seguir si Anthropic mantiene o elimina sus medidas de control y cómo responde la comunidad de desarrolladores.",
-      "explain": {
-        "principiante": "Es como cuando una empresa que antes te dejaba usar su aplicación libremente empieza a mirar lo que haces en tu móvil y a limitar lo que puedes hacer con ella.",
-        "intermedio": "Anthropic ha implementado mecanismos de vigilancia y restricciones de uso en Claude, similares a los que Meta aplicó a los datos de sus usuarios, lo que genera preocupación sobre la privacidad y la libertad de desarrollo.",
-        "experto": "Las prácticas de inspección de endpoints y la limitación de acceso a versiones superiores de modelos pueden afectar la competitividad del ecosistema [[llm|LLM]], al restringir la investigación abierta y la interoperabilidad de [[api|APIs]]."
-      },
-      "concepts": [
-        "agente",
-        "ia-generativa",
-        "llm",
-        "api"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T14:30:47.000Z",
-      "readMin": 2,
-      "originalTitle": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
-          "link": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos"
         }
       ],
       "fullArticle": true,
