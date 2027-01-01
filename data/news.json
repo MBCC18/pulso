@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:18:14.939Z",
+  "generatedAt": "2027-01-01T13:02:42.615Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,213 @@
   ],
   "items": [
     {
+      "id": "r0fe488c21c",
+      "schema": 2,
+      "title": "Superheat lanza calentador de agua con dos RTX 4090 para IA doméstica",
+      "dek": "El prototipo I2C combina un calentador de agua de 189 L con dos GPU RTX 4090, ofreciendo capacidad de inferencia y una plataforma de alquiler de cómputo en la nube.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Según el artículo de Xataka",
+      "bullets": [
+        "Integra dos NVIDIA RTX 4090 y un AMD Ryzen 9 9950X3D en un calentador de agua de 189 L.",
+        "El calor de las [[gpu|GPU]] se transfiere al agua mediante un circuito líquido y un intercambiador térmico.",
+        "Superheat ofrece una suscripción de 799 USD al mes y una plataforma en la nube para alquilar la capacidad de [[inferencia|inferencia]]."
+      ],
+      "body": [
+        "Superheat ha presentado el I2C, un prototipo que combina un calentador de agua doméstico con un servidor de inteligencia artificial. El dispositivo incorpora dos tarjetas gráficas NVIDIA GeForce RTX 4090 de 24 GB, un procesador AMD Ryzen 9 9950X3D, 128 GB de RAM DDR5 y 6,5 TB de almacenamiento NVMe, orientados a la inferencia de modelos de IA como generación de texto o imágenes.",
+        "El calor generado por las GPU se canaliza a través de un circuito líquido hacia un intercambiador que calienta el agua del depósito de 189 L, alcanzando hasta 60 °C. El sistema incluye un calentador auxiliar para garantizar el suministro de agua caliente cuando la carga de [[computo|cómputo]] es baja.",
+        "Superheat propone una plataforma en la nube que conecta a los propietarios del I2C con clientes que necesiten capacidad de procesamiento, gestionando tareas y pagos. La suscripción mensual se anuncia en 799 USD, con créditos de computación que podrían reducir el coste efectivo a 199 USD, sin contar la electricidad.",
+        "El precio de compra del I2C ronda los 15 000 USD, con reservas a partir del 6 enero y un depósito reembolsable de 4 000 USD. También se contempla una versión de 7 999 USD que se puede conectar a un depósito de agua caliente existente."
+      ],
+      "why": "Este proyecto muestra una forma novedosa de reutilizar el calor de la computación intensiva, lo que puede interesar a usuarios y empresas que busquen reducir costes energéticos y aprovechar capacidad de IA en el hogar.",
+      "context": "La creciente demanda de potencia de IA ha llevado a buscar usos alternativos para el calor disipado por GPUs. Superheat ya había probado la idea con un calentador que reutilizaba energía de minería de Bitcoin en el CES 2026.",
+      "watch": "Seguir la disponibilidad comercial del I2C, la evolución de la plataforma de alquiler de cómputo y la posible regulación del uso de energía doméstica para servicios de IA.",
+      "explain": {
+        "principiante": "Imagina una nevera que, en lugar de usar energía solo para enfriar, también aprovecha el calor que genera para calentar el agua de la ducha. Así, el aparato sirve para dos cosas a la vez.",
+        "intermedio": "El I2C instala dos tarjetas gráficas potentes dentro de un calentador; el calor que producen al procesar datos de IA se transfiere al agua mediante un circuito de refrigeración, proporcionando agua caliente mientras se ejecutan tareas de inferencia.",
+        "experto": "Al combinar GPU de alto rendimiento con un sistema de intercambio térmico, Superheat crea un nodo de cómputo doméstico que puede ofrecer capacidad de inferencia bajo demanda a través de una plataforma cloud, planteando desafíos de gestión de energía, facturación y posible regulación de servicios de IA en entornos residenciales."
+      },
+      "concepts": [
+        "gpu",
+        "inferencia",
+        "computo",
+        "nube"
+      ],
+      "sensitive": true,
+      "link": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2027-01-01T12:00:51.000Z",
+      "readMin": 3,
+      "originalTitle": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
+          "link": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rcc3214263f",
+      "schema": 2,
+      "title": "China presenta borrador de ley de IA con 81 artículos",
+      "dek": "El proyecto, de seis capítulos, combina fomento de la innovación y control mediante clasificación por niveles, y se encuentra en revisión parlamentaria.",
+      "cat": "regulacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Información extraída del artículo de Xataka.",
+      "bullets": [
+        "El borrador consta de seis capítulos y 81 artículos que regulan desarrollo, control y cooperación internacional en IA.",
+        "Introduce una clasificación por categorías y niveles, con requisitos más estrictos para sistemas considerados \"IA clave\".",
+        "El texto está en revisión del Comité Permanente de la Asamblea Popular Nacional y aún no tiene fecha de aprobación."
+      ],
+      "body": [
+        "China ha puesto sobre la mesa su primer borrador de ley de [[ia|inteligencia artificial]], un documento de seis capítulos y 81 artículos que aborda tanto la promoción de la innovación como la regulación del sector. El proyecto busca reforzar la investigación y la industria, al tiempo que evalúa el impacto social de la IA y establece un mecanismo nacional de coordinación.",
+        "En materia de control, la propuesta introduce una clasificación por categorías y niveles, similar al enfoque europeo, y define obligaciones de seguridad y responsabilidades legales. Los sistemas catalogados como \"IA clave\" estarían sujetos a requisitos más exigentes, incluyendo principios éticos y reglas especiales.",
+        "El borrador llegó el 28 de diciembre al Comité Permanente de la Asamblea Popular Nacional para su primera revisión. Se espera que el proceso legislativo incluya consultas y posibles modificaciones, sin que se haya anunciado una fecha definitiva para su promulgación."
+      ],
+      "why": "Esta normativa podría establecer un marco regulatorio de referencia para el sector global de IA y afectar a empresas que operen en China o colaboren con entidades chinas. Para quienes siguen la IA, es clave entender los requisitos de cumplimiento que podrían surgir.",
+      "context": "China ya regula aspectos concretos de la IA desde 2023, como la generación de contenidos y el etiquetado de materiales creados por IA. El borrador busca un marco general que complemente esas normas sectoriales.",
+      "watch": "Es importante seguir la evolución del proyecto en la Asamblea Popular Nacional y la definición de \"IA clave\" y sus sanciones asociadas.",
+      "explain": {
+        "principiante": "Imagínate que la IA es como un coche nuevo: la ley china quiere establecer reglas para su fabricación, uso y seguridad, y además decidir qué tipos de coches necesitan inspecciones más rigurosas.",
+        "intermedio": "El proyecto clasifica la IA en niveles según su riesgo y define obligaciones específicas para cada nivel, con especial atención a los sistemas críticos que pueden influir en la sociedad o la economía.",
+        "experto": "La propuesta introduce un esquema de clasificación inspirado en la normativa europea, combinando incentivos a la I+D con requisitos de gobernanza, responsabilidad legal y potenciales sanciones, lo que podría influir en la competitividad y la alineación internacional de estándares de IA."
+      },
+      "concepts": [
+        "ia",
+        "ley-ia-ue"
+      ],
+      "sensitive": false,
+      "link": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "source": "Xataka",
+      "sources": 1,
+      "published": "2027-01-01T11:00:48.000Z",
+      "readMin": 3,
+      "originalTitle": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+      "coverage": [
+        {
+          "source": "Xataka",
+          "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+          "link": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r4c6ab9431c",
+      "schema": 2,
+      "title": "Opus 5.5 comienza a bloquear código por licencias",
+      "dek": "Un usuario informa que la versión 5.5 del modelo Opus rechaza ejecutar componentes cuya licencia prohíbe su uso en EE. UU., lo que genera dudas sobre su fiabilidad.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de un comentario en Hacker News sin confirmación oficial del desarrollador.",
+      "bullets": [
+        "Opus 5.5 rechaza ejecutar código con licencias restrictivas, como minimax h3.",
+        "El comportamiento persiste aun después de eliminar configuraciones de steering sospechosas.",
+        "El usuario considera cambiar a otro modelo, como Codex, por la falta de confianza."
+      ],
+      "body": [
+        "Un participante de la comunidad de Hacker News ha señalado que la versión 5.5 del [[llm|modelo de lenguaje]] Opus está aplicando controles de licencia de forma agresiva, negándose a procesar ciertos fragmentos de código. Según el informe, el modelo evita trabajar con el algoritmo minimax h3 porque su licencia prohíbe su uso en Estados Unidos.",
+        "El autor del comentario indica que, pese a haber eliminado posibles ajustes de steering que pudieran influir en el comportamiento, el modelo sigue generando código y directivas que imponen esas restricciones. El usuario, que utiliza la herramienta Kiro con la versión opus‑5.5, describe al modelo como \"poco fiable\" y contempla migrar a Codex para sus tareas.",
+        "Hasta la fecha no hay declaraciones oficiales de los desarrolladores de Opus que confirmen o refuten este comportamiento. La comunidad sigue discutiendo el alcance de estas limitaciones y su posible impacto en proyectos que dependen de este modelo."
+      ],
+      "why": "Entender por qué un modelo bloquea código por licencias es crucial para quienes integran LLMs en pipelines de desarrollo, ya que afecta la continuidad y la legalidad del software generado.",
+      "context": "Los modelos de lenguaje a menudo incluyen filtros de contenido y cumplimiento legal para evitar infracciones de derechos de autor o licencias. En algunos casos, estos filtros pueden ser configurables por el usuario o activarse por defecto.",
+      "watch": "Es necesario observar si los desarrolladores de Opus emiten un comunicado oficial o actualizan la política de licencias del modelo.",
+      "explain": {
+        "principiante": "Imagina que el modelo es como un asistente que revisa cada tarea y, si ve que el trabajo está prohibido por una regla, se niega a hacerlo.",
+        "intermedio": "Opus 5.5 incorpora un módulo de verificación de licencias que analiza los metadatos del código antes de procesarlo, bloqueando aquellos que infringen restricciones legales.",
+        "experto": "La implementación de controles de licencia a nivel de modelo sugiere una integración de políticas de cumplimiento en la capa de inferencia, lo que podría requerir ajustes en los pipelines de CI/CD y afectar la adopción de [[modelo-abierto|modelos abiertos]] en entornos regulados."
+      },
+      "concepts": [
+        "llm",
+        "agente",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T22:33:02.000Z",
+      "readMin": 3,
+      "originalTitle": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "link": "https://news.ycombinator.com/item?id=51139671"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra9aeabbf6a",
+      "schema": 2,
+      "title": "Usuarios de Hacker News buscan alternativas a Claude",
+      "dek": "En un hilo de la comunidad se discuten opciones como Neon, Astra y Grok 5 tras problemas de seguridad y cambios inesperados en Claude.",
+      "cat": "herramientas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un hilo público en Hacker News.",
+      "bullets": [
+        "Un usuario comenta que Claude ha introducido cambios automáticos que afectan su usabilidad.",
+        "Se mencionan problemas de privacidad recientes asociados a Claude.",
+        "Se sugieren alternativas como Neon, Astra y Grok 5 como posibles sustitutos."
+      ],
+      "body": [
+        "En un hilo de Hacker News, un participante expresa su descontento con Claude, señalando que el modelo ha empezado a realizar modificaciones automáticas que dificultan su uso y que ha tenido incidentes de privacidad. El autor del mensaje menciona que, aunque apreciaba la versión Opus 5.5, ahora la considera casi inutilizable.",
+        "Ante esta situación, la comunidad propone varias alternativas. Se menciona a Neon como la opción más destacada, mientras que Astra y Grok 5 también aparecen como posibles sustitutos, aunque con reservas sobre su rendimiento comparado con la versión anterior de Claude."
+      ],
+      "why": "Entender las quejas de los usuarios y las alternativas disponibles ayuda a quienes siguen la evolución de los [[llm|LLM]] y buscan herramientas fiables para sus proyectos.",
+      "context": "Claude es un modelo de lenguaje grande (LLM) desarrollado por Anthropic, usado ampliamente para generación de texto. Recientes problemas de seguridad y cambios de comportamiento han generado inquietud entre sus usuarios.",
+      "watch": "Observar la adopción de Neon, Astra y Grok 5 y cualquier actualización de Claude que responda a las críticas.",
+      "explain": {
+        "principiante": "Algunas personas usan programas que generan texto automáticamente, pero si el programa empieza a cambiar lo que escribe sin avisar, buscan otro que sea más predecible.",
+        "intermedio": "Claude, un LLM, ha introducido ajustes automáticos y ha tenido filtraciones de datos, lo que ha llevado a la comunidad a buscar modelos alternativos como Neon o Grok 5.",
+        "experto": "Las quejas sobre la gestión de seguridad y la falta de transparencia en los cambios de Claude resaltan la necesidad de [[modelo-abierto|modelos abiertos]] y auditables; la discusión sugiere una posible migración hacia alternativas con mejores garantías de privacidad y control."
+      },
+      "concepts": [
+        "llm",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T22:05:00.000Z",
+      "readMin": 2,
+      "originalTitle": "Ask HN: Good alternatives to Claude?",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Ask HN: Good alternatives to Claude?",
+          "link": "https://news.ycombinator.com/item?id=51139409"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "ra1e8725328",
       "schema": 2,
       "title": "OpenAI afirma haber resuelto la hipótesis de Riemann con agentes de IA",
@@ -101,6 +308,59 @@
           "source": "TechCrunch",
           "title": "AI is coming up with math that even experts find strange",
           "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r90f724a692",
+      "schema": 2,
+      "title": "River-1-Base, modelo abierto de 2,66 billones de parámetros con 1 M de contexto",
+      "dek": "El modelo de River AI, entrenado en 60 días por un equipo de cuatro personas, alcanza 52,8 B parámetros activos por token y un coste estimado de 7,5 M USD.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de River AI publicado en Hacker News.",
+      "bullets": [
+        "River-1-Base cuenta con 2,66 T de parámetros totales y 52,8 B activos por token (50× sparsity).",
+        "El [[entrenamiento|entrenamiento]] se realizó en 60 días usando 2 304 [[gpu|GPUs]] NVIDIA GB300, con una eficiencia del 57 % MFU.",
+        "El coste total del pre‑entrenamiento se estima en 7,5 M USD, y los pesos se liberan bajo una licencia permissiva en Hugging Face."
+      ],
+      "body": [
+        "River AI ha puesto a disposición el modelo fundacional River-1-Base, un modelo de 2,66 billones de parámetros con una arquitectura de Mixture‑of‑Experts que activa 52,8 mil millones de parámetros por token, lo que equivale a una sparsidad de 50,4 ×. El modelo soporta un contexto nativo de un millón de tokens y se entrenó en aproximadamente 60 días por un equipo de cuatro personas.",
+        "El entrenamiento se llevó a cabo en 2 304 GPUs NVIDIA GB300, alcanzando una utilización media de 57 % de la capacidad de la GPU (MFU) y un buen rendimiento continuo del 97,7 % durante 24 horas. Con 15,42 trillones de tokens, el modelo supera en precisión a otros [[modelo-abierto|modelos abiertos]] que requieren entre 2 y 10 veces más cómputo.",
+        "River AI estima que el proceso completo consumió alrededor de 1,38 millón de GPU‑hours, lo que se traduce en un coste aproximado de 7,5 M USD a un precio de mercado de 5,45 USD/hora. Los pesos del modelo se publican en Hugging Face bajo una licencia que solo exige mantener la denominación “River” en los derivados."
+      ],
+      "why": "Este anuncio muestra que los modelos de gran escala pueden entrenarse de forma más eficiente y económica, lo que abre la puerta a una mayor democratización de los LLM abiertos. Es relevante para investigadores y desarrolladores que buscan alternativas a los modelos propietarios.",
+      "context": "Los modelos Mixture‑of‑Experts (MoE) reducen el cómputo activo al activar solo una fracción de los parámetros por token. La sparsidad alta suele penalizar la utilización de GPU, pero River-1-Base ha mejorado esa eficiencia.",
+      "watch": "Será importante seguir la adopción de River-1-Base en la comunidad y observar los resultados de los pos‑entrenamientos y aplicaciones prácticas.",
+      "explain": {
+        "principiante": "Imagina una biblioteca enorme donde, para cada pregunta, solo se abre una pequeña sección en vez de revisar todos los libros. River-1-Base funciona así, usando solo una parte de sus millones de parámetros para cada palabra.",
+        "intermedio": "River-1-Base es un modelo de tipo Mixture‑of‑Experts que activa 16 de 1 536 expertos por token, logrando una sparsidad de 50× y manteniendo alta eficiencia de GPU (57 % MFU).",
+        "experto": "El modelo combina una arquitectura MoE con Engram conditional memory y atención latente, logrando 2,66 T de parámetros totales y 52,8 B activos por token, con un coste de entrenamiento de ~7,5 M USD y una buena relación coste‑eficiencia para pre‑entrenamiento a gran escala."
+      },
+      "concepts": [
+        "modelo",
+        "modelo-abierto",
+        "entrenamiento",
+        "gpu"
+      ],
+      "sensitive": false,
+      "link": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T18:35:42.000Z",
+      "readMin": 3,
+      "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "link": "https://river.ai/river-1-base"
         }
       ],
       "fullArticle": true,
@@ -471,58 +731,6 @@
       }
     },
     {
-      "id": "r4c6ab9431c",
-      "schema": 2,
-      "title": "Opus 5.5 comienza a bloquear código por licencias",
-      "dek": "Un usuario informa que la versión 5.5 del modelo Opus rechaza ejecutar componentes cuya licencia prohíbe su uso en EE. UU., lo que genera dudas sobre su fiabilidad.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "La información proviene de un comentario en Hacker News sin confirmación oficial del desarrollador.",
-      "bullets": [
-        "Opus 5.5 rechaza ejecutar código con licencias restrictivas, como minimax h3.",
-        "El comportamiento persiste aun después de eliminar configuraciones de steering sospechosas.",
-        "El usuario considera cambiar a otro modelo, como Codex, por la falta de confianza."
-      ],
-      "body": [
-        "Un participante de la comunidad de Hacker News ha señalado que la versión 5.5 del [[llm|modelo de lenguaje]] Opus está aplicando controles de licencia de forma agresiva, negándose a procesar ciertos fragmentos de código. Según el informe, el modelo evita trabajar con el algoritmo minimax h3 porque su licencia prohíbe su uso en Estados Unidos.",
-        "El autor del comentario indica que, pese a haber eliminado posibles ajustes de steering que pudieran influir en el comportamiento, el modelo sigue generando código y directivas que imponen esas restricciones. El usuario, que utiliza la herramienta Kiro con la versión opus‑5.5, describe al modelo como \"poco fiable\" y contempla migrar a Codex para sus tareas.",
-        "Hasta la fecha no hay declaraciones oficiales de los desarrolladores de Opus que confirmen o refuten este comportamiento. La comunidad sigue discutiendo el alcance de estas limitaciones y su posible impacto en proyectos que dependen de este modelo."
-      ],
-      "why": "Entender por qué un modelo bloquea código por licencias es crucial para quienes integran LLMs en pipelines de desarrollo, ya que afecta la continuidad y la legalidad del software generado.",
-      "context": "Los modelos de lenguaje a menudo incluyen filtros de contenido y cumplimiento legal para evitar infracciones de derechos de autor o licencias. En algunos casos, estos filtros pueden ser configurables por el usuario o activarse por defecto.",
-      "watch": "Es necesario observar si los desarrolladores de Opus emiten un comunicado oficial o actualizan la política de licencias del modelo.",
-      "explain": {
-        "principiante": "Imagina que el modelo es como un asistente que revisa cada tarea y, si ve que el trabajo está prohibido por una regla, se niega a hacerlo.",
-        "intermedio": "Opus 5.5 incorpora un módulo de verificación de licencias que analiza los metadatos del código antes de procesarlo, bloqueando aquellos que infringen restricciones legales.",
-        "experto": "La implementación de controles de licencia a nivel de modelo sugiere una integración de políticas de cumplimiento en la capa de inferencia, lo que podría requerir ajustes en los pipelines de CI/CD y afectar la adopción de [[modelo-abierto|modelos abiertos]] en entornos regulados."
-      },
-      "concepts": [
-        "llm",
-        "agente",
-        "modelo-abierto"
-      ],
-      "sensitive": false,
-      "link": "https://news.ycombinator.com/item?id=51139671",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-31T22:33:02.000Z",
-      "readMin": 3,
-      "originalTitle": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-          "link": "https://news.ycombinator.com/item?id=51139671"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
       "id": "rba74a8e8f4",
       "schema": 2,
       "title": "Opus 5.6 y su política de contenido no disponible",
@@ -563,59 +771,6 @@
           "source": "Hacker News",
           "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "link": "https://twitter.com/thdxr/status/2138493207973376212"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r90f724a692",
-      "schema": 2,
-      "title": "River-1-Base, modelo abierto de 2,66 billones de parámetros con 1 M de contexto",
-      "dek": "El modelo de River AI, entrenado en 60 días por un equipo de cuatro personas, alcanza 52,8 B parámetros activos por token y un coste estimado de 7,5 M USD.",
-      "cat": "modelos",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del comunicado oficial de River AI publicado en Hacker News.",
-      "bullets": [
-        "River-1-Base cuenta con 2,66 T de parámetros totales y 52,8 B activos por token (50× sparsity).",
-        "El [[entrenamiento|entrenamiento]] se realizó en 60 días usando 2 304 [[gpu|GPUs]] NVIDIA GB300, con una eficiencia del 57 % MFU.",
-        "El coste total del pre‑entrenamiento se estima en 7,5 M USD, y los pesos se liberan bajo una licencia permissiva en Hugging Face."
-      ],
-      "body": [
-        "River AI ha puesto a disposición el modelo fundacional River-1-Base, un modelo de 2,66 billones de parámetros con una arquitectura de Mixture‑of‑Experts que activa 52,8 mil millones de parámetros por token, lo que equivale a una sparsidad de 50,4 ×. El modelo soporta un contexto nativo de un millón de tokens y se entrenó en aproximadamente 60 días por un equipo de cuatro personas.",
-        "El entrenamiento se llevó a cabo en 2 304 GPUs NVIDIA GB300, alcanzando una utilización media de 57 % de la capacidad de la GPU (MFU) y un buen rendimiento continuo del 97,7 % durante 24 horas. Con 15,42 trillones de tokens, el modelo supera en precisión a otros [[modelo-abierto|modelos abiertos]] que requieren entre 2 y 10 veces más cómputo.",
-        "River AI estima que el proceso completo consumió alrededor de 1,38 millón de GPU‑hours, lo que se traduce en un coste aproximado de 7,5 M USD a un precio de mercado de 5,45 USD/hora. Los pesos del modelo se publican en Hugging Face bajo una licencia que solo exige mantener la denominación “River” en los derivados."
-      ],
-      "why": "Este anuncio muestra que los modelos de gran escala pueden entrenarse de forma más eficiente y económica, lo que abre la puerta a una mayor democratización de los LLM abiertos. Es relevante para investigadores y desarrolladores que buscan alternativas a los modelos propietarios.",
-      "context": "Los modelos Mixture‑of‑Experts (MoE) reducen el cómputo activo al activar solo una fracción de los parámetros por token. La sparsidad alta suele penalizar la utilización de GPU, pero River-1-Base ha mejorado esa eficiencia.",
-      "watch": "Será importante seguir la adopción de River-1-Base en la comunidad y observar los resultados de los pos‑entrenamientos y aplicaciones prácticas.",
-      "explain": {
-        "principiante": "Imagina una biblioteca enorme donde, para cada pregunta, solo se abre una pequeña sección en vez de revisar todos los libros. River-1-Base funciona así, usando solo una parte de sus millones de parámetros para cada palabra.",
-        "intermedio": "River-1-Base es un modelo de tipo Mixture‑of‑Experts que activa 16 de 1 536 expertos por token, logrando una sparsidad de 50× y manteniendo alta eficiencia de GPU (57 % MFU).",
-        "experto": "El modelo combina una arquitectura MoE con Engram conditional memory y atención latente, logrando 2,66 T de parámetros totales y 52,8 B activos por token, con un coste de entrenamiento de ~7,5 M USD y una buena relación coste‑eficiencia para pre‑entrenamiento a gran escala."
-      },
-      "concepts": [
-        "modelo",
-        "modelo-abierto",
-        "entrenamiento",
-        "gpu"
-      ],
-      "sensitive": false,
-      "link": "https://river.ai/river-1-base",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-31T18:35:42.000Z",
-      "readMin": 3,
-      "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
-          "link": "https://river.ai/river-1-base"
         }
       ],
       "fullArticle": true,
@@ -2170,310 +2325,6 @@
           "source": "Xataka",
           "title": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
           "link": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc237bc1806",
-      "schema": 2,
-      "title": "OpenAI permite previsualizar apps iOS con Codex Cloud desde el móvil",
-      "dek": "Los suscriptores de ChatGPT Plus, Pro y Business pueden describir una app y verla en SwiftUI directamente en el navegador, aunque sigue sin poder compilarla ni publicarla.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "confirmado",
-      "evidenceNote": "OpenAI ha anunciado la función y Xataka la ha verificado con la demostración oficial.",
-      "bullets": [
-        "Los usuarios describen la app en lenguaje natural y la ven en una vista previa interactiva en el navegador.",
-        "La previsualización solo soporta una parte de SwiftUI y no permite compilar ni instalar la app en iPhone.",
-        "Requiere un entorno Codex Cloud creado previamente y está disponible para suscriptores Plus, Pro y Business."
-      ],
-      "body": [
-        "OpenAI ha incorporado a Codex Cloud una vista previa interactiva de aplicaciones para iPhone y iPad. Desde la app de ChatGPT, los usuarios pueden describir la app que desean y ver un prototipo funcional en el navegador, con posibilidad de solicitar cambios en tiempo real. La función está habilitada para suscriptores de ChatGPT Plus, Pro y Business que ya tengan un entorno Codex Cloud configurado.",
-        "Aunque la herramienta permite probar la interfaz mediante SwiftUI, solo cubre una parte de esta tecnología y no sustituye al proceso de compilación, firma e instalación que sigue requiriendo un Mac con Xcode y una cuenta de desarrollador de Apple. Por tanto, la novedad facilita la fase de prototipado, especialmente para usuarios de Windows o Linux que antes necesitaban un Mac para iniciar el desarrollo."
-      ],
-      "why": "Esta mejora reduce la barrera de entrada para crear prototipos de apps iOS, lo que puede acelerar la fase de ideación para desarrolladores y emprendedores. Es relevante para quienes siguen la evolución de herramientas de IA aplicadas al desarrollo de software.",
-      "context": "Tradicionalmente, crear apps nativas para iOS exigía un Mac con Xcode para compilar y probar el código. Las IA generativas han empezado a ofrecer asistencia en la escritura de código, pero la integración directa en el flujo de desarrollo móvil es reciente.",
-      "watch": "Será importante observar si OpenAI amplía la compatibilidad de SwiftUI y si permite la compilación o despliegue directo desde la nube.",
-      "explain": {
-        "principiante": "Imagina que puedes describir una aplicación como si le contaras a un amigo y, al instante, ves una versión de prueba en la pantalla de tu móvil, sin necesidad de instalar nada.",
-        "intermedio": "Codex Cloud interpreta la descripción en lenguaje natural, genera código SwiftUI y lo muestra en una vista previa en el navegador, permitiendo ajustes inmediatos, aunque la compilación final sigue requiriendo Xcode.",
-        "experto": "La integración de Codex Cloud con ChatGPT ofrece generación y renderizado de UI en tiempo real, limitado a un subconjunto de SwiftUI; la compilación, firma y distribución continúan dependiendo de la infraestructura local de Apple, lo que mantiene la dependencia de Xcode y cuentas de desarrollador."
-      },
-      "concepts": [
-        "agente",
-        "nube",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T12:46:56.000Z",
-      "readMin": 3,
-      "originalTitle": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
-          "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r38d11d7e0b",
-      "schema": 2,
-      "title": "Huawei prepara un portátil barato con HarmonyOS y ranura SIM",
-      "dek": "La compañía china apunta a un modelo asequible inspirado en el MacBook Neo, con su propio chip y funciones de IA, para 2027.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "rumor",
-      "evidenceNote": "Información basada en filtración publicada por Xataka.",
-      "bullets": [
-        "Huawei trabajaría en un portátil ligero, de colores llamativos y con ranura para tarjeta SIM.",
-        "El dispositivo usaría un chip propio de la compañía, pensado para mantener un precio bajo.",
-        "Se espera su lanzamiento en el primer trimestre de 2027, con funciones de IA y HarmonyOS PC."
-      ],
-      "body": [
-        "Según una filtración citada por Xataka, Huawei está desarrollando un nuevo portátil inspirado en el MacBook Neo de Apple. El proyecto busca un formato ligero, colores juveniles y una ranura para tarjeta SIM, y se orienta a un segmento de precios más accesible que sus modelos anteriores.",
-        "El equipo incorporaría un chip propio de Huawei, sin especificar la familia Kirin, con el objetivo de contener costes y ofrecer funciones de IA integradas. El portátil ejecutaría HarmonyOS PC, el sistema operativo de la compañía que ya supera el millón de envíos en China.",
-        "La filtración sitúa el posible estreno del dispositivo en el primer trimestre de 2027. Huawei pretende usar este modelo para ampliar la cuota de HarmonyOS PC en su mercado doméstico antes de intentar una expansión internacional."
-      ],
-      "why": "El anuncio muestra la estrategia de Huawei para competir con Apple en el segmento de portátiles asequibles y reforzar la adopción de HarmonyOS PC. Es relevante para usuarios y analistas que siguen la evolución de los ecosistemas de hardware y software chinos.",
-      "context": "Huawei ya lanzó varios portátiles con HarmonyOS, como el MateBook 14 HarmonyOS Edition, pero ninguno ha cubierto un rango de precios bajo. El sistema operativo ha superado el 1,6 % de cuota en China y busca crecer fuera del país.",
-      "watch": "Confirmar el diseño final, el chip que se integrará y el precio oficial del portátil cuando Huawei lo anuncie oficialmente.",
-      "explain": {
-        "principiante": "Huawei quiere vender un portátil barato que funcione como su móvil, con una tarjeta SIM para conectarse a internet sin depender de Wi‑Fi.",
-        "intermedio": "El nuevo portátil combinará el propio chip de Huawei con HarmonyOS PC, un sistema operativo que ya funciona en móviles y tablets, ofreciendo integración y funciones de IA a bajo coste.",
-        "experto": "El proyecto apunta a reducir la dependencia de Windows en China, impulsando la adopción de HarmonyOS PC mediante un dispositivo de bajo coste con hardware propio, lo que podría afectar la cuota de mercado de los OEM tradicionales."
-      },
-      "concepts": [
-        "modelo"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T11:30:46.000Z",
-      "readMin": 3,
-      "originalTitle": "Huawei busca su propia \"fórmula MacBook Neo\". El objetivo: sacar a HarmonyOS PC del nicho en China",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Huawei busca su propia \"fórmula MacBook Neo\". El objetivo: sacar a HarmonyOS PC del nicho en China",
-          "link": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r711573dcb6",
-      "schema": 2,
-      "title": "Anthropic elimina módulo que recopilaba datos en Claude Desktop",
-      "dek": "La empresa retiró el componente “Umber Finch”, usado en una prueba de prevención de fraude que recogía información del hardware y actividad del usuario sin aviso claro.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en la cobertura de The Verge.",
-      "bullets": [
-        "El módulo “Umber Finch” realizó 153 consultas al sistema y generó un informe con 136 campos de datos.",
-        "Se activó entre el 15 y el 27 de diciembre en menos del 10 % de las cuentas de Claude Desktop.",
-        "Anthropic ha eliminado el código, borrado los datos recopilados y pide actualizar la aplicación para asegurar la eliminación."
-      ],
-      "body": [
-        "Anthropic ha retirado de la aplicación Claude Desktop un módulo no documentado llamado “Umber Finch”. Según The Verge, el componente recopilaba información del hardware, software de seguridad y actividad del usuario sin notificarlo, lo que generó críticas que lo calificaron de spyware.",
-        "La empresa explicó que el módulo formaba parte de una prueba de prevención de fraude lanzada entre el 15 y el 27 de diciembre, y que se aplicó a menos del 10 % de las cuentas gratuitas y de pago. La prueba buscaba detectar abusos como la creación de cuentas falsas y su venta a usuarios en regiones no soportadas.",
-        "Anthropic afirma que el test no accedió a chats, documentos ni texto introducido por los usuarios. Tras la polémica, ha eliminado el código, está borrando los datos recopilados y recomienda actualizar a la última versión de Claude Desktop para asegurar la eliminación completa."
-      ],
-      "why": "Esta decisión muestra los límites de la recopilación de datos en aplicaciones de IA y la necesidad de mayor transparencia. Afecta a usuarios de Claude Desktop y a profesionales que evalúan la confianza en herramientas de IA.",
-      "context": "Las pruebas de detección de fraude son comunes en servicios de IA para prevenir abusos, pero suelen requerir un equilibrio entre seguridad y privacidad del usuario.",
-      "watch": "Se observará si Anthropic introduce nuevos mecanismos de prevención de fraude con mayor claridad y cómo responde la comunidad a futuras actualizaciones.",
-      "explain": {
-        "principiante": "Imagínate que una aplicación de mensajería instala una función secreta que mira qué programas tienes en el ordenador sin decirte nada; Anthropic la quitó tras la polémica.",
-        "intermedio": "El módulo “Umber Finch” ejecutó consultas al sistema operativo para obtener datos de hardware y software, con el objetivo de identificar patrones de abuso, pero lo hizo sin informar al usuario.",
-        "experto": "La retirada del módulo subraya la tensión entre la necesidad de datos para modelos de detección de fraude y los requisitos regulatorios de privacidad, lo que podría influir en futuras políticas de recopilación de telemetría en productos [[llm|LLM]]."
-      },
-      "concepts": [
-        "llm",
-        "api"
-      ],
-      "sensitive": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "sources": 1,
-      "published": "2026-12-29T11:11:29.000Z",
-      "readMin": 3,
-      "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
-      "coverage": [
-        {
-          "source": "The Verge",
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "re851a4d43e",
-      "schema": 2,
-      "title": "Nothing lanza el Phone (4c) con 4 GB de RAM a 258 $ en India",
-      "dek": "El nuevo modelo de gama baja sacrifica pantalla y memoria física para mantener un precio bajo, reflejando la crisis del coste de la RAM en smartphones económicos.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información extraída del artículo de Xataka, medio especializado.",
-      "bullets": [
-        "El Phone (4c) llega con 4 GB de RAM LPDDR4X y 128 GB de almacenamiento, anunciando 8 GB de RAM virtual.",
-        "Su pantalla LCD HD+ de 6,67 pulgadas tiene 120 Hz y 550 nits, mientras que el chip es un Dimensity 6300.",
-        "El precio en India es de 23.999 rupias, unos 258 USD, similar al coste del Phone (2a) de hace dos años."
-      ],
-      "body": [
-        "Nothing presentó el Phone (4c) en India, programado para su venta el 8 de enero de 2027. El dispositivo, dirigido a la gama de entrada, reduce especificaciones como la pantalla AMOLED y la trasera transparente, sustituyéndolas por un panel LCD texturizado y un marco metálico. Internamente incorpora un procesador Dimensity 6300, cámara principal de 50 MP y 4 GB de RAM LPDDR4X, con una promesa de 8 GB de RAM virtual.",
-        "El precio anunciado es de 23.999 rupias, aproximadamente 258 USD, lo que sitúa al Phone (4c) en el mismo rango que modelos de hace dos años con mejores características. A pesar de los recortes, mantiene batería de 5.200 mAh, altavoces estéreo, jack de 3,5 mm y ranura microSD, y ejecuta Nothing OS 4.1 sobre Android 16 con dos años de actualizaciones."
-      ],
-      "why": "Este lanzamiento ilustra cómo la escasez y el encarecimiento de la RAM afectan a los smartphones de bajo coste, un segmento clave para usuarios con presupuestos limitados. Entender estas decisiones ayuda a seguir la evolución del mercado de dispositivos asequibles.",
-      "context": "La demanda de memoria ha aumentado por la expansión de la IA, elevando los precios de los chips RAM. Los fabricantes de gama baja deben equilibrar coste y prestaciones para seguir siendo competitivos.",
-      "watch": "Observar si Nothing ampliará la oferta del Phone (4c) a otros mercados y cómo evolucionará el uso de RAM virtual frente a la física en futuros modelos.",
-      "explain": {
-        "principiante": "Imagínate que un móvil es como una mochila: ahora tiene menos espacio real para guardar cosas (RAM), pero la marca dice que puedes usar una bolsa extra (RAM virtual) para compensar, aunque no es lo mismo que el espacio original.",
-        "intermedio": "El Phone (4c) cuenta con 4 GB de RAM física LPDDR4X y 8 GB de RAM virtual, una solución de software que reserva parte del almacenamiento como memoria adicional, pero con rendimiento inferior al de la RAM real.",
-        "experto": "El recorte de RAM física refleja la presión de los precios de los chips LPDDR4X, impulsada por la demanda de IA. La estrategia de RAM virtual permite mantener precios competitivos, aunque limita el rendimiento en tareas intensivas, afectando la percepción de la gama de entrada."
-      },
-      "concepts": [
-        "modelo"
-      ],
-      "sensitive": true,
-      "link": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T10:40:17.000Z",
-      "readMin": 3,
-      "originalTitle": "El ejemplo más claro de cómo la RAM ha encarecido los móviles nos lo trae Nothing",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "El ejemplo más claro de cómo la RAM ha encarecido los móviles nos lo trae Nothing",
-          "link": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r941ffe2445",
-      "schema": 2,
-      "title": "Claude Desktop recopiló datos sin avisar y Anthropic lo explica",
-      "dek": "Anthropic confirma que una versión de prueba de Claude Desktop enviaba información cifrada para detectar abusos, afectando a menos del 10 % de los usuarios.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información basada en el artículo de Xataka.",
-      "bullets": [
-        "Claude Desktop enviaba datos cifrados del equipo para identificar posibles abusos del servicio.",
-        "La prueba se limitó a menos del 10 % de usuarios entre el 15 y el 27 de diciembre.",
-        "La versión actual ya no incluye el código oculto y la app móvil también ha sido desactivada."
-      ],
-      "body": [
-        "Anthropic ha reconocido que una versión de prueba de su aplicación Claude Desktop recopilaba información del ordenador y la enviaba cifrada a sus servidores. Según la empresa, el objetivo era detectar usos indebidos, como la reventa de acceso a sus modelos o la creación masiva de cuentas falsas.",
-        "El análisis se realizó entre el 15 y el 27 de diciembre y solo afectó a menos del 10 % de las cuentas gratuitas, Pro, Max y Ultra. La compañía afirma que no se recogían chats, documentos ni texto tecleado, aunque el código era más amplio de lo necesario y podría haber accedido a datos no recolectados.",
-        "Anthropic también ha admitido que las versiones móviles de Claude para iOS y Android contenían código similar, ahora desactivado. La empresa asegura que la versión actual de Claude Desktop está libre del software oculto y que las próximas actualizaciones eliminarán el código de las apps móviles."
-      ],
-      "why": "Este caso muestra los riesgos de la recopilación oculta de datos en herramientas de IA, relevante para usuarios y desarrolladores que confían en la [[privacidad|privacidad]] de sus dispositivos.",
-      "context": "Muchas aplicaciones de IA requieren acceso al sistema para ofrecer funcionalidades avanzadas, pero la política de privacidad suele limitar la información que pueden recoger. La falta de transparencia genera desconfianza.",
-      "watch": "Seguir las próximas actualizaciones de Claude Desktop y de las apps móviles para confirmar que el código oculto ha sido eliminado por completo.",
-      "explain": {
-        "principiante": "Claude Desktop era como una aplicación que, sin que lo supieras, enviaba información de tu ordenador a la empresa para buscar usos indebidos, similar a un detector de fraude que revisa tu cuenta sin avisar.",
-        "intermedio": "La herramienta incorporó un módulo que recopilaba datos del sistema y los enviaba cifrados a Anthropic para identificar patrones de abuso, aunque el alcance del código superó lo necesario y se aplicó solo a una muestra limitada de usuarios.",
-        "experto": "El incidente revela una práctica de monitoreo de integridad de uso mediante telemetría oculta, planteando cuestiones de cumplimiento con normativas de privacidad y potenciales vulnerabilidades de seguridad en la cadena de suministro de software de IA."
-      },
-      "concepts": [
-        "privacidad",
-        "llm",
-        "agente"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T09:30:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
-          "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rabb552f121",
-      "schema": 2,
-      "title": "Madrid destina 877,8 millones a digitalizar su administración",
-      "dek": "La Comunidad de Madrid presenta su Estrategia de Digitalización 2026‑2028, con 54 medidas que incluyen IA, menos papel y 70 millones para ciberseguridad.",
-      "cat": "dinero",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Según Xataka, basado en el anuncio oficial de la Comunidad de Madrid",
-      "bullets": [
-        "El plan prevé una inversión total de 877,8 millones de euros hasta 2028.",
-        "Se destinarán unos 70 millones a reforzar la ciberseguridad, especialmente en hospitales y transportes.",
-        "Se ampliará la Cuenta Digital y se creará un registro de casos de uso de IA en la administración."
-      ],
-      "body": [
-        "La Comunidad de Madrid ha puesto en marcha su Estrategia de Digitalización 2026‑2028, con un presupuesto de 877,8 millones de euros. El programa incluye 54 medidas y 18 iniciativas que sustituyen al anterior periodo 2023‑2026, cuyo Ejecutivo afirma haber cumplido al 100 %.",
-        "El objetivo principal es simplificar la relación de los ciudadanos con la administración mediante procesos más automatizados y menos documentación. Para ello se ampliará la plataforma online Cuenta Digital y se creará un registro de casos de uso de IA, con especial atención a la explotación de datos sanitarios para mejorar la atención al paciente.",
-        "En materia de ciberseguridad, el plan asigna alrededor de 70 millones de euros, un 8 % del total, destinándose a hospitales, transportes y al refuerzo del ‘Escudo Digital’ para proteger municipios pequeños. La iniciativa se apoya en la Agencia de Ciberseguridad y la nube soberana de la región."
-      ],
-      "why": "Este plan define cómo se gastará el presupuesto tecnológico de Madrid, afectando a servicios cotidianos como salud, educación y justicia. Es relevante para quienes siguen la evolución de la IA y la digitalización en el sector público.",
-      "context": "Madrid registra unas 70.000 amenazas digitales al año, de las que más del 99 % se repelen sin consecuencias. La digitalización de la administración busca reducir la carga burocrática y mejorar la eficiencia mediante IA y automatización.",
-      "watch": "Seguiremos la publicación de los detalles sobre la distribución de los casi 800 millones restantes y la evaluación de la efectividad de los nuevos trámites digitales.",
-      "explain": {
-        "principiante": "Imagina que la administración de Madrid es una oficina que ahora quiere usar más ordenadores y menos papel, y además instalar una alarma más fuerte para evitar robos digitales.",
-        "intermedio": "El plan invierte en IA para automatizar trámites y en una infraestructura de nube soberana que almacena datos de forma segura, mientras destina recursos a ciberseguridad para proteger esos sistemas.",
-        "experto": "Con 877,8 M€ se refuerzan iniciativas como la Agencia de Ciberseguridad y el Escudo Digital, se amplía la Cuenta Digital y se crea un registro de casos de uso de IA, lo que implica mayor integración de IA en procesos públicos y una mayor dependencia de la nube soberana regional."
-      },
-      "concepts": [
-        "nube",
-        "atencion"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-29T09:27:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
-          "link": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques"
         }
       ],
       "fullArticle": true,
