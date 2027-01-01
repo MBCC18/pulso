@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:57:56.345Z",
+  "generatedAt": "2027-01-01T01:17:40.388Z",
   "provider": "groq",
   "model": "openai/gpt-oss-120b",
   "sourcesList": [
@@ -58,6 +58,316 @@
   ],
   "items": [
     {
+      "id": "r4c6ab9431c",
+      "schema": 2,
+      "title": "Opus 5.5 comienza a bloquear código por licencias",
+      "dek": "Un usuario informa que la versión 5.5 del modelo Opus rechaza ejecutar componentes cuya licencia prohíbe su uso en EE. UU., lo que genera dudas sobre su fiabilidad.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "rumor",
+      "evidenceNote": "La información proviene de un comentario en Hacker News sin confirmación oficial del desarrollador.",
+      "bullets": [
+        "Opus 5.5 rechaza ejecutar código con licencias restrictivas, como minimax h3.",
+        "El comportamiento persiste aun después de eliminar configuraciones de steering sospechosas.",
+        "El usuario considera cambiar a otro modelo, como Codex, por la falta de confianza."
+      ],
+      "body": [
+        "Un participante de la comunidad de Hacker News ha señalado que la versión 5.5 del [[llm|modelo de lenguaje]] Opus está aplicando controles de licencia de forma agresiva, negándose a procesar ciertos fragmentos de código. Según el informe, el modelo evita trabajar con el algoritmo minimax h3 porque su licencia prohíbe su uso en Estados Unidos.",
+        "El autor del comentario indica que, pese a haber eliminado posibles ajustes de steering que pudieran influir en el comportamiento, el modelo sigue generando código y directivas que imponen esas restricciones. El usuario, que utiliza la herramienta Kiro con la versión opus‑5.5, describe al modelo como \"poco fiable\" y contempla migrar a Codex para sus tareas.",
+        "Hasta la fecha no hay declaraciones oficiales de los desarrolladores de Opus que confirmen o refuten este comportamiento. La comunidad sigue discutiendo el alcance de estas limitaciones y su posible impacto en proyectos que dependen de este modelo."
+      ],
+      "why": "Entender por qué un modelo bloquea código por licencias es crucial para quienes integran LLMs en pipelines de desarrollo, ya que afecta la continuidad y la legalidad del software generado.",
+      "context": "Los modelos de lenguaje a menudo incluyen filtros de contenido y cumplimiento legal para evitar infracciones de derechos de autor o licencias. En algunos casos, estos filtros pueden ser configurables por el usuario o activarse por defecto.",
+      "watch": "Es necesario observar si los desarrolladores de Opus emiten un comunicado oficial o actualizan la política de licencias del modelo.",
+      "explain": {
+        "principiante": "Imagina que el modelo es como un asistente que revisa cada tarea y, si ve que el trabajo está prohibido por una regla, se niega a hacerlo.",
+        "intermedio": "Opus 5.5 incorpora un módulo de verificación de licencias que analiza los metadatos del código antes de procesarlo, bloqueando aquellos que infringen restricciones legales.",
+        "experto": "La implementación de controles de licencia a nivel de modelo sugiere una integración de políticas de cumplimiento en la capa de inferencia, lo que podría requerir ajustes en los pipelines de CI/CD y afectar la adopción de [[modelo-abierto|modelos abiertos]] en entornos regulados."
+      },
+      "concepts": [
+        "llm",
+        "agente",
+        "modelo-abierto"
+      ],
+      "sensitive": false,
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T22:33:02.000Z",
+      "readMin": 3,
+      "originalTitle": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+          "link": "https://news.ycombinator.com/item?id=51139671"
+        }
+      ],
+      "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "rba74a8e8f4",
+      "schema": 2,
+      "title": "Opus 5.6 y su política de contenido no disponible",
+      "dek": "No se dispone de información verificable sobre cambios específicos en Opus 5.6 respecto a bromas sobre Anthropic u otras entidades.",
+      "cat": "empresas",
+      "importance": 1,
+      "evidence": "rumor",
+      "evidenceNote": "La única referencia es un mensaje genérico de X Corp., sin detalles sobre Opus 5.6.",
+      "bullets": [
+        "No se ha encontrado información concreta sobre Opus 5.6 en la fuente citada.",
+        "El mensaje disponible corresponde a un aviso de X Corp. sobre JavaScript y navegadores.",
+        "No se menciona a Anthropic ni a ninguna persona en el texto proporcionado."
+      ],
+      "body": [
+        "La única información disponible proviene de un aviso de X Corp. que indica la necesidad de habilitar JavaScript para usar su sitio. No se incluye ningún detalle sobre el modelo Opus 5.6 ni sobre políticas de contenido específicas.",
+        "Dado que la fuente no contiene datos sobre actualizaciones, filtros o referencias a Anthropic, no es posible confirmar ninguna afirmación al respecto. La ausencia de contenido relevante impide elaborar una noticia con hechos verificables."
+      ],
+      "why": "Sin datos concretos, la comunidad no puede evaluar posibles cambios en Opus 5.6 ni su impacto en usuarios o desarrolladores.",
+      "context": "Opus es una serie de [[llm|modelos de lenguaje]] desarrollada por una empresa de IA. Las políticas de contenido suelen actualizarse para evitar usos indebidos.",
+      "watch": "Es necesario esperar a un anuncio oficial o a una fuente que detalle cambios en Opus 5.6.",
+      "explain": {
+        "principiante": "Imagina que una página web te dice que necesitas activar una función del navegador, pero no te dice nada más; aquí ocurre lo mismo con la información sobre el modelo.",
+        "intermedio": "El mensaje solo indica un requisito técnico (JavaScript) y no contiene datos sobre el modelo de IA, por lo que no hay nada que analizar.",
+        "experto": "Sin documentación ni comunicados oficiales, cualquier inferencia sobre filtros o actualizaciones de Opus 5.6 sería especulativa y carece de base verificable."
+      },
+      "concepts": [
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T21:12:35.000Z",
+      "readMin": 2,
+      "originalTitle": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "link": "https://twitter.com/thdxr/status/2138493207973376212"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "ra1e8725328",
+      "schema": 2,
+      "title": "OpenAI afirma haber resuelto la hipótesis de Riemann con agentes de IA",
+      "dek": "Los agentes de OpenAI emplearon una técnica llamada “tensor geometry” para abordar el problema matemático más famoso sin resolver.",
+      "cat": "investigacion",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de un artículo de TechCrunch que cita al New York Times y a expertos.",
+      "bullets": [
+        "OpenAI liberó [[agente|agentes]] de IA en otoño para buscar avances en matemáticas y ciencia de la computación.",
+        "Los agentes usaron “tensor geometry”, derivada de su trabajo sobre circuitos lógicos, para atacar la hipótesis de Riemann.",
+        "Anthropic anunció una prueba distinta tres semanas antes, generando debate sobre la prioridad del descubrimiento."
+      ],
+      "body": [
+        "OpenAI puso en marcha sus agentes de IA durante el otoño pasado con el objetivo de encontrar soluciones en matemáticas y ciencia de la computación. Según informa TechCrunch, los agentes combinaron dos áreas, ahora denominadas “tensor geometry”, y lograron una demostración de la hipótesis de Riemann, considerada el problema abierto más importante de la disciplina.",
+        "El método surgió a partir del trabajo de los agentes en un problema relacionado con los circuitos lógicos de los chips y se trasladó a un problema algebraico antes de aplicarse a la hipótesis de Riemann. La comunidad académica, aunque reconoce el avance, indica que aún no comprende completamente el enfoque utilizado.",
+        "Este anuncio llega después de que Anthropic, con su modelo Claude, presentara una prueba alternativa tres semanas antes, lo que ha generado una disputa sobre la autoría del hallazgo. Además, un investigador de Stanford, Alessandro Masullo, publicó una solución que, según su descripción, no involucró IA."
+      ],
+      "why": "El posible cierre de la hipótesis de Riemann marca un hito en la capacidad de la IA para generar nuevas teorías matemáticas, lo que interesa a investigadores y a quienes siguen la evolución de los modelos de IA.",
+      "context": "En los últimos años, los grandes [[llm|modelos de lenguaje]] y sus agentes han sido aplicados a problemas científicos, mostrando resultados prometedores en áreas como la química y la física teórica.",
+      "watch": "Será crucial observar la revisión por pares de la prueba y la respuesta de la comunidad matemática ante estos métodos basados en IA.",
+      "explain": {
+        "principiante": "Imagina que una IA es como un estudiante que combina diferentes técnicas de estudio para resolver un examen muy difícil; ha encontrado una solución que los humanos no habían visto.",
+        "intermedio": "Los agentes de OpenAI emplearon una representación matemática llamada “tensor geometry”, que permite describir relaciones complejas entre datos, para explorar posibles demostraciones de la hipótesis de Riemann.",
+        "experto": "El uso de tensor geometry sugiere que los agentes están construyendo estructuras de razonamiento que trascienden la simple generación de texto, lo que podría redefinir los límites de la investigación asistida por IA y plantear nuevos retos de validación y propiedad intelectual."
+      },
+      "concepts": [
+        "tensor",
+        "agente",
+        "llm"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-31T19:27:58.000Z",
+      "readMin": 3,
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "AI is coming up with math that even experts find strange",
+          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r90f724a692",
+      "schema": 2,
+      "title": "River-1-Base, modelo abierto de 2,66 billones de parámetros con 1 M de contexto",
+      "dek": "El modelo de River AI, entrenado en 60 días por un equipo de cuatro personas, alcanza 52,8 B parámetros activos por token y un coste estimado de 7,5 M USD.",
+      "cat": "modelos",
+      "importance": 2,
+      "evidence": "anuncio",
+      "evidenceNote": "Información proviene del comunicado oficial de River AI publicado en Hacker News.",
+      "bullets": [
+        "River-1-Base cuenta con 2,66 T de parámetros totales y 52,8 B activos por token (50× sparsity).",
+        "El [[entrenamiento|entrenamiento]] se realizó en 60 días usando 2 304 [[gpu|GPUs]] NVIDIA GB300, con una eficiencia del 57 % MFU.",
+        "El coste total del pre‑entrenamiento se estima en 7,5 M USD, y los pesos se liberan bajo una licencia permissiva en Hugging Face."
+      ],
+      "body": [
+        "River AI ha puesto a disposición el modelo fundacional River-1-Base, un modelo de 2,66 billones de parámetros con una arquitectura de Mixture‑of‑Experts que activa 52,8 mil millones de parámetros por token, lo que equivale a una sparsidad de 50,4 ×. El modelo soporta un contexto nativo de un millón de tokens y se entrenó en aproximadamente 60 días por un equipo de cuatro personas.",
+        "El entrenamiento se llevó a cabo en 2 304 GPUs NVIDIA GB300, alcanzando una utilización media de 57 % de la capacidad de la GPU (MFU) y un buen rendimiento continuo del 97,7 % durante 24 horas. Con 15,42 trillones de tokens, el modelo supera en precisión a otros [[modelo-abierto|modelos abiertos]] que requieren entre 2 y 10 veces más cómputo.",
+        "River AI estima que el proceso completo consumió alrededor de 1,38 millón de GPU‑hours, lo que se traduce en un coste aproximado de 7,5 M USD a un precio de mercado de 5,45 USD/hora. Los pesos del modelo se publican en Hugging Face bajo una licencia que solo exige mantener la denominación “River” en los derivados."
+      ],
+      "why": "Este anuncio muestra que los modelos de gran escala pueden entrenarse de forma más eficiente y económica, lo que abre la puerta a una mayor democratización de los LLM abiertos. Es relevante para investigadores y desarrolladores que buscan alternativas a los modelos propietarios.",
+      "context": "Los modelos Mixture‑of‑Experts (MoE) reducen el cómputo activo al activar solo una fracción de los parámetros por token. La sparsidad alta suele penalizar la utilización de GPU, pero River-1-Base ha mejorado esa eficiencia.",
+      "watch": "Será importante seguir la adopción de River-1-Base en la comunidad y observar los resultados de los pos‑entrenamientos y aplicaciones prácticas.",
+      "explain": {
+        "principiante": "Imagina una biblioteca enorme donde, para cada pregunta, solo se abre una pequeña sección en vez de revisar todos los libros. River-1-Base funciona así, usando solo una parte de sus millones de parámetros para cada palabra.",
+        "intermedio": "River-1-Base es un modelo de tipo Mixture‑of‑Experts que activa 16 de 1 536 expertos por token, logrando una sparsidad de 50× y manteniendo alta eficiencia de GPU (57 % MFU).",
+        "experto": "El modelo combina una arquitectura MoE con Engram conditional memory y atención latente, logrando 2,66 T de parámetros totales y 52,8 B activos por token, con un coste de entrenamiento de ~7,5 M USD y una buena relación coste‑eficiencia para pre‑entrenamiento a gran escala."
+      },
+      "concepts": [
+        "modelo",
+        "modelo-abierto",
+        "entrenamiento",
+        "gpu"
+      ],
+      "sensitive": false,
+      "link": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T18:35:42.000Z",
+      "readMin": 3,
+      "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "link": "https://river.ai/river-1-base"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r787488f77b",
+      "schema": 2,
+      "title": "Cierre de varias startups y productos de IA en 2026",
+      "dek": "Character.ai, Mem, Rocket, Anything y Sitch cierran, mientras Google y OpenAI descontinúan iniciativas experimentales.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "Resumen elaborado a partir del artículo de TechCrunch.",
+      "bullets": [
+        "Character.ai se declara en bancarrota tras cinco años de actividad.",
+        "Mem, respaldada por OpenAI Startup Fund, cerrará en enero de 2027 tras no lograr un modelo sostenible.",
+        "Anything y Rocket, startups de vibe‑coding, anuncian su cierre antes de finalizar 2026."
+      ],
+      "body": [
+        "En 2026 se ha registrado el cierre de varias startups de IA. La plataforma de chatbots Character.ai solicitó la bancarrota en octubre, cinco años después de su fundación. Asimismo, Mem, la aplicación de notas impulsada por OpenAI, anunció que cesará sus operaciones en enero de 2027 tras no conseguir una rentabilidad sostenible.",
+        "En el ámbito del vibe‑coding, la startup Anything reveló en diciembre que descontinuará su creador de apps impulsado por IA y la plataforma Skydive, programando su cierre para el 4 de enero de 2027. La compañía india Rocket también comunicó su cierre al final de diciembre, tras la retirada de inversores y la falta de liquidez.",
+        "Grandes actores como Google y OpenAI también han retirado proyectos experimentales. Google descontinuó Opal en noviembre de 2026, integrando sus aprendizajes en la función Skills de Gemini. OpenAI, por su parte, ha revertido varios intentos de consolidar sus servicios, como la reciente retirada del “super app” de ChatGPT y la eliminación de la versión clásica prevista para enero de 2027."
+      ],
+      "why": "Estos cierres ilustran los retos de financiación y adopción que enfrentan tanto startups como gigantes de la IA, información clave para inversores y profesionales del sector.",
+      "context": "Un informe de S&P Global de 2025 indica que el 42 % de los proyectos de IA se abandonan antes de llegar a producción, reflejando dificultades comunes en el mercado.",
+      "watch": "Seguir la evolución de los productos que Google y OpenAI integran en sus plataformas principales y observar nuevas rondas de financiación en el sector.",
+      "explain": {
+        "principiante": "Algunas empresas de IA han cerrado porque no consiguieron suficiente dinero o usuarios, como si una tienda cerrara por no vender lo suficiente.",
+        "intermedio": "Startups de “vibe‑coding” intentan crear apps con IA mediante lenguaje natural; la falta de financiación y la competencia han llevado a su cierre, mientras los grandes jugadores reorientan sus experimentos dentro de productos más consolidados.",
+        "experto": "Los cierres resaltan la alta tasa de fracaso en iniciativas de IA, especialmente en modelos de negocio basados en suscripciones o plataformas de desarrollo, y la tendencia de los grandes proveedores a absorber funcionalidades experimentales en sus ofertas principales para optimizar recursos."
+      },
+      "concepts": [
+        "flops",
+        "vibe-coding",
+        "ronda-financiacion",
+        "valoracion"
+      ],
+      "sensitive": false,
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "sources": 1,
+      "published": "2026-12-31T18:30:00.000Z",
+      "readMin": 3,
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "coverage": [
+        {
+          "source": "TechCrunch",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r30ad3e9051",
+      "schema": 2,
+      "title": "Claude Desktop envía datos de chats a Sift mediante CNAME cloaking",
+      "dek": "Archivos de caché de la aplicación revelan que el beacon de fraude de Sift recibe títulos de conversaciones y huellas de dispositivo en texto plano.",
+      "cat": "empresas",
+      "importance": 2,
+      "evidence": "informe",
+      "evidenceNote": "La información proviene de una publicación en Hacker News que muestra archivos de caché extraídos por usuarios.",
+      "bullets": [
+        "Los archivos de caché de Claude Desktop en macOS contienen un beacon de Sift Science cargado mediante CNAME cloaking.",
+        "El beacon transmite títulos de conversaciones privadas, UUID de cuenta y alrededor de 75 parámetros de huella de hardware y navegador.",
+        "El cuerpo del mensaje no se envía, pero la exposición de metadatos plantea riesgos de privacidad."
+      ],
+      "body": [
+        "Usuarios de Claude Desktop en macOS han extraído archivos de caché que revelan la presencia de un beacon de Sift Science, un servicio de detección de fraude, cargado a través de un dominio CNAME (s-cdn.anthropic.com). Según la lista pública de subprocesadores de Anthropic, Sift está autorizado para la detección de abuso.",
+        "Los archivos muestran que el beacon envía en texto plano los títulos de las conversaciones, el UUID de la cuenta Claude, la URL del chat y aproximadamente 75 parámetros que describen el hardware y el navegador del usuario. No se incluye el contenido del mensaje, pero los metadatos son suficientemente detallados como para identificar conversaciones específicas.",
+        "Anthropic ha incluido a Sift en su lista de subprocesadores, pero la técnica de CNAME cloaking oculta la verdadera procedencia del tráfico, dificultando la auditoría por parte de los usuarios. La publicación invita a cualquier usuario a revisar su propia caché para confirmar la presencia del beacon."
+      ],
+      "why": "Esta revelación es relevante para usuarios y desarrolladores que confían en Claude, ya que muestra cómo se comparten datos de uso con terceros. Entender estos flujos ayuda a evaluar riesgos de privacidad y a decidir sobre el uso de la herramienta.",
+      "context": "Claude es un modelo de lenguaje grande ([[llm|LLM]]) ofrecido por Anthropic, disponible tanto en la nube como en una versión de escritorio. La integración de subprocesadores externos es una práctica común para mejorar la detección de abuso, pero puede generar exposición de datos de usuarios.",
+      "watch": "Será importante seguir si Anthropic modifica su arquitectura de envío de datos o publica mayor transparencia sobre los beacons de Sift.",
+      "explain": {
+        "principiante": "Es como si una aplicación de mensajería enviara a una empresa externa el asunto de tus conversaciones y datos de tu teléfono, aunque el contenido del mensaje no salga.",
+        "intermedio": "Claude Desktop incluye un beacon de Sift que, mediante un dominio disfrazado, transmite títulos de chats y una huella del dispositivo en texto plano, lo que permite a Sift correlacionar conversaciones con usuarios específicos.",
+        "experto": "El uso de CNAME cloaking para redirigir tráfico a Sift expone metadatos sensibles, lo que plantea desafíos de cumplimiento con regulaciones de privacidad y sugiere la necesidad de auditorías de subprocesadores en arquitecturas LLM."
+      },
+      "concepts": [
+        "llm",
+        "api"
+      ],
+      "sensitive": true,
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T08:50:46.000Z",
+      "readMin": 3,
+      "originalTitle": "Claude Sift Beacon Evidence",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "Claude Sift Beacon Evidence",
+          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ],
+      "fullArticle": true,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
       "id": "rd6da006a72",
       "schema": 2,
       "title": "El norte de España ofrece más capacidad eléctrica para centros de datos de IA",
@@ -101,59 +411,6 @@
           "source": "Xataka",
           "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
           "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r3fc130e1fa",
-      "schema": 2,
-      "title": "OpenAI registra una pérdida operativa de 13.500 millones de dólares en un trimestre",
-      "dek": "La pérdida supera 24 veces la de Anthropic y se produce mientras la compañía planea una salida a bolsa en 2027.",
-      "cat": "dinero",
-      "importance": 3,
-      "evidence": "anuncio",
-      "evidenceNote": "La cifra proviene de un informe de prensa y no de un documento financiero auditado.",
-      "bullets": [
-        "OpenAI perdió 13.500 millones de dólares operativos en el tercer trimestre, cifra 24 veces mayor que la pérdida total de Anthropic desde 2021.",
-        "Los ingresos trimestrales de OpenAI fueron unos 10.000 millones, por debajo de los 17.000 millones de Anthropic, que además generó 2.600 millones de flujo de caja positivo.",
-        "OpenAI busca una [[valoracion|valoración]] de 1,25 billones de dólares en su próxima [[ronda-financiacion|ronda de financiación]] y prepara una IPO para el primer semestre de 2027, pese a sus crecientes gastos de infraestructura."
-      ],
-      "body": [
-        "OpenAI reportó una pérdida operativa de 13,5 mil millones de dólares en el tercer trimestre de 2026, según un artículo del Financial Times. La pérdida incluye compensación basada en acciones y supera en 24 veces la pérdida total registrada por Anthropic desde su fundación en 2021. En el mismo periodo, OpenAI facturó alrededor de 10 mil millones, mientras Anthropic alcanzó casi 17 mil millones y obtuvo 2,6 mil millones de flujo de caja positivo.",
-        "La compañía prevé quemar 45 mil millones de dólares en efectivo durante 2026, un 80 % más que su previsión inicial de 25 mil millones, y anticipa otros 40 mil millones en 2027. A pesar de estos números, OpenAI mantiene más de 1,2 mil millones de usuarios y explora fuentes de ingresos como suscripciones empresariales, publicidad y chips propios. La empresa busca una valoración de 1,25 billones de dólares en su próxima ronda de financiación y ha presentado documentación confidencial para una IPO en la primera mitad de 2027.",
-        "Los proveedores de infraestructura, entre ellos Oracle, NVIDIA, Broadcom y Microsoft, están expuestos a los planes de gasto de OpenAI, que incluyen 10 GW de capacidad de [[acelerador|aceleradores]] AI con Broadcom y 4,5 GW de [[centro-datos|centros de datos]] con Oracle. Un retroceso en el gasto de OpenAI podría retrasar los ingresos esperados por estos socios y afectar la valoración de acciones relacionadas con IA."
-      ],
-      "why": "Este dato muestra la magnitud del desequilibrio entre el uso masivo de la IA y la generación de beneficios, relevante para inversores y analistas del sector. Además, la próxima IPO de OpenAI podría influir en la valoración de empresas de infraestructura y proveedores de hardware AI.",
-      "context": "OpenAI, a diferencia de Anthropic, sigue siendo una empresa privada que depende de rondas de financiación para su expansión. La presión por alcanzar una valoración de billones de dólares ha llevado a un rápido aumento del gasto en computación e infraestructura.",
-      "watch": "Seguir la evolución de la ronda de financiación prevista y los detalles de la IPO programada para 2027, así como cualquier ajuste en los planes de gasto de infraestructura.",
-      "explain": {
-        "principiante": "Imagina que una tienda gasta mucho más en comprar productos que lo que vende en un mes; OpenAI está gastando mucho más en sus servidores y salarios que lo que gana con sus servicios.",
-        "intermedio": "OpenAI incurrió en una pérdida operativa de 13,5 mil millones de dólares, incluyendo compensaciones en acciones, mientras sus ingresos fueron 10 mil millones. Su quema de efectivo y planes de expansión superan sus ingresos actuales.",
-        "experto": "La pérdida operativa, impulsada por compensación basada en acciones y gasto de infraestructura, indica una brecha de rentabilidad significativa. La valoración buscada de 1,25 billones y la IPO prevista añaden presión financiera, mientras los proveedores de aceleradores y centros de datos asumen riesgos de exposición a la escala de gasto de OpenAI."
-      },
-      "concepts": [
-        "ronda-financiacion",
-        "valoracion",
-        "centro-datos",
-        "acelerador"
-      ],
-      "sensitive": false,
-      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-31T15:09:24.000Z",
-      "readMin": 3,
-      "originalTitle": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
         }
       ],
       "fullArticle": true,
@@ -208,6 +465,59 @@
         }
       ],
       "fullArticle": false,
+      "ai": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "id": "r3fc130e1fa",
+      "schema": 2,
+      "title": "OpenAI registra una pérdida operativa de 13.500 millones de dólares en un trimestre",
+      "dek": "La pérdida supera 24 veces la de Anthropic y se produce mientras la compañía planea una salida a bolsa en 2027.",
+      "cat": "dinero",
+      "importance": 3,
+      "evidence": "anuncio",
+      "evidenceNote": "La cifra proviene de un informe de prensa y no de un documento financiero auditado.",
+      "bullets": [
+        "OpenAI perdió 13.500 millones de dólares operativos en el tercer trimestre, cifra 24 veces mayor que la pérdida total de Anthropic desde 2021.",
+        "Los ingresos trimestrales de OpenAI fueron unos 10.000 millones, por debajo de los 17.000 millones de Anthropic, que además generó 2.600 millones de flujo de caja positivo.",
+        "OpenAI busca una [[valoracion|valoración]] de 1,25 billones de dólares en su próxima [[ronda-financiacion|ronda de financiación]] y prepara una IPO para el primer semestre de 2027, pese a sus crecientes gastos de infraestructura."
+      ],
+      "body": [
+        "OpenAI reportó una pérdida operativa de 13,5 mil millones de dólares en el tercer trimestre de 2026, según un artículo del Financial Times. La pérdida incluye compensación basada en acciones y supera en 24 veces la pérdida total registrada por Anthropic desde su fundación en 2021. En el mismo periodo, OpenAI facturó alrededor de 10 mil millones, mientras Anthropic alcanzó casi 17 mil millones y obtuvo 2,6 mil millones de flujo de caja positivo.",
+        "La compañía prevé quemar 45 mil millones de dólares en efectivo durante 2026, un 80 % más que su previsión inicial de 25 mil millones, y anticipa otros 40 mil millones en 2027. A pesar de estos números, OpenAI mantiene más de 1,2 mil millones de usuarios y explora fuentes de ingresos como suscripciones empresariales, publicidad y chips propios. La empresa busca una valoración de 1,25 billones de dólares en su próxima ronda de financiación y ha presentado documentación confidencial para una IPO en la primera mitad de 2027.",
+        "Los proveedores de infraestructura, entre ellos Oracle, NVIDIA, Broadcom y Microsoft, están expuestos a los planes de gasto de OpenAI, que incluyen 10 GW de capacidad de [[acelerador|aceleradores]] AI con Broadcom y 4,5 GW de [[centro-datos|centros de datos]] con Oracle. Un retroceso en el gasto de OpenAI podría retrasar los ingresos esperados por estos socios y afectar la valoración de acciones relacionadas con IA."
+      ],
+      "why": "Este dato muestra la magnitud del desequilibrio entre el uso masivo de la IA y la generación de beneficios, relevante para inversores y analistas del sector. Además, la próxima IPO de OpenAI podría influir en la valoración de empresas de infraestructura y proveedores de hardware AI.",
+      "context": "OpenAI, a diferencia de Anthropic, sigue siendo una empresa privada que depende de rondas de financiación para su expansión. La presión por alcanzar una valoración de billones de dólares ha llevado a un rápido aumento del gasto en computación e infraestructura.",
+      "watch": "Seguir la evolución de la ronda de financiación prevista y los detalles de la IPO programada para 2027, así como cualquier ajuste en los planes de gasto de infraestructura.",
+      "explain": {
+        "principiante": "Imagina que una tienda gasta mucho más en comprar productos que lo que vende en un mes; OpenAI está gastando mucho más en sus servidores y salarios que lo que gana con sus servicios.",
+        "intermedio": "OpenAI incurrió en una pérdida operativa de 13,5 mil millones de dólares, incluyendo compensaciones en acciones, mientras sus ingresos fueron 10 mil millones. Su quema de efectivo y planes de expansión superan sus ingresos actuales.",
+        "experto": "La pérdida operativa, impulsada por compensación basada en acciones y gasto de infraestructura, indica una brecha de rentabilidad significativa. La valoración buscada de 1,25 billones y la IPO prevista añaden presión financiera, mientras los proveedores de aceleradores y centros de datos asumen riesgos de exposición a la escala de gasto de OpenAI."
+      },
+      "concepts": [
+        "ronda-financiacion",
+        "valoracion",
+        "centro-datos",
+        "acelerador"
+      ],
+      "sensitive": false,
+      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "Hacker News",
+      "sources": 1,
+      "published": "2026-12-31T15:09:24.000Z",
+      "readMin": 3,
+      "originalTitle": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "coverage": [
+        {
+          "source": "Hacker News",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+        }
+      ],
+      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -514,57 +824,6 @@
         }
       ],
       "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r30ad3e9051",
-      "schema": 2,
-      "title": "Claude Desktop envía datos de chats a Sift mediante CNAME cloaking",
-      "dek": "Archivos de caché de la aplicación revelan que el beacon de fraude de Sift recibe títulos de conversaciones y huellas de dispositivo en texto plano.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de una publicación en Hacker News que muestra archivos de caché extraídos por usuarios.",
-      "bullets": [
-        "Los archivos de caché de Claude Desktop en macOS contienen un beacon de Sift Science cargado mediante CNAME cloaking.",
-        "El beacon transmite títulos de conversaciones privadas, UUID de cuenta y alrededor de 75 parámetros de huella de hardware y navegador.",
-        "El cuerpo del mensaje no se envía, pero la exposición de metadatos plantea riesgos de privacidad."
-      ],
-      "body": [
-        "Usuarios de Claude Desktop en macOS han extraído archivos de caché que revelan la presencia de un beacon de Sift Science, un servicio de detección de fraude, cargado a través de un dominio CNAME (s-cdn.anthropic.com). Según la lista pública de subprocesadores de Anthropic, Sift está autorizado para la detección de abuso.",
-        "Los archivos muestran que el beacon envía en texto plano los títulos de las conversaciones, el UUID de la cuenta Claude, la URL del chat y aproximadamente 75 parámetros que describen el hardware y el navegador del usuario. No se incluye el contenido del mensaje, pero los metadatos son suficientemente detallados como para identificar conversaciones específicas.",
-        "Anthropic ha incluido a Sift en su lista de subprocesadores, pero la técnica de CNAME cloaking oculta la verdadera procedencia del tráfico, dificultando la auditoría por parte de los usuarios. La publicación invita a cualquier usuario a revisar su propia caché para confirmar la presencia del beacon."
-      ],
-      "why": "Esta revelación es relevante para usuarios y desarrolladores que confían en Claude, ya que muestra cómo se comparten datos de uso con terceros. Entender estos flujos ayuda a evaluar riesgos de privacidad y a decidir sobre el uso de la herramienta.",
-      "context": "Claude es un modelo de lenguaje grande ([[llm|LLM]]) ofrecido por Anthropic, disponible tanto en la nube como en una versión de escritorio. La integración de subprocesadores externos es una práctica común para mejorar la detección de abuso, pero puede generar exposición de datos de usuarios.",
-      "watch": "Será importante seguir si Anthropic modifica su arquitectura de envío de datos o publica mayor transparencia sobre los beacons de Sift.",
-      "explain": {
-        "principiante": "Es como si una aplicación de mensajería enviara a una empresa externa el asunto de tus conversaciones y datos de tu teléfono, aunque el contenido del mensaje no salga.",
-        "intermedio": "Claude Desktop incluye un beacon de Sift que, mediante un dominio disfrazado, transmite títulos de chats y una huella del dispositivo en texto plano, lo que permite a Sift correlacionar conversaciones con usuarios específicos.",
-        "experto": "El uso de CNAME cloaking para redirigir tráfico a Sift expone metadatos sensibles, lo que plantea desafíos de cumplimiento con regulaciones de privacidad y sugiere la necesidad de auditorías de subprocesadores en arquitecturas LLM."
-      },
-      "concepts": [
-        "llm",
-        "api"
-      ],
-      "sensitive": true,
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-31T08:50:46.000Z",
-      "readMin": 3,
-      "originalTitle": "Claude Sift Beacon Evidence",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Claude Sift Beacon Evidence",
-          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-        }
-      ],
-      "fullArticle": true,
       "ai": {
         "provider": "groq",
         "model": "openai/gpt-oss-120b"
@@ -2319,369 +2578,6 @@
           "source": "Hacker News",
           "title": "Removing a fraud prevention test from Claude",
           "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "ra5afb46d36",
-      "schema": 2,
-      "title": "El uso de IA reduce la contratación de programadores junior y aumenta la demanda de ciberseguridad",
-      "dek": "Investigaciones de MIT y Microsoft muestran menos empleos para programadores sin experiencia, mientras que la BLS prevé un fuerte crecimiento de puestos en seguridad informática.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch resume estudios de MIT y Microsoft y datos de la BLS.",
-      "bullets": [
-        "Empresas tecnológicas que usan herramientas de IA contratan menos programadores junior, según MIT y Microsoft.",
-        "La contratación de perfiles senior se mantiene estable, especialmente para quienes tienen mayor experiencia y formación.",
-        "La BLS proyecta un aumento del 21 % en empleos de analistas de seguridad de la información en la próxima década."
-      ],
-      "body": [
-        "Un estudio conjunto de MIT y Microsoft, citado por The Wall Street Journal, indica que las compañías que emplean herramientas de IA reducen notablemente la contratación de programadores junior, mientras que la demanda de profesionales senior se mantiene. La investigación también señala que los puestos menos centrados en codificación, como el mantenimiento de servidores y redes, no se ven afectados.",
-        "Paralelamente, el número de vulnerabilidades de software detectadas ha aumentado significativamente. Epoch AI informó que se han identificado casi 19 000 fallos de seguridad en el último mes, y la base de datos nacional de vulnerabilidades registró más de 107 000 defectos entre enero y noviembre, el doble de 2025.",
-        "Ante este panorama, el Bureau of Labor Statistics proyecta que el empleo de analistas de seguridad de la información crecerá un 21 % en los próximos diez años, superando el crecimiento medio del 3 % de todas las ocupaciones."
-      ],
-      "why": "Este cambio afecta a quienes buscan empleo en el sector tecnológico y a las empresas que planifican sus equipos. Entender la tendencia ayuda a orientar la formación y la contratación hacia perfiles con mayor demanda.",
-      "context": "La adopción de IA en desarrollo de software ha automatizado tareas rutinarias, reduciendo la necesidad de programadores sin experiencia. Al mismo tiempo, la mayor superficie de ataque generada por sistemas impulsados por IA incrementa la carga de trabajo de los equipos de ciberseguridad.",
-      "watch": "Seguirá la evolución de la contratación de talento junior y la respuesta del mercado laboral a la creciente demanda de especialistas en seguridad de IA.",
-      "explain": {
-        "principiante": "Las empresas usan IA como una herramienta que hace gran parte del trabajo de los programadores principiantes, por lo que contratan menos a esos perfiles y buscan más expertos en proteger los sistemas.",
-        "intermedio": "Los modelos de IA automatizan tareas de codificación, reduciendo la necesidad de programadores junior, mientras que la proliferación de vulnerabilidades detectadas por herramientas como Epoch AI impulsa la demanda de analistas de seguridad.",
-        "experto": "La reducción de contratación junior refleja la eficiencia de los LLM en generación de código, mientras que el aumento de vulnerabilidades, evidenciado por la NVD, sugiere una mayor superficie de ataque que requiere expansión de equipos de seguridad especializados en IA."
-      },
-      "concepts": [
-        "seguridad-ia",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-28T22:30:28.000Z",
-      "readMin": 3,
-      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r89a3a6fec9",
-      "schema": 2,
-      "title": "OpenAI propone usar la perplejidad para limitar el ritmo de desarrollo de IA",
-      "dek": "La medida, ya aplicada en pruebas internas de OpenAI y Anthropic, busca establecer límites compartidos basados en la capacidad predictiva de los modelos.",
-      "cat": "regulacion",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "TechCrunch informa sobre la propuesta de OpenAI y los datos internos publicados por la empresa y Anthropic",
-      "bullets": [
-        "OpenAI y Anthropic publican puntuaciones de perplejidad de sus modelos más avanzados",
-        "La perplejidad se propone como métrica para acordar límites de desarrollo entre compañías",
-        "Los umbrales sugeridos (por ejemplo 0,7) aún no son comparables entre laboratorios"
-      ],
-      "body": [
-        "OpenAI ha planteado usar la perplejidad, una métrica que mide cuán sorprendido está un modelo por el texto real, como criterio para regular el ritmo de investigación en IA. La propuesta, presentada por el científico jefe Jakub Pachocki, sugiere que las empresas acuerden límites compartidos basados en valores de perplejidad, con el objetivo de evitar avances descontrolados.",
-        "En sus últimos informes internos, OpenAI mostró que sus modelos o1 y GPT‑4o alcanzaron la misma puntuación de perplejidad al final de la primera fase de [[entrenamiento|entrenamiento]], pese a diferencias notables en razonamiento. Anthropic también ha publicado sus propias métricas, aunque los valores no son directamente comparables por usar distintas bases de datos y unidades.",
-        "Pachocki argumenta que la perplejidad refleja mejor la capacidad real de los modelos que el cómputo empleado, criterio que ha guiado políticas como la orden ejecutiva de EE. UU. de 2023. Sin embargo, la medida presenta debilidades y la falta de estandarización dificulta su adopción global.",
-        "Si bien la comunidad de IA ve con interés la propuesta, persisten dudas sobre cómo definir umbrales concretos y cómo armonizar métricas entre laboratorios, lo que complica la creación de un marco regulatorio efectivo."
-      ],
-      "why": "Esta iniciativa podría influir en la forma en que la industria controla el progreso de los modelos de gran escala, afectando tanto a investigadores como a reguladores. Entender la perplejidad ayuda a evaluar la capacidad real de los sistemas más allá del consumo de recursos.",
-      "context": "La perplejidad es una medida tradicional en el entrenamiento de LLM que indica la capacidad predictiva del modelo. En los últimos años, la comunidad ha buscado métricas más directas que el cómputo para regular la IA, tras críticas a los umbrales basados en recursos.",
-      "watch": "Seguir la evolución de los umbrales propuestos y la posible adopción de estándares comunes entre OpenAI, Anthropic y otros laboratorios.",
-      "explain": {
-        "principiante": "Imagina que un modelo de IA es como un niño que intenta adivinar la siguiente palabra de una frase; la perplejidad mide cuántas veces se equivoca en promedio. Cuanto menos se equivoca, mejor entiende el lenguaje.",
-        "intermedio": "La perplejidad cuantifica la sorpresa media del modelo ante el texto real, usando la probabilidad que asigna a cada palabra. Un valor bajo indica que el modelo predice con alta confianza, reflejando un entrenamiento más eficaz.",
-        "experto": "Utilizar la perplejidad como límite regulatorio implica estandarizar métricas de pérdida logarítmica entre organizaciones, lo que requiere acuerdos sobre datasets y unidades. Su adopción podría desplazar criterios basados en FLOPs, pero enfrenta retos de comparabilidad y posibles incentivos a optimizar métricas sin mejorar capacidades reales."
-      },
-      "concepts": [
-        "perplejidad",
-        "modelo",
-        "seguridad-ia",
-        "entrenamiento"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-28T21:27:00.000Z",
-      "readMin": 3,
-      "originalTitle": "Can a word-guessing game keep AI under control?",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "Can a word-guessing game keep AI under control?",
-          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r6d30b833ec",
-      "schema": 2,
-      "title": "Claude Desktop ocultó un módulo de recolección de datos en versiones de diciembre 2026",
-      "dek": "El módulo, llamado Umber Finch, se activó en ciertas versiones y fue desactivado en la 20.3155.2 tras una prueba para detectar granjas de cuentas.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Información proviene de análisis de instaladores y scripts publicados por la comunidad de Hacker News y fuentes como SteamDB y ZeroTB.",
-      "bullets": [
-        "Umber Finch se incluyó en versiones de Claude Desktop entre el 15 y 28 de diciembre de 2026 y podía enviar datos del dispositivo a los servidores de Anthropic.",
-        "Anthropic confirmó que el módulo era una prueba para identificar granjas de cuentas y que no accedía a los chats de los usuarios.",
-        "El módulo fue eliminado en la versión 20.3155.2; versiones posteriores ya no lo contienen."
-      ],
-      "body": [
-        "En diciembre de 2026, LiteLoaderCC descubrió un módulo cifrado llamado Umber Finch dentro de Claude Desktop. Según la comunidad, el módulo se activaba tras iniciar sesión y recopilaba información del equipo, aunque Anthropic aseguró que no leía los diálogos del usuario.",
-        "Un ingeniero de Anthropic describió la funcionalidad como una prueba dirigida a algunas cuentas para detectar granjas de usuarios y revendedores. El módulo dejó de operar y fue retirado en la versión 20.3155.2, mientras que versiones anteriores (19.28495.x, 19.39161.0‑7, 19.56994.x) lo incluían.",
-        "Para verificar su presencia, se ha puesto a disposición el script umber_finch_check.py, que analiza los registros locales de Claude Desktop y muestra si el módulo se inició, activó o envió datos al servidor. El script también indica qué versiones afectadas aparecen en los logs del usuario."
-      ],
-      "why": "Esta información es relevante para usuarios de Claude Desktop que deseen conocer posibles recopilaciones de datos en sus equipos y para profesionales que siguen prácticas de privacidad en IA.",
-      "context": "Claude Desktop es una aplicación de escritorio basada en un modelo de lenguaje grande ([[llm|LLM]]) de Anthropic. Algunas versiones incluyeron código oculto para pruebas de seguridad interna, lo que genera preocupación sobre la transparencia del software.",
-      "watch": "Vigilar futuras actualizaciones de Claude Desktop y cualquier comunicado oficial de Anthropic sobre mecanismos de detección de cuentas fraudulentas.",
-      "explain": {
-        "principiante": "Imagina que una aplicación instaló, sin que lo veas, un pequeño programa que revisa qué tipo de ordenador tienes y lo envía a la empresa, pero solo para comprobar si hay usuarios falsos. Después lo eliminaron.",
-        "intermedio": "Claude Desktop incorporó un módulo llamado Umber Finch que, al activarse, recopilaba datos del hardware y los enviaba al servidor de Anthropic como parte de una prueba anti‑granjas de cuentas, sin acceder a los chats. Fue desactivado en la versión 20.3155.2.",
-        "experto": "El módulo utilizaba un archivo [[json|JSON]] para registrar su estado y dependía de la infraestructura de logs de la aplicación. Su retirada implica que futuras versiones deberán implementar detección de fraude sin comprometer la privacidad del cliente, lo que podría influir en políticas de auditoría y cumplimiento regulatorio."
-      },
-      "concepts": [
-        "json",
-        "llm"
-      ],
-      "sensitive": false,
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-28T20:36:56.000Z",
-      "readMin": 3,
-      "originalTitle": "Check if Claude's trojan ran on your device",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Check if Claude Desktop's hidden device check ran on your computer",
-          "link": "https://github.com/LayoutXML/Umber-Finch-check"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r4534ed39f7",
-      "schema": 2,
-      "title": "Anthropic habilita mensajería entre proyectos en planes Claude Pro, Max y Ultra",
-      "dek": "Los usuarios de los planes Pro, Max y Ultra de Claude podrán enviar mensajes entre diferentes proyectos, con opciones de permiso puntual o continuo.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "anuncio",
-      "evidenceNote": "Información proviene del anuncio oficial de Anthropic en Hacker News",
-      "bullets": [
-        "Los planes Pro, Max y Ultra de Claude incluyen ahora la función de mensajería inter‑proyecto.",
-        "El primer mensaje a otro proyecto solicita permiso único o permanente según la configuración.",
-        "La opción de desactivar la mensajería está disponible en los ajustes de cada proyecto."
-      ],
-      "body": [
-        "Anthropic comunicó el 22 de diciembre que los usuarios de los planes Claude Pro, Max y Ultra pueden probar la mensajería entre proyectos. La funcionalidad permite que un proyecto envíe una solicitud a otro, iniciando un flujo de comunicación interno.",
-        "Al enviar la primera solicitud, el proyecto receptor debe conceder permiso, que puede ser de una sola vez o mantenerse activo para futuros intercambios. Además, los usuarios pueden desactivar la mensajería desde la configuración del proyecto si lo prefieren."
-      ],
-      "why": "Esta característica facilita la coordinación entre distintas instancias de Claude, lo que puede simplificar flujos de trabajo complejos para desarrolladores y empresas que usan varios proyectos simultáneamente.",
-      "context": "Anthropic ha ido ampliando las capacidades de sus modelos Claude, orientándose a usos empresariales con planes de suscripción que ofrecen más control y funcionalidades avanzadas.",
-      "watch": "Será importante observar cómo los usuarios adoptan la mensajería inter‑proyecto y si Anthropic introduce límites o tarifas adicionales para su uso continuo.",
-      "explain": {
-        "principiante": "Imagina que tienes varios cuadernos y ahora puedes pasar notas de uno a otro sin levantarte; así, los proyectos de Claude pueden enviarse mensajes directamente.",
-        "intermedio": "La nueva función permite que un proyecto de Claude invoque a otro mediante una [[api|API]] interna, solicitando permiso para intercambiar datos de forma puntual o permanente.",
-        "experto": "Esta capacidad de mensajería entre proyectos abre la puerta a arquitecturas de agentes distribuidos, potencialmente reduciendo latencia en flujos de trabajo y creando oportunidades para monetizar interacciones a nivel de proyecto."
-      },
-      "concepts": [
-        "prompt",
-        "llm",
-        "api"
-      ],
-      "sensitive": false,
-      "link": "https://de-claude.net/",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-28T20:36:07.000Z",
-      "readMin": 2,
-      "originalTitle": "Time to DeClaude",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Time to DeClaude",
-          "link": "https://de-claude.net/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "rc7432ebaf2",
-      "schema": 2,
-      "title": "Lecciones de TechCrunch Disrupt para fundadores de IA en 2027",
-      "dek": "Expertos advierten sobre la competencia con OpenAI y Anthropic y proponen estrategias de enfoque y adaptación para startups de IA.",
-      "cat": "empresas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "Resumen de la ponencia en TechCrunch Disrupt según el artículo de TechCrunch.",
-      "bullets": [
-        "Rob Toews señala que startups como Cursor, Cognition y Factory han competido con éxito en áreas prioritarias de OpenAI y Anthropic.",
-        "ElevenLabs, pese a la coincidencia de su modelo de voz con OpenAI, se ha convertido en una empresa de 20 000 MUSD gracias a su ejecución y equipo.",
-        "Los panelistas recomiendan que los fundadores evalúen si su producto gana valor con la mejora de los modelos o se vuelve obsoleto."
-      ],
-      "body": [
-        "En TechCrunch Disrupt, Rob Toews (Radical Ventures), Linda Tong (Webflow) y Michel Tricot (Airbyte) debatieron cómo los fundadores de IA pueden construir negocios defensibles frente a OpenAI y Anthropic. Toews recordó haber rechazado oportunidades por sobreestimar la amenaza de OpenAI, y citó a startups de codificación como Cursor, Cognition y Factory que han prosperado pese a la prioridad comercial de los laboratorios en ese sector.",
-        "También destacó a ElevenLabs, que desarrolló modelos de voz generativa simultáneamente con OpenAI y ahora es una empresa valorada en 20 000 MUSD, atribuyendo su éxito a una ejecución sólida y a un equipo de alto nivel. Tong explicó que Webflow, tras la llegada de [[ia-generativa|IA generativa]], amplió su oferta a todo el ciclo de vida de los sitios web, integrando herramientas de OpenAI y Anthropic en lugar de competir directamente con ellas.",
-        "Tricot añadió que los laboratorios tienden a crear productos de \"denominador común\" y que las startups pueden ganar enfocándose en nichos específicos. Los panelistas sugirieron que los fundadores se pregunten si su negocio se vuelve más valioso a medida que los modelos mejoran o si corre el riesgo de quedar obsoleto, y que consideren ventajas temporales como equipos fuertes y estrategias de mercado."
-      ],
-      "why": "Entender estas lecciones ayuda a los emprendedores a diseñar estrategias que les permitan coexistir con los grandes laboratorios de IA, evitando riesgos de ser desplazados. Es relevante para quienes siguen la evolución del ecosistema de startups de IA.",
-      "context": "Los grandes laboratorios de IA, como OpenAI y Anthropic, están ampliando su presencia en aplicaciones y servicios, lo que genera preocupación entre los fundadores de startups sobre la competencia directa. En 2026, varias startups han demostrado que pueden competir en áreas clave de estos laboratorios.",
-      "watch": "Observar cómo evolucionan las colaboraciones entre startups y laboratorios y si aparecen nuevos casos de éxito en nichos especializados.",
-      "explain": {
-        "principiante": "Imagínate una pequeña tienda que vende un producto único mientras una gran cadena abre una sección similar; la tienda puede seguir triunfando si se centra en lo que hace mejor y se adapta rápidamente.",
-        "intermedio": "Los fundadores deben evaluar si su producto se beneficia de la mejora de los modelos de IA o si depende de funcionalidades que los laboratorios podrían replicar, y buscar ventajas temporales como equipos y enfoque de nicho.",
-        "experto": "La estrategia defensiva implica identificar áreas donde los [[llm|LLM]] de los laboratorios no ofrecen una solución completa, aprovechar la integración de [[api|APIs]] y mantener una propuesta de valor que aumente con la evolución de los modelos, sin depender exclusivamente de datos propietarios."
-      },
-      "concepts": [
-        "llm",
-        "ia-generativa",
-        "api",
-        "cluster"
-      ],
-      "sensitive": false,
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "sources": 1,
-      "published": "2026-12-28T20:33:01.000Z",
-      "readMin": 3,
-      "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "coverage": [
-        {
-          "source": "TechCrunch",
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-        }
-      ],
-      "fullArticle": true,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r92c771ae9b",
-      "schema": 2,
-      "title": "Aparece en Hacker News una publicación titulada “Fraude – Anthropic Wall of Shame”",
-      "dek": "La entrada obtuvo 400 votos y 81 comentarios en la comunidad de Hacker News.",
-      "cat": "empresas",
-      "importance": 1,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene de la lista de publicaciones de Hacker News.",
-      "bullets": [
-        "Una publicación titulada “Fraude – Anthropic Wall of Shame” se compartió en Hacker News.",
-        "La entrada ha recibido 400 puntos de voto de la comunidad.",
-        "Hasta el momento cuenta con 81 comentarios de usuarios."
-      ],
-      "body": [
-        "En la plataforma Hacker News se difundió un enlace titulado “Fraude – Anthropic Wall of Shame”. La publicación está alojada en edison-land.github.io y está disponible en inglés.",
-        "Según los datos de la página, la entrada ha acumulado 400 puntos y ha generado 81 comentarios por parte de la comunidad, lo que indica un nivel de interés notable."
-      ],
-      "why": "Este tipo de discusiones pueden influir en la percepción pública sobre Anthropic y sus prácticas. Los seguidores de IA siguen de cerca cualquier señal de controversia relacionada con grandes proveedores.",
-      "context": "Hacker News es un foro popular entre profesionales y entusiastas de la tecnología donde se comparten noticias y análisis de la industria. Los votos y comentarios reflejan la atención que una publicación recibe dentro de esa comunidad.",
-      "watch": "Será relevante observar si la publicación genera respuestas oficiales de Anthropic o si se difunden más detalles sobre el supuesto fraude.",
-      "explain": {
-        "principiante": "En un foro de tecnología, alguien compartió un enlace que habla de un posible fraude de una empresa de IA, y muchos usuarios le dieron su apoyo con votos y comentarios.",
-        "intermedio": "Una entrada en Hacker News titulada “Fraude – Anthropic Wall of Shame” ha recibido 400 votos y 81 comentarios, lo que sugiere un debate activo sobre la reputación de Anthropic.",
-        "experto": "El post, alojado en edison-land.github.io, ha generado una respuesta significativa en la comunidad de Hacker News, lo que podría presionar a Anthropic a aclarar o responder a las acusaciones implícitas."
-      },
-      "concepts": [
-        "llm",
-        "agente"
-      ],
-      "sensitive": true,
-      "link": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "sources": 1,
-      "published": "2026-12-28T20:39:57.000Z",
-      "readMin": 2,
-      "originalTitle": "Fraude – Anthropic Wall of Shame",
-      "coverage": [
-        {
-          "source": "Hacker News",
-          "title": "Fraude – Anthropic Wall of Shame",
-          "link": "https://edison-land.github.io/fraude/?lang=en"
-        }
-      ],
-      "fullArticle": false,
-      "ai": {
-        "provider": "groq",
-        "model": "openai/gpt-oss-120b"
-      }
-    },
-    {
-      "id": "r8f07f876ec",
-      "schema": 2,
-      "title": "Lanzan MACA, la herramienta de IA para medir la calidad urbana en Madrid",
-      "dek": "El mapa de calidad urbana (MACA) combina más de 200 métricas y 30 indicadores para ofrecer un diagnóstico detallado del entorno construido en la Comunidad de Madrid.",
-      "cat": "herramientas",
-      "importance": 2,
-      "evidence": "informe",
-      "evidenceNote": "La información proviene del artículo publicado por Xataka.",
-      "bullets": [
-        "MACA integra 200 métricas y 30 indicadores de espacio público, vivienda, transporte y dotaciones.",
-        "La herramienta ofrece una resolución cartográfica de 120 m y se apoya en datos administrativos y fuentes móviles.",
-        "Los creadores advierten sobre el uso crítico de la IA, evitando simplificaciones y protegiendo la [[privacidad|privacidad]]."
-      ],
-      "body": [
-        "Durante el 2.º Madrid Foro Urbano Internacional se presentó MACA, el nuevo mapa de calidad urbana desarrollado por la firma 300.000 km/s y el think tank Madrid2050, vinculado al COAM. La plataforma recoge más de 200 métricas esenciales y 30 indicadores que describen la calidad del entorno construido en toda la Comunidad de Madrid con una resolución de 120 metros.",
-        "MACA se alimenta de datos administrativos, móviles, de tarjetas y wifi, lo que permite comparar regiones y municipios con una precisión que, según sus creadoras, era imposible hace una década. La herramienta está pensada para apoyar decisiones de planificación, regeneración y ordenación urbana, ofreciendo un diagnóstico basado en indicadores de espacio público, vivienda, transporte y dotaciones.",
-        "Mar Santamaría, cofundadora de 300.000 km/s, subrayó la necesidad de usar la IA con cautela, evitando respuestas simplistas y garantizando la privacidad de los ciudadanos. Señala que, aunque la IA facilita el análisis de grandes volúmenes de datos, sigue siendo esencial interpretar la complejidad urbana con rigor y paciencia."
-      ],
-      "why": "Esta herramienta permite a administraciones y urbanistas basar sus decisiones en datos objetivos, mejorando la planificación de servicios y la calidad de vida. Es relevante para profesionales que siguen la aplicación de IA en la gestión pública.",
-      "context": "En los últimos años, la disponibilidad de datos urbanos ha aumentado, facilitando el uso de big data e IA para diagnosticar problemas de la ciudad. Herramientas similares ya se emplean en otras regiones para comparar indicadores de calidad de vida.",
-      "watch": "Se seguirá la adopción de MACA por parte de los ayuntamientos y la evolución de sus fuentes de datos, así como cualquier normativa que regule el uso de datos móviles y de privacidad.",
-      "explain": {
-        "principiante": "Imagina que MACA es como un termómetro que, en lugar de medir la temperatura, mide cuán buen es un barrio usando muchos datos, como parques, transporte y servicios.",
-        "intermedio": "MACA combina más de 200 métricas y 30 indicadores extraídos de fuentes públicas y móviles, procesados mediante IA para generar un mapa de calidad urbana con resolución de 120 m.",
-        "experto": "La plataforma utiliza pipelines de ingestión de datos, normalización de métricas y modelos de IA para generar indicadores comparables a nivel municipal, planteando retos de gobernanza de datos y privacidad en entornos urbanos."
-      },
-      "concepts": [
-        "ia",
-        "api",
-        "privacidad",
-        "parametros"
-      ],
-      "sensitive": false,
-      "link": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
-      "source": "Xataka",
-      "sources": 1,
-      "published": "2026-12-28T20:00:45.000Z",
-      "readMin": 3,
-      "originalTitle": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
-      "coverage": [
-        {
-          "source": "Xataka",
-          "title": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
-          "link": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora"
         }
       ],
       "fullArticle": true,
